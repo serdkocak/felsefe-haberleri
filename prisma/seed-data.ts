@@ -3091,6 +3091,313 @@ export const philosophers: SeedPhilosopher[] = [
 
 export const posts: SeedPost[] = [
   {
+    title: "Felsefe Tarihinde Bugün — 24 Kasım: Spinoza'nın doğumu, Rawls'un ölümü ve Türlerin Kökeni",
+    slug: "felsefe-tarihinde-bugun-24-kasim-spinoza-rawls-darwin",
+    summary:
+      "Takvimin en kalabalık günlerinden biri: 1632'de Amsterdam'da Spinoza doğdu, 1859'da Londra'da Darwin'in Türlerin Kökeni satışa çıktı, 2002'de John Rawls öldü. Aynı gün mantıkçı Gentzen'in doğumu, Lucy'nin bulunuşu, İstanbul'da Diyojen dergisinin ilk Türkçe sayısı ve Öğretmenler Günü var.",
+    seoTitle: "24 Kasım: Spinoza'nın doğumu (1632), Türlerin Kökeni (1859), Rawls'un ölümü (2002), Diyojen (1870)",
+    metaDescription:
+      "Felsefe tarihinde 24 Kasım: Baruch Spinoza doğdu, Darwin'in Türlerin Kökeni yayımlandı, John Rawls öldü. Gerhard Gentzen, Lucy fosili, John Knox, Teodor Kasap'ın Diyojen'i, Başöğretmenlik ve Öğretmenler Günü.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Baruch%20Spinoza%20-%20Franz%20Wulfhagen%20-%201664.jpg?width=1600",
+    imageCredit: "Spinoza'ya ait olduğu öne sürülen portre · Franz Wulfhagen'e atfedilir (1664) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://plato.stanford.edu/entries/spinoza/",
+    publishedAt: "2026-11-23T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "bilim-felsefesi", "mantik", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Baruch Spinoza", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/spinoza/", primary: true },
+      { title: "John Rawls", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/rawls/" },
+      { title: "On the Origin of Species (1859), ilk baskı", publisher: "Darwin Online", url: "https://darwin-online.org.uk/EditorialIntroductions/Freeman_OntheOriginofSpecies.html" },
+      { title: "Diyojen", publisher: "TDV İslâm Ansiklopedisi", url: "https://islamansiklopedisi.org.tr/diyojen" },
+    ],
+    content: `Bazı günler takvimde tek bir ad taşır. 24 Kasım öyle değil: Modern felsefenin en radikal metafizikçisi bugün doğdu, yirminci yüzyılın en etkili siyaset filozofu bugün öldü ve insanın doğadaki yerini değiştiren kitap bugün satışa çıktı. Üçü arasında üç yüz yetmiş yıl var; üçü de, kendi alanında, insanı evrenin merkezinden biraz daha uzağa taşıdı.
+
+## 1632: Amsterdam'da bir tüccar oğlu
+
+Baruch Spinoza 24 Kasım 1632'de, Engizisyon'dan kaçıp Amsterdam'a yerleşmiş Portekizli Yahudi bir ailenin oğlu olarak doğdu. Yirmi üç yaşında cemaati onu, metni bugün de ürperten bir aforozla dışladı. Hayatını mercek yontarak kazandı, Heidelberg'deki kürsü teklifini düşünme özgürlüğünü kısıtlar diye geri çevirdi ve kırk dört yaşında, kiralık bir odada öldü. Başyapıtı *Etika* ancak ölümünden sonra, yazarının adı baş harflere indirilerek basılabildi.
+
+Tek töz, Tanrı ya da Doğa, erek nedenlerin reddi, duyguların geometrisi: Bunları [Spinoza dosyamızda](/haber/spinoza-etika-tanri-doga) uzun uzun anlattık. Bugün için tek bir cümlesini hatırlamak yeter. *Etika*'nın birinci bölümünün ekinde Spinoza, insanların doğadaki her şeyin kendileri için yapıldığını sanmasını bütün önyargıların kaynağı sayar. Doğanın bir amacı yoktur; amaç, bizim cehaletimizin doğaya yansıttığı bir gölgedir. Bu cümle, aynı günün iki yüz yirmi yedi yıl sonraki olayının felsefi önsözü gibidir.
+
+## 1859: Yeşil ciltli bir kitap
+
+24 Kasım 1859'da Londra'da yayıncı John Murray, Charles Darwin'in *Türlerin Kökeni*'ni satışa çıkardı. 1.250 adet basılmıştı, fiyatı on dört şilindi. "İlk gün tükendi" diye anlatılır; daha doğrusu, kitapçılar iki gün önceki toptan satışta bütün baskıyı, hatta fazlasını sipariş etmişti. Darwin o sırada Yorkshire'da bir su kürü merkezinde, midesi bozuk, tepkileri bekliyordu.
+
+Kitabın felsefi ağırlığı, türlerin değiştiği iddiasından çok, bunun nasıl olduğuna dair açıklamasındadır. Canlıların çevrelerine şaşırtıcı uyumu, o güne dek bir Tasarımcı'nın en güçlü kanıtı sayılıyordu. Darwin aynı uyumu, çeşitlilik, kalıtım ve ayıklanmadan ibaret, amaçsız bir süreçle açıkladı. Aristoteles'ten beri biyolojinin içinde oturan erek neden, yerini geriye dönük bir tarihe bıraktı; "tür" de değişmez bir öz olmaktan çıkıp bir soy çizgisi hâline geldi. John Dewey elli yıl sonra bu kitabın felsefeye etkisini tek cümleyle özetleyecekti: Mutlak kökenler ve mutlak sonlar hakkındaki sorular geri çekildi, yerlerine belirli koşulların belirli sonuçları hakkındaki sorular geldi. İlk baskıda "evrim" sözcüğü geçmez; kitabın son sözcüğü ise "evrildi"dir.
+
+Aynı gün, 1974'te, Etiyopya'nın Afar bölgesindeki Hadar'da Donald Johanson ile öğrencisi Tom Gray bir vadinin yamacında bir kol kemiği parçası gördüler. Akşama kadar topladıkları parçalar, 3,2 milyon yıl önce yaşamış bir dişinin iskeletinin yaklaşık yüzde kırkını oluşturuyordu. Kampta o gece çalan Beatles şarkısından ötürü ona Lucy dendi; Etiyopyalılar Dinkineş, "harikasın" der. Lucy'nin beyni bir şempanzeninkinden büyük değildi ama dik yürüyordu. İnsanı insan yapan şeyin önce büyük beyin olduğu yolundaki eski varsayım, o yamaçta sona erdi.
+
+## 2002: Adaletin filozofu
+
+John Rawls 24 Kasım 2002'de Massachusetts'teki evinde, seksen bir yaşında öldü. 1971'de yayımladığı *Bir Adalet Kuramı*, öldüğü ilan edilen siyaset felsefesini diriltti. Soru basittir: Hangi toplumda doğacağınızı, zengin mi yoksul mu, yetenekli mi sakat mı, hangi inançtan olacağınızı bilmeseydiniz, o toplumun temel kurallarını nasıl seçerdiniz? "Bilgisizlik peçesi"nin ardında seçilecek ilkeler Rawls'a göre ikidir: Herkes için eşit temel özgürlükler; ve eşitsizliklere ancak fırsatlar herkese açıksa ve en kötü durumdakilerin yararına işliyorsa izin verilmesi.
+
+Kuramın arkasında bir sezgi vardır ve Rawls onu soyut bir ilke olarak değil, bir hayat tecrübesi olarak taşıyordu. Çocukken geçirdiği iki hastalığı iki küçük kardeşine bulaştırmış, ikisi de ölmüştü. Kimin yaşayıp kimin öldüğünün, kimin hangi ailede ve hangi yetenekle doğduğunun hak edilmiş bir şey olmadığı düşüncesi, "doğal piyango" kavramının kaynağıdır. [Geçen hafta doğum gününde andığımız Robert Nozick](/haber/felsefe-tarihinde-bugun-16-kasim-robert-nozick) ona sağdan itiraz etti; cemaatçiler, feministler ve küresel adalet kuramcıları başka yönlerden. Elli beş yıldır adalet üzerine yazan herkes ya Rawls'la birlikte ya ona karşı yazıyor.
+
+Spinoza ile Rawls'u yan yana koymak öğreticidir. İkisi de felsefeyi sonsuzluğun bakış açısından yapmak ister; *Bir Adalet Kuramı*'nın son paragrafı bu ifadeyle, *sub specie aeternitatis* ile biter. Ama Spinoza için o bakış doğanın zorunluluğunu görmektir, Rawls için kendi konumumuzdan sıyrılıp herkes adına düşünebilmektir.
+
+## Günün öteki kayıtları
+
+Mantıkçı Gerhard Gentzen 24 Kasım 1909'da Greifswald'da doğdu. Yirmi beş yaşında yazdığı tezle "doğal çıkarım" ve "ardıl hesabı" sistemlerini kurdu; bugün mantık derslerinde öğretilen ispat biçimi onundur. 1936'da aritmetiğin tutarlılığını, Gödel'in teoremlerinin izin verdiği tek yoldan, sonluötesi tümevarımla kanıtladı. Nazi partisine üyeydi; 1945 Ağustos'unda Prag'da bir gözaltı kampında açlıktan öldü.
+
+1572'de bugün İskoç reformcusu John Knox öldü; zalim hükümdara direnme hakkını savunan yazıları, modern anayasacılığın dinî kaynaklarından sayılır. Aynı gün 1912'de Hollandalı filozof Bernard Delfgaauw doğdu. 1639'da Jeremiah Horrocks, kendi hesabıyla öngördüğü Venüs geçişini Jülyen takvimine göre bugün gözlemledi; 1877'de de hayvanlara eziyeti bir atın ağzından anlatan *Siyah İnci* yayımlandı.
+
+## İstanbul, 1870: "Gölge etme, başka ihsan istemem"
+
+24 Kasım'ın Türkiye'deki kaydı da felsefeyle başlar. Teodor Kasap'ın mizah gazetesi *Diyojen*'in ilk Türkçe sayısı 24 Kasım 1870'te çıktı. Başlığın altında fıçısındaki Diogenes ile karşısındaki İskender'in resmi ve o meşhur cevap duruyordu: Gölge etme, başka ihsan istemem. Namık Kemal'in ve Ebüzziya Tevfik'in de yazdığı gazete, iktidara söz söylemenin Kinik geleneğini Osmanlı basınına taşıdı; defalarca kapatıldı, 1873'te tamamen susturuldu. Türkçede siyasal mizahın soy kütüğü bir filozofun adıyla başlar.
+
+1928'de bugün, yeni harfleri halka öğretmek için açılan Millet Mektepleri'nin başöğretmenliği Mustafa Kemal'e verildi; 24 Kasım 1981'den beri Öğretmenler Günü olarak kutlanıyor. 1934'te aynı gün Meclis, 2587 sayılı kanunla ona Atatürk soyadını verdi.
+
+Bir kara tahtanın başında harf gösteren devlet başkanının fotoğrafı ile Spinoza'nın mercek tezgâhı arasında, ilk bakışta görünmeyen bir akrabalık vardır: İkisi de insanların kendi akıllarıyla görebileceğine inanıyordu. Bugün bir öğretmene teşekkür etmek için iyi bir gün.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 23 Kasım: Pascal'ın ateş gecesi",
+    slug: "felsefe-tarihinde-bugun-23-kasim-pascal-ates-gecesi",
+    summary:
+      "23 Kasım 1654 gecesi, otuz bir yaşındaki Blaise Pascal iki saat süren bir deneyim yaşadı ve onu bir kâğıda yazıp ceketinin astarına diktirdi. 'Filozofların ve bilginlerin Tanrısı değil' diye başlayan bu metin, ancak ölümünden sonra bulundu. Descartes'ın rüyalarından otuz beş yıl sonra, aklın sınırına dair başka bir gece.",
+    seoTitle: "23 Kasım 1654: Pascal'ın ateş gecesi ve Mémorial",
+    metaDescription:
+      "Felsefe tarihinde 23 Kasım: Pascal 1654'te 'ateş gecesi'ni yaşadı. Mémorial metni, 'filozofların Tanrısı', Port-Royal, Taşra Mektupları, Düşünceler ve Descartes'la karşıtlık.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Pascal%20Pajou%20Louvre%20RF2981.jpg?width=1600",
+    imageCredit: "Blaise Pascal · Augustin Pajou'nun heykeli (1785), Louvre · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://plato.stanford.edu/entries/pascal/",
+    publishedAt: "2026-11-22T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "din-felsefesi", "epistemoloji", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Blaise Pascal", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/pascal/", primary: true },
+    ],
+    content: `Ağustos 1662'de Blaise Pascal öldükten birkaç gün sonra bir hizmetçi, efendisinin ceketinin astarında bir kabarıklık fark etti. Dikişi sökünce katlanmış bir parşömen ve içinde aynı metnin yazılı olduğu bir kâğıt çıktı. Pascal bunu sekiz yıl boyunca, her yeni cekete kendi eliyle yeniden dikerek üzerinde taşımıştı. Ne kız kardeşine ne dostlarına tek kelime söylemişti.
+
+Kâğıdın tepesinde bir haç, altında bir tarih vardı: Lütuf yılı 1654, 23 Kasım Pazartesi, "akşam aşağı yukarı on buçuktan gece yarısını yarım saat geçene kadar". Sonra büyük harflerle tek bir sözcük: ATEŞ.
+
+## İki saatlik metin
+
+Devamı bir düzyazı değildir, kesik kesik bir tutanaktır. "İbrahim'in Tanrısı, İshak'ın Tanrısı, Yakup'un Tanrısı; filozofların ve bilginlerin değil. Kesinlik. Kesinlik. Duygu. Sevinç. Huzur." Birkaç satır aşağıda: "Sevinç, sevinç, sevinç, sevinç gözyaşları." Arada İncil'den ve Mezmurlar'dan alıntılar, bir pişmanlık cümlesi ve bir söz: Bundan böyle tam ve tatlı bir vazgeçiş.
+
+Pascal o gece otuz bir yaşındaydı ve Avrupa'nın en parlak matematikçilerinden biriydi. On altısında konikler üzerine bir teorem bulmuş, on dokuzunda hesap makinesi yapmış, boşluğun var olduğunu deneyle göstermişti. Aynı yılın yazında Fermat'yla yazışarak olasılık hesabının temelini atmıştı. Paris salonlarında kumarbaz soylularla düşüp kalktığı, kendi deyişiyle dünyadan tiksinip yine de ondan kopamadığı bir dönemdi. Gecenin ardından bilimi tümüyle bırakmadı ama ağırlık merkezi değişti: Port-Royal'deki Jansenist çevreye yaklaştı, Cizvitlerin ahlak anlayışını alaya alan *Taşra Mektupları*'nı yazdı ve ölümüne kadar, bitiremediği bir Hristiyanlık savunusu için notlar aldı. O notlar *Düşünceler*'dir.
+
+## Hangi Tanrı?
+
+Metnin felsefe tarihindeki yeri ilk satırındadır. "Filozofların Tanrısı" bir adrestir ve en yakın sahibi Descartes'tır. Descartes'ın sisteminde Tanrı bir kanıtın sonucudur: Zihnimdeki sonsuzluk fikrinin nedeni, açık ve seçik bilginin güvencesi, dünyaya ilk hareketi veren. Pascal'ın *Düşünceler*'deki hükmü serttir: Descartes'ı bağışlayamam; bütün felsefesinde Tanrı'dan vazgeçmek isterdi, ama dünyayı harekete geçirmek için ona bir fiske vurdurmaktan kendini alamadı, ondan sonra Tanrı'yla işi kalmadı. Başka bir yerde iki sözcükle keser: Descartes, yararsız ve belirsiz.
+
+İtirazın özü şudur: Kanıtlanan Tanrı bir ilkedir, bir muhatap değildir. Ona dua edilmez, ondan korkulmaz, o kimseyi teselli etmez. Pascal'ın gecesi bir sonuca varma değil, bir karşılaşmadır ve bu yüzden sözcükleri "kanıt" değil "kesinlik" ve "duygu"dur. [Ölüm yıl dönümünde yazdığımız](/haber/felsefe-tarihinde-bugun-19-agustos-pascal) ünlü cümle buradan çıkar: Kalbin, aklın bilmediği nedenleri vardır.
+
+Bunu akıl düşmanlığı sanmak yanlış olur. Pascal aklı küçümsemez, sınırını çizer. İlk ilkeleri, uzayın üç boyutlu olduğunu, sayıların sonsuzluğunu, uyanık olduğumuzu kanıtlayamayız; onları "kalp"le biliriz ve akıl bütün kanıtlarını bunların üzerine kurar. İman da ona göre bu türden bir bilgidir. Akıl kendi sınırını tanıyacak kadar güçlü olmalıdır: Aklın son adımı, kendisini aşan sonsuz sayıda şey olduğunu kabul etmektir.
+
+## İki gece
+
+Takvim burada bir simetri kurmuş. [10 Kasım 1619 gecesi](/haber/felsefe-tarihinde-bugun-10-kasim-descartes-uc-ruya) genç Descartes üç rüya görmüş ve hayatını bütün bilimleri tek bir yöntemle kurmaya adamıştı. Otuz beş yıl ve on üç gün sonra Pascal, o yöntemin ulaşamayacağını düşündüğü şeyle karşılaştı. Biri rüyadan akla, öteki akıldan ateşe yürüdü. Modern düşüncenin iki damarı, kesinliği kanıtta arayanlarla onu yaşantıda arayanlar, bu iki kış gecesine kadar izlenebilir. Kierkegaard'ın "öznellik hakikattir"i, William James'in dinî deneyim çözümlemesi, Wittgenstein'ın inancı bir kuram değil bir hayat biçimi sayması Pascal'ın tarafında durur.
+
+Gecenin öncesine dair anlatılan hikâye, Neuilly köprüsünde atların ürküp arabanın uçurumun kenarında asılı kaldığı kaza, sonradan eklenmiş bir süs olabilir; çağdaş bir tanığı yoktur. Pascal'ın kendisi nedene dair tek kelime yazmadı. Yalnızca saati, tarihi ve olanı kaydetti; bir deney tutanağı tutan fizikçinin alışkanlığıyla.
+
+Parşömen kayboldu. Kâğıt, Paris'te Millî Kütüphane'de duruyor. Katlanma izleri hâlâ belli.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 22 Kasım: Huxley ile C. S. Lewis aynı gün öldü",
+    slug: "felsefe-tarihinde-bugun-22-kasim-huxley-lewis-1963",
+    summary:
+      "22 Kasım 1963'te dünya Dallas'a bakarken, birkaç saat arayla iki yazar daha öldü: Oxford'da C. S. Lewis, Los Angeles'ta Aldous Huxley. Biri Hristiyanlığın en okunan savunucusu, öteki mistisizmin ve meskalinin kâşifiydi. İkisi de aynı tehlikeyi görmüştü: insanın, kendi rızasıyla, mühendislik malzemesine dönüşmesi.",
+    seoTitle: "22 Kasım 1963: Aldous Huxley ve C. S. Lewis'in ölümü — Cesur Yeni Dünya ve İnsanın İlgası",
+    metaDescription:
+      "Felsefe tarihinde 22 Kasım: 1963'te Aldous Huxley ve C. S. Lewis, Kennedy suikastıyla aynı gün öldü. Cesur Yeni Dünya, Algının Kapıları, İnsanın İlgası, Anscombe tartışması; George Eliot'ın doğumu.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Aldous%20Huxley%201947.png?width=1600",
+    imageCredit: "Aldous Huxley, 1947 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://www.britannica.com/biography/Aldous-Huxley",
+    publishedAt: "2026-11-21T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "teknoloji-felsefesi", "din-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Aldous Huxley", publisher: "Encyclopaedia Britannica", url: "https://www.britannica.com/biography/Aldous-Huxley", primary: true },
+      { title: "C. S. Lewis", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/lewis-cs/" },
+    ],
+    content: `22 Kasım 1963 Cuma günü, öğleden sonra saat beş buçuk sularında, Oxford'un kenarındaki evinde Clive Staples Lewis yatağının yanına yığıldı ve birkaç dakika içinde öldü. Altmış beşinci doğum gününe bir hafta kalmıştı. Yaklaşık bir saat sonra, Dallas'ta Başkan Kennedy vuruldu. Aynı günün akşamı, Los Angeles saatiyle beşi yirmi geçe, Aldous Huxley öldü. Ertesi sabahın gazetelerinde iki yazara pek yer kalmadı.
+
+Huxley gırtlak kanserinden konuşamaz hâldeydi. O sabah karısı Laura'ya bir kâğıt uzatmıştı: Yüz mikrogram LSD, kas içine. Laura iğneyi yaptı, birkaç saat sonra bir doz daha verdi ve son saatlerinde kulağına Tibet Ölüler Kitabı'ndan uyarladığı sözleri fısıldadı. Yan odada televizyon açıktı; doktorlar ve hemşireler Dallas haberlerini izliyordu.
+
+## İki hayat
+
+Bundan daha farklı iki İngiliz yazar düşünmek zordur. Huxley, Darwin'in savunucusu Thomas Huxley'nin torunuydu; alaycı romanlarla başladı, 1932'de *Cesur Yeni Dünya*'yı yazdı, Kaliforniya'ya yerleşti ve giderek Doğu mistisizmine yöneldi. *Kalıcı Felsefe* (1945) bütün dinlerin özünde aynı deneyimin bulunduğunu savunur; *Algının Kapıları* (1954) meskalin altında geçirdiği bir öğleden sonranın raporudur ve bir kuşağın el kitabı olmuştur.
+
+Lewis, Belfastlı bir avukatın oğluydu; Birinci Dünya Savaşı'nda yaralandı, Oxford'da ortaçağ edebiyatı okuttu ve otuzlu yaşlarının başında, kendi deyişiyle İngiltere'nin en gönülsüz mühtedisi olarak, ateizmden Hristiyanlığa döndü. Narnia kitaplarından önce radyo konuşmaları ve din savunularıyla tanındı. Felsefeyle ilişkisi sanıldığından ciddidir. 1948'de Oxford Sokrates Kulübü'nde natüralizmin kendi kendini çürüttüğü yolundaki argümanını genç bir Katolik filozof, Wittgenstein'ın öğrencisi Elizabeth Anscombe eleştirdi. Lewis yenildiğini kabul etti ve ilgili bölümü yeniden yazdı.
+
+## Aynı korku
+
+İkisini bir araya getiren şey ölüm tarihlerinden fazlasıdır. İkisi de yirminci yüzyılın asıl tehlikesinin çizmeli diktatör olmadığını, daha yumuşak bir şey olduğunu düşündü.
+
+*Cesur Yeni Dünya*'da kimse zorlanmaz. Bebekler şişelerde, sınıflarına göre koşullandırılarak üretilir; herkes işini sever, cinsellik serbesttir, sıkıntı baş gösterince "soma" denen hap alınır. Acı yoktur, bu yüzden trajedi, din ve Shakespeare de yoktur. Romanın sonunda Vahşi, Dünya Denetçisi'ne karşı mutsuz olma hakkını talep eder. Neil Postman'ın yarım yüzyıl sonra yaptığı karşılaştırma hâlâ geçerli: Orwell kitapların yasaklanmasından korkuyordu, Huxley kitap okumak isteyen kimsenin kalmamasından; Orwell bizi nefret ettiğimiz şeyin, Huxley sevdiğimiz şeyin mahvedeceğini düşündü.
+
+Lewis'in 1943'te verdiği üç konferanstan oluşan *İnsanın İlgası* aynı yere felsefeden varır. İnsanın doğa üzerindeki gücü dediğimiz şey, Lewis'e göre, her zaman bazı insanların başka insanlar üzerindeki gücüdür ve bunun son adımı insan doğasının kendisini biçimlendirmektir. O noktada biçimlendirenler hangi ölçüye göre karar verecek? Bütün değerleri "öznel tercih" diye çözündürmüş bir kuşağın elinde kendi dürtülerinden başka ölçü kalmaz. Lewis bu yüzden bütün büyük ahlak geleneklerinin paylaştığını düşündüğü nesnel değerler çekirdeğini savunur ve ona, bilerek Hristiyan olmayan bir ad verir: Tao. Değeri doğadan kovduğumuzda fethettiğimiz son şey kendimiz olur ve fetheden, sonunda, doğadır.
+
+Biri hazzın, öteki değer göreciliğinin kapısından girer; vardıkları oda aynıdır. Dikkati sürekli ödüllendiren ekranlar, ruh hâlini ayarlayan ilaçlar ve embriyo seçimi çağında iki kitap da yaşlanmadı.
+
+## Aynı gün doğan
+
+22 Kasım'ın bir de doğum kaydı var. 1819'da Warwickshire'da Mary Ann Evans doğdu; romanlarını George Eliot adıyla yazacaktı. Romancılığından önce bir felsefe çevirmeniydi: Strauss'un *İsa'nın Hayatı*'nı ve Feuerbach'ın *Hristiyanlığın Özü*'nü İngilizceye o kazandırdı. 1856'da Spinoza'nın *Etika*'sının ilk tam İngilizce çevirisini de bitirdi; yayıncıyla çıkan bir anlaşmazlık yüzünden basılmadı ve ancak 1981'de yayımlandı. *Middlemarch*'ın son cümlesindeki fikir, dünyanın iyiliğinin kısmen tarihe geçmemiş eylemlere, gizli bir hayatı sadakatle yaşamış ve ziyaret edilmeyen mezarlarda yatanlara bağlı olduğu fikri, Spinoza okumuş bir ahlakçının cümlesidir.
+
+Kennedy'nin gölgesinde ölen iki yazarın cenazesi de sessiz geçti. Mezarları sık ziyaret ediliyor.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 21 Kasım: Voltaire ve Schleiermacher, aynı günün iki çocuğu",
+    slug: "felsefe-tarihinde-bugun-21-kasim-voltaire-schleiermacher",
+    summary:
+      "21 Kasım 1694'te Paris'te Voltaire, 1768'de Breslau'da Friedrich Schleiermacher doğdu. Biri Aydınlanma'nın alaycı sesi, hoşgörünün avukatıydı; öteki dini 'onu küçümseyen kültürlülere' karşı savundu ve anlamayı bir sanat olarak kuramlaştırdı. İlk Dünya Felsefe Günü de 2002'de bugün kutlandı.",
+    seoTitle: "21 Kasım: Voltaire'in (1694) ve Schleiermacher'in (1768) doğumu",
+    metaDescription:
+      "Felsefe tarihinde 21 Kasım: Voltaire ve Schleiermacher doğdu. Felsefe Mektupları, Candide, Calas davası ve Hoşgörü Üzerine İnceleme; Din Üzerine Konuşmalar, hermeneutik ve Platon çevirisi; ilk Dünya Felsefe Günü (2002).",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20de%20Largilli%C3%A8re%2C%20Fran%C3%A7ois-Marie%20Arouet%20dit%20Voltaire%20(vers%201724-1725)%20-001.jpg?width=1600",
+    imageCredit: "Voltaire · Nicolas de Largillière'in portresi (1724-1725 dolayları) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://plato.stanford.edu/entries/voltaire/",
+    publishedAt: "2026-11-20T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "aydinlanma", "din-felsefesi", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Voltaire", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/voltaire/", primary: true },
+      { title: "Friedrich Daniel Ernst Schleiermacher", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/schleiermacher/" },
+    ],
+    content: `Aralarında yetmiş dört yıl var ve birbirlerinin neredeyse tersidirler. Biri dinle alay ederek, öteki dini savunarak ünlendi. Biri Fransızcanın en keskin kalemiydi, öteki Almancanın en sabırlı çevirmeni. İkisi de 21 Kasım'da doğdu ve ikisi de, başka başka yollardan, bugün "eleştirel okuma" dediğimiz şeyin kurucuları arasındadır.
+
+## Paris, 1694: Arouet'nin oğlu
+
+François-Marie Arouet bir noterin oğluydu. Yirmi üç yaşında bir hiciv yüzünden Bastille'e atıldı ve oradan yeni bir adla çıktı: Voltaire. Bir soyluyla atışması ikinci kez hapsine ve İngiltere sürgününe yol açtı. Orada geçirdiği iki buçuk yıl onu değiştirdi. Newton'ın cenazesinde bir bilim adamının krallar gibi gömüldüğünü gördü; Locke'u okudu; borsada Yahudi, Müslüman ve Hristiyan'ın birbirine yalnızca iflas edene "kâfir" diyerek alışveriş ettiğini yazdı. *Felsefe Mektupları* (1734) İngiltere'yi anlatır görünüp Fransa'yı yargılar; kitap Paris'te cellat eliyle yakıldı.
+
+Voltaire sistem kurmadı ve sistem kuranlara güvenmedi. 1755'te Lizbon depremi on binlerce insanı öldürdüğünde, [Leibniz'in](/haber/felsefe-tarihinde-bugun-14-kasim-leibniz-hegel-olum) "mümkün dünyaların en iyisi" formülüne önce bir şiirle, sonra *Candide* (1759) ile cevap verdi. Roman, başına gelen her felakette "her şey en iyi biçimde düzenlenmiştir" diye tekrarlayan filozof Pangloss'u güldürerek çürütür ve ünlü, mütevazı cümleyle biter: Bahçemizi yetiştirmeliyiz.
+
+Asıl büyüklüğü altmış sekiz yaşında başlar. 1762'de Toulouse'da Protestan tüccar Jean Calas, Katolik olmak isteyen oğlunu öldürdüğü iddiasıyla tekerlekte parçalanarak idam edildi. Voltaire dosyayı inceledi, masumiyetine ikna oldu, üç yıl boyunca Avrupa'nın bütün saraylarına mektup yazdı ve hükmü bozdurdu. *Hoşgörü Üzerine İnceleme* bu davanın ürünüdür. [Bayle'in](/haber/felsefe-tarihinde-bugun-18-kasim-pierre-bayle) sözlüğünden öğrendiğini bir kampanyaya çevirdi; aydının kamuoyunu bir mahkeme gibi kullanması onunla başlar. Mektuplarını bitirdiği slogan, "alçağı ezin", inanca değil, inanç adına işlenen zulme yöneliktir; kendisi ömrünün sonuna kadar bir yaratıcıya inandı.
+
+Ona atfedilen en ünlü cümleyi, söylediğinize katılmıyorum ama söyleme hakkınızı ölümüne savunurum cümlesini hiç yazmadı. Cümle, 1906'da biyografisini yazan Evelyn Beatrice Hall'un onun tutumunu özetlemek için kurduğu bir ifadedir.
+
+## Breslau, 1768: Papazın oğlu
+
+Friedrich Schleiermacher, Voltaire'in öldüğü yıl on yaşındaydı ve dindar bir Herrnhut cemaatinin okulunda büyüyordu. Aydınlanma'nın eleştirisini içinden geçerek okudu, Kant'ı hazmetti ve 1799'da, otuz yaşında, Berlin'in romantik çevresindeki arkadaşlarına hitaben bir kitap yazdı: *Din Üzerine: Onu Küçümseyen Kültürlülere Konuşmalar*.
+
+Savunusu Voltaire'in saldırdığı yerden geçmez. Din, Schleiermacher'e göre, ne bir metafizik öğretidir ne bir ahlak kuralları toplamı; evrenin sezgisi ve duygusudur, sonradan kullanacağı deyimle mutlak bağımlılık duygusu. Dogmalar bu duygunun sonradan yapılmış, kusurlu ifadeleridir. Böylece Aydınlanma'nın çürüttüğü kanıtları feda edip dinin yerini insan deneyiminin içinde yeniden kurdu. Modern Protestan ilahiyatı ve din fenomenolojisi bu hamleden doğar; Karl Barth'ın bir asır sonraki isyanı da ona karşıdır.
+
+Felsefeye ikinci büyük armağanı sabırdan gelir. Platon'un bütün diyaloglarını Almancaya çevirdi; çeviri bugün de basılıyor. Bu işin içinden bir kuram çıktı: Anlamak kendiliğinden olmaz, yanlış anlamak kendiliğinden olur; anlamak istenmeli ve aranmalıdır. Bir metni anlamak için parçayı bütünden, bütünü parçadan okumak, dili ve yazarın bireyselliğini birlikte hesaba katmak gerekir. Hedef, yazarı onun kendini anladığından daha iyi anlamaktır. Kutsal kitap yorumunun ve filolojinin ayrı ayrı zanaatları onun derslerinde genel bir anlama sanatına, hermeneutiğe dönüştü. [Bu dersler yakın zamanda Almanca aslından Türkçeye çevrildi](/haber/schleiermacher-hermeneutik-dersleri-turkce); [Dilthey](/haber/felsefe-tarihinde-bugun-19-kasim-gettysburg-dilthey) de işe onun biyografisini yazarak başlamıştı.
+
+## Bir günün iki dersi
+
+Voltaire bize bir metne, bir kuruma, bir hükme nasıl kuşkuyla bakılacağını öğretti. Schleiermacher, kuşkudan önce anlamanın emek istediğini. Biri olmadan öteki eksik kalır: Anlamadan eleştiren haksızlık eder, eleştirmeden anlayan teslim olur.
+
+Bu yüzden 21 Kasım'ın üçüncü kaydı yerine oturuyor. UNESCO'nun Dünya Felsefe Günü ilk kez 21 Kasım 2002'de kutlandı. [Fikrin Türkiye'den çıktığını ve bu yılki kutlamayı](/haber/dunya-felsefe-gunu-19-kasim-2026-istanbul-paris-program) birkaç gün önce yazdık.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 20 Kasım: Tolstoy'un Astapovo'daki ölümü ve Nürnberg'in ilk günü",
+    slug: "felsefe-tarihinde-bugun-20-kasim-tolstoy-astapovo-nurnberg",
+    summary:
+      "20 Kasım 1910 sabahı, seksen iki yaşında evinden kaçan Lev Tolstoy küçük bir tren istasyonunun şefinin evinde öldü. Kötülüğe şiddetle karşı koymamayı öğreten adamın ölüm yıl dönümü, otuz beş yıl sonra kötülüğün ilk kez uluslararası bir mahkemede yargılanmaya başladığı güne denk geliyor.",
+    seoTitle: "20 Kasım: Tolstoy'un ölümü (1910) ve Nürnberg Mahkemesi'nin açılışı (1945)",
+    metaDescription:
+      "Felsefe tarihinde 20 Kasım: Tolstoy 1910'da Astapovo'da öldü; Nürnberg duruşmaları 1945'te başladı. İtiraf, Tanrı'nın Krallığı İçinizdedir, Gandhi, Sanat Nedir?, Wittgenstein; Jackson'ın açılışı ve Jaspers'in Suçluluk Sorunu.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/L.N.Tolstoy%20Prokudin-Gorsky.jpg?width=1600",
+    imageCredit: "Lev Tolstoy, Yasnaya Polyana, 1908 · Sergey Prokudin-Gorski'nin renkli fotoğrafı · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://www.britannica.com/biography/Leo-Tolstoy",
+    publishedAt: "2026-11-19T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "din-felsefesi", "hukuk-felsefesi", "estetik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Leo Tolstoy", publisher: "Encyclopaedia Britannica", url: "https://www.britannica.com/biography/Leo-Tolstoy", primary: true },
+      { title: "Karl Jaspers", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/jaspers/" },
+    ],
+    content: `10 Kasım 1910 gecesi, sabaha karşı, seksen iki yaşındaki Kont Lev Nikolayeviç Tolstoy karısını uyandırmamaya çalışarak giyindi, masasına bir mektup bıraktı ve doktoruyla birlikte, kırk sekiz yıldır yaşadığı evden çıktı. Mektupta yaşındaki ihtiyarların hep yaptığını yaptığını, son günlerini yalnızlık ve sessizlik içinde geçirmek için dünya hayatını bıraktığını yazıyordu. Üçüncü mevki bir vagonda üşüttü, zatürreye yakalandı. Trenden Astapovo adında küçük bir istasyonda indirildi; istasyon şefi evini açtı.
+
+Bir hafta boyunca o küçük ev dünyanın merkezi oldu. Gazeteciler telgrafhaneyi doldurdu, bir film ekibi peronu çekti, kilise onu son anda barıştırmak için bir keşiş gönderdi, karısı Sofya pencereden içeri bakarken fotoğraflandı; yanına ancak bilinci kapandıktan sonra alındı. 20 Kasım sabahı altıyı biraz geçe öldü. Rus takvimi o gün 7 Kasım'ı gösteriyordu. İstasyonun saati hâlâ o dakikada durur.
+
+## Romancıdan sonra gelen adam
+
+Tolstoy'u felsefe tarihine sokan, *Savaş ve Barış*'ın sonundaki tarih felsefesi denemesinden çok, elli yaşında geçirdiği krizdir. *İtiraf*'ta anlatır: Ünlü, zengin, sağlıklı ve sevilen bir adamken hayat durmuş, av tüfeğini kendinden saklamaya başlamıştır. Soru basittir ve bütün bilgisi ona cevap veremez: Kaçınılmaz ölümümün yok etmeyeceği bir anlam var mı hayatımda? Bilimler "nasıl"ı açıklar, bu soruyu sormaz bile. Cevabı, kendi sınıfının kitaplarında değil, köylülerin inancında buldu; ama o inancı kilisenin öğretisinden ayıklayarak.
+
+Geriye kalan çekirdek Dağdaki Vaaz'dı ve onun da tek bir cümlesi: Kötülüğe karşı koymayın. Tolstoy bunu mecaz olarak okumayı reddetti. Şiddet kullanmamak tutarlı biçimde uygulanırsa orduya, mahkemeye, hapishaneye, vergiye, yani devletin kendisine yer kalmaz. *Tanrı'nın Krallığı İçinizdedir* (1894) bu Hristiyan anarşizminin en açık ifadesidir. Kilise onu 1901'de aforoz etti; Çar, şöhretinden çekindiği için dokunamadı.
+
+Kitabın en dikkatli okuru Güney Afrika'da genç bir Hintli avukattı. Gandhi kitaptan "ezildiğini" yazdı, kurduğu çiftliğe Tolstoy'un adını verdi ve ölümünden haftalar öncesine kadar onunla mektuplaştı. Pasif direniş Yasnaya Polyana'dan Hindistan'a, oradan Martin Luther King'e böyle geçti.
+
+İki okur daha anılmalı. *Sanat Nedir?* (1897) sanatı duygunun bulaşması olarak tanımlar ve bu ölçüyle Beethoven'ın son dönemini, Shakespeare'i ve kendi büyük romanlarını mahkûm eder; yanlış bulanların bile hesaplaşmak zorunda kaldığı bir estetik kuramıdır. Ludwig Wittgenstein ise 1914'te cephede, Galiçya'da bir kitapçıda bulduğu tek kitabı, Tolstoy'un *Kısa İncil*'ini aldı ve yanından ayırmadı; askerler ona "İncilli adam" diyordu. *Tractatus*'un sonundaki, hayat sorununun çözümünün sorunun ortadan kalkmasında görüldüğü düşüncesi, *İtiraf*'ın felsefe diline çevrilmiş hâlidir.
+
+## Nürnberg, 1945
+
+Otuz beş yıl sonra aynı gün, Nürnberg Adalet Sarayı'nın 600 numaralı salonunda Uluslararası Askerî Mahkeme ilk oturumunu açtı. Sanık sandalyesinde yirmi bir kişi vardı. Ertesi gün Amerikan başsavcısı Robert Jackson açılış konuşmasını yaptı; en çok alıntılanan cümlesi, zaferle sarhoş ve yarayla sızlayan dört büyük ulusun intikam elini durdurup esir düşmanlarını hukukun yargısına teslim etmesinin, gücün akla ödediği en anlamlı haraçlardan biri olduğudur.
+
+Tolstoy bu mahkemeye ne derdi? Büyük olasılıkla karşı çıkardı: Onun gözünde yargılayan devletler de şiddet üzerine kuruluydu ve darağacı hiçbir kötülüğü onarmazdı. Ama Nürnberg'in felsefi sorusu Tolstoycudur. "Emir aldım" savunmasının reddi, hiçbir devletin vicdanın yerine geçemeyeceği, itaatin sorumluluğu ortadan kaldırmadığı anlamına gelir. Tolstoy bunu askere alınan köylüye söylemişti: Ateş etmeyi reddet. Nürnberg aynı şeyi mareşale söyledi.
+
+Duruşmalar sürerken Heidelberg'de Karl Jaspers, yıkık bir ülkenin öğrencilerine suç üzerine dersler veriyordu. 1946'da *Suçluluk Sorunu* adıyla yayımlanan bu dersler dört tür suç ayırır: mahkemenin yargılayacağı cezai suç; bir devletin yurttaşı olmaktan doğan siyasi sorumluluk; herkesin kendi vicdanında tartacağı ahlaki suç; ve başkaları öldürülürken hayatta kalmış olmanın metafizik suçu. Nürnberg yalnızca ilkiyle ilgilenebilirdi. Geri kalan üçü, Jaspers'e göre, hiçbir mahkemenin devralamayacağı bir iştir.
+
+Tolstoy'un mezarında taş, haç ve yazı yoktur. Yasnaya Polyana ormanında, çocukken ağabeyiyle bütün insanları mutlu edecek sırrın yazılı olduğu yeşil çubuğu gömdüklerine inandıkları yerde, üstü otla kaplı bir toprak yığınıdır.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 19 Kasım: Gettysburg Söylevi ve Dilthey'in doğumu",
+    slug: "felsefe-tarihinde-bugun-19-kasim-gettysburg-dilthey",
+    summary:
+      "19 Kasım 1863'te Abraham Lincoln bir savaş mezarlığında iki dakika konuştu ve 272 sözcükle bir ulusun kuruluş felsefesini yeniden yazdı. Otuz yıl önce aynı gün, Ren kıyısında, 'doğayı açıklarız, ruhsal hayatı anlarız' diyecek olan Wilhelm Dilthey doğmuştu. Bu yıl 19 Kasım aynı zamanda Dünya Felsefe Günü.",
+    seoTitle: "19 Kasım: Gettysburg Söylevi (1863) ve Wilhelm Dilthey'in doğumu (1833)",
+    metaDescription:
+      "Felsefe tarihinde 19 Kasım: Lincoln'ın Gettysburg Söylevi, eşitlik 'önermesi' ve halkın yönetimi; Wilhelm Dilthey'in doğumu, açıklama-anlama ayrımı ve tin bilimleri; Dünya Felsefe Günü 2026.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Lincolnatgettysburg.jpg?width=1600",
+    imageCredit: "Gettysburg, 19 Kasım 1863: kalabalığın ortasında Lincoln'ın seçilebildiği bilinen fotoğraf · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://www.loc.gov/exhibits/gettysburg-address/",
+    publishedAt: "2026-11-18T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "demokrasi", "epistemoloji"],
+    philosopherSlugs: ["wilhelm-dilthey"],
+    sources: [
+      { title: "The Gettysburg Address", publisher: "Library of Congress", url: "https://www.loc.gov/exhibits/gettysburg-address/", primary: true },
+      { title: "Wilhelm Dilthey", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/dilthey/" },
+    ],
+    content: `Törenin asıl konuşmacısı o değildi. Dönemin en ünlü hatibi Edward Everett iki saat konuştu, Perikles'i andı, muharebeyi safha safha anlattı. Sonra Başkan ayağa kalktı, cebinden iki sayfa çıkardı ve iki dakika sonra oturdu. Fotoğrafçı makinesini kuramadan konuşma bitmişti; bu yüzden o günden elimizde, kalabalığın ortasında başı açık bir adamın bulanık bir görüntüsü var. Everett ertesi gün ona şunu yazdı: Sizin iki dakikada vardığınız yere iki saatte yaklaşabildiysem kendimi mutlu sayarım.
+
+## 272 sözcük
+
+Gettysburg'da dört buçuk ay önce üç gün süren muharebede elli bine yakın asker ölmüş, yaralanmış ya da kaybolmuştu. 19 Kasım 1863'te ölüler için yapılan mezarlık açılıyordu. Lincoln'ın konuşması savaştan, kölelikten, Güney'den, hatta Gettysburg'dan adıyla söz etmez. Tek bir fikir etrafında döner ve ilk cümlesinde söyler: Seksen yedi yıl önce atalarımız bu kıtada, özgürlük içinde tasarlanmış ve bütün insanların eşit yaratıldığı önermesine adanmış yeni bir ulus meydana getirdiler.
+
+Seksen yedi yıl geriye sayınca 1776'ya, Bağımsızlık Bildirgesi'ne varılır; köleliği tanıyan 1787 Anayasası'na değil. Tarihçi Garry Wills'in gösterdiği gibi bu bir tercihtir ve sessiz bir devrimdir: Lincoln ülkenin kuruluş belgesini değiştirmiş, Anayasa'yı Bildirge'nin ışığında okunacak bir araç hâline getirmiştir. O günden sonra Amerikalılar kendi tarihlerini onun anlattığı biçimde hatırladılar.
+
+Felsefi açıdan en ilginç sözcük "önerme"dir. Jefferson eşitliğin apaçık bir hakikat olduğunu yazmıştı. Lincoln, Eukleides'i kendi kendine çalışmış bir avukat olarak, aynı fikri kanıtlanması gereken bir önermeye çevirir. Savaş, böyle kurulmuş bir ulusun uzun süre dayanıp dayanamayacağının sınanmasıdır. Eşitlik verilmiş bir olgu değil, her kuşağın yeniden doğrulaması gereken bir iddiadır.
+
+Son cümle bir tanım bırakır: Halkın, halk tarafından, halk için yönetimi. Üç edat üç ayrı şey söyler. Yönetim halka aittir, halkın eliyle yürür ve halkın yararını gözetir. Demokrasi kuramının sonraki bütün tartışmaları, bu üçünden biri ötekilerin aleyhine büyüdüğünde ne olacağı üzerinedir: Halk için ama halksız yöneten uzmanlar, halk adına konuşup halka hesap vermeyen önderler.
+
+Bir ayrıntı daha var. Konuşma ölüleri övmez; yaşayanlara iş verir. Bu toprağı biz kutsayamayız, der, burada dövüşenler kutsadı; bize düşen, onların yarım bıraktığı işe kendimizi adamaktır. Atina'nın savaş ölüleri için Perikles'in yaptığı konuşmanın yapısı budur ve Lincoln onu yirmi kat kısaltmıştır.
+
+## Biebrich, 1833
+
+Aynı gün, otuz yıl önce, Ren kıyısındaki Biebrich'te bir saray vaizinin oğlu olarak Wilhelm Dilthey doğdu. [Ölüm yıl dönümünde](/haber/felsefe-tarihinde-bugun-1-ekim-dilthey-goldman-meszaros) hayatına değinmiştik; doğum gününde, onu bugün de gerekli kılan tek ayrımı hatırlayalım.
+
+On dokuzuncu yüzyılın ikinci yarısında doğa bilimlerinin başarısı öylesine göz kamaştırıcıydı ki tarih, hukuk, edebiyat ve ekonomi üzerine çalışanlar iki seçenekle karşı karşıyaydı: ya fiziğin yöntemini taklit etmek ya da bilim sayılmamak. Dilthey üçüncü bir yol açtı. Doğayı dışarıdan gözlemler, olayları genel yasalara bağlayarak açıklarız. İnsan dünyasını ise içeriden biliriz, çünkü onu biz yaptık: Bir mektubu, bir yasayı, bir savaş kararını anlamak, onda ifadesini bulmuş yaşantıyı yeniden kurmaktır. 1894'teki formülü ünlüdür: Doğayı açıklarız, ruhsal hayatı anlarız.
+
+Bu ayrımla "tin bilimleri"ne, bugün beşerî ve toplumsal bilimler dediğimiz alana kendi yöntemini ve kendi nesnelliğini kazandırmaya çalıştı. Kant'ın saf aklın eleştirisini yazdığı gibi o da bir "tarihsel aklın eleştirisi"ni yazmak istedi ve bitiremedi. Heidegger'in, Gadamer'in, Weber'in anlamacı sosyolojisinin yolu ondan geçer.
+
+Lincoln'ın konuşması bu ayrımın iyi bir örneğidir. Gettysburg'da ne olduğunu açıklayabilirsiniz: Kuvvetlerin sayısı, arazinin eğimi, topçunun menzili. Ama iki dakikalık bir konuşmanın bir ulusun kendini görme biçimini neden değiştirdiğini anlamak için, o sözcüklerin o gün o mezarlıkta ne anlama geldiğini yeniden kurmanız gerekir. Bu ikinci iş hesapla yapılamaz.
+
+## Bu yıl bugün
+
+Kasım ayının üçüncü perşembesi bu yıl 19'una düştü: Bugün Dünya Felsefe Günü. [İstanbul'dan Paris'e programı](/haber/dunya-felsefe-gunu-19-kasim-2026-istanbul-paris-program) dün yazdık. Mimar Sinan'daki sempozyumda bugün Schleiermacher ve hermeneutik konuşulacak; Dilthey'in doğum gününe, genç yaşta biyografisini yazdığı ustanın adıyla girmek hoş bir rastlantı.`,
+  },
+  {
     title: "Peter Sloterdijk'in 2026'sı: Prenslerin geri dönüşü, yeni imparatorluklar ve yapay zekâ",
     slug: "peter-sloterdijk-2026-prens-ve-mirascilari-yeni-imparatorluklar-yapay-zeka",
     summary:
