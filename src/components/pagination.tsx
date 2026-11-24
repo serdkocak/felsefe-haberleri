@@ -10,7 +10,10 @@ export function Pagination({ pagination, basePath }: { pagination: PaginationMet
   const { page, totalPages, hasNextPage, hasPreviousPage } = pagination;
   if (totalPages <= 1) return null;
 
-  const href = (target: number) => (target === 1 ? basePath : `${basePath}?page=${target}`);
+  // Sayfa numarası yolda taşınır ("/sayfa/2"): sorgu parametresi (?page=2) sayfayı
+  // her istekte sunucuda çalıştırır, yol parçası ise önbelleklenebilir.
+  const root = basePath === "/" ? "" : basePath;
+  const href = (target: number) => (target === 1 ? basePath : `${root}/sayfa/${target}`);
 
   return (
     <nav aria-label="Sayfalama" className="mt-14 flex items-center justify-between border-t border-line pt-6">

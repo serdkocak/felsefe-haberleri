@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 
 type ApiComment = {
   id: string;
@@ -26,36 +26,16 @@ const dateFormat = new Intl.DateTimeFormat("tr-TR", {
  */
 export function Comments({ slug }: { slug: string }) {
   const [comments, setComments] = useState<ApiComment[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(false);
   const [sending, setSending] = useState(false);
   const [notice, setNotice] = useState<{ kind: "ok" | "error"; text: string } | null>(null);
   const [replyTo, setReplyTo] = useState<ApiComment | null>(null);
 
   const [form, setForm] = useState({ authorName: "", email: "", body: "", website: "" });
 
-  // Yorumlar yalnızca bölüm ekrana girince yüklenir: çoğu okur yazının sonuna
-  // inmez; her sayfa görüntülemesinde sunucuya istek gitmesi boşuna CPU harcar.
-  const sectionRef = useRef<HTMLElement | null>(null);
+  // Yorumlar yalnızca okur isteyince yüklenir: her sayfa görüntülemesinde sunucuya
+  // ve veritabanına istek gitmesi hem kotayı hem veritabanı süresini tüketir.
   const [visible, setVisible] = useState(false);
-
-  useEffect(() => {
-    const node = sectionRef.current;
-    if (!node || typeof IntersectionObserver === "undefined") {
-      setVisible(true);
-      return;
-    }
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries.some((entry) => entry.isIntersecting)) {
-          setVisible(true);
-          observer.disconnect();
-        }
-      },
-      { rootMargin: "400px 0px" },
-    );
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, []);
 
   useEffect(() => {
     if (!visible) return;
@@ -109,15 +89,26 @@ export function Comments({ slug }: { slug: string }) {
   const repliesOf = (id: string) => comments.filter((comment) => comment.parentId === id);
 
   return (
-    <section id="yorumlar" ref={sectionRef} className="mt-16 border-t border-line pt-10">
+    <section id="yorumlar" className="mt-16 border-t border-line pt-10">
       <div className="flex items-center gap-4 border-b-2 border-ink pb-2">
         <h2 className="font-serif text-lg font-bold tracking-wide">Yorumlar</h2>
         <span className="h-px flex-1 bg-line" aria-hidden />
-        <span className="text-xs text-muted">{comments.length}</span>
+        {visible && !loading && <span className="text-xs text-muted">{comments.length}</span>}
       </div>
 
       {/* ------------------------- Liste ------------------------- */}
-      {loading ? (
+      {!visible ? (
+        <button
+          type="button"
+          onClick={() => {
+            setLoading(true);
+            setVisible(true);
+          }}
+          className="mt-6 rounded-md border border-line px-4 py-2 text-sm text-ink-soft transition-colors hover:border-accent hover:text-accent"
+        >
+          Yorumları göster
+        </button>
+      ) : loading ? (
         <p className="mt-6 text-sm text-muted">Yorumlar yükleniyor…</p>
       ) : roots.length === 0 ? (
         <p className="mt-6 text-sm text-muted">

@@ -7,11 +7,17 @@ import { Container } from "@/components/container";
 import { Markdown } from "@/components/markdown";
 import { PhilosopherAvatar } from "@/components/philosopher-card";
 import { PhilosopherProfile } from "@/components/philosopher-profile";
-import { getBooksByPhilosopher, getPhilosopherBySlug, getPosts } from "@/lib/queries";
+import { getAllPhilosopherSlugs, getBooksByPhilosopher, getPhilosopherBySlug, getPosts } from "@/lib/queries";
 
-// İçerik yalnızca yeni yayınla değişir ve her yayın ISR önbelleğini sıfırlar;
-// bu yüzden sayfalar günde bir kez yenilenir (sunucu CPU kullanımını düşürür).
-export const revalidate = 86400;
+// Sayfa derleme sırasında bir kez üretilir ve CDN'den sunulur; ziyaretler sunucuyu
+// ve veritabanını çalıştırmaz. İçerik yalnızca yeni yayınla değişir.
+export const revalidate = false;
+
+/** Dizindeki filozofların sayfaları derleme sırasında üretilir; diğerleri ilk ziyarette. */
+export async function generateStaticParams() {
+  const slugs = await getAllPhilosopherSlugs();
+  return slugs.map((slug) => ({ slug }));
+}
 
 type Props = { params: Promise<{ slug: string }> };
 

@@ -13,13 +13,18 @@ import { PhilosopherAvatar } from "@/components/philosopher-card";
 import { SourceNote } from "@/components/source-note";
 import { SubscribeForm } from "@/components/subscribe-form";
 import { TagPill } from "@/components/tag-pill";
-import { getPostBySlug, getRelatedPosts } from "@/lib/queries";
+import { getAllPostSlugs, getPostBySlug, getRelatedPosts } from "@/lib/queries";
 import { formatDate, readingTime } from "@/lib/utils";
 
-// Sayfa 10 dakika önbellekte kalır (ISR); veri katmanı da ayrıca önbellekli.
-// İçerik yalnızca yeni yayınla değişir ve her yayın ISR önbelleğini sıfırlar;
-// bu yüzden sayfalar günde bir kez yenilenir (sunucu CPU kullanımını düşürür).
-export const revalidate = 86400;
+// Sayfa derleme sırasında bir kez üretilir ve CDN'den sunulur; ziyaretler sunucuyu
+// ve veritabanını çalıştırmaz. İçerik yalnızca yeni yayınla değişir.
+export const revalidate = false;
+
+/** Bütün haber sayfaları derleme sırasında üretilir. */
+export async function generateStaticParams() {
+  const slugs = await getAllPostSlugs();
+  return slugs.map((slug) => ({ slug }));
+}
 
 type Props = { params: Promise<{ slug: string }> };
 

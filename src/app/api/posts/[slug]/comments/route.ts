@@ -58,7 +58,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
 
     // Yorum listesi CDN'de kısa süre önbelleklenir; her sayfa görüntülemesi sunucuyu çalıştırmaz.
     return jsonOk(comments.map(toApiComment), { count: comments.length }, {
-      headers: { "Cache-Control": "public, s-maxage=120, stale-while-revalidate=600" },
+      headers: { "Cache-Control": "public, s-maxage=900, stale-while-revalidate=86400" },
     });
   } catch (error) {
     console.error("GET /api/posts/[slug]/comments", error);

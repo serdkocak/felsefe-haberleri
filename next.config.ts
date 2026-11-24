@@ -34,6 +34,25 @@ const nextConfig: NextConfig = {
       { source: "/kategori/kitap", destination: "/kategori/yeni-kitaplar", permanent: true },
       { source: "/kategori/anma", destination: "/kategori/filozoflar-hakkinda", permanent: true },
       { source: "/kategori/dergiler", destination: "/kategori/gundem", permanent: true },
+      // Sayfalama eskiden sorgu parametresiyleydi (?page=2); artık yolda (/sayfa/2).
+      {
+        source: "/",
+        has: [{ type: "query", key: "page", value: "(?<sayfa>[0-9]+)" }],
+        destination: "/sayfa/:sayfa",
+        permanent: true,
+      },
+      {
+        source: "/kategori/:slug",
+        has: [{ type: "query", key: "page", value: "(?<sayfa>[0-9]+)" }],
+        destination: "/kategori/:slug/sayfa/:sayfa",
+        permanent: true,
+      },
+      {
+        source: "/etiket/:slug",
+        has: [{ type: "query", key: "page", value: "(?<sayfa>[0-9]+)" }],
+        destination: "/etiket/:slug/sayfa/:sayfa",
+        permanent: true,
+      },
       // İlk sürümde haberler /yazi altındaydı.
       { source: "/yazi/:slug", destination: "/haber/:slug", permanent: true },
     ];

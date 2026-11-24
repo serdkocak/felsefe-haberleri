@@ -35,3 +35,10 @@ export function slugify(input: string): string {
     .replace(/\s+/g, "-")
     .replace(/-+/g, "-");
 }
+
+/** "/sayfa/3" gibi yol parçalarındaki sayfa numarasını okur; geçersizse null. */
+export function parsePageParam(value: string): number | null {
+  if (!/^[0-9]{1,4}$/.test(value)) return null;
+  const page = Number.parseInt(value, 10);
+  return page >= 1 ? page : null;
+}

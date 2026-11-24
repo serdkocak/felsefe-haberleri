@@ -43,8 +43,13 @@ export const MAX_PAGE_SIZE = 50;
  */
 const CACHE_SECONDS = 86400;
 
-/** Yayın kimliği: Vercel her derlemede commit SHA'sını verir; yerelde sabit. */
-const DEPLOY_ID = process.env.VERCEL_GIT_COMMIT_SHA ?? process.env.VERCEL_DEPLOYMENT_ID ?? "local";
+/** Yayın kimliği: Vercel ve Netlify her derlemede commit SHA'sını verir; yerelde sabit. */
+const DEPLOY_ID =
+  process.env.VERCEL_GIT_COMMIT_SHA ??
+  process.env.VERCEL_DEPLOYMENT_ID ??
+  process.env.COMMIT_REF ??
+  process.env.DEPLOY_ID ??
+  "local";
 
 const DATE_KEYS = new Set([
   "publishedAt",
