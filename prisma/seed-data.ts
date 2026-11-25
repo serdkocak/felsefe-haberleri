@@ -262,6 +262,31 @@ export const authors: SeedAuthor[] = [
  */
 export const philosophers: SeedPhilosopher[] = [
   {
+    name: "Souleymane Bachir Diagne",
+    slug: "souleymane-bachir-diagne",
+    headline: "Senegalli filozof (d. 1955)",
+    bio: "Mantık tarihinden İslam felsefesine, Senghor ve İkbal yorumlarından çeviri felsefesine uzanan çalışmalarıyla 'yanal evrensel' fikrini savunan filozof; evrenselin tek bir merkezden ilan edilmek yerine diller ve kültürler arasında çeviriyle kurulması gerektiğini ileri sürüyor. 2026 UNESCO Dünya Felsefe Günü'nün ana konuşmacısı.",
+    avatar: "https://commons.wikimedia.org/wiki/Special:FilePath/Souleymane%20Bachir%20Diagne-Strasbourg-Septembre%202018%20(1).jpg?width=400",
+    country: "Senegal",
+    birthYear: 1955,
+    affiliation: "Columbia Üniversitesi",
+    website: null,
+    featured: false,
+    listed: true,
+    fullName: "Souleymane Bachir Diagne",
+    birthDate: "1955, Saint-Louis, Senegal",
+    alive: true,
+    period: "20.-21. yüzyıl",
+    school: "Afrika felsefesi · İslam felsefesi · sömürge sonrası düşünce",
+    areas: "Mantık tarihi, İslam felsefesi, Afrika felsefesi, çeviri felsefesi, evrensellik",
+    majorWorks: "Boole, l'oiseau de nuit en plein jour (1989)\nIslam et société ouverte: la fidélité et le mouvement dans la pensée de Muhammad Iqbal (2001)\nLéopold Sédar Senghor: l'art africain comme philosophie (2007)\nComment philosopher en islam? (2008)\nBergson postcolonial (2011)\nL'encre des savants (2013)\nEn quête d'Afrique(s) (Jean-Loup Amselle ile, 2018)\nDe langue à langue: l'hospitalité de la traduction (2022)\nUniversaliser (2024)",
+    keyConcepts: "Yanal evrensel, çevirinin konukseverliği, hareket ve içtihat, ubuntu, yazılı Afrika geleneği",
+    influencedBy: "Henri Bergson, Muhammed İkbal, Léopold Sédar Senghor, Maurice Merleau-Ponty, Louis Althusser, Jacques Derrida",
+    influenced: "Çağdaş Afrika felsefesi, sömürge sonrası evrenselcilik tartışması, çeviri çalışmaları",
+    longBio: "1955'te Senegal'in Saint-Louis kentinde doğdu. Paris'te École Normale Supérieure'de okudu; Althusser ve Derrida'nın öğrencisi oldu, doktorasını George Boole'un mantık cebiri üzerine yazdı. Yirmi yıl Dakar'da Cheikh Anta Diop Üniversitesi'nde ders verdi ve bir dönem Cumhurbaşkanı Abdou Diouf'un eğitim ve kültür danışmanlığını yaptı. 2000'lerde Amerika'ya geçerek önce Northwestern'de, ardından Columbia Üniversitesi'nde profesör oldu. Muhammed İkbal'i hareketin ve yeniden yorumun filozofu, Senghor'u bir sanat felsefecisi olarak okudu; Bergson'un her iki düşünür üzerindeki etkisini gösterdi. Batı Afrika'nın Arapça ve acemi yazılı elyazması geleneğini Afrika felsefesi tartışmasına dahil etti. Son çalışmalarında çeviriyi, kültürler arasında hiyerarşisiz bir evrenselin yöntemi olarak savunuyor.",
+    sources: "UNESCO, World Philosophy Day 2026 — https://www.unesco.org/en/articles/world-philosophy-day-2026",
+  },
+  {
     name: "Nancy Cartwright",
     slug: "nancy-cartwright",
     headline: "Amerikalı bilim felsefecisi (d. 1944)",
@@ -3090,6 +3115,233 @@ export const philosophers: SeedPhilosopher[] = [
 /* ------------------------------------------------------------------ */
 
 export const posts: SeedPost[] = [
+  {
+    title: "Felsefe dergilerinde yapay zekâ tarafından üretilen metinlerin oranı araştırıldı",
+    slug: "felsefe-dergilerinde-yapay-zeka-metin-orani-noichl-arastirmasi",
+    summary:
+      "Utrecht Üniversitesi'nden Max Noichl, yaklaşık on iki bin felsefe makalesini bir yapay zekâ dedektöründen geçirdi. Tahmini: 2026'da yayımlanan felsefe metinlerinin yüzde 12 kadarında bir biçimde yapay zekâ izi var; ön baskı arşivlerinde oran çok daha yüksek. Rakamın neye dayandığı, nerede yanıldığı ve yazarlık kavramı için ne anlama geldiği.",
+    seoTitle: "Felsefe dergilerinde yapay zekâ: Noichl araştırması 2026'da yüzde 12 tahmin ediyor",
+    metaDescription:
+      "Max Noichl'ın araştırması: 11.957 yayımlanmış felsefe makalesi, MELD dedektörü, 2026 için yüzde 12 tahmini; Ergo ve Philosophers' Imprint, PhilSci-Archive ve PhilArchive sonuçları, yöntemin sınırları ve yazarlık tartışması.",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Philosophical%20Transactions%20Volume%201%20frontispiece.jpg?width=1600",
+    imageCredit: "İlk bilim dergisi Philosophical Transactions'ın birinci cildi (1665) · Wikimedia Commons",
+    featured: true,
+    sourceName: "Daily Nous",
+    sourceUrl: "https://dailynous.com/2026/11/18/how-much-ai-generated-text-is-in-todays-philosophy-journals/",
+    publishedAt: "2026-11-25T04:10:00.000Z",
+    authorSlug: "haber-merkezi",
+    categorySlug: "gundem",
+    tagSlugs: ["yapay-zeka", "akademi", "dergi", "etik", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "How Much AI-Generated Text Is In Today's Philosophy Journals? (konuk yazı: Max Noichl)", publisher: "Daily Nous", date: "18 Kasım 2026", url: "https://dailynous.com/2026/11/18/how-much-ai-generated-text-is-in-todays-philosophy-journals/", primary: true },
+      { title: "AI in philosophy publishing", publisher: "Max Noichl — kişisel site", url: "https://maxnoichl.eu/blog/2026/ai-in-philosophy-publishing/" },
+      { title: "MELD: Multi-Task Equilibrated Learning Detector for AI-Generated Text", publisher: "Li, Wan, Chen, Paetzold — arXiv", url: "https://arxiv.org/abs/2605.06903" },
+    ],
+    content: `Bir süredir felsefe makalesi okuyan herkesin aklından geçen ama yüksek sesle sormaya çekindiği bir soru vardı: Bunu bir insan mı yazdı? Utrecht Üniversitesi'nden Max Noichl soruyu sezgiye bırakmayıp saymaya karar verdi. Sonuçlarını 18 Kasım'da meslek haber sitesi Daily Nous'ta yayımladı ve bir haftadır felsefeciler bunu konuşuyor.
+
+Kısa cevap şu: 2026'da felsefe dergilerinde yayımlanan metinlerin yaklaşık yüzde 12'sinde, bir biçimde, yapay zekâ izi var. Uzun cevap bu rakamın neden hem ciddiye alınması hem de dikkatle okunması gerektiğini anlatıyor.
+
+## Nasıl ölçüldü?
+
+Noichl dört açık kaynağı taradı: Tümüyle açık erişimli iki saygın dergi, *Ergo* ve *Philosophers' Imprint*; bilim felsefecilerinin ön baskı deposu PhilSci-Archive; ve PhilPapers'ın deposu PhilArchive. 2021'den bugüne, en az 1.500 sözcüklük metinleri aldı. Dergilerde yayımlanmış olanların toplamı 11.957 makale ediyor.
+
+Metinleri MELD adlı açık kaynaklı bir dedektörden geçirdi. Dedektörün eşiğini, ChatGPT'nin henüz ortada olmadığı 2021 ve 2022 yıllarının makalelerine göre ayarladı: O yıllarda metnin yüzde 1'inin yanlışlıkla "yapay zekâ" diye işaretlenmesini kabul edecek biçimde. Yani ölçtüğü şey, bu taban gürültüsünün üzerine çıkan kısım.
+
+Önemli bir ayrıntı: Dedektör tam üretim ile cila arasında ayrım yapmıyor. "Yapay zekâ izi", metnin baştan sona makineye yazdırılması da olabilir, yazarın kendi paragrafını bir dil modeline düzelttirmesi ya da başka bir dilden çevirtmesi de.
+
+## Bulgular
+
+İki dergide tablo sakin. *Ergo*'da 2023'ten beri yavaş bir artış var ama yoğun kullanım görülen makale az. *Philosophers' Imprint*'te 2025'e kadar oran düşük, 2026'da belirgin biçimde yükseliyor. Noichl bu iki derginin ortalamanın altında kaldığını özellikle vurguluyor; onları seçmesinin tek nedeni metinlerine yasal olarak erişebilmesi.
+
+Depolarda durum başka. PhilSci-Archive'da, sonradan felsefe dergilerinde yayımlanmış makalelerin 2026'daki metninin yüzde 18'i, yalnızca ön baskı olarak kalanların yüzde 27'si işaretleniyor. PhilArchive'da yayımlanmış makalelerde oran yüzde 11; 2026'da yüklenip henüz bir dergide çıkmamış metinlerde ise yüzde 62. Noichl bunların bir kısmını elle kontrol etmiş: Çoğunun felsefeyle ilgisi bile zayıf. PhilSci-Archive'ın haziranda sıkılaştırdığı denetim kurallarının işe yaradığı anlaşılıyor; orada 2025'ten 2026'ya benzer bir sıçrama yok.
+
+Bütün kaynaklardaki yayımlanmış makaleler birleştirilince yüzde 12'ye varılıyor. Kullanımın biçimi de önemli: İşaretlenen makalelerin çoğu baştan sona makine ürünü değil, yazarın kendi metninin arasına yerleşmiş yapay zekâ destekli pasajlar içeriyor. Tümüyle üretilmiş makaleler nadir, ama var ve toplam hacmin büyük bölümünü onlar oluşturuyor. Noichl, en yüksek puan alan birkaç düzine pasajı hem kendisi okuyarak hem de daha temkinli bir ticari dedektörle sınamış ve çoğunda üç yöntemin de aynı sonuca vardığını, saygın dergilerde uzun pasajlar görünce "biraz sarsıldığını" yazıyor.
+
+## Rakama nasıl bakmalı?
+
+Araştırmanın en güvenilir yanı, kendi zayıflıklarını sıralamasıdır.
+
+Birincisi, rakam eşiğe bağlı. Kabul edilen yanlış alarm oranı yüzde 1'den binde 1'e indirilirse yayımlanmış makalelerdeki oran yüzde 12'den yüzde 6'ya, ön baskılardaki yüzde 37'ye düşüyor. Noichl, kullandığı aracın ticari rakibine göre daha saldırgan olduğunu ve muhtemelen yüksek tahmin verdiğini kabul ediyor.
+
+İkincisi, üç tür yanlış alarm saptamış. Ana dili İngilizce olmayan yazarların makine çevirisiyle hazırladığı, düşüncesi sağlam ama dili "makine kokan" makaleler. Yapay zekâ hakkında yazan ve ChatGPT çıktısını tırnak içinde alıntılayan makaleler. Ve içinde çok sayıda Çince karakter geçen Asya felsefesi metinleri. Yayımlandıktan sonra bir düzeltme de geldi: *Philosophers' Imprint* için ilk verilen 2026 rakamı, yanlışlıkla makale sayılmış iki satırlık bir düzeltme notu yüzünden şişmişti; derginin editörü Brian Weatherson ayrıca en yüksek puanlı makalelerden birinin, ChatGPT'yi inceleyen ve ondan örnek aktaran bir çalışma olduğunu hatırlattı.
+
+Üçüncüsü, veri ve kod paylaşılmıyor. Noichl normalde hepsini açtığını, bu kez açmayacağını söylüyor: Tek tek yazarları haksız yere itham etme olasılığı onu "dehşete düşürüyor". Anlaşılır bir tercih; ama sonuçların başkalarınca sınanamayacağı anlamına da geliyor.
+
+Öte yandan rakamın düşük kalmış olabileceğini düşündüren bir neden de var. Yorumlarda Brian Cutter'ın işaret ettiği gibi, 2026'da yayımlanan bir makale çoğu zaman bir iki yıl önce yazılmıştır. Bugün yazılanlardaki oran muhtemelen daha yüksek.
+
+## Hakemlerin anlattıkları
+
+Yazının altındaki tartışma sayılar kadar öğretici. Bir hakem son aylarda kendisine, baştan sona makine ürünü olduğundan neredeyse emin olduğu birkaç makale ve bir kitap gönderildiğini anlatıyor. *Ethics* dergisinde tanıtılması istenen bir kitabı alan bir felsefeci, metnin dedektörde yüzde 80'in üzerinde çıktığını, yazarına sorduğunda uzun ve kesin bir "hayır" aldığını yazıyor. *Ergo* editörlerinden Kenny Easwaran ise kendi baktığı dosyalarda bunu fark etmediğini, bu yüzden bulguya şaşırdığını söylüyor. Metafizikçi Kris McDaniel'ın yorumu tek cümle: Bütün bunlar beni derinden üzüyor.
+
+Karşı ses de var. Bir yorumcu, bulguların büyük bölümünün birkaç cümlelik yerel düzeltmelerle ilgili olduğunu, bunun bir meslektaşın üslup önerisinden farkını kimsenin göstermediğini hatırlatıyor. Bir başkası, her türlü kullanımı suç saymanın insanları açıklamaktan caydırıp gizlemeye ittiğini söylüyor.
+
+## Kimin argümanı?
+
+Asıl felsefi mesele burada başlıyor. Fizikte bir sonucu makinenin hesaplaması kimseyi rahatsız etmez; sonuç deneyle sınanır. Felsefede ürün, argümanın kendisidir ve argümanın değeri, onu savunan birinin itirazlara cevap verebilmesine bağlıdır. Bir paragrafı bir model yazdıysa, yazar o paragraftaki her adımın neden atıldığını bilmek ve hesabını vermek zorundadır. Bunu yapabiliyorsa ortada bir yazar vardır; yapamıyorsa, imza ne derse desin, yoktur. Yazarlığı üretim eyleminden çok sorumluluk üstlenme olarak anlamak, [Barthes'ın "yazarın ölümü"nü](/haber/felsefe-tarihinde-bugun-12-kasim-roland-barthes) ilan etmesinden yarım yüzyıl sonra, beklenmedik biçimde yeniden gerekli oldu.
+
+İkinci mesele adalet. Noichl makine çevirisini en az sorunlu kullanım sayıyor ve gerekçesi güçlü: Felsefe yayıncılığı İngilizceyi ana dili olarak konuşmayanlara karşı ölçülebilir biçimde eşitsiz. Türkiye'den İngilizce yayın yapmaya çalışan her felsefecinin bildiği bir şeydir bu. Aynı araç bir yerde hileyse başka bir yerde rampa olabilir; kural koyacak dergilerin bu ikisini ayırması gerekecek.
+
+Üçüncüsü kurumsal. Hakem değerlendirmesi, makalenin arkasında emek olduğu varsayımıyla işleyen, gönüllü ve yorgun bir sistemdir. Ön baskı depolarının dolması, hakemlerin makine metni ayıklamakla uğraşması bu sistemin dayanamayacağı bir yük. Dergiler kural yazmaya başladı: *Ergo* üretilmiş içeriği genellikle uygunsuz sayıyor ve her kullanımın bildirilmesini istiyor; [bu hafta başvuruya açılan Sanders Din Felsefesi Ödülü](/haber/felsefe-yarisma-odul-takvimi-sanders-din-felsefesi-lebowitz-2027) metnin önemli bölümlerinin yapay zekâyla üretilmesini açıkça yasaklıyor.
+
+Noichl yazısını bir bildirimle bitiriyor: Metni sesle dikte etmiş, bir dil modeline temizletmiş, kaynakçayı ve yazım denetimini modelle yapmış, analiz kodunu da kendi gözetiminde modele yazdırmış. Sonra yazısını kendi dedektöründen geçirmiş; hiçbir eşikte alarm vermemiş. Bu son ayrıntı, tartışmanın nereye gittiğini iyi özetliyor. Soru artık yapay zekânın kullanılıp kullanılmadığı olmayacak. Neyin için kullanıldığı ve bunun söylenip söylenmediği olacak.`,
+  },
+  {
+    title: "Souleymane Bachir Diagne: Evrenseli çeviriyle yeniden kurmak",
+    slug: "souleymane-bachir-diagne-evrensel-ceviri-afrika-felsefesi",
+    summary:
+      "19 Kasım'da UNESCO'nun Dünya Felsefe Günü kürsüsüne çıkan Souleymane Bachir Diagne, Senegal'den École Normale'e, Dakar'dan Columbia'ya uzanan bir hayatta tek bir soruyu izledi: Sömürgecilikten sonra 'evrensel' sözcüğü hâlâ kullanılabilir mi? Cevabı evet; ama evrensel artık bir merkezden ilan edilmeyecek, diller arasında çevrilerek kurulacak.",
+    seoTitle: "Souleymane Bachir Diagne kimdir? Yanal evrensel, çeviri ve Afrika felsefesi",
+    metaDescription:
+      "Souleymane Bachir Diagne'in felsefesi: Boole'dan İkbal'e ve Senghor'a, Bergson'un sömürge sonrası okuması, Timbuktu'nun yazılı geleneği, çevirinin konukseverliği, yanal evrensel ve Dünya Felsefe Günü 2026.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Souleymane%20Bachir%20Diagne-Strasbourg-Septembre%202018%20(2).jpg?width=1600",
+    imageCredit: "Souleymane Bachir Diagne, Strazburg, Eylül 2018 · Wikimedia Commons",
+    featured: true,
+    sourceName: "UNESCO",
+    sourceUrl: "https://www.unesco.org/en/articles/world-philosophy-day-2026",
+    publishedAt: "2026-11-25T04:30:00.000Z",
+    authorSlug: "haber-merkezi",
+    categorySlug: "cagdas-filozoflar",
+    tagSlugs: ["postkolonyalizm", "ceviri", "islam-felsefesi", "kavram", "akademi"],
+    philosopherSlugs: ["souleymane-bachir-diagne"],
+    sources: [
+      { title: "World Philosophy Day 2026", publisher: "UNESCO", url: "https://www.unesco.org/en/articles/world-philosophy-day-2026", primary: true },
+    ],
+    content: `Geçen perşembe akşamı Paris'te, UNESCO Genel Merkezi'nin II numaralı salonunda [Dünya Felsefe Günü'nün](/haber/dunya-felsefe-gunu-19-kasim-2026-istanbul-paris-program) ana konuşmasını Senegalli bir filozof yaptı. Konuşmanın başlığı "Dünyayı Birlikte Yaşamak", konusu "evrensel insan"dı. UNESCO seçimini açıkça gerekçelendirmişti: Etno-milliyetçi tasavvurların güç kazandığı bir dönemde, evrenselciliği insanlığın ortak eseri olarak savunan bir ses.
+
+Souleymane Bachir Diagne'i bu kürsüye getiren yol, çağdaş felsefenin en ilginç güzergâhlarından biridir ve Türkiyeli okurun onda tanıdık bulacağı çok şey var.
+
+## Saint-Louis'den rue d'Ulm'e
+
+Diagne 1955'te Senegal'in eski sömürge başkenti Saint-Louis'de, Sufi geleneğine bağlı, okumuş bir Müslüman ailede doğdu. Paris'te Fransa'nın en seçkin okulu École Normale Supérieure'e girdi; Louis Althusser'in ve Jacques Derrida'nın öğrencisi oldu. Doktorasını beklenmedik bir konuda yazdı: Mantığı cebire çeviren on dokuzuncu yüzyıl İngiliz matematikçisi George Boole. Bir Afrikalı felsefecinin "Afrika felsefesi" yapmasının beklendiği yıllarda mantık tarihi çalışmak, başlı başına bir tutumdu: Felsefede konu, pasaporta göre dağıtılmaz.
+
+Dakar'a döndü ve yirmi yıl Cheikh Anta Diop Üniversitesi'nde ders verdi; bir dönem Cumhurbaşkanı Abdou Diouf'un eğitim ve kültür danışmanlığını yaptı. 2000'lerin başında Amerika'ya geçti; önce Northwestern'de, sonra uzun yıllar Columbia Üniversitesi'nde Fransızca ve felsefe bölümlerinde profesörlük yaptı.
+
+## Üç usta: İkbal, Senghor, Bergson
+
+Boole'dan sonra Diagne'in ilgisi üç isme yöneldi ve üçünü birbirine bağlayan şey kitaplarının asıl buluşudur.
+
+Birincisi Muhammed İkbal. Diagne 2001'de yayımladığı kitapta İkbal'i İslam düşüncesinde hareketin ve yeniden yorumun filozofu olarak okur. İkbal'e göre içtihat kapısının kapandığı iddiası bir tarihsel kazadır; İslam'ın ruhu donmuş bir hukuk değil, sürekli bir yaratıcılıktır. Türkiye'de Mehmet Âkif'in çevresinden beri tanınan İkbal'in, Senegalli bir filozofun elinde "açık toplum" kavramıyla buluşması, İslam felsefesi üzerine çalışan herkesin ilgisini hak eder.
+
+İkincisi Léopold Sédar Senghor. Şair, Négritude hareketinin kurucusu ve Senegal'in ilk cumhurbaşkanı. "Duygu zencidir, akıl Helen'dir" cümlesi yüzünden Senghor çoğu zaman özcülükle suçlandı. Diagne onu aceleyle mahkûm etmek yerine dikkatle okur: Senghor'un Afrika heykelinde bulduğu şey bir ırk özü değil, dünyayı çözümleyerek değil ritimle, içinden kavrayan bir bilme biçimidir ve bu biçim her insana açıktır.
+
+Üçüncüsü bu ikisini birleştiren halkadır: Henri Bergson. *Bergson postcolonial* (2011), Fransız filozofun sezgi, süre ve yaratıcı evrim kavramlarının hem Lahor'da İkbal'i hem Dakar'da Senghor'u nasıl beslediğini gösterir. Sömürge sonrası düşünce genellikle Avrupa felsefesini reddederek kurulmuş gibi anlatılır. Diagne başka bir hikâye anlatır: Sömürgeleştirilenler Avrupa'nın bir filozofunu aldılar, kendi sorularına çevirdiler ve Avrupa'nın kendi pozitivizmine karşı kullandılar.
+
+## Yazının Afrika'sı
+
+Afrika felsefesi üzerine yaygın bir kanı, kıtanın düşüncesinin sözlü olduğu, atasözlerinde ve mitlerde arandığıdır. Diagne *Âlimlerin Mürekkebi*'nde (2013) bu kanıyı düzeltir. Timbuktu'nun, Cenne'nin, Kano'nun kütüphanelerinde yüzyıllardır mantık, hukuk, astronomi ve tasavvuf üzerine yazılmış on binlerce Arapça ve Arap harfli Afrika dillerinde elyazması durur. Kitabın adı bir sözden gelir: Âlimlerin mürekkebi şehitlerin kanından değerlidir. Afrika'da felsefe yapmak, bu yazılı mirası da hesaba katmak demektir; İslam felsefesi tarihini Endülüs'te bitirenler için de bir düzeltmedir bu.
+
+## Dilden dile
+
+Son yıllardaki çalışmalarının merkezinde çeviri var. Dilbilimci Benveniste, Aristoteles'in kategorilerinin Yunancanın dilbilgisi kategorilerinin felsefeye aktarılması olduğunu ileri sürmüştü; Ruandalı filozof Alexis Kagame aynı işlemi Bantu dilleriyle deneyip başka bir kategoriler tablosu çıkarmıştı. Buradan göreciliğe varmak kolaydır: Her dil kendi metafiziğinin hapishanesi. Diagne ters sonucu çıkarır. Bir dilin kendi sınırını görebilmesinin tek yolu başka bir dile bakmaktır; felsefe tam da diller arasında, çeviride yapılır. *Dilden Dile* (2022) kitabının alt başlığı bir program gibidir: Çevirinin konukseverliği. Çeviren, öteki dili kendi evinde ağırlar ve bu sırada kendi evi de değişir. Sömürgecilik dilleri hiyerarşiye soktu; çeviri onları yeniden yan yana koyar.
+
+Felsefe terimlerini Arapçadan, Farsçadan, Fransızcadan ve Almancadan çevirerek kurmuş, Osmanlıcadan öz Türkçeye bir kez de kendi içinde çevirmiş bir dilin okurları için bu düşünce soyut değildir.
+
+## Yanal evrensel
+
+Bütün bunların vardığı kavram, Diagne'in Merleau-Ponty'den aldığı bir ayrımdır. Bir "dikey" evrensel vardır: Tek bir kültür kendini insanlığın ölçüsü ilan eder ve ötekilerin ona yetişmesini bekler. Avrupa'nın sömürge çağındaki evrenselciliği buydu ve ona yöneltilen eleştiri haklıdır. Ama eleştiriden iki farklı sonuç çıkarılabilir. Biri, evrensel fikrini tümüyle bırakıp her kültürü kendi kabuğuna çekmektir; bugün kimlik siyasetinin sağdaki ve soldaki biçimleri bunu yapıyor. Öteki, evrenseli yatayda, kültürlerin birbirine dokunup birbirini sınamasıyla yeniden kurmaktır. Bu "yanal" evrensel verili değildir, yapılır; yöntemi de çeviridir. 2024'te çıkan kitabının adı bu yüzden bir isim değil, bir fiildir: *Evrenselleştirmek*.
+
+Diagne bu görüşü dostça ama sert bir tartışmada da savundu. Antropolog Jean-Loup Amselle ile birlikte yazdıkları kitapta (2018) Amselle, sömürge sonrası düşüncenin yeni bir özcülüğe kaydığını öne sürer; Diagne ise Avrupa'nın evrenseli tekeline almasına itiraz etmenin evrenselden vazgeçmek olmadığını.
+
+## UNESCO kürsüsünde
+
+Konuşmanın tam metni henüz yayımlanmadı; bu yüzden orada ne söylediğini değil, hangi düşünceyle oraya çıktığını yazabiliyoruz. Başlıktaki "birlikte" sözcüğü, son yıllarda sık başvurduğu bir kavramı çağırıyor: Güney Afrika'nın *ubuntu*'su, insanın ancak başka insanlar aracılığıyla insan olduğu fikri. İklim, yapay zekâ, göç ve sağlık gibi hiçbir ulusun tek başına çözemeyeceği sorunlar karşısında, "biz" derken kimi kastettiğimiz sorusu teknik değil felsefidir.
+
+Aynı akşam Türkiye'de, [İoanna Kuçuradi'nin](/haber/ioanna-kucuradi-1936-2026-vefat) anısına bir oturum yapılıyordu. Kuçuradi insan haklarını kültürlere göre değişmeyen bir insan değeri bilgisine dayandırmıştı; Diagne evrenseli kültürlerin karşılaşmasından çıkarıyor. Yolları farklı, itiraz ettikleri şey aynı: İnsanların kendi topluluklarının içine kapatılması. Biri Ankara'dan, öteki Dakar'dan konuşan iki filozofun aynı kuruma aynı şeyi hatırlatması, evrenselin gerçekten de tek bir merkezden gelmediğini gösteriyor.`,
+  },
+  {
+    title: "Yarışma ve ödül takvimi: Sanders Din Felsefesi Ödülü'ne başvurular açık, Lebowitz için son gün 30 Kasım",
+    slug: "felsefe-yarisma-odul-takvimi-sanders-din-felsefesi-lebowitz-2027",
+    summary:
+      "Marc Sanders Vakfı'nın iki yılda bir verdiği din felsefesi makale ödülü için son başvuru 31 Ocak 2027; ödül 5.000 dolar ve Oxford Studies'de yayın. Karşıt görüşlü iki filozofu birlikte ödüllendiren Lebowitz Ödülü'nün 2027 başvuruları 30 Kasım'da kapanıyor. Aralık ayında Türkiye Felsefe Olimpiyadı ve Bremen'de Lea Ypi'nin töreni var.",
+    seoTitle: "Felsefe yarışmaları ve ödülleri: Sanders Din Felsefesi Ödülü 2027, Lebowitz 2027, Felsefe Olimpiyadı",
+    metaDescription:
+      "Sanders Din Felsefesi Ödülü 2027 başvuru koşulları (son gün 31 Ocak 2027, 5.000 dolar), Lebowitz Ödülü 2027 (son gün 30 Kasım 2026), 31. Türkiye Felsefe Olimpiyadı ve Hannah Arendt Ödülü töreni.",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20book%20bindings.jpg?width=1600",
+    imageCredit: "Merton College Kütüphanesi'nden eski ciltler, Oxford · Wikimedia Commons",
+    featured: false,
+    sourceName: "Marc Sanders Foundation · Phi Beta Kappa",
+    sourceUrl: "https://marcsandersfoundation.org/philosophy-of-religion/",
+    publishedAt: "2026-11-25T04:50:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "oduller",
+    tagSlugs: ["odul", "akademi", "din-felsefesi", "yapay-zeka"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Sanders Prize in Philosophy of Religion", publisher: "The Marc Sanders Foundation", date: "23 Kasım 2026", url: "https://marcsandersfoundation.org/philosophy-of-religion/", primary: true },
+      { title: "The Lebowitz Prize for Philosophical Achievement and Contribution", publisher: "Phi Beta Kappa Society", url: "https://www.pbk.org/lebowitz" },
+    ],
+    content: `Yıl sonu, felsefede başvuru mevsimidir. Önümüzdeki haftalarda kapanacak iki uluslararası çağrıyı ve aralık ayının iki tarihini not edelim.
+
+## Sanders Din Felsefesi Ödülü: 31 Ocak 2027
+
+Marc Sanders Vakfı'nın iki yılda bir düzenlediği din felsefesi makale yarışması yeni dönemini açtı. Koşullar şöyle: Doktorasını son on beş yıl içinde almış araştırmacılar ve hâlen lisansüstü öğrenci olanlar katılabiliyor. Makale din felsefesinde özgün bir araştırma olmalı, 7.500 ile 15.000 sözcük arasında, kimliği gizlenmiş PDF olarak gönderilmeli ve başka bir yerde değerlendirmede bulunmamalı. Ödül 5.000 dolar; kazanan makale *Oxford Studies in Philosophy of Religion*'da yayımlanıyor. Yarışmayı Rutgers'tan Dean Zimmerman yönetiyor; sonuç mart sonuna kadar açıklanacak.
+
+Bu yılın duyurusunda yeni bir madde var ve [yapay zekâ metinleri tartışmasının](/haber/felsefe-dergilerinde-yapay-zeka-metin-orani-noichl-arastirmasi) ortasında dikkat çekiyor: Yazarlar Oxford University Press'in yapay zekâ kullanım ve bildirim politikasına uymak zorunda; metnin önemli bölümlerinin yapay zekâyla üretilmesi yasak; izin verilen kullanımlar da hem makalenin sonunda hem başvuru e-postasında bildirilecek.
+
+Ödülün geçmişi ne tür işlerin öne çıktığını gösteriyor. 2025'te Brian Cutter ile Philip Swenson, doğal kötülüğü onu önleyebilecekken önlemeyen özgür varlıkların ihmaline bağlayan "İhmal Teodisesi" ile kazandı; o yıl gönderilen 38 makale arasında İbn Sînâ üzerine bir çalışma da yayına davet edilenler arasındaydı. 2021'in kazanan makalesi Tanrı'nın gizliliğini Bayesçi araçlarla inceliyordu. İslam felsefesi ve kelam geleneğinden beslenen, analitik dille yazılmış çalışmalar için açık bir kapı.
+
+## Lebowitz Ödülü: 30 Kasım
+
+Amerikan Felsefe Derneği ile Phi Beta Kappa'nın birlikte verdiği Lebowitz Ödülü'nün biçimi alışılmadık: Ödül tek kişiye değil, aynı konuda karşıt görüşleri savunan iki filozofa birlikte veriliyor; ikisi de 25.000 dolar alıyor ve görüşlerini bir sempozyumda karşı karşıya tartışıyor. Bu yılın sahipleri bellek üzerine çalışan Felipe De Brigard ile Sarah Robins'ti. 2027 ödülü için adaylık ve başvurular 30 Kasım 2026'da kapanıyor.
+
+## Aralık ayında
+
+6 Aralık'ta Türkiye Felsefe Kurumu'nun lise öğrencileri için düzenlediği 31. Türkiye Felsefe Olimpiyadı yapılacak. 10 Aralık'ta Bremen'de [Lea Ypi](/haber/lea-ypi-hannah-arendt-odulu-2026) Hannah Arendt Siyasi Düşünce Ödülü'nü alacak.
+
+İki son tarih daha: Mantık, dil ve bilişim alanındaki Kuzey Amerika yaz okulu NASSLLI 2027 için ders önerileri 18 Aralık'a, Society for Exact Philosophy'nin 2027 toplantısı için bildiri önerileri 31 Aralık'a kadar gönderilebiliyor.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 25 Kasım: Einstein'ın alan denklemleri ve geometrinin deneye teslim oluşu",
+    slug: "felsefe-tarihinde-bugun-25-kasim-einstein-alan-denklemleri",
+    summary:
+      "25 Kasım 1915'te Albert Einstein, Prusya Bilimler Akademisi'ne genel göreliliğin alan denklemlerini sundu. Uzayın geometrisi o günden sonra aklın önceden bildiği bir çerçeve olmaktan çıktı, ölçülmesi gereken bir şey oldu; Kant'ın mirasçıları, Viyana Çevresi ve Popper bu sarsıntıdan doğdu. Bugün aynı zamanda filozofların koruyucu azizesinin günü.",
+    seoTitle: "25 Kasım 1915: Einstein'ın alan denklemleri — genel görelilik ve felsefe",
+    metaDescription:
+      "Felsefe tarihinde 25 Kasım: Einstein 1915'te genel göreliliğin alan denklemlerini sundu. Kasım 1915'in dört perşembesi, Merkür, Hilbert, Kant'ın uzay öğretisi, Schlick, Reichenbach, Cassirer, Popper; İskenderiyeli Katerina.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Einstein%201921%20by%20F%20Schmutzer%20-%20restoration.jpg?width=1600",
+    imageCredit: "Albert Einstein, Viyana, 1921 · Fotoğraf: Ferdinand Schmutzer · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://plato.stanford.edu/entries/einstein-philscience/",
+    publishedAt: "2026-11-24T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "epistemoloji", "kant"],
+    philosopherSlugs: ["karl-popper"],
+    sources: [
+      { title: "Einstein's Philosophy of Science", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/einstein-philscience/", primary: true },
+    ],
+    content: `Kasım 1915'te Berlin'de bir adam dört perşembe üst üste aynı kürsüye çıktı ve her seferinde bir öncekinde söylediğini düzeltti. Savaşın ikinci kışıydı; ekmek karneyle veriliyordu. Albert Einstein otuz altı yaşındaydı, karısından ayrı yaşıyordu, midesi bozuktu ve sekiz yıldır aynı problemin içindeydi. 4 Kasım'da Prusya Bilimler Akademisi'ne yeni bir kütleçekimi kuramı sundu. 11 Kasım'da onu değiştirdi. 18 Kasım'da, bu denklemlerle Merkür'ün yörüngesindeki açıklanamayan kaymayı, yüzyılda kırk üç açı saniyesini, hiçbir ek varsayım olmadan hesapladığını duyurdu; sonradan birkaç gün sevinçten kendinde olmadığını yazacaktı. 25 Kasım'da, son haliyle, alan denklemlerini verdi.
+
+Denklemin söylediğini fizikçi John Wheeler'ın cümlesi özetler: Madde uzay-zamana nasıl büküleceğini söyler, uzay-zaman maddeye nasıl hareket edeceğini. Kütleçekimi bir kuvvet değildir; cisimler, kütlenin eğdiği bir geometride gidebilecekleri en düz yolu izler.
+
+## Bir yarış
+
+Aynı haftalarda Göttingen'de David Hilbert de aynı denklemlerin peşindeydi; Einstein yazın ona kuramını anlatmıştı. Hilbert kendi makalesini 20 Kasım'da sundu. Kimin önce vardığı uzun süre tartışıldı; Hilbert'in basılı metninin provaları, denklemlerin son biçimini Einstein'ın yayınından sonra eklediğini düşündürüyor. İkisi kısa bir kırgınlıktan sonra barıştı ve Hilbert kuramın Einstein'a ait olduğunu hiç tartışmadı. Göttingen sokaklarındaki her çocuğun dört boyutlu geometriyi Einstein'dan iyi bildiğini, ama işi yapanın matematikçiler değil o olduğunu söylediği anlatılır.
+
+## Kant'ın uzayı
+
+Felsefe için asıl olay denklemin kendisinden çok, geometriye olan şeydir. Kant'a göre uzay, deneyimden öğrendiğimiz bir şey değil, deneyimi mümkün kılan biçimdi; ve bu biçim Eukleidesçiydi. Üçgenin iç açılarının iki dik açı ettiğini ölçerek bilmeyiz; başka türlüsünü tasarlayamayız. On dokuzuncu yüzyılda Eukleidesçi olmayan geometriler bulunduğunda Kantçılar bunları mantıksal olanaklar sayıp geçebildiler. 1915'ten sonra bu yol kapandı: Gerçek uzayın hangi geometriye uyduğu, artık teleskopla cevaplanacak bir soruydu. 1919'da Eddington'ın güneş tutulması gözlemi ışığın Güneş'in yanında büküldüğünü gösterdiğinde, cevap geldi.
+
+Bu sarsıntıya üç tür tepki verildi ve üçü de yirminci yüzyıl felsefesini biçimlendirdi. Moritz Schlick, kuramı ilk anlayan filozoflardan biri olarak, sentetik a priori bilginin bulunmadığı sonucunu çıkardı; Viyana Çevresi bu sonucun etrafında toplandı. Hans Reichenbach orta bir yol önerdi: Deneyimi düzenleyen ilkeler vardır, ama bunlar değişmez değildir; hangi geometrinin "doğru" olduğu, ölçü çubuklarının nasıl davrandığına dair bir uzlaşımla birlikte anlam kazanır. Ernst Cassirer ise Kant'ı kurtarmaya çalıştı: A priori olan belirli bir geometri değil, doğanın yasalı bir birlik olarak kavranabileceği fikridir. [Hermann Weyl'in](/haber/felsefe-tarihinde-bugun-9-kasim-hermann-weyl) aynı yıllarda yazdıkları bu tartışmanın matematikçi kanadıdır.
+
+Dördüncü bir sonuç Viyana'da on yedi yaşında bir gencin aklında oluştu. Karl Popper, Eddington'ın gözlemini duyduğunda Einstein'ın kuramının yanılma riskini göze aldığını, ışık bükülmeseydi çökeceğini fark etti. Aynı günlerde dinlediği Marx'çı ve psikanalitik açıklamalar ise her olguyu, tersini de, açıklayabiliyordu. Yanlışlanabilirlik ölçütü bu karşılaştırmadan doğdu.
+
+## Kuramı kim seçer?
+
+Einstein'ın kendi yolu da bir bilim felsefesi dersidir. Alan denklemlerine yeni bir deneyden yola çıkarak varmadı. Elinde bir düşünce deneyi vardı, serbest düşen bir insanın ağırlığını hissetmeyeceği fikri, "hayatımın en mutlu düşüncesi" dediği şey; bir de fizik yasalarının hangi koordinatlarla yazılırsa yazılsın aynı biçimi koruması gerektiği yolunda bir ilke. Gerisi sekiz yıllık matematik mücadelesiydi. Genç Einstein, Mach'ı okumuş bir deneyciydi; 1915'ten sonra doğanın matematiksel yalınlıkla kavranabileceğine inanan bir akılcıya dönüştü. Hangi Einstein'ın haklı olduğu, bilimsel gerçekçilik tartışmasının hâlâ açık bir sorusudur.
+
+## Filozofların azizesi
+
+25 Kasım, Katolik ve Ortodoks takvimlerinde İskenderiyeli Katerina'nın günüdür. Menkıbeye göre dördüncü yüzyılın başında İmparator Maxentius, bu bilgili genç kadını inancından döndürmek için elli filozof toplar; Katerina hepsini tartışmada yener, filozoflar Hristiyan olur ve yakılır, Katerina çarka gerilir. Ortaçağ'da Paris Üniversitesi'nin, filozofların ve öğrencilerin koruyucusu sayıldı; adını taşıyan kolejler bugün Oxford'da ve Cambridge'de duruyor.
+
+Tarihçiler Katerina'nın yaşadığına dair çağdaş bir kanıt bulamadı. Bazıları, bir yüzyıl sonra aynı kentte Hristiyan bir kalabalığın öldürdüğü pagan filozof Hypatia'nın hikâyesinin, roller tersine çevrilerek bir azize menkıbesine dönüştüğünü düşünür. Öyleyse felsefenin koruyucu azizesi, felsefe uğruna öldürülmüş bir kadının gölgesidir. Geometrinin deneye teslim edildiği günün aynı tarihe düşmesi, İskenderiye'de geometri okutan Hypatia'ya geç bir selam sayılabilir.`,
+  },
   {
     title: "Felsefe Tarihinde Bugün — 24 Kasım: Spinoza'nın doğumu, Rawls'un ölümü ve Türlerin Kökeni",
     slug: "felsefe-tarihinde-bugun-24-kasim-spinoza-rawls-darwin",
@@ -39076,6 +39328,51 @@ Ama tartışma orada kalmadı. **Amartya Sen**, Arrow'un koşullarından bazıla
 
 export const books: SeedBook[] = [
   {
+    title: "Der Fürst und seine Erben. Über große Männer im Zeitalter der gewöhnlichen Leute",
+    slug: "sloterdijk-der-furst-und-seine-erben",
+    originalTitle: null,
+    publisher: "Suhrkamp",
+    translator: null,
+    language: "Almanca",
+    isbn: "9783518001363",
+    coverImage: null,
+    description: "Peter Sloterdijk, Machiavelli'nin Prens'ini otoriter liderlerin yükseldiği bir çağda yeniden okuyor: III. Napolyon'dan Trump'a 'prens' tipinin dönüşü, 'büyüğün bayağılığı' kavramı ve demokrasinin içeriden aşınması. 189 sayfa.",
+    year: 2026,
+    link: "https://www.suhrkamp.de/buch/peter-sloterdijk-der-fuerst-und-seine-erben-t-9783518001363",
+    philosopherSlug: "peter-sloterdijk",
+    postSlug: "peter-sloterdijk-2026-prens-ve-mirascilari-yeni-imparatorluklar-yapay-zeka",
+  },
+  {
+    title: "Zeilen und Tage IV. Notizen 2017–2020",
+    slug: "sloterdijk-zeilen-und-tage-iv",
+    originalTitle: null,
+    publisher: "Suhrkamp",
+    translator: null,
+    language: "Almanca",
+    isbn: null,
+    coverImage: null,
+    description: "Sloterdijk'in düşünce günlüklerinin dördüncü cildi: 2017-2020 yıllarının notları. Kasım 2026'da kitapçılarda.",
+    year: 2026,
+    link: "https://petersloterdijk.net/2026/08/zeilen-und-tage-iv-notizen-2017-2020-2026/",
+    philosopherSlug: "peter-sloterdijk",
+    postSlug: "peter-sloterdijk-2026-prens-ve-mirascilari-yeni-imparatorluklar-yapay-zeka",
+  },
+  {
+    title: "Causal Processes and Their Warrant",
+    slug: "cartwright-munro-pemberton-causal-processes-and-their-warrant",
+    originalTitle: null,
+    publisher: "Cambridge University Press",
+    translator: null,
+    language: "İngilizce",
+    isbn: null,
+    coverImage: null,
+    description: "Nancy Cartwright, Eileen Munro ve John Pemberton, bir politika müdahalesinin işe yarayıp yaramayacağını değerlendirmek için nedensel süreç modellerine dayanan bir yöntem öneriyor; refah, eğitim ve tıptan yedi vaka üzerinde sınanıyor.",
+    year: 2026,
+    link: "https://www.cambridge.org/core/books/causal-processes-and-their-warrant/F49965A7C7B9E164105783C0428BC7FB",
+    philosopherSlug: "nancy-cartwright",
+    postSlug: "nancy-cartwright-bilim-dunyayi-aciklamak-degistirmek-nedensellik-kanit",
+  },
+  {
     title: "Word and Plan",
     slug: "macfarlane-word-and-plan",
     originalTitle: null,
@@ -40193,6 +40490,77 @@ export const books: SeedBook[] = [
  * Tarihi geçmiş etkinlikler silinmez; arayüz onları "geçmiş" olarak listeler.
  */
 export const events: SeedEvent[] = [
+  {
+    title: "NASSLLI 2027 — Kuzey Amerika Mantık, Dil ve Bilişim Yaz Okulu",
+    slug: "nasslli-2027-kansas-state",
+    summary:
+      "Mantık, dilbilim, felsefe ve bilgisayar biliminin kesişimindeki yaz okulu 21-25 Haziran 2027'de Kansas State Üniversitesi'nde. Ders önerileri için son gün 18 Aralık 2026.",
+    description: `North American Summer School for Logic, Language, and Information (NASSLLI) 2027, **21-25 Haziran 2027** tarihlerinde Kansas State Üniversitesi'nde düzenlenecek. Yaz okulu lisansüstü öğrencilere ve genç araştırmacılara mantık, biçimsel anlambilim, dil felsefesi ve hesaplama alanlarında bir haftalık yoğun dersler sunuyor.
+
+**Ders önerileri için son tarih: 18 Aralık 2026.**`,
+    kind: "YAZ_OKULU",
+    organizer: "NASSLLI · Kansas State University",
+    topic: "Mantık, dil ve bilişim",
+    format: "FIZIKSEL",
+    startsAt: "2027-06-21T00:00:00.000Z",
+    endsAt: "2027-06-25T00:00:00.000Z",
+    hasTime: false,
+    city: "Manhattan, Kansas",
+    country: "ABD",
+    venue: "Kansas State University",
+    cfpDeadline: "2026-12-18T00:00:00.000Z",
+    website: "https://dailynous.com/calls-for-papers/",
+    sourceName: "Daily Nous — Calls for Papers",
+    sourceUrl: "https://dailynous.com/calls-for-papers/",
+    featured: false,
+    publishedAt: "2026-11-25T05:00:00.000Z",
+  },
+  {
+    title: "Werkmeister Konferansı: Tarihte İnanç Kavrayışları (Florida State)",
+    slug: "werkmeister-konferansi-2027-inanc-kavrayislari-fsu",
+    summary:
+      "Florida State Üniversitesi'nin Werkmeister Konferansı 19-20 Şubat 2027'de felsefe tarihindeki inanç (belief) anlayışlarını ele alıyor.",
+    description: `Florida State Üniversitesi Felsefe Bölümü'nün geleneksel Werkmeister Konferansı'nın bu yılki konusu felsefe tarihinde inanç kavrayışları. Konferans **19-20 Şubat 2027** tarihlerinde yapılacak.
+
+Program ve katılım bilgileri için düzenleyicilerin duyurusuna bakınız.`,
+    kind: "KONFERANS",
+    organizer: "Florida State University, Department of Philosophy",
+    topic: "Felsefe tarihi, epistemoloji: inanç",
+    format: "FIZIKSEL",
+    startsAt: "2027-02-19T00:00:00.000Z",
+    endsAt: "2027-02-20T00:00:00.000Z",
+    hasTime: false,
+    city: "Tallahassee",
+    country: "ABD",
+    venue: "Florida State University",
+    website: "https://dailynous.com/calls-for-papers/",
+    sourceName: "Daily Nous — Calls for Papers",
+    sourceUrl: "https://dailynous.com/calls-for-papers/",
+    featured: false,
+    publishedAt: "2026-11-25T05:01:00.000Z",
+  },
+  {
+    title: "UT Austin Lisansüstü Felsefe Konferansı 2027",
+    slug: "ut-austin-lisansustu-felsefe-konferansi-2027",
+    summary:
+      "Texas Üniversitesi (Austin) Felsefe Bölümü'nün lisansüstü öğrenci konferansı 19-20 Şubat 2027'de.",
+    description: `Texas Üniversitesi Austin Felsefe Bölümü lisansüstü öğrencilerinin düzenlediği yıllık konferans **19-20 Şubat 2027** tarihlerinde yapılacak. Bildiri başvuruları 16 Kasım 2026'da kapandı; program düzenleyicilerce duyurulacak.`,
+    kind: "KONFERANS",
+    organizer: "University of Texas at Austin, Department of Philosophy",
+    topic: "Lisansüstü öğrenci konferansı",
+    format: "FIZIKSEL",
+    startsAt: "2027-02-19T00:00:00.000Z",
+    endsAt: "2027-02-20T00:00:00.000Z",
+    hasTime: false,
+    city: "Austin",
+    country: "ABD",
+    venue: "University of Texas at Austin",
+    website: "https://dailynous.com/calls-for-papers/",
+    sourceName: "Daily Nous — Calls for Papers",
+    sourceUrl: "https://dailynous.com/calls-for-papers/",
+    featured: false,
+    publishedAt: "2026-11-25T05:02:00.000Z",
+  },
   {
     title: "Dünya Felsefe Günü Sempozyumu (MSGSÜ Felsefe Bölümü)",
     slug: "msgsu-dunya-felsefe-gunu-sempozyumu-2026",
