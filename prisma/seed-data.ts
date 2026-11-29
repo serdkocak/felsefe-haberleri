@@ -3177,7 +3177,7 @@ Bhubaneswari'nin hikâyesinin bir devamı var. Spivak, kızın akrabalarından b
     title: "Ayhan Bıçak ve Çağdaş Türk Felsefesi: Tarih Üzerinden Kendini Anlamaya Çalışan Bir Düşünce Geleneği",
     slug: "ayhan-bicak-cagdas-turk-felsefesi-tarih-dusuncesi",
     summary:
-      "İstanbul Üniversitesi'nden Prof. Dr. Ayhan Bıçak, kırk yıldır tek bir sorunun peşinde: Bir toplum geçmişini nasıl kavrar ve bu kavrayışla kendini nasıl kurar? Dört ciltlik Tarih Düşüncesi'nden Türk Düşüncesi'ne uzanan külliyatı, Türkiye'de felsefenin aktarmakla üretmek arasındaki eski gerilimini yeniden gündeme getiriyor.",
+      "İstanbul Üniversitesi'nden Prof. Dr. Ayhan Bıçak, kırk yıldır çok önemli bir sorunun peşinde: Bir toplum geçmişini nasıl kavrar ve bu kavrayışla kendini nasıl kurar? Dört ciltlik Tarih Düşüncesi'nden Türk Düşüncesi'ne uzanan külliyatı, Türkiye'de felsefenin aktarmakla üretmek arasındaki eski gerilimini yeniden gündeme getiriyor.",
     seoTitle: "Ayhan Bıçak: Tarih Düşüncesi, Türk Düşüncesi ve çağdaş Türk felsefesinin sorunları",
     metaDescription:
       "Ayhan Bıçak'ın felsefesi: tarih düşüncesi ve tarih metafizikleri, evren tasavvuru, İslam öncesi Türk düşüncesinde devlet fikri, Teoman Duralı okulu ve Türkiye'de özgün felsefe tartışması.",
