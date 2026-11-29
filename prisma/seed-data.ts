@@ -3116,6 +3116,593 @@ export const philosophers: SeedPhilosopher[] = [
 
 export const posts: SeedPost[] = [
   {
+    title: "Gayatri Chakravorty Spivak: Ötekinin Sesini Kim Duyuyor? Postkolonyal Düşüncenin En Zorlu Sorularından Biri",
+    slug: "gayatri-chakravorty-spivak-madun-konusabilir-mi-otekinin-sesi",
+    summary:
+      "Kalküta'dan Columbia'ya uzanan yolunda Gayatri Chakravorty Spivak, Derrida'yı İngilizceye çevirdi, 'Madun konuşabilir mi?' sorusunu sordu ve kırk yıldır Batı Bengal köylerinde öğretmen yetiştiriyor. Sorusu hâlâ rahatsız edici: Susturulmuş olanlar konuşabiliyor mu, yoksa onların adına konuşan yeni bir iktidar mı doğuyor?",
+    seoTitle: "Gayatri Chakravorty Spivak: Madun konuşabilir mi? Temsil, yapısöküm ve postkolonyal eleştiri",
+    metaDescription:
+      "Spivak'ın düşüncesi: Derrida çevirisi, Madun Konuşabilir mi?, temsilin iki anlamı, Bhubaneswari Bhaduri, stratejik özcülük, estetik eğitim ve 2025 Holberg Ödülü.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Gayatri%20Spivak%20on%20Subversive%20Festival.jpg?width=1600",
+    imageCredit: "Gayatri Chakravorty Spivak, Subversive Festival, Zagreb · Wikimedia Commons",
+    featured: true,
+    sourceName: "Holberg Prize",
+    sourceUrl: "https://holbergprize.org/",
+    publishedAt: "2026-11-29T04:10:00.000Z",
+    authorSlug: "haber-merkezi",
+    categorySlug: "cagdas-filozoflar",
+    tagSlugs: ["postkolonyalizm", "toplumsal-cinsiyet", "ceviri", "kavram", "marksizm"],
+    philosopherSlugs: ["gayatri-chakravorty-spivak"],
+    sources: [
+      { title: "Gayatri Chakravorty Spivak — 2025 Holberg Prize Laureate", publisher: "Holberg Prize", url: "https://holbergprize.org/", primary: true },
+    ],
+    content: `1926'da Kalküta'da on altı on yedi yaşlarında bir genç kız, Bhubaneswari Bhaduri, babasının evinde kendini astı. Aile, yasak bir aşk yüzünden olduğunu düşündü. Oysa kız ölmek için âdet gördüğü günleri beklemişti; hamile olmadığı bilinsin diye. Yıllar sonra anlaşıldı ki bağımsızlık mücadelesi veren silahlı bir örgütün üyesiydi, kendisine verilen suikast görevini yapamamış ve bunu kimseye söyleyemeden ölmeyi seçmişti. Bedeniyle bir cümle kurmuştu. Kimse okuyamadı.
+
+Gayatri Chakravorty Spivak 1988'de yayımladığı ünlü denemeyi bu hikâyeyle bitirir ve o çok alıntılanan hükmü verir: Madun konuşamaz. Cümle kırk yıldır yanlış anlaşılıyor.
+
+## Kalküta, Cornell, Derrida
+
+Spivak 1942'de Kalküta'da doğdu; Hindistan bağımsız olduğunda beş yaşındaydı. On dokuzunda borç parayla Amerika'ya gitti, Cornell'de Paul de Man'ın yanında Yeats üzerine doktora yaptı. Yirmili yaşlarının ortasında, bir katalogda gördüğü ve yazarını tanımadığı Fransızca bir kitabı çevirmeye karar verdi. Jacques Derrida'nın *Gramatoloji*'si 1976'da onun çevirisi ve neredeyse kitap uzunluğundaki önsözüyle İngilizcede çıktı; yapısöküm Amerika'ya o kapıdan girdi. Bugün Columbia Üniversitesi'nde, kurumun en yüksek akademik unvanıyla ders veriyor. 2025'te beşerî bilimlerin en büyük ödüllerinden Holberg ona verildi.
+
+## Soru ne soruyor?
+
+"Madun" (*subaltern*) Gramsci'nin hapishane defterlerinden gelir; Spivak onu daraltarak kullanır. Madun, ezilen herkes değildir. Sendikası olan işçi, sesi gazeteye çıkan azınlık madun sayılmaz. Madun, toplumsal hareketliliğin bütün hatlarından kopmuş, sözünün kayda geçeceği hiçbir kurumu olmayan kişidir: Sömürge Hindistan'ında topraksız köylü kadın gibi.
+
+Denemenin hedefinde beklenmedik iki isim vardır: Foucault ve Deleuze. İkisi 1972'deki bir söyleşide entelektüelin artık kitleler adına konuşmaması gerektiğini, ezilenlerin kendi durumlarını gayet iyi bildiğini ve dile getirebildiğini söylemişti. Kulağa alçakgönüllü gelir. Spivak bunda bir göz boyama görür: "Onlar kendileri konuşuyor" diyen entelektüel, kendi aracılığını görünmez kılar; ezileni şeffaf, tek sesli bir özne olarak sahneye koyan yine odur.
+
+Burada Marx'ın Almancasından bir ayrım devreye girer. "Temsil" iki ayrı şeydir: Birinin vekili olmak (*vertreten*) ve birini betimlemek, sahnelemek (*darstellen*). Milletvekili birincisini yapar, romancı ikincisini. Ezilenler adına konuşanlar bu ikisini sürekli birbirine karıştırır; betimlediği insanların vekili olduğunu sanır.
+
+Sömürge tarihinden örneği *sati*'dir, dul kadının kocasının cenaze ateşinde yanması. İngilizler âdeti 1829'da yasakladı ve bunu uygarlık görevi saydı; Spivak'ın acı formülüyle, beyaz erkekler kahverengi kadınları kahverengi erkeklerden kurtarıyordu. Yerli gelenekçilerin cevabı hazırdı: Kadınlar ölmeyi kendileri istiyordu. İki cümle arasında kadının kendi sesi yoktur. Arşivde bir tek tanıklığı bile kalmamıştır.
+
+"Madun konuşamaz" bu yüzden ezilenlerin dilsiz olduğu anlamına gelmez. Bhubaneswari konuştu. Söylediği, onu dinleyecek bir yapı bulunmadığı için söz hâline gelemedi. Spivak sonradan cümleyi fazla keskin bulduğunu söyledi ve düzeltti: Sorun konuşmada değil, duyulmadadır.
+
+## Kolay kullanılan kavramlar
+
+Spivak'ın en çok dolaşan iki kavramı, en çok pişman olduklarıdır. "Stratejik özcülük", ezilen grupların, kimliklerinin kurgu olduğunu bilerek, belirli bir mücadele için geçici olarak o kimliğe yaslanabileceğini söylüyordu. Kavram kısa sürede her türlü kimlik siyasetinin mazereti oldu; Spivak kullanmayı bıraktı. Batılı feminizme itirazı da benzer biçimde basitleştirildi. Söylediği, Üçüncü Dünya kadınının tek tip bir kurban olarak resmedilmesinin, onu kurtaracak Batılı kadına bir rol biçtiğiydi.
+
+Onu sevmeyenler de haklı bir noktaya basar: Dili çetindir. Ezilenlerin duyulmasını savunan bir düşünürün çok az insanın okuyabildiği cümleler yazması sık sık alay konusu oldu. Spivak'ın cevabı, kolay anlaşılır olanın çoğu zaman zaten bildiğimizi doğruladığıdır. Tartışma kapanmış değil.
+
+## Öteki sınıf
+
+Hayatının az bilinen yarısı Batı Bengal'in en yoksul bölgelerinde geçer. Seksenlerden beri orada, topraksız ve okuryazar olmayan ailelerin çocukları için kendi parasıyla açtığı ilkokullarda öğretmen yetiştiriyor; yılın bir bölümünü köyde geçiriyor. Bunu hayır işi olarak anlatılmasına karşı çıkar. Amaç, ezbere dayalı bir eğitimin itaate alıştırdığı çocuklarda soyutlama ve soru sorma alışkanlığını geliştirmektir; demokrasi, oy vermekten önce bu zihin alışkanlığıdır. *Küreselleşme Çağında Estetik Eğitim* (2012) aynı fikri Columbia'daki sınıfına taşır: Edebiyat okumak, kendi olmayan bir zihne girmeyi öğrenmenin talimidir ve beşerî bilimlerin savunması buraya dayanır.
+
+## Bugün
+
+Spivak'ın sorusu ekranların çağında biçim değiştirdi. Herkesin bir hesabı ve bir sesi var; hangi sesin görüneceğine karar veren sıralama düzenekleri ise kimseye hesap vermiyor. Dil modelleri dünyanın yazılı birikiminden öğreniyor ve [yazıya hiç geçmemiş olanın](/haber/afrika-yapay-zeka-muzik-uretimi-epistemik-adaletsizlik) orada yeri yok. Bir makinenin yoksullar "adına" akıcı cümleler kurması, temsilin iki anlamının yeniden karıştırılmasıdır.
+
+Bhubaneswari'nin hikâyesinin bir devamı var. Spivak, kızın akrabalarından birine, eğitimli bir kadına, onu sormuş. Aldığı cevap: Ablası bu kadar başarılıyken neden o talihsiz kızla ilgileniyorsunuz? Madunun sesini bastıran her zaman sömürgeci olmaz. Bazen duymak için en iyi konumda olan, en az dinleyendir.`,
+  },
+  {
+    title: "Ayhan Bıçak ve Çağdaş Türk Felsefesi: Tarih Üzerinden Kendini Anlamaya Çalışan Bir Düşünce Geleneği",
+    slug: "ayhan-bicak-cagdas-turk-felsefesi-tarih-dusuncesi",
+    summary:
+      "İstanbul Üniversitesi'nden Prof. Dr. Ayhan Bıçak, kırk yıldır tek bir sorunun peşinde: Bir toplum geçmişini nasıl kavrar ve bu kavrayışla kendini nasıl kurar? Dört ciltlik Tarih Düşüncesi'nden Türk Düşüncesi'ne uzanan külliyatı, Türkiye'de felsefenin aktarmakla üretmek arasındaki eski gerilimini yeniden gündeme getiriyor.",
+    seoTitle: "Ayhan Bıçak: Tarih Düşüncesi, Türk Düşüncesi ve çağdaş Türk felsefesinin sorunları",
+    metaDescription:
+      "Ayhan Bıçak'ın felsefesi: tarih düşüncesi ve tarih metafizikleri, evren tasavvuru, İslam öncesi Türk düşüncesinde devlet fikri, Teoman Duralı okulu ve Türkiye'de özgün felsefe tartışması.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul%20University%20campus%20March%202008b.JPG?width=1600",
+    imageCredit: "İstanbul Üniversitesi, Beyazıt yerleşkesi · Wikimedia Commons",
+    featured: false,
+    sourceName: "İstanbul Üniversitesi Felsefe Bölümü · Dergâh Yayınları",
+    sourceUrl: "https://www.dergah.com.tr/",
+    publishedAt: "2026-11-29T04:25:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "turkiye",
+    tagSlugs: ["tarih", "kavram", "akademi", "siyaset-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Ayhan Bıçak — özgeçmiş ve yayınlar", publisher: "İstanbul Üniversitesi Edebiyat Fakültesi Felsefe Bölümü", url: "https://felsefe.istanbul.edu.tr/", primary: true },
+      { title: "Ayhan Bıçak kitapları", publisher: "Dergâh Yayınları", url: "https://www.dergah.com.tr/" },
+    ],
+    content: `Türkiye'de felsefe bölümlerinde okuyan bir öğrenci, dört yılın sonunda Thales'ten Wittgenstein'a uzanan bir yolu az çok bilir. O yolun üzerinde kendi konuştuğu dilin, içinde büyüdüğü toplumun nerede durduğunu sorduğunda ise çoğu zaman bir dipnotla karşılaşır. Ayhan Bıçak'ın kırk yıllık çalışması bu dipnotu bir araştırma programına çevirme denemesidir.
+
+## Aristoteles'ten Platon'a, oradan tarihe
+
+Bıçak 1956'da Erzincan'da doğdu. İstanbul Üniversitesi Felsefe Bölümü'nü 1982'de bitirdi; yüksek lisansını Aristoteles'in insan, toplum ve tarih anlayışı üzerine, doktorasını 1992'de Teoman Duralı'nın danışmanlığında Platon'un tarih kavrayışı üzerine yazdı. 2007'de profesör oldu. Bu başlangıç önemlidir: Türk düşüncesi üzerine yazmaya, Yunan felsefesinin tarih anlayışını inceleyerek hazırlanmış bir felsefeciden söz ediyoruz. Hocası Duralı'nın "felsefe-bilim" kavramı ve kültürleri kendi dünya tasavvurlarıyla anlama ısrarı, öğrencisinin yolunda açıkça okunur.
+
+## Tarih neyin bilgisidir?
+
+Bıçak'ın temel tezi yalındır ve kolay görünür: Tarih, olup bitenlerin dökümü değildir. Hangi olayın kayda değer sayılacağı, olayların birbirine nasıl bağlanacağı, zamanın bir yöne akıp akmadığı, bunların hepsi tarihçinin belgeden önce getirdiği bir çerçeveye bağlıdır. O çerçeve bir evren ve insan anlayışıdır; yani felsefidir.
+
+2004-2005'te yayımlanan dört ciltlik *Tarih Düşüncesi* bu tezi sabırla işler: tarih düşüncesinin doğuşu, felsefeyle karşılaşması, tarih felsefesinin ortaya çıkışı ve "tarih metafizikleri". Son kavram Bıçak'ın imzasıdır. Augustinus'un kurtuluş tarihi, Hegel'in özgürlüğün ilerleyişi, Marx'ın sınıf mücadelesi birer tarih metafiziğidir: Geçmişi anlamlı bir bütüne bağlar ve bir topluluğa kim olduğunu söyler. Dizinin ilk ciltleri Türkiye Yazarlar Birliği'nce yılın fikir eseri seçildi.
+
+Buradan çıkan sonuç rahatsız edicidir. Bir toplum kendi tarih metafiziğini kurmamışsa başkasınınkinin içinde yaşar. Türkiye'nin modernleşme tartışmalarındaki "geri kalmışlık" dili, Bıçak'a göre, ödünç alınmış bir tarih metafiziğinin dilidir.
+
+## Türk düşüncesi: Liste değil, soru
+
+*Türk Düşüncesi I: Kökenler* (2009) ve *II: Kaygılar* (2010) bu çerçevenin uygulamasıdır. Bıçak filozof adları sıralamaz. Sorduğu şudur: Bu toplum farklı dönemlerde evreni, devleti, insanı ve geçmişi hangi kavramlarla düşündü? Orhun yazıtlarındaki *kut* ve *töre*, bir felsefe terimi olarak yazılmamıştır; ama iktidarın nereden geldiği ve neyle sınırlandığı sorusuna verilmiş bir cevabı taşır. İngilizce yayımlanan çalışması İslam öncesi Türk düşüncesinde devlet fikrini bu gözle inceler.
+
+*Evren Tasavvuru* (2012) kavramı genelleştirir. Alt başlık programı özetler: Kendini bilmek ya da evreni kurmak. İnsan evreni nasıl tasarlıyorsa kendi yerini de öyle belirler; kozmoloji, siyaset ve ahlak aynı kökten çıkar.
+
+## İtirazlar
+
+Böyle bir programın riskleri de büyüktür ve dürüst bir portre bunları yazmalıdır. Birincisi geriye doğru okuma tehlikesi: Bir yazıtta geçen sözcüğe sonradan geliştirilmiş bir kavramın yükünü bindirmek. İkincisi süreklilik varsayımı: Bozkır geleneği, İslam medeniyeti ve Cumhuriyet arasında tek bir "Türk düşüncesi"nden söz etmek, kopuşları küçültebilir. Üçüncüsü, düşünce ile felsefe arasındaki fark: Her toplumun dünya görüşü vardır, ama felsefe o görüşün gerekçelendirilip eleştiriye açılmasıdır. Bıçak bu ayrımın farkındadır ve *Felsefenin Yapısı ve Sorunları*'nda (2018) üzerinde durur; yine de eleştirmenleri sınırın yeterince keskin çizilmediğini düşünür.
+
+Bu tartışma yeni değil. [Hilmi Ziya Ülken](/haber/hilmi-ziya-ulken-sorulari) 1933'te *Türk Tefekkürü Tarihi*'ni yazarken aynı soruyla boğuşmuştu ve [bugün "Türk aydını" üzerine süren tartışma](/haber/yapay-zeka-turk-aydininin-yerini-mi-aliyor-hakikat-otoritesi) da oraya çıkıyor.
+
+## Aktarmak ile üretmek
+
+Bıçak'ın çalışması Türkiye'de felsefenin eski yarasına dokunur. Kant, Hegel, Heidegger üzerine iyi tezler yazılıyor; çeviri seviyesi yükseldi. Ama bir geleneğin olgunluğu, başkalarının sorularını ne kadar iyi anladığıyla değil, kendi sorusunu sorup soramadığıyla ölçülür. Kendi sorusu derken kastedilen yerli bir içe kapanma olamaz; felsefede soru evrenseldir, yalnızca sorulduğu yer farklıdır. Geç modernleşmiş, imparatorluktan ulus devlete geçmiş, dilini bir kuşakta değiştirmiş bir toplumun tarih, kimlik ve süreklilik hakkında söyleyeceği şey, dünyanın geri kalanı için de bir veridir.
+
+Türkiye felsefe tarihini öğrenen bir ülke olmaktan, ona bir şey ekleyen bir ülke olmaya geçebilir mi? Bıçak'ın külliyatı bu soruya verilmiş bir cevap sayılmaz; sorunun nasıl çalışılacağına dair bir örnektir. Katılanın da itiraz edenin de önce o ciltleri okuması gerekir.`,
+  },
+  {
+    title: "Amerikan Felsefe Derneği'nin 2026 Yıllığı Yayımlandı: Çağdaş Felsefenin Tartışmaları Tek Ciltte Buluşuyor",
+    slug: "amerikan-felsefe-dernegi-2026-yilligi-proceedings-and-addresses",
+    summary:
+      "APA'nın yüzüncü Proceedings and Addresses cildi çevrim içi erişime açıldı. Başkanlık konuşmalarında üniversitenin yurttaşlık görevi, travmadan sonra geçmişi yeniden anlatmak ve Spinoza'da insanın doğadaki yeri var; konferanslar arasında 'Biçimsel epistemoloji epistemolojiyi mahvediyor mu?' ve sohbet eden makineler üzerine iki başlık öne çıkıyor.",
+    seoTitle: "APA 2026 Proceedings and Addresses: başkanlık konuşmaları, Dewey ve Romanell konferansları",
+    metaDescription:
+      "Amerikan Felsefe Derneği'nin 2026 yıllığı: Brighouse, Brison ve Carriero'nun başkanlık konuşmaları; Churchland, Joyce ve Wolf'un Dewey konferansları; Sharon Street ve Jennifer Nagel'ın Romanell konferansları.",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Duke%20Humfrey's%20Library%20Interior%206%2C%20Bodleian%20Library%2C%20Oxford%2C%20UK%20-%20Diliff.jpg?width=1600",
+    imageCredit: "Duke Humfrey Kütüphanesi, Bodleian, Oxford · Fotoğraf: David Iliff · Wikimedia Commons",
+    featured: false,
+    sourceName: "American Philosophical Association",
+    sourceUrl: "https://www.apaonline.org/news/739334/APA-Proceedings-and-Addresses-now-online.htm",
+    publishedAt: "2026-11-29T04:40:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "gundem",
+    tagSlugs: ["akademi", "epistemoloji", "dergi", "zihin-felsefesi"],
+    philosopherSlugs: ["patricia-churchland"],
+    sources: [
+      { title: "APA Proceedings and Addresses now online", publisher: "American Philosophical Association", date: "23 Kasım 2026", url: "https://www.apaonline.org/news/739334/APA-Proceedings-and-Addresses-now-online.htm", primary: true },
+    ],
+    content: `Bir disiplinin o yıl ne düşündüğünü öğrenmenin iki yolu vardır: Dergilerini taramak ya da en kıdemli üyelerine kürsü verildiğinde ne söylediklerine bakmak. Amerikan Felsefe Derneği (APA) ikincisini her yıl tek ciltte topluyor. Derneğin 23 Kasım tarihli duyurusuna göre *Proceedings and Addresses*'in 2026 cildi çevrim içi erişime açıldı; basılı kopyalar postaya verildi. Bu, dizinin yüzüncü cildi.
+
+Cilt, derneğin Doğu, Merkez ve Pasifik bölümlerinin toplantılarındaki başkanlık konuşmalarını, adlı konferansları, yıl içinde ölen üyeler için yazılmış anma metinlerini ve ödül kayıtlarını içeriyor. Tam metin üyelere ve abone kütüphanelere açık.
+
+## Üç başkan, üç soru
+
+Başkanlık konuşması bir filozofun mesleğine bıraktığı vasiyete en yakın türdür; başlıklar bu yüzden dikkatle okunmalı.
+
+Harry Brighouse lisans eğitiminin yurttaşlık amaçlarını konuşmuş. Üniversitenin iş bulma kurumuna indirgendiği ve kampüslerin siyasi kavganın sahasına döndüğü bir dönemde, bir eğitim felsefecisinin "yurttaş yetiştirmek" derken neyi kastettiği sorusu Amerika'yla sınırlı değil.
+
+Susan Brison'ın başlığı "Geçmişi Yeniden Anlatarak Geleceğe Ait Olmak". Brison, uğradığı ağır bir saldırıdan sonra benliğin nasıl dağıldığını ve anlatıyla nasıl yeniden kurulduğunu felsefeye taşıyan isimdir; travma, tanıklık ve kişisel özdeşlik üzerine yazdıkları alanın temel metinleri arasındadır.
+
+John Carriero ise erken modern felsefe tarihçisi olarak [Spinoza'da](/haber/felsefe-tarihinde-bugun-24-kasim-spinoza-rawls-darwin) insanın doğadaki yerini ele almış: İnsan doğanın içinde bir istisna değilse özgürlük ve değer nereye oturur?
+
+## Kışkırtıcı bir başlık
+
+John Dewey konferansları, kıdemli filozoflardan kendi kariyerlerine dönüp bakmalarını ister. Bu yılın üç konuşmacısından biri, [nörofelsefenin kurucusu Patricia Churchland](/haber/patricia-churchland-norofelsefe-40-yil-principia-ozel-sayisi), ampirik verinin felsefeyi nasıl etkileyebileceğini anlatmış. Susan Wolf'un başlığı "Terazideki Felsefe".
+
+En çok konuşulacak olan James Joyce'unki: "Biçimsel Epistemoloji Epistemolojiyi Mahvediyor mu?" Soruyu soran, olasılık kuramını ve karar kuramını bilgi felsefesine taşıyan akımın kurucu isimlerinden biri. Son yirmi yılda inanç dereceleri, Bayesçi güncelleme ve doğruluk ölçüleri epistemoloji dergilerini doldurdu; karşı taraf, matematiğin inceliği arttıkça asıl soruların, bilmek nedir ve neye inanmalıyız sorularının gözden kaçtığından yakınıyor. Alanın içinden birinin bu soruyu başlığa çıkarması, tartışmanın olgunlaştığını gösteriyor.
+
+## Zaman ve sohbet
+
+Felsefi natüralizme adanmış Romanell konferanslarında iki başlık var. Sharon Street soruyor: "Ebediyetçilik doğruysa ben neredeyim?" Geçmiş, şimdi ve geleceğin eşit ölçüde gerçek olduğu görüşte, şimdinin içinde yaşadığımı sanan ben kimim? Jennifer Nagel'ın konusu "Doğal ve Mekanik Sohbetler". Nagel bilgi atfetmenin psikolojisi üzerine çalışır; insanların birbirine "biliyor" deme pratiğini inceleyen birinin, sohbet eden makinelere baktığında ne gördüğü, [felsefe dergilerindeki yapay zekâ tartışmasının](/haber/felsefe-dergilerinde-yapay-zeka-metin-orani-noichl-arastirmasi) kuramsal tarafıdır.
+
+Catherine Elgin'in Sanders konferansı "Arka Planı Öne Çıkarmak" başlığını taşıyor. Elgin yıllardır bilginin tek tek doğru önermelerden değil, anlamaya hizmet eden bütünlerden oluştuğunu savunuyor.
+
+## Ne anlama geliyor?
+
+Başlıklara toplu bakınca iki şey görülüyor. Birincisi, mesleğin kendine dönük kaygısı: Üniversite ne işe yarar, epistemoloji yolunu mu şaşırdı, felsefe hangi terazide tartılır. Kurumlarından emin bir disiplin bu soruları kürsüye çıkarmaz. İkincisi, yapay zekâ konu olarak tek bir başlıkta geçse de gölgesi hepsinin üzerinde: Makineler konuşurken sohbet nedir, veri çoğalırken anlamak nedir.
+
+Türkiye'den bakan okur için bir not: Bu konuşmalar aylar içinde açık erişimli sürümleriyle dolaşıma girer ve lisansüstü seminerleri için hazır bir okuma listesi oluşturur. Bir yılın felsefesini izlemenin en ucuz yolu hâlâ budur.`,
+  },
+  {
+    title: "Farabi: İkinci Öğretmen",
+    slug: "farabi-ikinci-ogretmen-erdemli-sehir-akil-mantik",
+    summary:
+      "Fârâbî'yi Aristoteles'in şârihi diye anmak, felsefe tarihinin en büyük sistem kurucularından birini küçültmektir. Mantığı dillerin üstünde bir düşünce grameri olarak savundu, dini felsefenin simgelerle anlatımı saydı, siyaseti mutluluğa bağladı ve müziğin kuramını yazdı. İbn Sînâ, Metafizik'i ancak onun küçük bir risalesiyle anladığını söyler.",
+    seoTitle: "Fârâbî: İkinci Öğretmen, Erdemli Şehir, faal akıl ve mantık felsefesi",
+    metaDescription:
+      "Fârâbî'nin felsefesi: mantık ve dilbilgisi tartışması, on akıl ve sudûr, faal akıl, peygamberlik ve din-felsefe ilişkisi, el-Medînetü'l-fâzıla, mutluluk, Büyük Mûsiki Kitabı ve İbn Sînâ'ya etkisi.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Farabi.jpg?width=1600",
+    imageCredit: "Fârâbî'nin temsilî portresi · Wikimedia Commons",
+    featured: true,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/al-farabi/",
+    publishedAt: "2026-11-29T04:55:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "filozoflar-hakkinda",
+    tagSlugs: ["islam-felsefesi", "ortacag-felsefesi", "mantik", "siyaset-felsefesi", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "al-Farabi", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/al-farabi/", primary: true },
+      { title: "Fârâbî", publisher: "TDV İslâm Ansiklopedisi", url: "https://islamansiklopedisi.org.tr/farabi" },
+    ],
+    content: `İbn Sînâ otobiyografisinde bir itirafta bulunur. Aristoteles'in *Metafizik*'ini kırk kez okumuş, ezberlemiş ve hiçbir şey anlamamıştır. Bir gün Buhara çarşısında bir kitapçı, üç dirheme ısrarla küçük bir risale satar ona. Kitap Fârâbî'nindir ve *Metafizik*'in amaçlarını anlatır. İbn Sînâ eve gider, okur ve her şey yerine oturur; ertesi gün şükür için yoksullara sadaka dağıtır.
+
+Fârâbî'nin felsefe tarihindeki yerini bundan iyi anlatan bir hikâye yoktur. Ona verilen "İkinci Öğretmen" unvanı, Aristoteles'i tekrarladığı için değil, onu okunur kıldığı ve o arada başka bir şeye dönüştürdüğü içindir.
+
+## Bağdat'ta bir yabancı
+
+Hayatı hakkında bildiklerimiz azdır ve çoğu sonradan süslenmiştir. 870 dolaylarında Maveraünnehir'in doğusundaki Fârâb bölgesinde doğdu, 950 ya da 951'de Şam'da öldü. Türk mü İranlı mı olduğu ortaçağ kaynaklarında da tartışmalıdır ve bugünün ulus kategorileriyle çözülecek bir soru değildir. Kesin olan, olgunluk yıllarını Bağdat'ta, Yunanca ve Süryaniceden çeviri yapan Hristiyan mantıkçıların çevresinde geçirdiği, son yıllarında Halep'te Hamdânî emiri Seyfüddevle'nin himayesine girdiğidir. Kaynaklar onu mütevazı yaşayan, saray gösterişinden uzak duran biri olarak anlatır.
+
+## Mantık kimin dilidir?
+
+Fârâbî'nin Bağdat yıllarında kentte ünlü bir tartışma yaşandı. 932'de vezirin meclisinde mantıkçı Mettâ b. Yûnus ile dilci Sîrâfî karşı karşıya geldi. Sîrâfî'nin itirazı keskindi: Sizin mantık dediğiniz Yunanlıların grameridir; Arapça konuşanın Arap dilbilgisinden başka neye ihtiyacı var? Meclis dilciyi haklı buldu.
+
+Fârâbî'nin bütün mantık külliyatı bu yenilginin cevabı olarak okunabilir. Dilbilgisi bir milletin sözcüklerinin kurallarını verir; mantık bütün milletlerde ortak olan düşüncenin kurallarını. İlki dilden dile değişir, ikincisi değişmez. Bu ayrımla felsefe, İslam dünyasında "yabancı bir bilim" olmaktan çıkıp aklın ortak malı olarak savunulabilir hâle geldi. *Kitâbü'l-Hurûf*'ta daha da ileri gider: Felsefi terimlerin gündelik dilden nasıl doğduğunu, bir dilden ötekine çevrilirken ne kazanıp ne kaybettiğini inceler. Bin yıl sonra dil felsefesi dediğimiz alanın içindedir.
+
+## Göklerden akla
+
+Metafiziğinde Aristoteles'in kozmosunu Yeni Platoncu bir taşma öğretisiyle birleştirir. İlk'ten, kendini düşünmesiyle, ikinci bir akıl taşar; ondan bir üçüncüsü ve bir gök küresi; böylece onuncu akla, Ay küresini yöneten "faal akıl"a inilir. İnsan zihni bilgi bakımından başlangıçta yalnızca bir yetenektir; onu yetiden fiile çıkaran, güneşin göze yaptığını yapan, faal akıldır. Düşünen insan basamak basamak ona yaklaşır ve mutluluk bu yakınlaşmadır.
+
+Bugün kimse on akla inanmıyor. Ama şemanın arkasındaki cesur fikir yerinde duruyor: Evren baştan sona akılla kavranabilir bir düzendir ve insan aklı o düzenin yabancısı değil, parçasıdır.
+
+## Filozof, peygamber, yasa koyucu
+
+Fârâbî'nin en özgün ve en riskli adımı din ile felsefenin ilişkisinde atılır. Hakikat birdir. Filozof onu kanıtla, kavram olarak bilir. Ama insanların çoğu kanıt izleyemez; onlara aynı hakikat simgelerle, benzetmelerle, hikâyelerle anlatılmalıdır. Din budur: Felsefenin halk için yapılmış taklidi. Peygamber, aklı faal akılla birleşmiş, aynı zamanda hayal gücü bu bilgiyi güçlü imgelere çevirecek kadar yetkin olan kişidir. İdeal yönetici bu yüzden filozof, peygamber ve yasa koyucunun tek kişide birleşmesidir.
+
+*el-Medînetü'l-fâzıla*, Erdemli Şehir, bu fikrin siyasetidir. Şehir bir bedene benzer; her organ kendi işini görür ve hepsi kalbe bağlıdır. Amaç güvenlik ya da zenginlik değil, yurttaşların gerçek mutluluğa, yani akli yetkinliğe ulaşmasıdır. Kitabın en canlı sayfaları ters örneklere ayrılmıştır: Yalnızca geçim peşindeki zaruret şehri, zenginliği amaç edinen şehir, haz şehri, şeref şehri, tahakküm şehri ve herkesin dilediğini yaptığı "özgürlük şehri". Sonuncusu için Fârâbî ilginç bir not düşer: Cahil şehirlerin en çekicisi odur ve erdemli insanların yetişme olasılığı da en çok oradadır.
+
+Platon'un *Devlet*'inden farkı önemlidir. Fârâbî vahyin ve çok milletli bir imparatorluğun dünyasında yazar; erdemli düzeni tek bir şehirle sınırlamaz, milletlere ve bütün yeryüzüne genişletir. Yirminci yüzyılda Leo Strauss onu, filozofun toplum içinde nasıl yazması gerektiğini bilen bir usta olarak yeniden keşfetti; bu okuma tartışmalıdır, ama Fârâbî'yi siyaset felsefesinin ana gövdesine yerleştirdi.
+
+## Müzik de bir bilimdir
+
+Fârâbî iyi bir icracıydı ve *Büyük Mûsiki Kitabı* ortaçağın en kapsamlı müzik kuramıdır. Pisagorcuların göklerin müziği inancını reddeder: Ses havanın titreşimidir, gök kürelerinin şarkısı yoktur. Aralıkları hem matematikle hem kulakla sınar; kuram deneyle çelişirse kulağa hak verir. Sarayda udunu çalıp dinleyenleri önce güldürdüğü, sonra ağlattığı, sonunda uyutup çıkıp gittiği anlatılır. Uydurma olabilir; ama bir filozof hakkında böyle bir hikâye anlatılabilmesi de bir şey söyler.
+
+## Bugün neden?
+
+Geçen hafta [Mimar Sinan'daki Dünya Felsefe Günü sempozyumunun](/haber/dunya-felsefe-gunu-19-kasim-2026-istanbul-paris-program) ilk bildirisi Fârâbî'de bilgi, erdem ve mutluluk üzerineydi. Tesadüf sayılmaz. Çıkarım yapan makineler çağında Fârâbî'nin ayrımları yeniden işe yarıyor. Onun için akıl, doğru sonuç üreten bir düzenek değildir; insanı kendi yetkinliğine taşıyan ve iyi yaşamla birlikte düşünülen bir güçtür. Kusursuz kıyas kuran ama neyin iyi olduğunu sormayan bir zekâ, Fârâbî'nin sözlüğünde akıl sahibi sayılmazdı; olsa olsa cahil şehrin en becerikli zanaatkârı olurdu.
+
+İkinci Öğretmen unvanı onu küçültmez. Öğretmen, başkasının düşüncesini bir başkasının anlayacağı hâle getiren kişidir. Buhara çarşısındaki üç dirhemlik risale olmasaydı İbn Sînâ, İbn Sînâ olmasaydı da Aquinas, bildiğimiz gibi olmazdı.`,
+  },
+  {
+    title: "Ramon Llull'un Mirası Yapay Zekâ Çağında Yeniden Tartışıldı: İnsan Merkezli Üniversitenin Geleceği",
+    slug: "ramon-llull-mirasi-yapay-zeka-caginda-universite-barselona",
+    summary:
+      "Barselona'daki Ramon Llull Üniversitesi, adını taşıdığı on üçüncü yüzyıl düşünürünün anma gününde 'Yapay Zekâ Çağında Hümanizm ve Üniversite' başlıklı bir yuvarlak masa düzenledi. Kavramları çarklarla birleştirerek hakikati bulmayı deneyen Llull, hesaplayan makinelerin uzak atası sayılıyor; toplantının sorusu ise makinelerin değil, üniversitenin ne olacağıydı.",
+    seoTitle: "Ramon Llull ve yapay zekâ: Barselona'da 'Hümanizm ve Üniversite' yuvarlak masası",
+    metaDescription:
+      "Universitat Ramon Llull'un 27 Kasım 2026 tarihli etkinliği: Garrell, Brugera, Mendoza ve Pié'nin görüşleri; Llull'un Ars'ı, birleştirme sanatı, Leibniz'e etkisi ve yapay zekâ çağında üniversitenin görevi.",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Ramon%20Llull.jpg?width=1600",
+    imageCredit: "Ramon Llull · Wikimedia Commons",
+    featured: false,
+    sourceName: "Universitat Ramon Llull",
+    sourceUrl: "https://www.url.edu/en/press/news/activities/2026/university-leaders-reflect-education-and-artificial-intelligence-humanistic-perspective-feast-day-blessed-ramon-llull",
+    publishedAt: "2026-11-29T05:10:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "dunya",
+    tagSlugs: ["yapay-zeka", "ortacag-felsefesi", "akademi", "mantik", "etik"],
+    philosopherSlugs: ["byung-chul-han"],
+    sources: [
+      { title: "University leaders reflect on education and artificial intelligence from a humanistic perspective on the Feast Day of Blessed Ramon Llull", publisher: "Universitat Ramon Llull", date: "27 Kasım 2026", url: "https://www.url.edu/en/press/news/activities/2026/university-leaders-reflect-education-and-artificial-intelligence-humanistic-perspective-feast-day-blessed-ramon-llull", primary: true },
+      { title: "Ramon Llull", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/llull/" },
+    ],
+    content: `Mayorkalı bir saray şairi, otuz yaşlarında gördüğü bir dizi rüyetten sonra hayatını değiştirdi ve kendine tuhaf bir hedef koydu: Müslümanları ve Yahudileri kılıçla değil, hiçbir akıl sahibinin reddedemeyeceği kanıtlarla ikna edecek bir yöntem bulmak. Ramon Llull (1232 dolayları - 1316) bunun için Arapça öğrendi, üç yüze yakın eser yazdı, Tunus'a ve Bicâye'ye gidip çarşıda tartıştı, taşlandı, hapsedildi. Geride bıraktığı yönteme *Ars*, Sanat adını verdi.
+
+Barselona'da onun adını taşıyan üniversite, 27 Kasım'daki anma günü vesilesiyle bu mirası bugünün sorusuna bağladı. La Salle-URL Felsefe Fakültesi'nin düzenlediği yuvarlak masanın başlığı "Yapay Zekâ Çağında Hümanizm ve Üniversite"ydi.
+
+## Çarklar ve harfler
+
+Llull'un Sanat'ı şöyle çalışır. İyilik, büyüklük, ebedîlik, güç, bilgelik gibi dokuz temel kavrama birer harf verilir. Harfler iç içe geçmiş, dönen dairelerin üzerine yazılır. Daireler çevrildikçe harfler yeni çiftler ve üçlüler oluşturur; her birleşim incelenecek bir önermedir. Llull, doğru kurulmuş böyle bir düzenekle her sorunun bütün olası cevaplarının taranabileceğine inanıyordu. Düzeneği nereden esinlendiği tartışılır; Arap müneccimlerin *zâirce* denen kombinasyon tablolarını tanıdığı düşünülür.
+
+Kendi çağında pek kimseyi ikna etmedi. Etkisi dört yüzyıl sonra geldi: Yirmi yaşındaki Leibniz 1666'da yazdığı *Birleştirme Sanatı Üzerine* ile Llull'u açıkça anar ve fikri ileri taşır. Düşünce kavramların hesabıysa, [anlaşmazlıklar "hesaplayalım" denerek çözülebilir](/haber/leibniz-hesaplanabilir-dusunce-monad). Oradan Boole'a, oradan bilgisayara giden çizgi bilinir. Borges, Llull'un "düşünme makinesi" üzerine yazdığı denemede düzeneğin felsefi bir araç olarak işe yaramadığını, ama bir şiir aracı olarak pekâlâ çalışabileceğini söyler.
+
+Llull'u yapay zekânın babası ilan etmek abartıdır. Ama bir şeyi ilk o denedi: Anlamı, kuralla işlenen simgelere emanet etmeyi.
+
+## Barselona'daki masa
+
+Toplantıyı fakültenin dekanı Carles Llinàs yönetti. Üniversitenin haberine göre dört konuşmacı dört ayrı yerden baktı.
+
+Avrupa Üniversiteler Birliği Başkanı ve URL'nin eski rektörü Josep M. Garrell, İkinci Dünya Savaşı'ndan sonra insanı merkeze koyan uzlaşmayı, Birleşmiş Milletler'i ve İnsan Hakları Evrensel Beyannamesi'ni hatırlattı. Yirmi beş yıl önce aynı kampüste yapay zekâ çalışan bir avuç kişiden biri olduğunu söyledi ve uyardı: İnsanı ve ortak iyiyi yeniden merkeze koymazsak çıkışı olmayan bir sokağa gireriz.
+
+Üniversitenin eski mütevelli heyeti başkanı Juan José Brugera'nın cümlesi toplantının özeti gibiydi: Hümanizm teknolojik ilerlemenin freni değildir; ona anlam ve ölçü veren şeydir. Teknoloji artık çevremizi değil, biyolojimizi, zihin yetilerimizi ve ilişkilerimizi de dönüştürüyor ve etik düşünme hızımızı geçebiliyor; gücümüz arttıkça sorumluluğumuz da artar.
+
+ESADE'nin eski genel direktörü Xavier Mendoza meseleyi dile bağladı. Yapay zekâ, en insani saydığımız alana, dile giriyor. Bu olağanüstü olanaklar ve bilişsel riskler demek; teknolojiyi ne için ve kimin için kullandığımızı sormak hiç bu kadar gerekli olmamıştı.
+
+Santa Maria del Mar Bazilikası'nın rektörü Salvador Pié ise Papa XIV. Leo'nun *Magnifica Humanitas* genelgesine ve onun "sevgi toplumu" çağrısına başvurdu: Safdil bir ütopya değil, güzel bir proje.
+
+Tartışmanın sonunda söz, üniversitenin yakın zamanda fahri doktora verdiği [Byung-Chul Han'a](/haber/byung-chul-han-anlatinin-krizi-turkcede) geldi; Han'ın sadakat, dostluk ve topluluk üzerine düşünceleri, makinelerin veremeyeceği şeyin adı olarak anıldı.
+
+## Llull ne derdi?
+
+Toplantıda söylenenler iyi niyetli ve genel. Llull'un kendisi daha keskin bir ders verir, çünkü onun projesi hem başardı hem başarısız oldu.
+
+Başardığı şey biçimdir: Düşüncenin bir bölümü gerçekten de simgelerin kurallı birleşimine indirgenebilir ve bunu yapan düzenekler bugün cebimizde. Başaramadığı şey amaçtır. Llull çarklarını inançsızı ikna etmek için kurmuştu; kimse çark dönüyor diye inancını değiştirmedi. Bir sonucun geçerli olması, birinin ona inanması, uğruna yaşaması için yetmez. İkna, anlamak ve üstlenmek, hesabın dışında kalan başka işlerdir.
+
+Üniversite için ders buradan çıkar. Hesaplanabilen her şeyi makineler daha hızlı yapacak. Üniversitenin elinde kalan, hesabın sonucunu tartan, itiraz eden, sorumluluğunu alan insanı yetiştirmektir. [Ada Lovelace'ın 1843'te söylediği gibi](/haber/felsefe-tarihinde-bugun-27-kasim-ada-lovelace) makine, ona emretmeyi bildiğimiz şeyi yapar. Neyi emretmeye değer olduğunu bilmek hâlâ ayrı bir eğitim ister.
+
+Llull'un en güzel kitabı bir düzenek tarifi değil, bir diyalogdur. *Putperest ile Üç Bilgenin Kitabı*'nda bir Yahudi, bir Hristiyan ve bir Müslüman, hakikati arayan bir yabancıya sırayla kendi inançlarını anlatır. Kitap, yabancının hangisini seçtiğini söylemeden biter; üç bilge birbirinden özür dileyerek ayrılır ve tartışmayı sürdürmek üzere sözleşir. Çarkların mucidi, sonunda en çok konuşmaya güvenmiş görünüyor.`,
+  },
+  {
+    title: "Dünya Felsefe Yayıncılığında Öne Çıkan Yeni Kitaplar",
+    slug: "dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026",
+    summary:
+      "Sonbaharın felsefe kataloglarında ortak bir yön var: Yunan ile Budist düşüncenin karşılaştırılması, Hint felsefesinde bilinç, Konfüçyüsçü iktidar kuramı ve unutulmuş bir kadın fenomenoloğun mistisizm çalışması. Türkçede ise Demokritos'tan Lucretius'a atomculuk üzerine bir çeviri ve Foucault'nun Deliliğin Tarihi'nin yeni baskısı raflarda.",
+    seoTitle: "Yeni felsefe kitapları, Kasım 2026: Kaag, Zilioli-Westerhoff, MacKenzie, Walther; Türkçede Morel ve Foucault",
+    metaDescription:
+      "2026 sonbaharının felsefe kitapları: Think Again (John Kaag), Ancient Greek and Indian Buddhist Philosophers on Reality and Selfhood, Consciousness in Indian Philosophy, Phenomenology of Mysticism; Türkçede Atom ve Zorunluluk ve Klasik Çağda Deliliğin Tarihi.",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Long%20Room%20Interior%2C%20Trinity%20College%20Dublin%2C%20Ireland%20-%20Diliff.jpg?width=1600",
+    imageCredit: "Trinity College Kütüphanesi, Dublin · Fotoğraf: David Iliff · Wikimedia Commons",
+    featured: false,
+    sourceName: "Yayınevi katalogları · Evrensel",
+    sourceUrl: "https://www.sacpweb.org/resources/new-publications-in-the-field/",
+    publishedAt: "2026-11-29T05:25:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "yeni-kitaplar",
+    tagSlugs: ["yeni-kitap", "ceviri", "bilinc", "fenomenoloji", "antik-felsefe"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "New Publications in the Field", publisher: "Society for Asian and Comparative Philosophy", url: "https://www.sacpweb.org/resources/new-publications-in-the-field/", primary: true },
+      { title: "Think Again: A New Introduction to Philosophy", publisher: "Princeton University Press", url: "https://press.princeton.edu/books/ebook/9780691290645/think-again" },
+      { title: "Delilik, zorunluluk, aile ve futbol üzerine yedi kitap okurla buluşuyor", publisher: "Evrensel", date: "31 Ağustos 2026", url: "https://www.evrensel.net/haber/5998527/delilik-zorunluluk-aile-ve-futbol-uzerine-yedi-kitap-okurla-bulusuyor" },
+    ],
+    content: `Yayınevi katalogları, felsefenin nereye baktığını dergilerden önce haber verir. Bu sonbaharın listelerinde belirgin bir yön var: Bakış, Avrupa'nın alışılmış güzergâhının dışına kayıyor.
+
+## Dünyadan
+
+**Ugo Zilioli ve Jan Westerhoff (ed.), *Ancient Greek and Indian Buddhist Philosophers on Reality and Selfhood*** (Bloomsbury Academic). Pyrrhon'un İskender'in ordusuyla Hindistan'a gidip "çıplak bilgeler"le karşılaştığı anlatılır; Yunan kuşkuculuğu ile Budist düşünce arasındaki benzerlikler o günden beri merak konusudur. Derleme bu merakı disipline sokuyor: Benliğin bir yanılsama olup olmadığı, şeylerin kendilerinde bir doğasının bulunup bulunmadığı sorularını iki geleneğin metinleri üzerinden karşılaştırıyor.
+
+**Matthew MacKenzie, *Consciousness in Indian Philosophy: Illuminating Mind, World, and Self*** (Bloomsbury Academic). Bilincin kendini aydınlatan bir ışık mı, yoksa başka bir bilinç ediminin nesnesi mi olduğu sorusu Hint okulları arasında bin yıl tartışıldı. [Nagel'ın yarasa sorusuyla](/haber/thomas-nagel-2026-berggruen-odulu-yarasa-bilinc) uğraşan herkes için burada hazır bir kavram hazinesi var.
+
+**Gerda Walther, *Phenomenology of Mysticism*** (De Gruyter Brill, "Women Philosophers Heritage Collection"; yay. haz. Antonio Calcagno). Husserl'in ve Edith Stein'ın çevresinden gelen Walther'in 1923 tarihli çalışması, mistik deneyimi inançla ya da hastalıkla açıklamak yerine betimlemeye çalışır. Fenomenoloji tarihinin kadın yazarlarını geri kazanma çabasının yeni halkası.
+
+**John Kaag, *Think Again: A New Introduction to Philosophy*** (Princeton University Press, Kasım 2026). Nietzsche ve William James üzerine kişisel tonlu kitaplarıyla tanınan Kaag, bu kez klasik soruları bugünün okurunun hayatından başlatan bir giriş kitabı yazmış.
+
+Asya ve karşılaştırmalı felsefe derneğinin yeni yayınlar listesinde ayrıca Sungmoon Kim imzalı, Konfüçyüsçü gelenekte meşru iktidarı inceleyen bir çalışma da anılıyor.
+
+## Türkçede
+
+**Pierre-Marie Morel, *Atom ve Zorunluluk: Demokritos, Epikuros, Lucretius*** (Ayrıntı Yayınları). Antik atomculuğun üç büyük adını tek bir sorun etrafında okuyan derli toplu bir inceleme: Her şey atomların zorunlu hareketiyse özgürlük nereden gelir? Epikuros'un atomlara tanıdığı o küçük "sapma", felsefe tarihinin en çok tartışılan icatlarından biridir. Türkçede atomculuk üzerine güncel bir kaynak eksikti.
+
+**Michel Foucault, *Klasik Çağda Deliliğin Tarihi*** (Ayrıntı Yayınları, çev. P. Burcu Yalım). Foucault'nun 1961 tarihli doktora tezi P. Burcu Yalım'ın çevirisiyle yeniden raflarda. Kitap deliliğin değil, aklın kendini deliliği dışlayarak nasıl kurduğunun tarihidir; hastanenin, tımarhanenin ve "normal"in soy kütüğü.
+
+Sitemizin kitap rafına ayrıca [Sloterdijk'in](/haber/peter-sloterdijk-2026-prens-ve-mirascilari-yeni-imparatorluklar-yapay-zeka) ve [Cartwright'ın](/haber/nancy-cartwright-bilim-dunyayi-aciklamak-degistirmek-nedensellik-kanit) bu yıl çıkan kitapları da eklendi.
+
+## Bir not
+
+Listede dikkat çeken, İngilizce akademik yayıncılığın artık Hint ve Çin felsefesini "bölge çalışması" rafından çıkarıp felsefe rafına koymasıdır. Türkçe yayıncılık bu dalgayı henüz yakalamadı; Batı klasiklerinde çeviri düzeyi hayli yükselmişken Nâgârjuna'nın ya da Dharmakîrti'nin Türkçede güvenilir bir felsefi çevirisi hâlâ yok. Yayıncılar için açık bir alan.`,
+  },
+  {
+    title: "Felsefe Dünyasının Takvimi: Aralık 2026 – 2027",
+    slug: "felsefe-dunyasinin-takvimi-aralik-2026-2027",
+    summary:
+      "Lebowitz Ödülü'nün son başvuru tarihi 4 Ocak'a uzatıldı. Aralık ayında Türkiye'de sinema ve felsefe sempozyumu, Ankara'da Bilkent'te 'Evrenselcilik ve Çoğulculuk', Bremen'de Lea Ypi'nin ödül töreni var; ocakta Londra'da yapay zekâ bilinci tartışılacak. Önümüzdeki haftaların başvuru tarihleri ve etkinlikleri.",
+    seoTitle: "Felsefe takvimi Aralık 2026 – 2027: ödüller, başvurular, konferanslar",
+    metaDescription:
+      "Aralık 2026 ve 2027 başı felsefe takvimi: Lebowitz Ödülü (4 Ocak), Sanders Din Felsefesi Ödülü (31 Ocak), Türkiye Felsefe Olimpiyadı, Hannah Arendt Ödülü töreni, Türkiye'de ve dünyada konferanslar.",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Bremen%20Rathaus%2001.jpg?width=1600",
+    imageCredit: "Bremen Belediye Sarayı · Wikimedia Commons",
+    featured: false,
+    sourceName: "Phi Beta Kappa · düzenleyici kurumlar",
+    sourceUrl: "https://www.pbk.org/awards/lebowitz",
+    publishedAt: "2026-11-29T05:40:00.000Z",
+    authorSlug: "haber-merkezi",
+    categorySlug: "oduller",
+    tagSlugs: ["odul", "konferans", "sempozyum", "akademi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "The Lebowitz Prize for Philosophical Achievement and Contribution", publisher: "Phi Beta Kappa Society", url: "https://www.pbk.org/awards/lebowitz", primary: true },
+      { title: "Sanders Prize in Philosophy of Religion", publisher: "The Marc Sanders Foundation", url: "https://marcsandersfoundation.org/philosophy-of-religion/" },
+      { title: "Upcoming events", publisher: "LSE Department of Philosophy, Logic and Scientific Method", url: "https://www.lse.ac.uk/philosophy/events/upcoming-events" },
+      { title: "Event list", publisher: "European Network for the Philosophy of the Social Sciences (ENPOSS)", url: "https://enposs.eu/event-list/" },
+    ],
+    content: `Önce bir düzeltme. [Geçen haftaki ödül takviminde](/haber/felsefe-yarisma-odul-takvimi-sanders-din-felsefesi-lebowitz-2027) Lebowitz Ödülü için son günü 30 Kasım olarak vermiştik. Phi Beta Kappa'nın başvuru sayfasına göre süre uzatıldı: Adaylıklar 4 Ocak 2027'ye kadar açık.
+
+## Ödüller ve başvurular
+
+**4 Ocak 2027 — Lebowitz Ödülü.** Aynı soruda karşıt görüşleri savunan iki filozofa birlikte veriliyor; her birine 25.000 dolar. Başvuru için iki konuşmacının üçer yüz sözcüklük özetleri, özgeçmişleri ve iki tavsiye mektubu isteniyor. Aday gösterenin Amerikan Felsefe Derneği üyesi olması gerekiyor.
+
+**31 Ocak 2027 — Sanders Din Felsefesi Ödülü.** Doktorasının üzerinden on beş yıl geçmemiş araştırmacılar ve lisansüstü öğrenciler için makale yarışması; 5.000 dolar ve *Oxford Studies in Philosophy of Religion*'da yayın.
+
+**18 Aralık** NASSLLI 2027 yaz okulu için ders önerilerinin, **31 Aralık** Society for Exact Philosophy'nin 2027 toplantısı için bildiri önerilerinin son günü. Amerikan Felsefe Derneği'nin duyurularında ayrıca Edinburgh Bursu için 15 Aralık, Plantinga Ödülü için 10 Ocak tarihleri yer alıyor.
+
+**6 Aralık** Türkiye Felsefe Kurumu'nun 31. Türkiye Felsefe Olimpiyadı. **10 Aralık** saat 19.00'da Bremen Belediye Sarayı'nda [Lea Ypi](/haber/lea-ypi-hannah-arendt-odulu-2026) Hannah Arendt Siyasi Düşünce Ödülü'nü alacak.
+
+## Türkiye'de
+
+- **4-5 Aralık:** 9. Uluslararası Sinema ve Felsefe Sempozyumu.
+- **12 Aralık:** Bursa Felsefe Buluşmaları'nın aralık oturumu.
+- **17 Aralık:** Bilkent Üniversitesi Felsefe Bölümü'nde "Universalism and Pluralism" (Evrenselcilik ve Çoğulculuk). Konu, [Diagne'in yanal evrensel](/haber/souleymane-bachir-diagne-evrensel-ceviri-afrika-felsefesi) tartışmasının tam ortasında.
+
+## Dünyada
+
+- **3-4 Aralık, Maribor:** "Paradigms, Progress, and Conceptual Change". Kuhn'dan sonra bilimsel ilerlemeyi ve kavram değişimini nasıl düşünmeli?
+- **3-5 Aralık, Atina:** 9. Panhelenik Bilim Felsefesi Konferansı.
+- **3-5 Aralık, Riyad:** Riyad Uluslararası Felsefe Konferansı.
+- **3 Aralık, Londra (LSE):** "Yalan söylemek ne zaman kabul edilebilir? Müzakerenin etiği" başlıklı halka açık oturum.
+- **16-17 Aralık, Londra (LSE):** Birinci Londra Küresel Öncelikler Araştırması Atölyesi; sınırlı kaynakla en çok iyiliğin nasıl yapılacağı sorusunun felsefesi.
+- **11 Ocak 2027, Londra (LSE):** "Yapay zekânın bilinçli olabileceği ihtimalinden kaygılanmalı mıyız?" Jonathan Birch, Patrick Butlin, Megan Peters ve Anil Seth ile.
+- **1 Şubat 2027, Londra (LSE):** "Beyond Beauty: The Art of Science".
+- **19-20 Şubat 2027:** Florida State'te Werkmeister Konferansı ve UT Austin lisansüstü konferansı.
+
+Bildiri başvurularının bir kısmı kapanmış durumda; katılım koşulları için düzenleyicilerin sayfalarına bakmak gerekiyor. Ayrıntılar etkinlik takvimimizde.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 29 Kasım: Bronson ve Louisa May Alcott, aynı gün doğan baba kız",
+    slug: "felsefe-tarihinde-bugun-29-kasim-bronson-louisa-may-alcott",
+    summary:
+      "29 Kasım 1799'da Amerikan aşkıncılığının eğitimci filozofu Bronson Alcott, otuz üç yıl sonra aynı gün kızı Louisa May doğdu. Baba çocuklarla Sokratesçi sohbet eden bir okul ve yedi ay süren bir ütopya kurdu; kız, o ütopyanın bedelini ödeyen ailenin romanını yazdı. Aynı gün Venezuelalı Andrés Bello'nun da doğum günü.",
+    seoTitle: "29 Kasım: Bronson Alcott (1799) ve Louisa May Alcott'ın (1832) doğumu — aşkıncılık, Temple School, Fruitlands",
+    metaDescription:
+      "Felsefe tarihinde 29 Kasım: Bronson Alcott ve Louisa May Alcott doğdu. Temple School, çocuklarla felsefe, Fruitlands ütopyası, Concord Felsefe Okulu, Küçük Kadınlar; Andrés Bello.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Amos%20Bronson%20Alcott.jpg?width=1600",
+    imageCredit: "Amos Bronson Alcott · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://plato.stanford.edu/entries/transcendentalism/",
+    publishedAt: "2026-11-28T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "toplumsal-cinsiyet", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Transcendentalism", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/transcendentalism/", primary: true },
+    ],
+    content: `Amos Bronson Alcott 29 Kasım 1799'da Connecticut'ta yoksul bir çiftçinin oğlu olarak doğdu. Okula pek gidemedi; gençliğinde Güney eyaletlerinde kapı kapı dolaşıp iğne iplik sattı ve yolda okudu. Otuz üçüncü doğum gününde ikinci kızı dünyaya geldi: Louisa May. Baba kız bütün hayatları boyunca aynı günü kutladılar ve iki gün arayla öldüler.
+
+## Dayaksız okul
+
+Alcott'ın felsefesi bir sınıfta başlar. 1834'te Boston'da açtığı Temple School'da sıralar duvara bakmıyordu, dayak yoktu ve dersin büyük bölümü sohbetti. Alcott, Platon'dan ve romantiklerden öğrendiği bir inançla, çocuğun boş bir levha olmadığını, hakikatin onda zaten bulunduğunu ve doğru sorularla ortaya çıkarılabileceğini düşünüyordu. Altı yaşındaki çocuklara vicdanın ne olduğunu, ruhun bedenden önce var olup olmadığını sordu ve cevaplarını yazdırdı. Disiplin gerektiğinde bazen çocuğa kendi eline vurmasını söylerdi: Senin hatanın acısını ben çekiyorum.
+
+Okul iki skandalla battı. Çocuklarla İncil üzerine konuşmalarını yayımladığında, doğumla ilgili bir sohbet yüzünden Boston basını onu ahlaksızlıkla suçladı. Ardından sınıfa siyah bir kız öğrenci aldı ve çıkarmayı reddetti. Veliler çocuklarını geri çekti. Bugün "çocuklar için felsefe" adıyla okullara giren uygulamanın Amerika'daki ilk denemesi böyle bitti.
+
+## Yedi aylık cennet
+
+Emerson'ın yakın dostuydu ve aşkıncı çevrenin en az yazan, en çok konuşan üyesiydi. 1843'te fikirlerini sonuna kadar götürdü: Massachusetts'te bir çiftlik aldı, adını Fruitlands koydu ve ailesiyle birkaç yoldaşını oraya taşıdı. Kurallar katıydı. Et, süt, yumurta yok. Hayvan emeği sömürü sayıldığı için saban yok. Pamuk köle emeğiyle, yün koyundan çalınarak üretildiği için ikisi de yasak; keten giyilecek. Kök sebzeler solucanları rahatsız ettiği için tartışmalı.
+
+Erkekler felsefe konuşurken hasadı Abigail Alcott ile kızları topladı. Kış geldiğinde yiyecek kalmamıştı; topluluk yedi ay sonra dağıldı. Alcott yatağa düştü ve günlerce yemek yemedi.
+
+## Kızın hesabı
+
+On yaşındaki Louisa o kışı unutmadı. Aileyi geçindirmek için dikiş dikti, hizmetçilik yaptı, İç Savaş'ta hastabakıcılık etti ve yazdı. 1868'de çıkan *Küçük Kadınlar*, dört kız kardeşin ve hep bir yerlerde olan babanın romanıdır; Alcott'ları yoksulluktan o kurtardı. Yıllar sonra Fruitlands'i "Aşkın Yabani Yulaflar" adlı kısa bir hicivde anlattı. Bir cümlesi babasının bütün felsefesine düşülmüş dipnot gibidir: Erkekler ruhun en yüksek ihtiyaçlarını tartışmaya o kadar dalmışlardı ki bedenin en sıradan ihtiyaçlarını unuttular.
+
+Hiciv acıdır ama küçümseyici değildir. Louisa kölelik karşıtlığını, kadınların oy hakkı savunusunu ve kendi kendini yetiştirme inancını o evden aldı. Babasının ilkeleri doğruydu; eksik olan, ilkelerin yükünü kimin taşıdığına bakmaktı. Bakım emeğini görünür kılan feminist etiğin bir asır sonra söyleyeceği şeyi, on yaşında bir çiftlikte öğrenmişti.
+
+Bronson Alcott yaşlılığında beklenmedik bir başarı gördü. 1879'da kızının parasıyla Concord'da bir yaz okulu açtı; Amerikan Hegelcilerinin ve son aşkıncıların ders verdiği Concord Felsefe Okulu dokuz yaz sürdü. 4 Mart 1888'de öldü. Louisa iki gün sonra, babasının öldüğünü öğrenemeden, onu izledi.
+
+## Caracas, 1781
+
+Aynı gün Venezuela'da Andrés Bello doğdu. Bolívar'ın hocası, Şili Medeni Kanunu'nun yazarı, İspanyolcanın Amerika kıtası için ilk gramerinin sahibi ve *Anlama Yetisinin Felsefesi*'nin yazarı. Bağımsızlığını yeni kazanmış bir kıtanın kendi yasasını, dilini ve düşüncesini kurması gerektiğine inanıyordu. [Kendi sorusunu sormak](/haber/ayhan-bicak-cagdas-turk-felsefesi-tarih-dusuncesi) meselesi yalnızca bizim meselemiz değil.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 28 Kasım: Claude Lévi-Strauss ve yaban düşünce",
+    slug: "felsefe-tarihinde-bugun-28-kasim-claude-levi-strauss",
+    summary:
+      "28 Kasım 1908'de doğan ve yüz yaşını gören Claude Lévi-Strauss, felsefe öğretmenliğinden kaçıp Brezilya'ya gitti ve döndüğünde insan bilimlerini değiştirdi. Akrabalığı bir dil gibi okudu, 'ilkel' denen düşüncenin bizimki kadar titiz olduğunu gösterdi ve Sartre'la tarihin anlamı üzerine kavga etti. Aynı gün 1820'de Engels doğdu.",
+    seoTitle: "28 Kasım: Claude Lévi-Strauss'un doğumu (1908) — yapısalcılık, Hüzünlü Dönenceler, Yaban Düşünce",
+    metaDescription:
+      "Felsefe tarihinde 28 Kasım: Claude Lévi-Strauss doğdu. Akrabalığın Temel Yapıları, Jakobson ve yapısal dilbilim, Hüzünlü Dönenceler, yaptakçı ve mühendis, Sartre polemiği, Irk ve Tarih; Engels'in doğumu.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Levi-strauss%20260.jpg?width=1600",
+    imageCredit: "Claude Lévi-Strauss, 2005 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://www.britannica.com/biography/Claude-Levi-Strauss",
+    publishedAt: "2026-11-27T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "kavram", "postkolonyalizm", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Claude Lévi-Strauss", publisher: "Encyclopaedia Britannica", url: "https://www.britannica.com/biography/Claude-Levi-Strauss", primary: true },
+    ],
+    content: `"Yolculuklardan ve kâşiflerden nefret ederim." Yirminci yüzyılın en ünlü seyahat kitabı bu cümleyle başlar. *Hüzünlü Dönenceler*'i (1955) yazan adam, 28 Kasım 1908'de Brüksel'de doğmuş, Paris'te felsefe okumuş ve bir taşra lisesinde öğretmenlik yaparken aynı dersi her yıl tekrarlama düşüncesinden dehşete kapılmıştı. 1935'te São Paulo'da sosyoloji okutma teklifi gelince kabul etti; tatillerde Amazon içlerine, Bororo ve Nambikwara topluluklarına gitti.
+
+## New York'ta bir karşılaşma
+
+Asıl dönüşüm ormanda değil, sürgünde oldu. Yahudi olduğu için 1941'de Fransa'dan kaçan Lévi-Strauss, New York'ta Rus dilbilimci Roman Jakobson'la tanıştı. Jakobson ona [Saussure'den gelen](/haber/felsefe-tarihinde-bugun-26-kasim-saussure-wiener) fikri öğretti: Bir dilde sesler tek tek anlam taşımaz; anlam, aralarındaki karşıtlıklardan doğar ve konuşanlar bu sistemi farkında olmadan kullanır.
+
+Lévi-Strauss aynı yöntemi akrabalığa uyguladı. *Akrabalığın Temel Yapıları* (1949), dünyanın dört bir yanındaki evlilik kurallarının, kimin kimle evlenebileceğini düzenleyen o karmaşık yasakların, az sayıda biçimsel yapının çeşitlemeleri olduğunu gösterdi. Ensest yasağı, doğadan kültüre geçişin eşiğidir: Bir erkeği kız kardeşinden vazgeçmeye ve onu başka bir aileye vermeye zorlayarak toplumu, yani değiş tokuşu başlatır. Simone de Beauvoir kitabı provada okudu ve *İkinci Cins*'te kullandı; aynı zamanda ilk eleştirenlerden oldu, çünkü şemada kadınlar değiş tokuşun öznesi değil nesnesiydi.
+
+## Yaptakçı ile mühendis
+
+1962 tarihli *Yaban Düşünce* felsefeye en doğrudan müdahalesidir. Avrupa'nın "ilkel zihniyet" dediği şeyin mantık öncesi bir bulanıklık olduğu inancını yıkar. Bitkileri, hayvanları, yıldızları yüzlerce sınıfa ayıran, mitlerle dünyayı düzenleyen düşünce, bilim kadar titiz ve ilgisizdir; yalnızca başka malzemeyle çalışır. Lévi-Strauss iki figür önerir. Mühendis, işine göre araç tasarlar. Yaptakçı (*bricoleur*), elinin altında ne varsa onunla iş görür; eski parçaları yeni düzenlere sokar. Mitik düşünce yaptakçılıktır. İkisi insan zihninin iki evresi değil, iki kipidir ve ikisi de hepimizde bulunur.
+
+Kitabın son bölümü Sartre'a karşı yazılmıştır. Sartre tarihi insanın özgürlüğünün sahnesi, diyalektik aklı da onu kavramanın ayrıcalıklı yolu sayıyordu. Lévi-Strauss'a göre bu, Batı'nın kendi mitini evrensel hakikat diye sunmasıdır: "Tarihsiz" denen toplumların da bir aklı vardır ve tarihe verdiğimiz ayrıcalık, Fransız Devrimi'nin torunlarının yerel inancıdır. Yapısalcılığın varoluşçuluğun yerini alması bu sayfalarla tarihlenir. Altı yıl sonra öğrenciler duvarlara "yapılar sokağa inmez" yazacaktı.
+
+## Kötümser bir hümanist
+
+Lévi-Strauss kolay sevilen bir düşünür olmadı. Özneyi yapıların düğüm noktasına indirdiği, tarihi dondurduğu söylendi. Derrida, doğa ile kültür ayrımına yaslanırken o ayrımı sorgulamadığını gösterdi. Sömürge sonrası eleştiri, incelediği halkların onun kitaplarında hiç konuşmadığını hatırlattı; [Spivak'ın sorusu](/haber/gayatri-chakravorty-spivak-madun-konusabilir-mi-otekinin-sesi) ona da sorulabilir.
+
+Yine de 1952'de UNESCO için yazdığı *Irk ve Tarih*, kültürlerin tek bir merdivenin basamakları olmadığını savunan en açık metinlerden biridir. *Hüzünlü Dönenceler*'in sonunda dünyanın insansız başladığını ve insansız biteceğini yazar; antropolojiye, tek kültürün her şeyi düzleştirdiği bir çağda, kaybolanın bilimi anlamında "entropoloji" denmesini önerir.
+
+2009'da, yüz birinci doğum gününe bir ay kala öldü. Yüzüncü yaş kutlamasında söylediği aktarılır: Artık sevmediğim bir dünyada yaşıyorum.
+
+Aynı gün 1820'de Barmen'de [Friedrich Engels](/haber/felsefe-tarihinde-bugun-5-agustos-engels) doğdu. *Ailenin, Özel Mülkiyetin ve Devletin Kökeni*'nde akrabalığı üretim ilişkilerinden türetmişti. Lévi-Strauss gençliğinde Marx okuyarak yetişti ve borcunu hep teslim etti; ama akrabalığı ekonomiden değil, simgesel değiş tokuştan türeterek o kitaba en ciddi cevabı yazdı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 27 Kasım: Ada Lovelace ve makinenin yapamayacağı şey",
+    slug: "felsefe-tarihinde-bugun-27-kasim-ada-lovelace",
+    summary:
+      "27 Kasım 1852'de otuz altı yaşında ölen Ada Lovelace, henüz yapılmamış bir makine için yazdığı notlarla hem ilk programı hem yapay zekâya ilk felsefi itirazı bıraktı: Makine hiçbir şeyi kendiliğinden başlatamaz, yalnızca ona emretmeyi bildiğimizi yapar. Turing yüz yıl sonra bu cümleye cevap yazdı; tartışma bugün de aynı yerde.",
+    seoTitle: "27 Kasım: Ada Lovelace'ın ölümü (1852) — Analitik Makine, Lovelace itirazı ve Turing",
+    metaDescription:
+      "Felsefe tarihinde 27 Kasım: Ada Lovelace 1852'de öldü. Babbage'ın Analitik Makinesi, 1843 Notları, G notu, 'makine hiçbir şey başlatamaz' itirazı, Turing'in cevabı; Horatius ve 'sapere aude'.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Ada%20Lovelace%20portrait.jpg?width=1600",
+    imageCredit: "Ada Lovelace · Alfred Edward Chalon'un suluboya portresi (1840) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://plato.stanford.edu/entries/turing-test/",
+    publishedAt: "2026-11-26T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "yapay-zeka", "teknoloji-felsefesi", "mantik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "The Turing Test", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/turing-test/", primary: true },
+      { title: "Computing Machinery and Intelligence (1950)", publisher: "A. M. Turing — Mind, c. 59", url: "https://academic.oup.com/mind/article/LIX/236/433/986238" },
+    ],
+    content: `Annesi onu şiirden uzak tutmak için matematikle büyüttü. Babası Lord Byron'dı; kızı bir aylıkken İngiltere'yi terk etmiş ve bir daha dönmemişti. Leydi Byron, kocasındaki "delilik" kızına geçmesin diye evde sıkı bir sayı ve mantık rejimi uyguladı. Augusta Ada sonradan yaptığı işe "şiirsel bilim" dedi.
+
+27 Kasım 1852'de Londra'da, rahim kanserinden öldü. Otuz altı yaşındaydı; babasıyla aynı yaşta. Vasiyeti üzerine hiç tanımadığı o adamın yanına gömüldü.
+
+## Yapılmamış bir makine
+
+On yedi yaşında matematikçi Charles Babbage'la tanıştı. Babbage sonraki yıllarda Analitik Makine adını verdiği bir aygıt tasarladı: Buharla çalışacak, delikli kartlarla yönetilecek, sonuçları bir "depo"da saklayıp bir "değirmen"de işleyecek mekanik bir hesaplayıcı. Bugünkü bilgisayarın bütün ana parçaları kâğıt üzerinde oradaydı. Makine hiç yapılmadı.
+
+1842'de İtalyan mühendis Menabrea makine üzerine Fransızca bir yazı yayımladı. Ada onu İngilizceye çevirdi ve Babbage'ın önerisiyle kendi notlarını ekledi. Notlar, çevirinin üç katı uzunluğundadır. Sonuncusu, G notu, makinenin Bernoulli sayılarını nasıl hesaplayacağını adım adım gösteren bir çizelge içerir; yayımlanmış ilk bilgisayar programı sayılır.
+
+Notların felsefi değeri iki cümlededir ve ikisi ters yöne bakar.
+
+Birincisi bir ufuk açar. Babbage makinesini bir sayı hesaplayıcısı olarak görüyordu. Ada daha ilerisini gördü: Makine sayılarla değil simgelerle çalışır; aralarındaki ilişkiler kurallarla ifade edilebilen her şey, örneğin müzikteki sesler, onun işleyebileceği nesne olabilir. Makine bir gün, her karmaşıklıkta ayrıntılı müzik parçaları besteleyebilirdi. Hesaplamanın evrensel olduğu fikri, Turing'den bir asır önce buradadır.
+
+İkincisi bir sınır çizer. Makinenin gücü hakkında abartılı fikirlere kapılmamak gerekir, diye yazar: Analitik Makine'nin herhangi bir şeyi başlatma iddiası yoktur. Ona yapmasını emretmeyi bildiğimiz her şeyi yapabilir. Çözümlemeyi izleyebilir, ama herhangi bir çözümsel ilişkiyi ya da hakikati önceden sezme gücü yoktur.
+
+## Turing'in cevabı
+
+Alan Turing 1950'de "Makineler düşünebilir mi?" sorusunu ele aldığı yazıda, karşı çıkılabilecek dokuz görüşü sıralar. Altıncısının adı "Leydi Lovelace'ın İtirazı"dır. Turing iki cevap verir. Önce bir gözlem: Makineler beni sık sık şaşırtıyor. Her sonucu önceden gördüğümüzü sanmak, bir önermenin bütün sonuçlarının onu kavradığımız anda zihnimize doluştuğunu varsaymaktır ki bu yanlıştır. Sonra bir öneri: Belki de hazır bir yetişkin zihni programlamak yerine bir çocuk zihni yapıp onu eğitmeliyiz. Öğrenen bir makineye "ne emrettiğimizi" artık tam olarak bilemeyiz.
+
+Yetmiş altı yıl sonra elimizdeki makineler tam olarak böyle yapıldı: Programlanmadılar, eğitildiler. Bir dil modelinin bir sonraki cümlesini onu yapanlar da öngöremiyor. Bu, Lovelace'ı çürütür mü? Savunucuları hayır der: Şaşırtıcı olmak başlatmak demek değildir; model, insanların yazdıklarının içindeki örüntüleri yeniden birleştirir. Karşı taraf sorar: İnsan zihni başka ne yapıyor? Tartışma, Ada'nın bıraktığı yerde, "başlatmak" sözcüğünün ne anlama geldiğinde düğümleniyor. [Felsefe dergilerindeki yapay zekâ metinleri](/haber/felsefe-dergilerinde-yapay-zeka-metin-orani-noichl-arastirmasi) tartışması aynı düğümün gündelik hâli.
+
+Dikkat edilecek bir incelik var. Lovelace makinenin düşünemeyeceğini söylemedi; kökeni olamayacağını söyledi. Bir fikrin sorumluluğunu kimin taşıdığı sorusu, o fikri kimin ürettiği sorusundan ayrıdır ve birincisi için onun cümlesi hâlâ sağlam duruyor.
+
+## Aynı gün
+
+27 Kasım, kavramları çarklarla birleştiren Mayorkalı [Ramon Llull'un](/haber/ramon-llull-mirasi-yapay-zeka-caginda-universite-barselona) anma günüdür; hesaplayan düşüncenin ilk hayalcisi ile ilk eleştirmeni takvimde aynı satırı paylaşıyor.
+
+MÖ 8'de bugün Roma'da şair Horatius öldü. Bir mektubunda genç bir dostuna yazdığı iki sözcüğü Kant on sekiz yüzyıl sonra Aydınlanma'nın parolası yapacaktı: *Sapere aude*. Bilmeye cesaret et. Makinelerin bizim yerimize bildiği bir çağda, parolanın vurgusu ikinci sözcükten birinciye kaymış görünüyor.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 26 Kasım: Saussure, Wiener ve farklardan doğan anlam",
+    slug: "felsefe-tarihinde-bugun-26-kasim-saussure-wiener",
+    summary:
+      "26 Kasım 1857'de Cenevre'de doğan Ferdinand de Saussure hiç yazmadığı bir kitapla yirminci yüzyıl düşüncesini değiştirdi: Dilde olumlu terimler yoktur, yalnızca farklar vardır. Otuz yedi yıl sonra aynı gün doğan Norbert Wiener sibernetiği kurdu ve makinelere iş bırakmanın bedeli konusunda ilk uyaranlardan oldu.",
+    seoTitle: "26 Kasım: Saussure'ün (1857) ve Norbert Wiener'in (1894) doğumu — gösterge, yapısalcılık, sibernetik",
+    metaDescription:
+      "Felsefe tarihinde 26 Kasım: Ferdinand de Saussure ve Norbert Wiener doğdu. Genel Dilbilim Dersleri, gösteren ve gösterilen, dil ve söz, değer ve fark; sibernetik, geri besleme ve otomasyonun etiği.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand%20de%20Saussure%20by%20Jullien.png?width=1600",
+    imageCredit: "Ferdinand de Saussure · Fotoğraf: F. Jullien, Cenevre · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://www.britannica.com/biography/Ferdinand-de-Saussure",
+    publishedAt: "2026-11-25T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "kavram", "yapay-zeka", "teknoloji-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Ferdinand de Saussure", publisher: "Encyclopaedia Britannica", url: "https://www.britannica.com/biography/Ferdinand-de-Saussure", primary: true },
+      { title: "Norbert Wiener", publisher: "Encyclopaedia Britannica", url: "https://www.britannica.com/biography/Norbert-Wiener" },
+    ],
+    content: `Yirminci yüzyılın en etkili kitaplarından birini yazarı yazmadı. Ferdinand de Saussure 1913'te öldüğünde arkasında yayımlanmış pek az şey bırakmıştı. Cenevre Üniversitesi'nde 1907 ile 1911 arasında üç kez verdiği genel dilbilim dersinin notlarını da çoğunlukla yırtıp atıyordu. İki meslektaşı öğrencilerin defterlerini topladı, birleştirdi ve 1916'da *Genel Dilbilim Dersleri* adıyla bastı. Yapısalcılık bu derleme kitaptan çıktı.
+
+## Yirmi bir yaşında bir kehanet
+
+Saussure 26 Kasım 1857'de Cenevre'nin köklü bir bilim ailesinde doğdu. Yirmi bir yaşında, Leipzig'de öğrenciyken, Hint-Avrupa dillerinin ünlü sistemi üzerine bir inceleme yayımladı. Elindeki dillerin hiçbirinde bulunmayan, ama sistemin tutarlı olması için ana dilde var olması gereken bazı seslerin varlığını öne sürdü. Yarım yüzyıl sonra Hitit tabletleri okunduğunda o sesler oradaydı. Bir sistemin boşluklarından, görülmemiş bir öğeyi çıkarsamak: Sonraki bütün düşüncesi bu ilk başarının genellemesidir.
+
+## Dört ayrım
+
+Derslerin özü birkaç ayrımdır. Gösterge, bir ses imgesi ile bir kavramın, gösteren ile gösterilenin birliğidir ve aralarındaki bağ nedensizdir: "Ağaç" sesinde ağaca benzeyen hiçbir şey yoktur. Dil (*langue*), bir topluluğun paylaştığı sistemdir; söz (*parole*), bireyin o sistemi tek tek kullanışı. Dilbilimin nesnesi birincisidir. Ve bir dil, tarihinden bağımsız olarak, belli bir andaki işleyişiyle incelenebilir; satranç oynayan için taşların tahtaya nasıl geldiği değil, şu anki konumu önemlidir.
+
+En radikal fikir "değer"dir. Bir sözcüğün anlamı, işaret ettiği şeyden gelmez; sistemdeki öteki sözcüklerle farkından gelir. Fransızcadaki *mouton* hem hayvanı hem eti karşılar, İngilizcede ikisi ayrı sözcüktür; dolayısıyla iki sözcüğün değeri aynı değildir. Dilde, der Saussure, olumlu terimler olmaksızın yalnızca farklar vardır. Dil dünyayı adlandırmaz; onu böler.
+
+Bu cümlenin felsefi sonuçları büyüktü. Anlam öznenin niyetinde değil sistemdeyse, özne kendi sözünün efendisi sayılamaz. [Lévi-Strauss](/haber/felsefe-tarihinde-bugun-28-kasim-claude-levi-strauss) aynı yöntemi akrabalığa ve mite, [Barthes](/haber/felsefe-tarihinde-bugun-12-kasim-roland-barthes) modaya ve reklama, Lacan bilinçdışına uyguladı; Derrida farkın hiçbir yerde durmadığını göstererek sistemi içeriden gevşetti.
+
+Bugün Saussure'ün tezinin tuhaf bir deneyi yapılıyor. Büyük dil modelleri dünyayı hiç görmez; yalnızca sözcüklerin birbirine göre konumlarını, yani farkları öğrenir. Buradan şaşırtıcı ölçüde anlamlı metin çıkması Saussure'ü doğrular gibidir. Aynı modellerin dünyayla temas gerektiren yerlerde tökezlemesi ise eleştirmenlerini: Belki de anlam yalnızca farklardan ibaret değildir.
+
+## Dümenci
+
+26 Kasım 1894'te Missouri'de Norbert Wiener doğdu. Harika çocuktu: On dört yaşında üniversiteyi bitirdi, on sekizinde Harvard'da mantık üzerine doktorasını aldı, Cambridge'de Russell'ın yanında çalıştı. İkinci Dünya Savaşı'nda uçaksavar toplarının hedefini öngörme problemi üzerinde çalışırken canlılarda ve makinelerde ortak bir ilke fark etti: geri besleme. Bir sistem, eyleminin sonucunu ölçüp bir sonraki eylemini ona göre düzeltiyorsa amaca yönelmiş gibi davranır. 1948'de bu alana Yunanca dümenci sözcüğünden bir ad verdi: sibernetik. Aristoteles'ten beri canlıya özgü sayılan amaçlılık, bir termostatta da bulunabiliyordu.
+
+Wiener'i felsefe tarihine sokan, buluşu kadar vicdanıdır. Savaştan sonra askerî araştırmayı reddetti. *İnsanın İnsanca Kullanımı*'nda (1950) otomatik fabrikanın köle emeğinin tam karşılığı olduğunu ve onunla rekabet eden insanın köle koşullarını kabul etmek zorunda kalacağını yazdı; sendika liderlerine mektupla haber verdi. Ölümünden önceki son kitabında bir masalı hatırlatır: Maymun pençesinden iki yüz sterlin dileyen aile parayı alır, oğullarının fabrikada ölümünün tazminatı olarak. Öğrenen makineler dileğimizi harfiyen yerine getirir; ne dilediğimizi gerçekten bilip bilmediğimiz bizim sorunumuzdur.
+
+Biri anlamın sistemde olduğunu, öteki amacın mekanizmada bulunabileceğini gösterdi. Bugünün konuşan makineleri bu iki fikrin çocuğudur ve ikisinin de doğum günü bugün.`,
+  },
+  {
     title: "Felsefe dergilerinde yapay zekâ tarafından üretilen metinlerin oranı araştırıldı",
     slug: "felsefe-dergilerinde-yapay-zeka-metin-orani-noichl-arastirmasi",
     summary:
@@ -3252,13 +3839,13 @@ Konuşmanın tam metni henüz yayımlanmadı; bu yüzden orada ne söylediğini 
 Aynı akşam Türkiye'de, [İoanna Kuçuradi'nin](/haber/ioanna-kucuradi-1936-2026-vefat) anısına bir oturum yapılıyordu. Kuçuradi insan haklarını kültürlere göre değişmeyen bir insan değeri bilgisine dayandırmıştı; Diagne evrenseli kültürlerin karşılaşmasından çıkarıyor. Yolları farklı, itiraz ettikleri şey aynı: İnsanların kendi topluluklarının içine kapatılması. Biri Ankara'dan, öteki Dakar'dan konuşan iki filozofun aynı kuruma aynı şeyi hatırlatması, evrenselin gerçekten de tek bir merkezden gelmediğini gösteriyor.`,
   },
   {
-    title: "Yarışma ve ödül takvimi: Sanders Din Felsefesi Ödülü'ne başvurular açık, Lebowitz için son gün 30 Kasım",
+    title: "Yarışma ve ödül takvimi: Sanders Din Felsefesi Ödülü'ne başvurular açık, Lebowitz başvuruları 4 Ocak'a uzatıldı",
     slug: "felsefe-yarisma-odul-takvimi-sanders-din-felsefesi-lebowitz-2027",
     summary:
-      "Marc Sanders Vakfı'nın iki yılda bir verdiği din felsefesi makale ödülü için son başvuru 31 Ocak 2027; ödül 5.000 dolar ve Oxford Studies'de yayın. Karşıt görüşlü iki filozofu birlikte ödüllendiren Lebowitz Ödülü'nün 2027 başvuruları 30 Kasım'da kapanıyor. Aralık ayında Türkiye Felsefe Olimpiyadı ve Bremen'de Lea Ypi'nin töreni var.",
+      "Marc Sanders Vakfı'nın iki yılda bir verdiği din felsefesi makale ödülü için son başvuru 31 Ocak 2027; ödül 5.000 dolar ve Oxford Studies'de yayın. Karşıt görüşlü iki filozofu birlikte ödüllendiren Lebowitz Ödülü'nün başvuru süresi 4 Ocak 2027'ye uzatıldı. Aralık ayında Türkiye Felsefe Olimpiyadı ve Bremen'de Lea Ypi'nin töreni var.",
     seoTitle: "Felsefe yarışmaları ve ödülleri: Sanders Din Felsefesi Ödülü 2027, Lebowitz 2027, Felsefe Olimpiyadı",
     metaDescription:
-      "Sanders Din Felsefesi Ödülü 2027 başvuru koşulları (son gün 31 Ocak 2027, 5.000 dolar), Lebowitz Ödülü 2027 (son gün 30 Kasım 2026), 31. Türkiye Felsefe Olimpiyadı ve Hannah Arendt Ödülü töreni.",
+      "Sanders Din Felsefesi Ödülü 2027 başvuru koşulları (son gün 31 Ocak 2027, 5.000 dolar), Lebowitz Ödülü (son gün 4 Ocak 2027), 31. Türkiye Felsefe Olimpiyadı ve Hannah Arendt Ödülü töreni.",
     contentType: "HABER",
     coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20book%20bindings.jpg?width=1600",
     imageCredit: "Merton College Kütüphanesi'nden eski ciltler, Oxford · Wikimedia Commons",
@@ -3284,9 +3871,9 @@ Bu yılın duyurusunda yeni bir madde var ve [yapay zekâ metinleri tartışmas�
 
 Ödülün geçmişi ne tür işlerin öne çıktığını gösteriyor. 2025'te Brian Cutter ile Philip Swenson, doğal kötülüğü onu önleyebilecekken önlemeyen özgür varlıkların ihmaline bağlayan "İhmal Teodisesi" ile kazandı; o yıl gönderilen 38 makale arasında İbn Sînâ üzerine bir çalışma da yayına davet edilenler arasındaydı. 2021'in kazanan makalesi Tanrı'nın gizliliğini Bayesçi araçlarla inceliyordu. İslam felsefesi ve kelam geleneğinden beslenen, analitik dille yazılmış çalışmalar için açık bir kapı.
 
-## Lebowitz Ödülü: 30 Kasım
+## Lebowitz Ödülü: 4 Ocak 2027
 
-Amerikan Felsefe Derneği ile Phi Beta Kappa'nın birlikte verdiği Lebowitz Ödülü'nün biçimi alışılmadık: Ödül tek kişiye değil, aynı konuda karşıt görüşleri savunan iki filozofa birlikte veriliyor; ikisi de 25.000 dolar alıyor ve görüşlerini bir sempozyumda karşı karşıya tartışıyor. Bu yılın sahipleri bellek üzerine çalışan Felipe De Brigard ile Sarah Robins'ti. 2027 ödülü için adaylık ve başvurular 30 Kasım 2026'da kapanıyor.
+Amerikan Felsefe Derneği ile Phi Beta Kappa'nın birlikte verdiği Lebowitz Ödülü'nün biçimi alışılmadık: Ödül tek kişiye değil, aynı konuda karşıt görüşleri savunan iki filozofa birlikte veriliyor; ikisi de 25.000 dolar alıyor ve görüşlerini bir sempozyumda karşı karşıya tartışıyor. Bu yılın sahipleri bellek üzerine çalışan Felipe De Brigard ile Sarah Robins'ti. Adaylık süresi uzatıldı: Başvurular 4 Ocak 2027'ye kadar açık.
 
 ## Aralık ayında
 
@@ -39328,6 +39915,98 @@ Ama tartışma orada kalmadı. **Amartya Sen**, Arrow'un koşullarından bazıla
 
 export const books: SeedBook[] = [
   {
+    title: "Think Again: A New Introduction to Philosophy",
+    slug: "kaag-think-again",
+    originalTitle: null,
+    publisher: "Princeton University Press",
+    translator: null,
+    language: "İngilizce",
+    isbn: null,
+    coverImage: null,
+    description: "John Kaag, felsefenin klasik sorularını bugünün okurunun gündelik deneyiminden başlatan yeni bir giriş kitabı yazıyor.",
+    year: 2026,
+    link: "https://press.princeton.edu/books/ebook/9780691290645/think-again",
+    philosopherSlug: null,
+    postSlug: "dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026",
+  },
+  {
+    title: "Ancient Greek and Indian Buddhist Philosophers on Reality and Selfhood",
+    slug: "zilioli-westerhoff-greek-indian-buddhist-reality-selfhood",
+    originalTitle: null,
+    publisher: "Bloomsbury Academic",
+    translator: null,
+    language: "İngilizce",
+    isbn: null,
+    coverImage: null,
+    description: "Ugo Zilioli ve Jan Westerhoff'un derlediği kitap, antik Yunan ve Hint Budist düşüncesini benlik, gerçeklik ve kişisel özdeşlik sorunları üzerinden karşılaştırıyor.",
+    year: 2026,
+    link: "https://www.sacpweb.org/resources/new-publications-in-the-field/",
+    philosopherSlug: null,
+    postSlug: "dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026",
+  },
+  {
+    title: "Consciousness in Indian Philosophy: Illuminating Mind, World, and Self",
+    slug: "mackenzie-consciousness-in-indian-philosophy",
+    originalTitle: null,
+    publisher: "Bloomsbury Academic",
+    translator: null,
+    language: "İngilizce",
+    isbn: null,
+    coverImage: null,
+    description: "Matthew MacKenzie, Hint felsefe okullarının bilinç, zihin ve benlik tartışmalarına kapsamlı bir giriş sunuyor.",
+    year: 2026,
+    link: "https://www.sacpweb.org/resources/new-publications-in-the-field/",
+    philosopherSlug: null,
+    postSlug: "dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026",
+  },
+  {
+    title: "Phenomenology of Mysticism",
+    slug: "walther-phenomenology-of-mysticism",
+    originalTitle: "Zur Phänomenologie der Mystik",
+    publisher: "De Gruyter Brill (Women Philosophers Heritage Collection)",
+    translator: null,
+    language: "İngilizce",
+    isbn: null,
+    coverImage: null,
+    description: "Husserl çevresinden Gerda Walther'in mistik deneyimi fenomenolojik yöntemle betimleyen çalışması, Antonio Calcagno'nun hazırladığı baskıyla İngilizcede.",
+    year: 2026,
+    originalYear: 1923,
+    link: "https://www.degruyterbrill.com/products/new-books-in-philosophy",
+    philosopherSlug: null,
+    postSlug: "dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026",
+  },
+  {
+    title: "Atom ve Zorunluluk: Demokritos, Epikuros, Lucretius",
+    slug: "morel-atom-ve-zorunluluk",
+    originalTitle: "Atome et nécessité. Démocrite, Épicure, Lucrèce",
+    publisher: "Ayrıntı Yayınları",
+    translator: null,
+    language: "Türkçe",
+    isbn: null,
+    coverImage: null,
+    description: "Pierre-Marie Morel, antik atomculuğun üç büyük adını zorunluluk ve özgürlük sorunu etrafında okuyor.",
+    year: 2026,
+    link: "https://www.evrensel.net/haber/5998527/delilik-zorunluluk-aile-ve-futbol-uzerine-yedi-kitap-okurla-bulusuyor",
+    philosopherSlug: null,
+    postSlug: "dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026",
+  },
+  {
+    title: "Klasik Çağda Deliliğin Tarihi",
+    slug: "foucault-klasik-cagda-deliligin-tarihi-ayrinti-2026",
+    originalTitle: "Folie et déraison. Histoire de la folie à l'âge classique",
+    publisher: "Ayrıntı Yayınları",
+    translator: "P. Burcu Yalım",
+    language: "Türkçe",
+    isbn: null,
+    coverImage: null,
+    description: "Michel Foucault'nun aklın kendini deliliği dışlayarak nasıl kurduğunu anlatan 1961 tarihli klasiği, P. Burcu Yalım çevirisiyle yeniden yayımlandı.",
+    year: 2026,
+    originalYear: 1961,
+    link: "https://www.evrensel.net/haber/5998527/delilik-zorunluluk-aile-ve-futbol-uzerine-yedi-kitap-okurla-bulusuyor",
+    philosopherSlug: null,
+    postSlug: "dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026",
+  },
+  {
     title: "Der Fürst und seine Erben. Über große Männer im Zeitalter der gewöhnlichen Leute",
     slug: "sloterdijk-der-furst-und-seine-erben",
     originalTitle: null,
@@ -40490,6 +41169,190 @@ export const books: SeedBook[] = [
  * Tarihi geçmiş etkinlikler silinmez; arayüz onları "geçmiş" olarak listeler.
  */
 export const events: SeedEvent[] = [
+  {
+    title: "9. Uluslararası Sinema ve Felsefe Sempozyumu",
+    slug: "sinema-ve-felsefe-sempozyumu-9-aralik-2026",
+    summary:
+      "Sinema ile felsefenin kesişimini konu alan uluslararası sempozyumun dokuzuncusu 4-5 Aralık 2026'da. Program için düzenleyicilerin duyurusuna bakınız.",
+    description: `Sinema ile felsefenin kesişimini konu alan uluslararası sempozyumun dokuzuncusu 4-5 Aralık 2026'da. Program için düzenleyicilerin duyurusuna bakınız.`,
+    kind: "SEMPOZYUM",
+    organizer: "Sinefilozofi Dergisi",
+    topic: "Sinema ve felsefe",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-04T00:00:00.000Z",
+    endsAt: "2026-12-05T00:00:00.000Z",
+    hasTime: false,
+    country: "Türkiye",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-11-29T05:50:00.000Z",
+  },
+  {
+    title: "Universalism and Pluralism (Bilkent Felsefe)",
+    slug: "bilkent-universalism-and-pluralism-aralik-2026",
+    summary:
+      "Bilkent Üniversitesi Felsefe Bölümü'nde evrenselcilik ve çoğulculuk üzerine etkinlik, 17 Aralık 2026. Ayrıntılar için bölümün duyurusuna bakınız.",
+    description: `Bilkent Üniversitesi Felsefe Bölümü'nde evrenselcilik ve çoğulculuk üzerine etkinlik, 17 Aralık 2026. Ayrıntılar için bölümün duyurusuna bakınız.`,
+    kind: "KONFERANS",
+    organizer: "Bilkent Üniversitesi Felsefe Bölümü",
+    topic: "Evrenselcilik ve çoğulculuk",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-17T00:00:00.000Z",
+    hasTime: false,
+    city: "Ankara",
+    country: "Türkiye",
+    venue: "Bilkent Üniversitesi",
+    sourceName: "Bilkent Üniversitesi Felsefe Bölümü",
+    featured: false,
+    publishedAt: "2026-11-29T05:51:00.000Z",
+  },
+  {
+    title: "Paradigms, Progress, and Conceptual Change",
+    slug: "paradigms-progress-conceptual-change-maribor-2026",
+    summary:
+      "Paradigmalar, bilimsel ilerleme ve kavramsal değişim üzerine sempozyum; Kuhn sonrası bilim felsefesinin temel sorunları. 3-4 Aralık 2026, Maribor Üniversitesi.",
+    description: `Paradigmalar, bilimsel ilerleme ve kavramsal değişim üzerine sempozyum; Kuhn sonrası bilim felsefesinin temel sorunları. 3-4 Aralık 2026, Maribor Üniversitesi.`,
+    kind: "SEMPOZYUM",
+    organizer: "Maribor Üniversitesi",
+    topic: "Bilim felsefesi: paradigma ve kavramsal değişim",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-03T00:00:00.000Z",
+    endsAt: "2026-12-04T00:00:00.000Z",
+    hasTime: false,
+    city: "Maribor",
+    country: "Slovenya",
+    venue: "Maribor Üniversitesi",
+    website: "https://enposs.eu/event-list/",
+    sourceUrl: "https://enposs.eu/event-list/",
+    sourceName: "ENPOSS etkinlik listesi",
+    featured: false,
+    publishedAt: "2026-11-29T05:52:00.000Z",
+  },
+  {
+    title: "9. Panhelenik Bilim Felsefesi Konferansı",
+    slug: "panhelenik-bilim-felsefesi-konferansi-9-atina-2026",
+    summary:
+      "Yunanistan'ın iki yılda bir düzenlenen bilim felsefesi konferansının dokuzuncusu 3-5 Aralık 2026'da Atina'da.",
+    description: `Yunanistan'ın iki yılda bir düzenlenen bilim felsefesi konferansının dokuzuncusu 3-5 Aralık 2026'da Atina'da.`,
+    kind: "KONFERANS",
+    organizer: "Atina Üniversitesi",
+    topic: "Bilim felsefesi",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-03T00:00:00.000Z",
+    endsAt: "2026-12-05T00:00:00.000Z",
+    hasTime: false,
+    city: "Atina",
+    country: "Yunanistan",
+    website: "https://enposs.eu/event-list/",
+    sourceUrl: "https://enposs.eu/event-list/",
+    sourceName: "ENPOSS etkinlik listesi",
+    featured: false,
+    publishedAt: "2026-11-29T05:53:00.000Z",
+  },
+  {
+    title: "Riyad Uluslararası Felsefe Konferansı 2026",
+    slug: "riyad-uluslararasi-felsefe-konferansi-2026",
+    summary:
+      "Suudi Arabistan'ın yıllık uluslararası felsefe konferansı 3-5 Aralık 2026'da Riyad'da.",
+    description: `Suudi Arabistan'ın yıllık uluslararası felsefe konferansı 3-5 Aralık 2026'da Riyad'da.`,
+    kind: "KONFERANS",
+    organizer: "Riyad Uluslararası Felsefe Konferansı",
+    topic: "Genel",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-03T00:00:00.000Z",
+    endsAt: "2026-12-05T00:00:00.000Z",
+    hasTime: false,
+    city: "Riyad",
+    country: "Suudi Arabistan",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-11-29T05:54:00.000Z",
+  },
+  {
+    title: "When Is It Acceptable to Lie? The Ethics of Negotiation (LSE)",
+    slug: "lse-ethics-of-negotiation-aralik-2026",
+    summary:
+      "LSE Felsefe Bölümü'nün halka açık oturumu: Müzakerede yalan söylemek ne zaman kabul edilebilir? 3 Aralık 2026, Londra.",
+    description: `LSE Felsefe Bölümü'nün halka açık oturumu: Müzakerede yalan söylemek ne zaman kabul edilebilir? 3 Aralık 2026, Londra.`,
+    kind: "PANEL",
+    organizer: "LSE Department of Philosophy, Logic and Scientific Method",
+    topic: "Etik: müzakere ve dürüstlük",
+    format: "HIBRIT",
+    startsAt: "2026-12-03T00:00:00.000Z",
+    hasTime: false,
+    city: "Londra",
+    country: "Birleşik Krallık",
+    venue: "London School of Economics",
+    website: "https://www.lse.ac.uk/philosophy/events/upcoming-events",
+    sourceUrl: "https://www.lse.ac.uk/philosophy/events/upcoming-events",
+    sourceName: "LSE Felsefe Bölümü",
+    featured: false,
+    publishedAt: "2026-11-29T05:55:00.000Z",
+  },
+  {
+    title: "1. Londra Küresel Öncelikler Araştırması Atölyesi (LSE)",
+    slug: "lse-global-priorities-research-workshop-2026",
+    summary:
+      "Sınırlı kaynak, risk, insanlığın geleceği ve etik önceliklendirme üzerine iki günlük atölye. 16-17 Aralık 2026, LSE.",
+    description: `Sınırlı kaynak, risk, insanlığın geleceği ve etik önceliklendirme üzerine iki günlük atölye. 16-17 Aralık 2026, LSE.`,
+    kind: "CALISTAY",
+    organizer: "LSE Department of Philosophy, Logic and Scientific Method",
+    topic: "Etik, karar kuramı, küresel öncelikler",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-16T00:00:00.000Z",
+    endsAt: "2026-12-17T00:00:00.000Z",
+    hasTime: false,
+    city: "Londra",
+    country: "Birleşik Krallık",
+    venue: "London School of Economics",
+    website: "https://www.lse.ac.uk/philosophy/events/upcoming-events",
+    sourceUrl: "https://www.lse.ac.uk/philosophy/events/upcoming-events",
+    sourceName: "LSE Felsefe Bölümü",
+    featured: false,
+    publishedAt: "2026-11-29T05:56:00.000Z",
+  },
+  {
+    title: "Should We Worry About the Possibility That AI Could Be Conscious? (LSE)",
+    slug: "lse-ai-consciousness-ocak-2027",
+    summary:
+      "Jonathan Birch, Patrick Butlin, Megan Peters ve Anil Seth yapay zekânın bilinçli olma ihtimalini tartışıyor. 11 Ocak 2027, LSE.",
+    description: `Jonathan Birch, Patrick Butlin, Megan Peters ve Anil Seth yapay zekânın bilinçli olma ihtimalini tartışıyor. 11 Ocak 2027, LSE.`,
+    kind: "PANEL",
+    organizer: "LSE Department of Philosophy, Logic and Scientific Method",
+    topic: "Zihin felsefesi: yapay zekâ ve bilinç",
+    format: "HIBRIT",
+    startsAt: "2027-01-11T00:00:00.000Z",
+    hasTime: false,
+    city: "Londra",
+    country: "Birleşik Krallık",
+    venue: "London School of Economics",
+    website: "https://www.lse.ac.uk/philosophy/events/upcoming-events",
+    sourceUrl: "https://www.lse.ac.uk/philosophy/events/upcoming-events",
+    sourceName: "LSE Felsefe Bölümü",
+    featured: false,
+    publishedAt: "2026-11-29T05:57:00.000Z",
+  },
+  {
+    title: "Beyond Beauty: The Art of Science (LSE)",
+    slug: "lse-beyond-beauty-art-of-science-subat-2027",
+    summary:
+      "Bilimde estetik değerlerin yeri üzerine konferans. 1 Şubat 2027, LSE.",
+    description: `Bilimde estetik değerlerin yeri üzerine konferans. 1 Şubat 2027, LSE.`,
+    kind: "KONFERANS",
+    organizer: "LSE Department of Philosophy, Logic and Scientific Method",
+    topic: "Bilim felsefesi ve estetik",
+    format: "FIZIKSEL",
+    startsAt: "2027-02-01T00:00:00.000Z",
+    hasTime: false,
+    city: "Londra",
+    country: "Birleşik Krallık",
+    venue: "London School of Economics",
+    website: "https://www.lse.ac.uk/philosophy/events/upcoming-events",
+    sourceUrl: "https://www.lse.ac.uk/philosophy/events/upcoming-events",
+    sourceName: "LSE Felsefe Bölümü",
+    featured: false,
+    publishedAt: "2026-11-29T05:58:00.000Z",
+  },
   {
     title: "NASSLLI 2027 — Kuzey Amerika Mantık, Dil ve Bilişim Yaz Okulu",
     slug: "nasslli-2027-kansas-state",
