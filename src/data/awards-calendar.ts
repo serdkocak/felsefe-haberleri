@@ -52,4 +52,6 @@ export const awardsCalendar: AwardEntry[] = [
   { date: "2026-11-19", award: "PSA Bilim Felsefesi ve Irk Ödülü", laureate: "Açıklanacak", kind: "Açıklanacak", note: "PSA2026, San Diego, 19-22 Kasım", href: "/haber/oduller-du-chatelet-2026-qiu-lin-psa-bilim-felsefesi-irk-odulu" },
   { date: "2026-12-06", award: "31. Türkiye Felsefe Olimpiyadı", laureate: "Lise öğrencileri", kind: "Yarışma", note: "Türkiye Felsefe Kurumu · 11 ilde çevrim içi", href: "/etkinlik/turkiye-felsefe-olimpiyadi-31-2026" },
   { date: "2026-12-10", award: "Hannah Arendt Siyasi Düşünce Ödülü", laureate: "Lea Ypi", kind: "Tören", note: "Bremen", href: "/haber/lea-ypi-hannah-arendt-odulu-2026" },
+  { date: "2027-01-04", award: "Lebowitz Ödülü (APA · Phi Beta Kappa)", laureate: "Son başvuru (uzatıldı)", kind: "Yarışma", note: "Karşıt görüşlü iki filozofa · kişi başı 25 bin dolar", href: "/haber/felsefe-dunyasinin-takvimi-aralik-2026-2027" },
+  { date: "2027-01-31", award: "Sanders Din Felsefesi Ödülü", laureate: "Son başvuru", kind: "Yarışma", note: "Makale yarışması · 5.000 dolar · Oxford Studies yayını", href: "/haber/felsefe-yarisma-odul-takvimi-sanders-din-felsefesi-lebowitz-2027" },
 ];
