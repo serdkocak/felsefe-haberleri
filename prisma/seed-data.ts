@@ -3116,6 +3116,505 @@ export const philosophers: SeedPhilosopher[] = [
 
 export const posts: SeedPost[] = [
   {
+    title: "Yapay zekâ çağının filozoflarını yetiştiren yaz okuluna 580 bin dolar",
+    slug: "aide-summer-sloan-vakfi-580-bin-dolar-creel-basl",
+    summary:
+      "Alfred P. Sloan Vakfı, Katie Creel (Michigan) ile John Basl'ın (Northeastern) yürüttüğü yapay zekâ ve veri etiği yaz okuluna 580 bin dolarlık yeni destek verdi. Program, felsefe doktora öğrencilerine iki ay boyunca makine öğrenmesinin içini gösteriyor; amaç, teknolojiyi dışarıdan eleştiren değil, nasıl çalıştığını bilerek tartışan bir kuşak.",
+    seoTitle: "AIDE Summer'a Sloan Vakfı'ndan 580 bin dolar: Katie Creel ve John Basl'ın yapay zekâ etiği yaz okulu",
+    metaDescription:
+      "Sloan Vakfı, Katie Creel ve John Basl'ın yapay zekâ ve veri etiği ile yapay zekânın bilim felsefesi alanındaki lisansüstü yaz programına 580 bin dolar verdi. Programın yapısı, amacı ve felsefe eğitimi için anlamı.",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/ENIAC%20Penn1.jpg?width=1600",
+    imageCredit: "ENIAC, Pennsylvania Üniversitesi · Wikimedia Commons",
+    featured: false,
+    sourceName: "Daily Nous",
+    sourceUrl: "https://dailynous.com/?s=AIDE+Sloan",
+    publishedAt: "2026-12-05T04:10:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "gundem",
+    tagSlugs: ["yapay-zeka", "akademi", "etik", "bilim-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program", publisher: "Daily Nous", date: "3 Aralık 2026", url: "https://dailynous.com/?s=AIDE+Sloan", primary: true },
+      { title: "AIDE Summer", publisher: "Northeastern University Ethics Institute", url: "https://cssh.northeastern.edu/ethics/aide-summer/" },
+    ],
+    content: `Yapay zekâ etiği üzerine yazılanların büyük bölümünde ortak bir kusur vardır: Yazar, eleştirdiği sistemin içinde ne olup bittiğini bilmez. Mühendislerin yazdıklarında ise tersi: Sistem ayrıntısıyla bilinir, "adil", "açıklanabilir", "anlamak" gibi sözcüklerin iki bin yıllık yükü bilinmez. Katie Creel ile John Basl birkaç yıldır bu iki eksiği aynı sınıfta gidermeye çalışıyor.
+
+Daily Nous'un 3 Aralık'ta duyurduğuna göre Alfred P. Sloan Vakfı, ikilinin yürüttüğü yaz okuluna 580 bin dolarlık yeni bir destek verdi. Programın tam adı uzun: Yapay Zekâ ve Veri Etiği ile Yapay Zekânın Bilim Felsefesi Lisansüstü Yaz Eğitim Programı. Kısaca AIDE Summer. Vakıf geçen yıl aynı ekibe 400 bin dolar vermişti; yeni hibe programın sürmesini güvenceye alıyor.
+
+## İki ay, bir laboratuvar
+
+Program haziran başından temmuz sonuna kadar sürüyor. Uygulamalı etik, etik kuramı, bilim felsefesi ve epistemoloji alanlarında ileri eğitim almış lisansüstü öğrencileri kabul ediyor; katılımcılara burs veriliyor, yol ve konaklama karşılanıyor. Öğrenciler makine öğrenmesinin teknik temellerini öğreniyor, bilgisayar bilimcilerle birlikte çalışıyor ve yazın sonunda kendi araştırma projeleriyle ayrılıyor.
+
+Yürütücülerin kendi işleri programın ruhunu anlatır. Creel, bilim felsefesinden gelir; karmaşık hesaplama sistemlerinde "şeffaflık"ın tek bir şey olmadığını, bir sistemin nasıl kurulduğunu bilmek ile belirli bir kararı neden verdiğini bilmenin ayrı ayrı sorular olduğunu göstermiştir. Bir başka çalışması "algoritmik tekdüzelik"i inceler: Bütün işverenler aynı eleme yazılımını kullanırsa, bir kez elenen kişi her yerde elenir; tek tek adil görünen kararlar toplamda bir insanı sistemin dışına iter. Basl ise çevre etiğinden yapay zekâya geçmiş bir ahlak felsefecisi; Northeastern'in Etik Enstitüsü'nde çalışıyor.
+
+## Neden önemli?
+
+Hibenin miktarı fizik ölçeğiyle küçük, felsefe ölçeğiyle büyüktür; bir bölümün yıllık araştırma bütçesini aşar. Daha önemlisi, paranın neye verildiğidir. Sloan temel bilimi destekleyen bir vakıftır ve burada felsefeyi bilimin süsü olarak değil, altyapısı olarak fonluyor.
+
+Bunun arkasında bir piyasa da var. Büyük yapay zekâ şirketleri son iki yılda felsefe doktoralı araştırmacıları işe almaya başladı; modellerin nasıl davranması gerektiğini yazan belgelerde, değer çatışmalarını tartışan ekiplerde filozoflar çalışıyor. Bu durum mesleğe hem kapı açıyor hem soru soruyor: Şirket içinde çalışan filozof eleştirel mesafesini koruyabilir mi? [Felsefe dergilerindeki yapay zekâ metinleri](/haber/felsefe-dergilerinde-yapay-zeka-metin-orani-noichl-arastirmasi) ve [filozofların modelleri eğitmesi](/haber/yapay-zeka-felsefe-yapabilir-mi-filozoflar-modelleri-egitmeli-mi) tartışmaları aynı sorunun öteki yüzleri.
+
+Türkiye için çıkarılacak ders açık. Üniversitelerimizde yapay zekâ etiği dersleri çoğalıyor; ama felsefe öğrencisinin bir modelin nasıl eğitildiğini elleriyle gördüğü, mühendislik öğrencisinin de Aristoteles'in *phronesis*'inden haberdar olduğu ortak bir program henüz yok. İki aylık bir yaz okulu, yeni bir bölüm kurmaktan çok daha ucuz bir başlangıç olurdu.`,
+  },
+  {
+    title: "Yapay zekâ felsefe yapabilir mi? Filozoflar modelleri eğitmeli mi?",
+    slug: "yapay-zeka-felsefe-yapabilir-mi-filozoflar-modelleri-egitmeli-mi",
+    summary:
+      "Yale'den Daniel Greco'nun yapay zekâ şirketleri için felsefi akıl yürütme verisi ürettiğini açıklamasıyla başlayan tartışma aralık ayında yeniden alevlendi. Bir taraf felsefi danışmanlığın herkese ulaşmasını savunuyor; öteki taraf, mesleğin kendi yerine geçecek aracı kendi eliyle yaptığını söylüyor. Asıl soru daha eski: Felsefe bir ürün mü, bir etkinlik mi?",
+    seoTitle: "Filozoflar yapay zekâyı felsefe yapmak üzere eğitmeli mi? Greco tartışması",
+    metaDescription:
+      "Daniel Greco'nun yapay zekâ sistemlerini felsefe konusunda eğitmesiyle başlayan tartışma: Chronicle mektupları, Leiter Reports, Clay ve Ontiveros'un yükümlülük argümanı ve felsefenin değeri sorusu.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Radcliffe%20Camera%2C%20Oxford%20-%20Oct%202006.jpg?width=1600",
+    imageCredit: "Radcliffe Camera, Oxford · Wikimedia Commons",
+    featured: true,
+    sourceName: "Leiter Reports · The Chronicle of Higher Education",
+    sourceUrl: "https://leiterreports.com/2026/06/08/philosopher-daniel-greco-is-training-ai-systems-to-replace-him/",
+    publishedAt: "2026-12-05T04:25:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "dunya",
+    tagSlugs: ["yapay-zeka", "akademi", "etik", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Philosopher Daniel Greco is training AI systems to replace him", publisher: "Leiter Reports", date: "8 Haziran 2026", url: "https://leiterreports.com/2026/06/08/philosopher-daniel-greco-is-training-ai-systems-to-replace-him/", primary: true },
+      { title: "Some skepticism about AI enthusiasm among philosophers", publisher: "Leiter Reports", date: "24 Ağustos 2026", url: "https://leiterreports.com/2026/08/24/some-skepticism-about-ai-enthusiasm-among-philosophers/" },
+      { title: "AI Can Provide Philosophical Value at Scale", publisher: "The Chronicle of Higher Education — okur mektupları", url: "https://www.chronicle.com/blogs/letters/ai-can-provide-philosophical-value-at-scale" },
+      { title: "No, Really, AI Can't Do Philosophy", publisher: "The Chronicle of Higher Education — okur mektupları", url: "https://www.chronicle.com/blogs/letters/no-really-ai-cant-do-philosophy" },
+    ],
+    content: `Haziranda Yale'den epistemolog Daniel Greco bir şeyi açıkça yazdı: Boş zamanlarında yapay zekâ şirketleri için çalışıyor, dil modellerinin felsefi akıl yürütmesini değerlendiriyor ve düzeltiyor. Hukuk felsefecisi Brian Leiter'in çok okunan blogu haberi şu başlıkla verdi: Filozof Daniel Greco, kendi yerine geçecek yapay zekâ sistemlerini eğitiyor. O günden beri mesleğin içinde süren tartışma aralık başında aynı blogda yeniden açıldı ve artık tek bir kişiyle ilgili değil.
+
+## Savunma
+
+Greco'nun savunması iki ayaklıdır. Birincisi, felsefenin değeri kimin yaptığına bağlı olmamalıdır. Bir argüman iyiyse, onu bir insanın ya da bir makinenin kurmuş olması argümanı kötüleştirmez. İkincisi erişimle ilgilidir. İyi bir felsefeciyle bir saat konuşmak, dünyanın büyük bölümü için ulaşılmaz bir lükstür; *Chronicle*'a yazdığı mektupta söylediği gibi, filozofa danışmak bugün son derece pahalı ve bu yüzden kıt. Ahlaki bir ikilemde, bir kayıpta, bir karar eşiğinde düşünmesine yardım edecek birini bulamayan insanlar için yeterince iyi bir model, hiç yoktan iyidir. Yapay zekâ hakkında kaygılanacak çok şey var, diyor Greco; felsefede iyileşmesi o listede olmamalı.
+
+Graham Clay ile Caleb Ontiveros daha ileri gider. *Metaphilosophy*'de yayımlanan makalelerinde filozofların bu işe emek verme yönünde ilk bakışta bir yükümlülükleri bulunduğunu savunurlar: Felsefi olarak yetkin sistemler felsefede ilerlemeyi hızlandırabilir ve bu sistemlerin nasıl biçimleneceği, filozoflar masada olsun olmasın, belirlenecektir.
+
+## İtiraz
+
+Karşı taraf üç ayrı şey söylüyor ve bunları ayırmak gerekir.
+
+İlki suç ortaklığıdır. Modelleri geliştiren şirketlerin emek, telif ve çevre konusundaki sicili ortadayken onlara parça başı iş yapmak, o sicile ortak olmaktır. Bu itiraz felsefeye özgü değil; ama felsefecinin kendi ahlak derslerinde anlattığı ölçüyle yargılanması doğaldır.
+
+İkincisi mesleğin geleceğidir. Üniversite yönetimleri felsefe bölümlerini kapatmak için zaten gerekçe arıyor. "Makine de yapıyor" cümlesini ellerine veren, bölümü kapatılan meslektaşına ne diyecek?
+
+Üçüncüsü en derinidir ve Leiter'in ağustostaki yazılarının altında toplanan yorumlarda dile gelir: Yapay zekâ meraklıları felsefenin toplumsal boyutunu görmezden geliyor. Felsefe, doğru cümlelerin deposu değildir. Bir insanın bir başkasına gerekçe vermesi, itirazı dinlemesi, yanıldığını kabul etmesi ve söylediğinin arkasında durmasıdır. Bir model argüman üretebilir; ama bir şeye inanmaz, yanıldığında utanmaz, fikrini değiştirmenin bedelini ödemez.
+
+## Sokrates'in cevabı
+
+Tartışmanın iki tarafı da farkında olmadan çok eski bir metni yeniden yazıyor. *Phaidros*'ta Sokrates yazıya itiraz eder: Yazılı söz, soru sorulduğunda hep aynı şeyi söyler; kendini savunamaz, kiminle konuşacağını bilemez. Gerçek felsefe, bilen birinin, uygun bir ruha, karşılık verebilen canlı sözle ektiği tohumdur.
+
+İroni şudur ki dil modeli Sokrates'in yazıda bulduğu ilk kusuru gidermiştir: Soruya cevap verir, itiraza karşılık bulur. Giderilmeyen ikinci kusurdur. Sokrates için konuşmanın değeri, konuşanın söylediğinin hesabını kendi hayatıyla vermesindedir; *Savunma*'da yaptığı da budur. [Ada Lovelace'ın makine için söylediği](/haber/felsefe-tarihinde-bugun-27-kasim-ada-lovelace) burada yeniden geçerli olur: Üretmek ile üstlenmek ayrı işlerdir.
+
+Buradan Greco'nun haksız olduğu sonucu çıkmaz. Felsefe hem bir etkinlik hem de o etkinliğin bıraktığı üründür ve ürünün dolaşıma girmesi iyidir; kütüphaneler de bunu yapar. Çıkan sonuç daha dardır: Makinenin iyi felsefe metni üretmesi, felsefe bölümünün işini yapması anlamına gelmez, çünkü bölümün işi metin üretmek değil, o metni üretebilecek ve arkasında durabilecek insanlar yetiştirmektir. Yöneticilere anlatılması gereken fark budur ve onu anlatmak, modeli eğitenlerin de eğitmeyenlerin de ortak işidir.`,
+  },
+  {
+    title: "İstanbul Üniversitesi'nde yeni dizi: Mediaevalia, Ortaçağ Tartışmaları",
+    slug: "istanbul-universitesi-mediaevalia-ortacag-tartismalari-cengiz-cakmak",
+    summary:
+      "İstanbul Üniversitesi Felsefe Bölümü, ortaçağ felsefesine ayrılmış yeni bir etkinlik dizisi başlattı. 24 Kasım'daki ilk toplantıda Prof. Dr. Cengiz Çakmak 'Ortaçağ: İnsanlığın En Yıldızlı Gecesi' başlıklı konuşmayı yaptı. Başlık, 'karanlık çağ' klişesine verilmiş zarif bir cevap.",
+    seoTitle: "Mediaevalia: İstanbul Üniversitesi Felsefe Bölümü'nde Ortaçağ Tartışmaları dizisi",
+    metaDescription:
+      "İstanbul Üniversitesi Felsefe Bölümü'nün Mediaevalia: Ortaçağ Tartışmaları dizisi 24 Kasım 2026'da Cengiz Çakmak'ın 'Ortaçağ: İnsanlığın En Yıldızlı Gecesi' konuşmasıyla başladı. Karanlık çağ miti ve Türkiye'de ortaçağ felsefesi çalışmaları.",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Laurentius%20de%20Voltolina%20001.jpg?width=1600",
+    imageCredit: "Bologna'da bir üniversite dersi · Laurentius de Voltolina, 14. yüzyıl · Wikimedia Commons",
+    featured: false,
+    sourceName: "İstanbul Üniversitesi Edebiyat Fakültesi Felsefe Bölümü",
+    sourceUrl: "https://felsefe.istanbul.edu.tr/",
+    publishedAt: "2026-12-05T04:40:00.000Z",
+    authorSlug: "haber-merkezi",
+    categorySlug: "turkiye",
+    tagSlugs: ["ortacag-felsefesi", "akademi", "islam-felsefesi", "tarih"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Mediaevalia: Ortaçağ Tartışmaları duyurusu", publisher: "İstanbul Üniversitesi Edebiyat Fakültesi Felsefe Bölümü", url: "https://felsefe.istanbul.edu.tr/", primary: true },
+    ],
+    content: `"Karanlık Çağ" deyimini bir ortaçağ insanı icat etmedi. On dördüncü yüzyılda Petrarca, Roma'nın ışığından sonra gelen yüzyılları karanlık diye adlandırdı; Aydınlanma yazarları deyimi sevdi; okul kitapları kalıcılaştırdı. Bin yıla yayılan bir düşünce tarihi, böylece iki parlak dönem arasındaki bir bekleme odasına indirgendi.
+
+İstanbul Üniversitesi Felsefe Bölümü'nün yeni başlattığı dizi bu alışkanlığa karşı duruyor. Bölümün duyurusuna göre *Mediaevalia: Ortaçağ Tartışmaları* 24 Kasım'da açıldı. İlk konuşmayı bölümün kıdemli hocalarından, uzun yıllar bölüm başkanlığı yapmış olan Prof. Dr. Cengiz Çakmak verdi. Başlığı kendi başına bir tez: "Ortaçağ: İnsanlığın En Yıldızlı Gecesi".
+
+## Gece ve yıldızlar
+
+Eğretileme iyi seçilmiş. Gece olduğunu inkâr etmiyor; Batı Roma'nın çöküşünden sonra okuryazarlığın daraldığı, kütüphanelerin dağıldığı doğrudur. Ama yıldızlar ancak gece görünür. Üniversite bir ortaçağ icadıdır. Bugün kullandığımız mantık terimlerinin çoğu, tümeller tartışması, öz ile varlık ayrımı, niyetin ahlaki değeri, hatta "kişi" kavramının kendisi o yüzyılların ürünüdür. [Albertus Magnus](/haber/felsefe-tarihinde-bugun-15-kasim-albertus-magnus-kepler) doğa araştırmasının özerkliğini savunurken, [Ramon Llull](/haber/ramon-llull-mirasi-yapay-zeka-caginda-universite-barselona) düşünceyi çarklara dökerken "karanlık"ta çalışıyordu.
+
+Türkiye'den bakıldığında dizinin ayrı bir anlamı var. Ortaçağ felsefesi yalnızca Latin Batı'nın hikâyesi olmadı: Aynı yüzyıllarda Bağdat'ta, Buhara'da, Kurtuba'da [Fârâbî](/haber/farabi-ikinci-ogretmen-erdemli-sehir-akil-mantik), İbn Sînâ ve İbn Rüşd yazıyordu ve Paris'in ilahiyatçıları Aristoteles'i onların şerhleriyle okudu. [İskenderiye'den Bağdat'a uzanan o aktarım hattı](/haber/iskenderiyeden-bagdata-islam-felsefesi-mirasi-donusturmek) üzerinde oturan bir ülkenin, ortaçağı hem Latince hem Arapça kaynaklarıyla birlikte çalışabilecek konumda olması az bulunur bir imkândır. Üniversitelerimizde bu iki alan çoğu zaman ayrı bölümlerde, felsefe ile ilahiyat arasında bölünmüş durur. "Mediaevalia" gibi ortak bir çatı, ikisini aynı masaya oturtabilir.
+
+## İzlenecek
+
+Dizinin sonraki oturumlarının tarihleri ve konuşmacıları bölümün duyurularından izlenebilecek. Öğrenciler için bir not: Türkiye'de ortaçağ felsefesi çalışmak isteyenin önündeki ilk engel dildir. Latince ve Arapça öğretimini felsefe eğitimiyle birleştiren programlar az. Bir konuşma dizisi bu açığı kapatmaz; ama alana ilgi duyan öğrencinin kiminle konuşacağını öğrenmesi, çoğu zaman bir akademik hayatın başladığı yerdir.`,
+  },
+  {
+    title: "Open Plato Project ilk diyaloğunu yayımladı: Alkibiades açık erişimde, iki çeviri ve şerhle",
+    slug: "open-plato-project-alkibiades-acik-erisim-edisyon",
+    summary:
+      "Platon'un külliyatını açık erişimli, açıklamalı edisyonlarla yayımlamayı amaçlayan Open Plato Project, ilk metni olarak Alkibiades'i seçti. Edisyon, biri ilk kez okuyanlar, öteki araştırmacılar için iki yeni İngilizce çeviri, şerh, sözlük ve yan yana Yunanca metin içeriyor. Seçim tesadüf değil: Antik okullarda felsefeye bu diyalogla başlanırdı.",
+    seoTitle: "Open Plato Project: Alkibiades diyaloğunun açık erişimli, açıklamalı yeni edisyonu",
+    metaDescription:
+      "Open Plato Project'in ilk yayını Alkibiades: iki yeni çeviri, şerhler, sözlük, Yunanca-İngilizce karşılıklı metin. Diyaloğun konusu, sahihlik tartışması ve antik müfredattaki yeri.",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Alcibades%20being%20taught%20by%20Socrates%2C%20Fran%C3%A7ois-Andr%C3%A9%20Vincent.jpg?width=1600",
+    imageCredit: "Sokrates Alkibiades'e ders veriyor · François-André Vincent (1776) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Daily Nous",
+    sourceUrl: "https://dailynous.com/2026/11/13/open-plato-project-releases-first-dialogue/",
+    publishedAt: "2026-12-05T04:55:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "gundem",
+    tagSlugs: ["antik-felsefe", "platon", "acik-erisim", "ceviri"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Open Plato Project Releases First Dialogue", publisher: "Daily Nous", date: "13 Kasım 2026", url: "https://dailynous.com/2026/11/13/open-plato-project-releases-first-dialogue/", primary: true },
+    ],
+    content: `Platon'u İngilizce okumak isteyen bir öğrencinin önünde iki yol vardır: On dokuzuncu yüzyıldan kalma, telifi düşmüş ve dili eskimiş çeviriler ya da ücretli modern baskılar. Open Plato Project bu ikisinin arasına üçüncü bir yol açmak için kuruldu ve kasımda ilk metnini yayımladı: *Alkibiades*.
+
+Projede çalışan Boston Üniversitesi'nden Marc Gasser-Wingate'in Daily Nous'a anlattığına göre edisyon iki ayrı yeni çeviri içeriyor. Biri diyaloğu ilk kez okuyacaklar için akıcı bir metin; öteki, Yunancaya daha yakın duran ve metinle derinlemesine çalışmak isteyenlere seslenen bir çeviri. Yanlarında şerhler, bir kavram sözlüğü ve Yunanca ile İngilizceyi yan yana gösteren bir arayüz var. Araştırma çevirisinin ve şerhin basılabilir sürümleri ile diyaloğun sesli kaydı hazırlanıyor. Proje başka metinlerle süreceğini bildiriyor.
+
+## Neden Alkibiades?
+
+Seçim bilinçlidir. Diyalog kısa, anlaşılır ve dramatiktir. Yirmi yaşına gelmek üzere olan Alkibiades, Atina'nın en yakışıklı, en zengin, en hırslı genci, halk meclisinde konuşmaya ve kenti yönetmeye hazırlanmaktadır. Sokrates yolunu keser ve basit sorular sorar: Neyi öğütleyeceksin? Adil olanı mı? Onu kimden öğrendin? Birkaç sayfa içinde genç adam, yönetmeye kalktığı şeyin ne olduğunu bilmediğini kabul eder.
+
+Sonra asıl soru gelir: Kendine özen göstermek istiyorsan önce o "kendi"nin ne olduğunu bilmelisin. Beden mi, bedenle ruhun toplamı mı, yoksa ruh mu? Sokrates'in cevabı ve onu izleyen benzetme felsefe tarihinin en güzellerindendir: Göz kendini göremez; ancak başka bir gözün bebeğine baktığında orada kendi yansımasını bulur. Ruh da kendini, başka bir ruhun en iyi yanına bakarak tanır. Kendini bilmek tek başına yapılan bir iş değildir.
+
+Geç antik çağın Platoncu okullarında müfredat bu diyalogla açılırdı. İamblikhos'tan Proklos'a ve Olympiodoros'a, hocalar öğrenciyi önce *Alkibiades*'e oturtur, çünkü felsefenin geri kalanı kendini bilme sorusuna verilen cevaba bağlıdır.
+
+## Sahih mi?
+
+Diyaloğun bir de gölgesi var. On dokuzuncu yüzyılda [Schleiermacher](/haber/felsefe-tarihinde-bugun-21-kasim-voltaire-schleiermacher), Platon'un bütün eserlerini çevirirken *Alkibiades*'i üslubu zayıf bularak Platon'a ait olmadığını ileri sürdü ve bu hüküm bir buçuk yüzyıl boyunca metni okuma listelerinden düşürdü. Son kırk yılda terazi yeniden oynadı; bugün pek çok araştırmacı metni sahih ya da en azından Platon'un yakın çevresinden çıkmış sayıyor. Antik çağda kimse kuşku duymamıştı. Açık erişimli, şerhli bir edisyonun bu metinle başlaması, tartışmanın geldiği yeri de gösteriyor.
+
+## Açık erişimin anlamı
+
+Antik metinlerin dijital ortamda bulunması yeni değil; Perseus arşivi otuz yıldır Yunanca metinleri veriyor. Eksik olan, güncel araştırmaya dayanan, öğretimde kullanılabilecek, ücretsiz çeviri ve şerhti. [Stanford Felsefe Ansiklopedisi'nin](/haber/stanford-felsefe-ansiklopedisi-new-yorker-zalta-acik-bilgi) ikincil literatür için yaptığını bu proje birincil metinler için deniyor.
+
+Türkçe okur için de bir esin kaynağı olabilir. Platon çevirilerimizin bir bölümü hâlâ 1940'ların Maarif Vekâleti dizisine dayanıyor; değerli ama yaşlı metinler. Yunanca aslından, şerhli, açık erişimli bir Türkçe Platon, bir üniversitenin ya da bir vakfın birkaç yıllık bir projeyle yapabileceği ve kuşaklarca kullanılacak bir iştir.`,
+  },
+  {
+    title: "İki dosyadan dünyanın felsefe başvuru kaynağına: Stanford Felsefe Ansiklopedisi New Yorker'da",
+    slug: "stanford-felsefe-ansiklopedisi-new-yorker-zalta-acik-bilgi",
+    summary:
+      "The New Yorker, Stanford Felsefe Ansiklopedisi'ni ve kurucusu Edward Zalta'yı konu alan bir portre yayımladı. 1995'te iki maddeyle açılan site bugün felsefenin en çok başvurulan kaynağı; uzmanlarca yazılıyor, hakemden geçiyor, sürekli güncelleniyor ve ücretsiz. Vikipedi'nin ve dil modellerinin çağında bu modelin neden hâlâ çalıştığı sorusu yeniden gündemde.",
+    seoTitle: "Stanford Encyclopedia of Philosophy ve Edward Zalta: New Yorker portresi ve açık bilginin modeli",
+    metaDescription:
+      "The New Yorker'ın Stanford Felsefe Ansiklopedisi portresi: Edward Zalta, 1995'teki başlangıç, dinamik başvuru eseri fikri, hakemlik ve güncelleme düzeni, kütüphanelerle kurulan finansman modeli ve yapay zekâ çağında güvenilir bilgi.",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Stanford%20Oval%20May%202011%20panorama.jpg?width=1600",
+    imageCredit: "Stanford Üniversitesi · Wikimedia Commons",
+    featured: false,
+    sourceName: "Daily Nous · The New Yorker",
+    sourceUrl: "https://dailynous.com/?s=Zalta+New+Yorker",
+    publishedAt: "2026-12-05T05:10:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "gundem",
+    tagSlugs: ["acik-erisim", "akademi", "epistemoloji", "yapay-zeka"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "The SEP: from Two Files to the “Preëminent Reference Work of Philosophy”", publisher: "Daily Nous", date: "27 Kasım 2026", url: "https://dailynous.com/?s=Zalta+New+Yorker", primary: true },
+      { title: "About the Stanford Encyclopedia of Philosophy", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/about.html" },
+    ],
+    content: `Bu sitede yazdığımız hemen her portrenin kaynakçasında aynı adres geçer: plato.stanford.edu. Felsefeyle uğraşan herkes için o kadar olağan bir araç ki, bir kurum olduğunu ve birilerinin onu her gün ayakta tuttuğunu unuturuz. *The New Yorker* 27 Kasım'da bunu hatırlatan bir portre yayımladı; Daily Nous haberi derginin nitelemesini başlığa taşıyarak verdi: İki dosyadan felsefenin önde gelen başvuru eserine.
+
+## 1995, iki madde
+
+Edward Zalta, Stanford'da Dil ve Enformasyon Araştırmaları Merkezi'nde çalışan bir mantıkçı ve metafizikçidir; soyut nesneler kuramıyla tanınır. 1995 Eylül'ünde, web'in henüz birkaç yaşında olduğu günlerde, bir sunucuya iki ansiklopedi maddesi koydu. Fikri basılı ansiklopedilerin iki kusuruna cevaptı: Basıldıkları gün eskimeye başlarlar ve pahalıdırlar. Zalta'nın "dinamik başvuru eseri" dediği şey, her maddenin yazarı tarafından düzenli olarak güncellendiği, ama her güncellemenin de bir konu editörünün onayından geçtiği bir düzendi.
+
+Bugün ansiklopedide iki bine yakın yazarın kaleme aldığı yaklaşık bin sekiz yüz madde var. Yönetimi Zalta ile Uri Nodelman birlikte yürütüyor. Her madde, alanında tanınmış bir uzmana ısmarlanır, hakemden geçer, birkaç yılda bir gözden geçirilir. Eski sürümler arşivde tutulur; bir makalede atıf yapılan metin, yıllar sonra da aynen bulunabilir. Zalta bu çalışmasıyla geçen yıl Amerikan Felsefe Derneği'nin felsefeye hizmet ödülünü aldı.
+
+## Parayı kim veriyor?
+
+İşin en az bilinen ve belki en öğretici yanı finansmandır. Ansiklopedi okura ücretsizdir, reklam almaz. Yazarlara ve hakemlere ödeme yapılmaz; ama birkaç kişilik bir editör ve yazılım ekibinin maaşı gerekir. 2000'lerde bulunan çözüm, dünyadaki üniversite kütüphanelerinden bir kereye mahsus katkı toplayıp bir vakıf fonu kurmaktı: Kütüphaneler, zaten abonelikle ödeyecekleri parayı, herkese açık kalacak bir kaynağın kalıcı fonuna yatırdılar. Bilgi kamusal bir mal olarak tasarlandı ve kamusal bir mal gibi finanse edildi.
+
+## Üç model
+
+Ansiklopediyi anlamak için onu iki komşusuyla karşılaştırmak gerekir. Vikipedi açıktır ve herkes yazar; gücü de zaafı da budur. Felsefe maddelerinde düzeyi çok değişkendir, çünkü bir maddeyi en son kim düzelttiyse o haklı çıkar. Dil modelleri akıcıdır ve her soruya cevap verir; ama söylediklerinin arkasında adıyla duran biri yoktur ve kaynağı gösterilmez. Modellerin felsefe bilgisinin hatırı sayılır bölümünü de bu ansiklopediden öğrenmiş olması, tablonun ironik tarafıdır.
+
+Stanford modeli üçüncü bir yoldur: Açık erişim ile uzman sorumluluğunun birleşimi. Her maddenin bir yazarı vardır ve yanlışsa o yanılmıştır. [Felsefe dergilerindeki yapay zekâ metinleri](/haber/felsefe-dergilerinde-yapay-zeka-metin-orani-noichl-arastirmasi) tartışmasında vardığımız sonuç burada bir kurum olarak karşımıza çıkıyor: Bilginin güvenilirliği, onu kimin üstlendiğine bağlıdır.
+
+## Eksikler
+
+Portre yazarken övgüyle yetinmemek gerekir. Ansiklopedi İngilizcedir ve ağırlıkla analitik geleneğin gözüyle yazılmıştır; kıta felsefesi, İslam, Hint ve Çin gelenekleri son yıllarda güçlendi ama hâlâ görece zayıf. Maddeler uzundur ve lisans öğrencisi için çoğu zaman ağırdır. Ve model, karşılıksız çalışan yüzlerce akademisyenin emeğine dayanır; bu emeğin terfi dosyalarında ne kadar sayıldığı ayrı bir sorudur.
+
+Türkçede karşılığı olan bir kaynak yok. TDV İslâm Ansiklopedisi kendi alanında benzer bir titizliği temsil ediyor; ama genel felsefe için uzmanlarca yazılan, hakemli, güncellenen ve ücretsiz bir Türkçe başvuru eseri hâlâ kurulmayı bekliyor. [Open Plato Project](/haber/open-plato-project-alkibiades-acik-erisim-edisyon) gibi girişimler, böyle işlerin birkaç kararlı insanla başlayabildiğini gösteriyor. Zalta'nın 1995'te elinde yalnızca iki dosya vardı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 5 Aralık: Heisenberg, belirsizlik ve kadınların seçme hakkı",
+    slug: "felsefe-tarihinde-bugun-5-aralik-heisenberg-belirsizlik",
+    summary:
+      "5 Aralık 1901'de doğan Werner Heisenberg, yirmi beş yaşında bulduğu belirsizlik ilkesiyle nedenselliğin ve gözlemcinin anlamını değiştirdi; sonra Hitler'in atom programında çalıştı. Aynı gün 1934'te Türkiye'de kadınlar milletvekili seçme ve seçilme hakkını kazandı.",
+    seoTitle: "5 Aralık: Werner Heisenberg'in doğumu (1901) — belirsizlik ilkesi, Kopenhag yorumu, Fizik ve Felsefe",
+    metaDescription:
+      "Felsefe tarihinde 5 Aralık: Heisenberg doğdu. Helgoland, belirsizlik ilkesi, Kopenhag yorumu, potentia, 1941 Kopenhag ziyareti ve Farm Hall; 5 Aralık 1934'te Türkiye'de kadınlara seçme ve seçilme hakkı.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild183-R57262%2C%20Werner%20Heisenberg.jpg?width=1600",
+    imageCredit: "Werner Heisenberg, 1933 · Bundesarchiv · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://plato.stanford.edu/entries/qt-uncertainty/",
+    publishedAt: "2026-12-04T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "epistemoloji", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "The Uncertainty Principle", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/qt-uncertainty/", primary: true },
+    ],
+    content: `1925 yazında saman nezlesinden kıvranan yirmi üç yaşında bir fizikçi, polen bulunmayan bir Kuzey Denizi adasına, Helgoland'a kaçtı. Orada, bir gece saat üçe doğru, atomun içindeki elektronun yörüngesini anlatmaktan vazgeçip yalnızca ölçülebilen büyüklükler arasındaki ilişkileri yazan bir hesap düzeni kurdu. Sabaha karşı bir kayaya tırmanıp güneşin doğuşunu beklediğini anlatır. Werner Heisenberg 5 Aralık 1901'de Würzburg'da doğmuştu; kuantum mekaniği o gece doğdu.
+
+## Bilemeyiz, çünkü yok
+
+İki yıl sonra asıl sarsıcı sonucu çıkardı. Bir parçacığın konumunu ne kadar kesin belirlerseniz momentumu o kadar belirsizleşir; ikisinin belirsizlikleri çarpımı belli bir sabitin altına inemez. İlk açıklaması ölçmenin rahatsız edici olduğuydu: Elektronu görmek için ona ışık tutarsınız, ışık onu iter. Bohr itiraz etti ve Heisenberg kabul etti: Mesele ölçümün beceriksizliği değildir. Parçacığın aynı anda kesin bir konumu ve kesin bir momentumu yoktur.
+
+Felsefe için bu, Laplace'ın rüyasının sonudur. Laplace, evrendeki bütün parçacıkların konum ve hızını bilen bir zekânın geleceği de geçmişi de hesaplayabileceğini söylemişti. Heisenberg'in cevabı kısadır: Nedensellik yasasının keskin biçiminde yanlış olan sonuç değil, öncüldür. Şimdiki durumu bütün belirlenimleriyle bilemeyiz; ilkece.
+
+Olgunluk yıllarında yazdığı *Fizik ve Felsefe*'de (1958) yorumunu Aristoteles'in diliyle verir. Ölçülmemiş kuantum durumu bir olgu değil bir imkândır, *potentia*; gözlem onu edimselleştirir. Atomlar, der, şeyler ve olgular dünyasını değil, olanaklar dünyasını oluşturur. Einstein bu resmi hiç kabul etmedi; [Weyl](/haber/felsefe-tarihinde-bugun-9-kasim-hermann-weyl) ve Bohr'la süren tartışma yirminci yüzyıl bilim felsefesinin omurgasıdır.
+
+## Kopenhag, 1941
+
+Heisenberg'in hayatının ikinci belirsizliği ahlakidir. Nazi Almanyası'nda kaldı ve savaş sırasında atom araştırmalarını yönetti. Eylül 1941'de işgal altındaki Kopenhag'a gidip eski hocası Bohr'la yürüyüşe çıktı. O yürüyüşte ne söylendiği bilinmiyor. Heisenberg sonradan fizikçilerin bomba yapmama konusunda anlaşabileceğini ima etmek istediğini söyledi; Bohr, Almanların bomba üzerinde çalıştığını ve kazanacaklarına inandıklarını anladığını. Dostlukları o gün bitti.
+
+Savaştan sonra İngiltere'de Farm Hall'da gizlice dinlenen Alman fizikçilerin kayıtları, Hiroşima haberini duyduğunda Heisenberg'in bombanın nasıl yapıldığını ilk anda anlayamadığını gösterir. Bombayı yapmadı; yapmak isteyip istemediği sorusu, onun ilkesine yakışır biçimde, iki cevabı aynı anda taşıyor.
+
+## Ankara, 1934
+
+5 Aralık'ın Türkiye'deki kaydı başka türden bir kesinliktir. 1934'te bugün Meclis, anayasa ve seçim kanununu değiştirerek kadınlara milletvekili seçme ve seçilme hakkını tanıdı. Fransa'da kadınlar bu hakkı 1944'te, İtalya'da 1946'da, İsviçre'de 1971'de elde etti. Ertesi yılki seçimde on yedi kadın Meclis'e girdi.
+
+Yurttaşlığın kimleri kapsadığı sorusu siyaset felsefesinin en eski sorusudur ve cevabı hiçbir yerde kendiliğinden genişlemedi. [Mary Wollstonecraft'tan](/haber/felsefe-tarihinde-bugun-10-eylul-bataille-wollstonecraft-virilio) beri söylenen, aklın cinsiyeti olmadığıydı; bunu yasaya yazmak bir buçuk yüzyıl aldı. Bugün, evrenin en küçük ölçeğinde kesinliğin sınırını bulan adamın doğum günü ile bir toplumun yurttaşlık tanımını kesin biçimde genişlettiği gün aynı tarihe düşüyor.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 4 Aralık: Hobbes ve Arendt, korkudan ve başlangıçtan iki siyaset",
+    slug: "felsefe-tarihinde-bugun-4-aralik-hobbes-arendt",
+    summary:
+      "4 Aralık 1679'da Thomas Hobbes doksan bir yaşında, 1975'te Hannah Arendt daktilosunda yarım bir sayfayla öldü. Biri siyaseti ölüm korkusundan, öteki insanların birlikte yeni bir şey başlatma yetisinden türetti. Aynı günün iki ölüsü, devletin ne için var olduğu sorusuna verilmiş en uzak iki cevabı temsil ediyor.",
+    seoTitle: "4 Aralık: Thomas Hobbes'un (1679) ve Hannah Arendt'in (1975) ölümü",
+    metaDescription:
+      "Felsefe tarihinde 4 Aralık: Hobbes ve Arendt öldü. Leviathan, doğa durumu ve korku; iktidar ile şiddet ayrımı, doğumluluk, Zihnin Yaşamı'nın yarım kalan üçüncü cildi.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Hobbes%20(portrait).jpg?width=1600",
+    imageCredit: "Thomas Hobbes · John Michael Wright'ın portresi (1669-1670 dolayları) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://plato.stanford.edu/entries/hobbes-moral/",
+    publishedAt: "2026-12-03T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "demokrasi", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Hobbes's Moral and Political Philosophy", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/hobbes-moral/", primary: true },
+      { title: "Hannah Arendt", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/arendt/" },
+    ],
+    content: `Thomas Hobbes kendi doğumunu şöyle anlatır: 1588 baharında İspanyol Armadası'nın İngiltere'ye yaklaştığı haberi gelince annesi korkudan erken doğum yapmış; "korku ile ben ikiz doğduk". Doksan bir yıl sonra, 4 Aralık 1679'da, hamisi Devonshire ailesinin malikânesinde öldü. Son sözleri olarak aktarılan cümle ona yakışır: Karanlıkta büyük bir sıçrayış yapmak üzereyim.
+
+Hannah Arendt 4 Aralık 1975 akşamı New York'taki evinde, konuklarıyla kahve içerken kalp krizinden öldü. Altmış dokuz yaşındaydı. Daktilosunda bir kâğıt takılıydı: *Zihnin Yaşamı*'nın üçüncü cildinin başlığı, "Yargı", ve iki epigraf. Gerisi boştu.
+
+## Korkudan devlet
+
+Hobbes İngiliz İç Savaşı'nın filozofudur. Kralın başının kesildiğini gördü, on bir yıl Paris'te sürgünde yaşadı ve 1651'de *Leviathan*'ı yayımladı. Yöntemi geometridendir: İnsanı en basit parçalarına ayır, sonra toplumu onlardan kur.
+
+Devletin olmadığı durumu düşünün. İnsanlar güç ve akıl bakımından kabaca eşittir; en zayıf olan bile en güçlüyü uykusunda öldürebilir. Kaynaklar kıt, güven yok. Böyle bir durumda saldırmak akılcıdır, çünkü öteki de saldırabilir. Sonuç herkesin herkesle savaşıdır ve o ünlü cümle: İnsan hayatı yalnız, yoksul, kötü, vahşi ve kısa olur. Çıkış, herkesin kendini yönetme hakkını tek bir egemene devretmesidir. Egemenin yetkisi neredeyse sınırsızdır, çünkü sınırlı bir egemen iç savaşa açık kapı bırakır.
+
+Hobbes'ta siyasetin temeli ortak bir iyi değildir, ortak bir kötüdür: şiddetli ölüm korkusu. Devlet bir erdem okulu sayılmaz; bir sigortadır. Bu soğukluk onu hem krallara hem cumhuriyetçilere hem kiliseye düşman etti. Ama sözleşme fikri, yani otoritenin Tanrı'dan değil yönetilenlerin rızasından geldiği düşüncesi, ondan Locke'a, Rousseau'ya ve [Rawls'a](/haber/felsefe-tarihinde-bugun-24-kasim-spinoza-rawls-darwin) geçti.
+
+## Başlangıçtan iktidar
+
+Arendt totaliter devleti içeriden görmüş, 1933'te Almanya'dan kaçmış, on sekiz yıl vatansız yaşamıştı. Hobbes'un devletinin vardığı yeri bildiğini düşünüyordu. *Totalitarizmin Kaynakları*'nda Hobbes'u burjuvazinin filozofu olarak okur: Güvenlik karşılığında siyasetten vazgeçen, kamusal dünyayı egemene bırakıp özel çıkarına çekilen insanın.
+
+Kendi cevabı kavramları ayırmakla başlar. Şiddet ile iktidar aynı şey değildir, hatta karşıttır. Şiddet araçlara dayanır ve tek kişi onu kullanabilir. İktidar ise insanlar birlikte eylediğinde ortaya çıkar ve dağıldıklarında kaybolur; kimsenin mülkü olamaz. Bir rejim şiddete ne kadar çok başvuruyorsa iktidarı o kadar azalmıştır.
+
+Siyasetin kaynağı da korku olamaz. Arendt onu [Augustinus'tan aldığı](/haber/felsefe-tarihinde-bugun-13-kasim-augustinus-dogum-zaman) bir fikre bağlar: Her doğumla dünyaya yeni bir başlangıç girer ve eylemek, öngörülemeyen bir şeyi başlatma yetisidir. Hobbes'un insanı ölümlü olduğu için siyaset yapar; Arendt'inki doğmuş olduğu için.
+
+## İki yarım iş
+
+Hobbes haklı çıktığı yerde ürkütücüdür: Devletin çöktüğü her yerde, Suriye'den Sudan'a, doğa durumu betimlemesi bir haber metni gibi okunur. Arendt haklı çıktığı yerde umut verir: Silahsız kalabalıkların rejimleri devirdiği anlar onun ayrımını doğrular.
+
+[14 Ekim'de doğum gününde](/haber/felsefe-tarihinde-bugun-14-ekim-hannah-arendt) Arendt'in hayatını anlatmıştık. Ölüm gününde daktilodaki o boş sayfayı hatırlamak yeter. Düşünmeyi ve istemeyi yazmış, yargıya gelmişti: Kuralın bulunmadığı yerde doğruyu yanlıştan ayırma yetisi. Eichmann'da eksik bulduğu şey buydu. Kitabı yazamadı; soruyu bize bıraktı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 3 Aralık: İlk kalp nakli ve ölümün yeniden tanımlanması",
+    slug: "felsefe-tarihinde-bugun-3-aralik-ilk-kalp-nakli-olumun-tanimi",
+    summary:
+      "3 Aralık 1967'de Cape Town'da Christiaan Barnard, trafik kazasında beyni ölmüş genç bir kadının atan kalbini başka bir insanın göğsüne yerleştirdi. Ameliyat tıbbın sorusunu çözerken felsefenin sorusunu açtı: İnsan ne zaman ölmüş sayılır? Bir yıl içinde ölümün tanımı değişti; Hans Jonas buna karşı çıkan ilk seslerden oldu.",
+    seoTitle: "3 Aralık 1967: İlk kalp nakli — beyin ölümü, ölü verici kuralı ve Hans Jonas",
+    metaDescription:
+      "Felsefe tarihinde 3 Aralık: Christiaan Barnard'ın ilk kalp nakli (1967). Denise Darvall ve Louis Washkansky, 1968 Harvard Komitesi, beyin ölümü ölçütü, Hans Jonas'ın itirazı ve biyoetiğin doğuşu.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Christiaan%20Barnard%201968.jpg?width=1600",
+    imageCredit: "Christiaan Barnard, 1968 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://plato.stanford.edu/entries/death-definition/",
+    publishedAt: "2026-12-02T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "teknoloji-felsefesi", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "The Definition of Death", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/death-definition/", primary: true },
+    ],
+    content: `2 Aralık 1967 öğleden sonra, Cape Town'da yirmi beş yaşındaki Denise Darvall annesiyle pastaneden çıkarken bir otomobilin altında kaldı. Annesi olay yerinde öldü. Denise, Groote Schuur Hastanesi'ne getirildiğinde kafatası kırılmıştı ve beyni işlev görmüyordu; kalbi atıyordu. Aynı hastanede elli dört yaşındaki bakkal Louis Washkansky, iflas etmiş kalbiyle ölümü bekliyordu. Denise'in babası birkaç dakika düşündü ve izin verdi.
+
+3 Aralık sabahına karşı cerrah Christiaan Barnard nakli tamamladı. Yeni kalp elektrik verilince atmaya başladı. Washkansky on sekiz gün yaşadı ve zatürreden öldü. O on sekiz günde dünya basını hastanenin önünde kamp kurdu.
+
+## Kalp atarken ölmek
+
+Ameliyatın teknik yanı birkaç yıldır hazırdı. Asıl engel hukuki ve kavramsaldı. Yüzyıllardır ölüm, kalbin ve solunumun durmasıyla tanımlanıyordu. Ama durmuş bir kalp nakil için işe yaramaz. İşe yarayan kalp atan kalptir ve onu çıkardığınızda, eski tanıma göre, canlı bir insanı öldürmüş olursunuz.
+
+Barnard bu ikilemi şöyle aştı: Solunum cihazını kapattı ve kalbin durmasını bekledi; sonra çıkardı. Yıllar sonra kardeşi, kalbi durdurmak için potasyum verildiğini açıkladı. Tıp, ne yaptığını tam söyleyemeyeceği bir işi yapmıştı.
+
+Çözüm sekiz ay sonra Harvard'dan geldi. Bir komite "geri dönüşsüz koma"yı yeni bir ölüm ölçütü olarak tanımladı: Beynin bütün işlevleri kalıcı olarak durmuşsa, kalp makineye bağlı atıyor olsa da kişi ölmüştür. Raporun gerekçesi açık sözlüdür. İki neden sayar: Yoğun bakım yataklarını dolduran umutsuz hastaların yükü ve organ nakli için eskimiş ölüm ölçütlerinin yol açtığı tartışma.
+
+## Jonas'ın itirazı
+
+Filozof Hans Jonas iki yıl sonra "Akıntıya Karşı" başlıklı bir yazıyla karşı çıktı. İtirazı tanımın kendisinden çok gerekçesineydi. Ölümün ne olduğu sorusuna, ölü bedenden ne elde etmek istediğimize bakarak cevap veremeyiz. Yaşam ile ölüm arasındaki sınırı kesin olarak bilmiyorsak, kuşkuyu yaşamdan yana kullanmalıyız. Solunum cihazını kapatmak başka şeydir; hastanın artık geri dönmeyeceğini kabul edip onu bırakmaktır. Bedeni sıcak, kalbi atarken ona ölü deyip bir organ deposu gibi davranmak ise bambaşka bir şeydir.
+
+Jonas tartışmayı kaybetti. Beyin ölümü dünyanın hemen her yerinde yasal ölçüt oldu ve on binlerce hayat bu sayede kurtuldu. Ama sorduğu soru kapanmadı. Bugün bile felsefeciler üç ayrı cevabı savunuyor: Ölüm organizmanın bütün olarak işleyişinin durmasıdır; ölüm bütün beynin ölümüdür; ölüm kişiyi kişi yapan şeyin, bilincin geri dönmemek üzere kaybıdır. Sonuncusu kabul edilirse kalıcı bitkisel durumdaki hastalar da ölmüş sayılır ve çok az kişi bu sonucu üstlenmek ister.
+
+## Kalbin yeri
+
+Ameliyatın bir de simgesel şoku vardı. Aristoteles için kalp ruhun merkeziydi; beyin kanı soğutan bir organdı. Dilimiz hâlâ ona göre konuşur: kalpten sevmek, kalbi kırılmak. Washkansky uyandığında kendini "yeni Frankenstein" diye tanıttı; gazeteciler başka birinin kalbiyle yaşamanın nasıl bir şey olduğunu sordu. Ne hissettiği kayıtlarda yok, ama Washkansky olarak uyandığı kesindi. Kişiliğin kalpte durmadığı, bir düşünce deneyiyle değil bir ameliyatla gösterilmiş oldu.
+
+Biyoetik bir disiplin olarak o yılların ürünüdür. İlk kalp nakli, diyaliz makinelerinin kime verileceğine karar veren kurullar ve hastanın rızası üzerine davalar, hekimin "elimden geleni yaparım" ahlakının yetmediğini gösterdi. Teknik bir şeyi mümkün kıldığında, onun yapılıp yapılmayacağı sorusu tekniğin içinden cevaplanamaz. [Jonas sonradan bu düşünceyi](/haber/felsefe-tarihinde-bugun-2-aralik-ilk-zincirleme-tepkime-sorumluluk) bütün bir sorumluluk etiğine genişletecekti.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 2 Aralık: İlk zincirleme tepkime ve sorumluluğun yeni ölçeği",
+    slug: "felsefe-tarihinde-bugun-2-aralik-ilk-zincirleme-tepkime-sorumluluk",
+    summary:
+      "2 Aralık 1942'de Chicago'da bir stadyumun altındaki squash salonunda Enrico Fermi ve ekibi, kendi kendini sürdüren ilk nükleer zincirleme tepkimeyi başlattı. O öğleden sonra insan, türünü yok edebilecek bir gücü ilk kez eline aldı. Günther Anders ve Hans Jonas, ahlakın bu ölçekte bir güç için yazılmadığını söyleyen ilk filozoflardı.",
+    seoTitle: "2 Aralık 1942: İlk nükleer zincirleme tepkime — Fermi, Anders, Jonas ve sorumluluk etiği",
+    metaDescription:
+      "Felsefe tarihinde 2 Aralık: Chicago Pile-1 ve ilk zincirleme tepkime (1942). Szilard'ın uyarısı, Günther Anders'in Prometheusçu uçurumu, Hans Jonas'ın Sorumluluk İlkesi ve Russell-Einstein Manifestosu.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Stagg%20Field%20reactor.jpg?width=1600",
+    imageCredit: "Chicago Pile-1'in çizimi, Stagg Field, 1942 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://pugwash.org/1955/07/09/statement-manifesto/",
+    publishedAt: "2026-12-01T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "teknoloji-felsefesi", "risk"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "The Russell-Einstein Manifesto (1955)", publisher: "Pugwash Conferences on Science and World Affairs", url: "https://pugwash.org/1955/07/09/statement-manifesto/", primary: true },
+    ],
+    content: `Chicago Üniversitesi'nin kullanılmayan futbol stadyumunun tribünleri altında bir squash salonu vardı. 1942 sonbaharında oraya kırk beş bin grafit tuğla ve tonlarca uranyum taşındı; işçiler arasında işsiz kalmış lise öğrencileri de bulunuyordu. 2 Aralık Çarşamba öğleden sonra saat üç buçuğa doğru Enrico Fermi son kontrol çubuğunun çekilmesini istedi. Sayaçların tıkırtısı kesintisiz bir uğultuya dönüştü. Fermi sürgülü cetveline baktı ve gülümsedi: Tepkime kendi kendini sürdürüyor.
+
+Dört buçuk dakika sonra çubukları geri ittirdi. Birisi kâğıt bardaklarda Chianti dağıttı. Washington'a şifreli bir telefon edildi: İtalyan denizci yeni dünyaya ayak bastı.
+
+Zincirleme tepkime fikrini dokuz yıl önce Londra'da bir yaya geçidinde bulan Leo Szilard da oradaydı. Herkes gittikten sonra Fermi'nin elini sıktı ve şunu söylediğini yazar: Bugün insanlık tarihine kara bir gün olarak geçecek.
+
+## Hayal edemediğimizi yapabiliyoruz
+
+Otuz iki ay sonra Hiroşima geldi. Felsefenin bu olaya verdiği ilk ciddi cevap, Husserl'in öğrencisi ve Hannah Arendt'in ilk kocası Günther Anders'ten çıktı. *İnsanın Eskimişliği*'nde (1956) "Prometheusçu uçurum" dediği şeyi tarif eder: Yapabildiğimiz ile tasarlayabildiğimiz arasındaki açıklık. Bir insanı öldürmenin ne demek olduğunu hayal edebiliriz ve bu yüzden pişmanlık duyabiliriz. Yüz bin insanı bir düğmeyle öldürmenin ne demek olduğunu hayal edemeyiz; duygularımız o ölçekte çalışmaz. Düğmeye basan, kötü biri olmak zorunda değildir; yalnızca işini yapan biridir. Anders, Hiroşima'ya hava raporu veren pilot Claude Eatherly ile yıllarca mektuplaştı; Eatherly ülkesinde kahraman sayılırken vicdan azabından hastaneye yatmıştı.
+
+## Yeni bir buyruk
+
+Hans Jonas aynı sezgiyi sistemli bir etiğe çevirdi. *Sorumluluk İlkesi* (1979) şu saptamayla başlar: Geleneksel ahlakın bütün kuralları, eylemin sonuçlarının yakın çevrede ve kısa sürede kaldığı bir dünya için yazılmıştır. Komşuna zarar verme, yalan söyleme, sözünü tut. Bunların hiçbiri, eyleminin sonuçları bin yıl sürecek ya da bütün türü ilgilendirecek bir faile ne yapacağını söylemez.
+
+Jonas Kant'ın buyruğunu yeniden yazar: Öyle eyle ki eyleminin sonuçları yeryüzünde gerçek bir insan hayatının sürmesiyle bağdaşsın. Buradan bir yöntem kuralı çıkar: Belirsizlik durumunda kötü tahmine iyi tahminden daha çok ağırlık ver. Kaybedilecek olan her şeyse, küçük bir olasılık bile yeterince büyüktür. Bugün iklim politikasında "ihtiyat ilkesi" adıyla anılan düşünce ve yapay zekâ güvenliği tartışmalarının temel sezgisi buradan gelir.
+
+## Bilginin geri alınamazlığı
+
+1955'te Bertrand Russell ile ölümünden günler önce imzalayan Einstein, ortak bir bildiri yayımladı. En çok alıntılanan cümlesi bir filozofun değil, bir insanın cümlesidir: İnsanlığınızı hatırlayın, gerisini unutun. Bildiri bilim insanlarını, ürettikleri bilginin kullanımından sorumlu tutan Pugwash hareketini başlattı.
+
+2 Aralık 1942'nin felsefi dersi, bilginin geri alınamaz oluşudur. O öğleden sonradan önce nükleer silah bir olasılıktı; sonra bir mühendislik problemi oldu. Fermi çubukları geri itti, ama bilgiyi geri itmenin bir yolu yoktu. Her yeni güçlü teknoloji aynı soruyu yeniden sorduruyor: Bir şeyin yapılabileceğini öğrenmek ile onu yapmak arasında gerçekten bir aralık var mı ve o aralıkta kim duruyor?
+
+Aynı gün 1814'te Charenton akıl hastanesinde Marquis de Sade öldü. Aydınlanma'nın doğayı tek ölçü sayan ahlakını en uç sonucuna, güçlünün her şeyi yapabileceği sonucuna götürmüştü. Adorno ile Horkheimer onu aklın karanlık ikizi olarak okudular. Stadyumun altındaki grafit yığını ile Sade'ın romanları arasındaki mesafe sanıldığı kadar büyük olmayabilir.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 1 Aralık: Rosa Parks ve sivil itaatsizliğin felsefesi",
+    slug: "felsefe-tarihinde-bugun-1-aralik-rosa-parks-sivil-itaatsizlik",
+    summary:
+      "1 Aralık 1955 akşamı Alabama'nın Montgomery kentinde terzi Rosa Parks, otobüste yerini beyaz bir yolcuya vermeyi reddetti. Bir kişinin 'hayır'ı 381 günlük bir boykota, o da bir yüksek mahkeme kararına dönüştü. Adaletsiz yasaya uymama hakkı var mı? Thoreau, King, Rawls ve Arendt'in cevapları.",
+    seoTitle: "1 Aralık 1955: Rosa Parks — sivil itaatsizlik, Thoreau, King, Rawls ve Arendt",
+    metaDescription:
+      "Felsefe tarihinde 1 Aralık: Rosa Parks'ın direnişi (1955) ve Montgomery otobüs boykotu. Thoreau'nun Sivil İtaatsizlik'i, King'in Birmingham Hapishanesi'nden Mektup'u, Rawls'un tanımı ve Arendt'in itirazı.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Rosa%20Parks%201955.jpg?width=1600",
+    imageCredit: "Rosa Parks, 1955 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://plato.stanford.edu/entries/civil-disobedience/",
+    publishedAt: "2026-11-30T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "hukuk-felsefesi", "demokrasi", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Civil Disobedience", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/civil-disobedience/", primary: true },
+    ],
+    content: `Hikâye çoğu zaman yanlış anlatılır: Yorgun bir terzi, ayakları ağrıdığı için kalkmamış. Rosa Parks bunu düzeltmek için yıllarca uğraştı. Kırk iki yaşındaydı, yaşlı sayılmazdı ve o gün her günkünden yorgun değildi. Yorulduğu tek şey, kendi deyişiyle, boyun eğmekti.
+
+1 Aralık 1955 akşamı Montgomery'de işten çıkıp otobüse bindi ve "renkliler" için ayrılmış bölümün ilk sırasına oturdu. Beyazlara ayrılan sıralar dolunca şoför dört siyah yolcuya kalkmalarını söyledi. Üçü kalktı. Parks pencere kenarına kaydı ve oturmaya devam etti. Şoför polis çağıracağını söyledi. Cevabı kısaydı: Çağırabilirsiniz.
+
+Kendiliğinden bir öfke anı da değildi. Parks on iki yıldır yerel yurttaş hakları örgütünün sekreteriydi; o yaz şiddetsiz direniş üzerine bir eğitime katılmıştı. Kentin siyah önderleri aylardır dava açılabilecek bir olay bekliyordu. Dört gün sonra boykot başladı ve sözcülüğüne yirmi altı yaşında bir vaiz seçildi: Martin Luther King. Kırk bin kişi 381 gün boyunca işe yürüdü. Sonunda Yüksek Mahkeme otobüslerdeki ayrımı anayasaya aykırı buldu.
+
+## Yasaya karşı vicdan
+
+Parks'ın yaptığı şeyin adını bir asır önce Henry David Thoreau koymuştu. 1846'da, köleliği sürdüren ve Meksika'yla savaşan bir devlete vergi vermeyi reddettiği için bir gece hapis yattı ve "Sivil İtaatsizlik"i yazdı. Tezi keskindir: Yurttaş vicdanını bir an için bile yasa koyucuya devretmemelidir; önce insanız, sonra uyruk. Adaletsiz bir yasanın sizi başkasına haksızlığın aracı yaptığı yerde, yasayı çiğneyin.
+
+King 1963'te Birmingham hapishanesinden yazdığı mektupta soruyu felsefi geleneğe bağlar. Yasaya uymayı savunurken bazı yasaları çiğnemek tutarsız değil midir? Cevabı Augustinus'tan gelir: Adil olmayan yasa, yasa değildir. Ölçütü de verir: İnsan kişiliğini yücelten yasa adildir, alçaltan adaletsiz. Ama ekler: Adaletsiz yasayı çiğneyen bunu açıkça, sevgiyle ve cezasını kabul etmeye hazır olarak yapmalıdır. Böyle yapan, yasaya en yüksek saygıyı gösteriyordur.
+
+## Rawls'un tanımı, Arendt'in itirazı
+
+[John Rawls](/haber/felsefe-tarihinde-bugun-24-kasim-spinoza-rawls-darwin) *Bir Adalet Kuramı*'nda King'in pratiğini bir tanıma dönüştürdü. Sivil itaatsizlik, yasada ya da politikada değişiklik amaçlayan, kamuya açık, şiddetsiz, vicdani ama siyasi bir yasa çiğneme eylemidir; yasaya sadakat sınırları içinde kalır, çünkü eylemci cezayı kabul eder. Rawls için bu, büyük ölçüde adil bir toplumun kendini düzeltme mekanizmasıdır: Çoğunluğun adalet duygusuna yapılmış bir çağrı.
+
+[Hannah Arendt](/haber/felsefe-tarihinde-bugun-4-aralik-hobbes-arendt) 1970'te başka bir yerden baktı. Thoreau'yu örnek almak yanıltıcıdır, der; onun derdi kendi vicdanını temiz tutmaktı ve vicdan siyaset dışıdır, yalnızca "ben buna katılamam" der. Sivil itaatsizlik ise tek kişinin işi olamaz. Ortak bir kanıyla birleşmiş bir azınlığın birlikte eylemesidir ve Amerikan geleneğindeki gönüllü birliklerin en yeni biçimidir. Parks tek başına oturdu; ama onu tarihe geçiren, ertesi sabah otobüse binmeyen kırk bin kişiydi.
+
+## Sınır soruları
+
+Tanımın her öğesi bugün tartışılıyor. Eylem şiddetsiz olmak zorunda mı, mala verilen zarar şiddet sayılır mı? Eylemci cezayı kabul etmeli mi, yoksa adaletsiz bir düzenin cezasından kaçmak da meşru mu? Sızıntı yapan görevli, yol kapatan iklim eylemcisi bu tanıma girer mi? Rawls'un varsaydığı "büyük ölçüde adil toplum" yoksa ne olacak?
+
+Parks işini kaybetti, tehdit edildi ve Montgomery'den taşınmak zorunda kaldı. 2005'te öldüğünde naaşı Kongre binasının kubbesi altında, daha önce yalnızca devlet adamlarına tanınan bir onurla halkın ziyaretine açıldı. Yasayı çiğneyen bir yurttaşa yasanın evinde saygı gösterilmesi, King'in iddiasının geç gelen kabulüdür: Bazen yasaya en büyük hizmeti, ona uymayan yapar.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 30 Kasım: Oscar Wilde'ın ölümü ve Swift'in kitap yazan makinesi",
+    slug: "felsefe-tarihinde-bugun-30-kasim-oscar-wilde-jonathan-swift",
+    summary:
+      "30 Kasım 1900'de Paris'te ucuz bir otel odasında ölen Oscar Wilde, salon nüktelerinin ardında ciddi bir estetik kuramı bırakmıştı: Hayat sanatı taklit eder. Aynı gün 1667'de doğan Jonathan Swift ise Gulliver'in Gezileri'nde, sözcükleri rastgele birleştirerek kitap yazan bir makine hayal etmişti.",
+    seoTitle: "30 Kasım: Oscar Wilde'ın ölümü (1900) ve Jonathan Swift'in doğumu (1667)",
+    metaDescription:
+      "Felsefe tarihinde 30 Kasım: Oscar Wilde öldü, Jonathan Swift doğdu. Yalanın Çöküşü, Eleştirmen Olarak Sanatçı, Sosyalizmde İnsan Ruhu, De Profundis; Lagado Akademisi'nin kitap yazan makinesi ve Alçakgönüllü Bir Öneri.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Oscar%20Wilde%20Sarony.jpg?width=1600",
+    imageCredit: "Oscar Wilde, New York, 1882 · Fotoğraf: Napoleon Sarony · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://www.britannica.com/biography/Oscar-Wilde",
+    publishedAt: "2026-11-29T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "estetik", "etik", "yapay-zeka"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Oscar Wilde", publisher: "Encyclopaedia Britannica", url: "https://www.britannica.com/biography/Oscar-Wilde", primary: true },
+      { title: "Jonathan Swift", publisher: "Encyclopaedia Britannica", url: "https://www.britannica.com/biography/Jonathan-Swift" },
+    ],
+    content: `Paris'te, Sen'in sol yakasında bir otelin birinci katındaki odada duvar kâğıdı çirkin bir kahverengiydi. Oscar Wilde son haftalarında dostlarına şöyle dediğini aktarırlar: Duvar kâğıdıyla ölümüne bir düello yapıyoruz; ya o gidecek ya ben. 30 Kasım 1900'de, kırk altı yaşında, menenjitten öldü. Otel faturasını bir dostu ödedi.
+
+Beş yıl önce Londra'nın en parlak oyun yazarıydı. Genç bir lordla ilişkisi yüzünden açılan davalar sonunda iki yıl kürek cezasına çarptırıldı; hapisten iflas etmiş, hasta ve adını değiştirmiş olarak çıktı.
+
+## Hayat sanatı taklit eder
+
+Wilde'ı nükteci diye bilmek, onu okumamış olmaktır. 1889'da yazdığı "Yalanın Çöküşü" bir diyalogdur ve Platon'dan beri süren bir varsayımı tersine çevirir. Sanat hayatı taklit etmez; hayat sanatı taklit eder. Londra'nın sisleri hep vardı, ama kimse onları görmüyordu; ressamlar boyadıktan sonra insanlar sisi görmeye başladı. Bir şeyi görmek ona bakmaktan farklıdır ve güzelliğini görene kadar hiçbir şeyi görmüş sayılmayız.
+
+Bu bir paradoks gibi söylenmiştir ama ciddi bir bilgi kuramıdır: Algı çıplak olamaz, onu biçimlendiren kalıplar vardır ve o kalıpları sanat üretir. Yirminci yüzyılda sanat tarihçisi Gombrich'in ve felsefeci Nelson Goodman'ın dikkatle kurduğu tezin erken ve zarif bir ifadesi.
+
+İkinci büyük denemesi "Eleştirmen Olarak Sanatçı" daha da ileri gider. Eleştiri, eserin hizmetçisi olmaz; kendi başına bir yaratımdır ve yapıtı yazarının hiç düşünmediği anlamlarla zenginleştirir. [Barthes'ın yazarın ölümünü](/haber/felsefe-tarihinde-bugun-12-kasim-roland-barthes) ilan etmesine yetmiş yedi yıl vardı.
+
+Siyaseti de şaşırtır. "Sosyalizmde İnsan Ruhu"nda özel mülkiyetin kaldırılmasını savunur; ama gerekçesi eşitlik olmaz, bireyselliktir. Yoksulluk insanları başkalarının ihtiyaçlarıyla uğraşmaya mahkûm eder; mülkiyet de sahiplerini sahip olduklarıyla uğraşmaya. Makineler pis işleri yaptığında herkes nihayet kendisi olabilecektir. Otoriter sosyalizmi ise açıkça reddeder: Herkesin herkesi denetlediği bir düzen, eskisinden beter olur.
+
+Hapishaneden yazdığı uzun mektup *De Profundis* başka bir sestir. Acıyı küçümsemiş adam, acının insanı derinleştiren tek şey olduğunu yazar. Estetik hayatın sınırına varmıştır; [Kierkegaard'ın evrelerini](/haber/felsefe-tarihinde-bugun-11-kasim-kierkegaard-olum) hiç okumadan yaşamıştır.
+
+## Dublin, 1667
+
+Aynı gün, iki yüz otuz üç yıl önce, yine bir Dublinli doğdu. Jonathan Swift'in en ünlü denemesi 1729 tarihli "Alçakgönüllü Bir Öneri"dir: İrlanda'nın yoksulluğuna çözüm olarak yoksul çocukların bir yaşında semirtilip zenginlere yemek olarak satılmasını, soğukkanlı bir iktisatçı diliyle ve maliyet hesaplarıyla önerir. Metin, insanları rakama indirgeyen akıl yürütmenin vardığı yeri gösterir; fayda hesabının felsefi eleştirisi bundan iyi yazılmamıştır.
+
+*Gulliver'in Gezileri*'nin üçüncü kitabı bugün ayrı bir dikkatle okunmalı. Gulliver, Lagado Akademisi'nde bir profesörün icadını görür: Üzerinde dilin bütün sözcükleri yazılı küçük tahta küplerden oluşan dev bir çerçeve. Öğrenciler kolları çevirir, küpler döner ve rastgele sözcük dizileri oluşur. Anlamlı görünen üç dört sözcük yan yana gelince kâtipler yazıya geçirir. Profesör bu yöntemle en cahil kişinin bile hiç zekâ ve çalışma gerekmeden felsefe, şiir, siyaset, hukuk ve matematik kitapları yazabileceğini söyler.
+
+Swift'in hedefi [Llull'un çarkları](/haber/ramon-llull-mirasi-yapay-zeka-caginda-universite-barselona) ve Leibniz'in hesaplanabilir düşünce hayaliydi. Üç yüzyıl sonra çerçeve yapıldı; küpler rastgele dönmüyor, hangi sözcüğün hangisinden sonra geleceğini öğrenmiş durumda. Swift'in alayının hâlâ geçerli olup olmadığı, [bu günlerin en çok tartışılan sorusu](/haber/yapay-zeka-felsefe-yapabilir-mi-filozoflar-modelleri-egitmeli-mi).
+
+Wilde'ın bir cümlesi iki Dublinliyi birleştirir: Bir fikir tehlikeli değilse fikir adını hiç hak etmez.`,
+  },
+  {
     title: "Gayatri Chakravorty Spivak: Ötekinin Sesini Kim Duyuyor? Postkolonyal Düşüncenin En Zorlu Sorularından Biri",
     slug: "gayatri-chakravorty-spivak-madun-konusabilir-mi-otekinin-sesi",
     summary:
@@ -41169,6 +41668,114 @@ export const books: SeedBook[] = [
  * Tarihi geçmiş etkinlikler silinmez; arayüz onları "geçmiş" olarak listeler.
  */
 export const events: SeedEvent[] = [
+  {
+    title: "Embodiment and Cognition in Hegel's Philosophy of Mind",
+    slug: "hegel-embodiment-cognition-luksemburg-2026",
+    summary:
+      "Hegel'in tin felsefesinde bedenlenme ve biliş üzerine çalıştay. 7 Aralık 2026, Lüksemburg Üniversitesi.",
+    description: `Hegel'in tin felsefesinde bedenlenme ve biliş üzerine çalıştay. 7 Aralık 2026, Lüksemburg Üniversitesi.`,
+    kind: "CALISTAY",
+    organizer: "Lüksemburg Üniversitesi",
+    topic: "Hegel, zihin felsefesi",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-07T00:00:00.000Z",
+    hasTime: false,
+    city: "Lüksemburg",
+    country: "Lüksemburg",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-05T05:30:00.000Z",
+  },
+  {
+    title: "Knowledge from the Margins",
+    slug: "knowledge-from-the-margins-maastricht-2026",
+    summary:
+      "Kenarda kalan bilgi biçimleri ve epistemik adalet üzerine etkinlik. 7 Aralık 2026, Maastricht Üniversitesi.",
+    description: `Kenarda kalan bilgi biçimleri ve epistemik adalet üzerine etkinlik. 7 Aralık 2026, Maastricht Üniversitesi.`,
+    kind: "KONFERANS",
+    organizer: "Maastricht Üniversitesi",
+    topic: "Toplumsal epistemoloji",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-07T00:00:00.000Z",
+    hasTime: false,
+    city: "Maastricht",
+    country: "Hollanda",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-05T05:31:00.000Z",
+  },
+  {
+    title: "Saul Smilansky'nin Paradoksal Etiği Üzerine Çalıştay",
+    slug: "smilansky-paradoksal-etik-calistayi-oxford-2026",
+    summary:
+      "Saul Smilansky'nin ahlak paradoksları üzerine çalışmalarını tartışan çalıştay. 7 Aralık 2026, Oxford.",
+    description: `Saul Smilansky'nin ahlak paradoksları üzerine çalışmalarını tartışan çalıştay. 7 Aralık 2026, Oxford.`,
+    kind: "CALISTAY",
+    organizer: "Oxford Üniversitesi",
+    topic: "Etik: ahlak paradoksları",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-07T00:00:00.000Z",
+    hasTime: false,
+    city: "Oxford",
+    country: "Birleşik Krallık",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-05T05:32:00.000Z",
+  },
+  {
+    title: "Beauty and Human Flourishing",
+    slug: "beauty-and-human-flourishing-nias-2026",
+    summary:
+      "Güzellik ile insanın iyi yaşamı arasındaki ilişki üzerine toplantı. 7 Aralık 2026, National Institute of Advanced Studies.",
+    description: `Güzellik ile insanın iyi yaşamı arasındaki ilişki üzerine toplantı. 7 Aralık 2026, National Institute of Advanced Studies.`,
+    kind: "KONFERANS",
+    organizer: "National Institute of Advanced Studies",
+    topic: "Estetik ve etik",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-07T00:00:00.000Z",
+    hasTime: false,
+    city: "Bengaluru",
+    country: "Hindistan",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-05T05:33:00.000Z",
+  },
+  {
+    title: "Negative Social Action: Silence, Salience, and the Politics of Absence",
+    slug: "negative-social-action-lmu-munih-2026",
+    summary:
+      "Susmanın, görünmezliğin ve yokluğun toplumsal ve siyasal anlamı üzerine çalıştay. 8 Aralık 2026, LMU Münih.",
+    description: `Susmanın, görünmezliğin ve yokluğun toplumsal ve siyasal anlamı üzerine çalıştay. 8 Aralık 2026, LMU Münih.`,
+    kind: "CALISTAY",
+    organizer: "Ludwig-Maximilians-Universität München",
+    topic: "Toplum felsefesi, dil felsefesi",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-08T00:00:00.000Z",
+    hasTime: false,
+    city: "Münih",
+    country: "Almanya",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-05T05:34:00.000Z",
+  },
+  {
+    title: "Philosophical Perspectives on Homelessness, Home-making and Belonging",
+    slug: "homelessness-home-making-belonging-uit-2026",
+    summary:
+      "Evsizlik, yuva kurma ve aidiyet üzerine felsefi bakışlar. 8 Aralık 2026, UiT Norveç Arktik Üniversitesi.",
+    description: `Evsizlik, yuva kurma ve aidiyet üzerine felsefi bakışlar. 8 Aralık 2026, UiT Norveç Arktik Üniversitesi.`,
+    kind: "KONFERANS",
+    organizer: "UiT – Norveç Arktik Üniversitesi",
+    topic: "Siyaset felsefesi, etik",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-08T00:00:00.000Z",
+    hasTime: false,
+    city: "Tromsø",
+    country: "Norveç",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-05T05:35:00.000Z",
+  },
   {
     title: "9. Uluslararası Sinema ve Felsefe Sempozyumu",
     slug: "sinema-ve-felsefe-sempozyumu-9-aralik-2026",
