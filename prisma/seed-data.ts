@@ -3116,6 +3116,435 @@ export const philosophers: SeedPhilosopher[] = [
 
 export const posts: SeedPost[] = [
   {
+    title: "Martha Nussbaum: İyi Bir Hayat Yaşamak Ne Demektir?",
+    slug: "martha-nussbaum-iyi-bir-hayat-kapasiteler-yaklasimi",
+    summary:
+      "Bir ülkenin zenginleşmesi, insanlarının daha iyi yaşadığını gösterir mi? Martha Nussbaum'un cevabı hayır: Önemli olan insanın neye sahip olduğu değil, sahip olduklarıyla gerçekte ne yapabildiği ve ne olabildiği. Kapasiteler yaklaşımı, on temel kapasite listesi, Aristoteles'ten devraldığı soru ve itirazlar.",
+    seoTitle: "Martha Nussbaum ve kapasiteler yaklaşımı: İyi bir hayat yaşamak ne demektir?",
+    metaDescription:
+      "Martha Nussbaum'un kapasiteler yaklaşımı: Amartya Sen ile ortak zemin, kapasite ve işlevsellik ayrımı, on temel insan kapasitesi, eşik fikri, Aristotelesçi kökler, paternalizm ve kültürel evrensellik itirazları.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Martha%20Nussbaum%20wikipedia%2010-10.jpg?width=1600",
+    imageCredit: "Martha Nussbaum · Wikimedia Commons",
+    featured: true,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/capability-approach/",
+    publishedAt: "2026-12-09T04:10:00.000Z",
+    authorSlug: "haber-merkezi",
+    categorySlug: "cagdas-filozoflar",
+    tagSlugs: ["etik", "siyaset-felsefesi", "toplumsal-cinsiyet", "kavram"],
+    philosopherSlugs: ["martha-nussbaum"],
+    sources: [
+      { title: "The Capability Approach", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/capability-approach/", primary: true },
+    ],
+    content: `Hindistan'ın kırsalında, 1990'ların sonunda, Martha Nussbaum kadın kooperatiflerini dolaşırken bir şey fark etti. İstatistiklerde bu kadınların durumu "iyileşiyordu": Bölgenin geliri artmış, okul sayısı çoğalmıştı. Ama aynı kadınlar okula gidemiyor, kendi adlarına toprak sahibi olamıyor, kocalarının şiddetinden kaçacak bir yer bulamıyordu. Kâğıt üzerinde hakları vardı. O hakları kullanacak hayatları yoktu.
+
+Nussbaum'un sonraki otuz yıllık çalışması bu aralığın, yani bir insana tanınan ile bir insanın yapabildiği arasındaki boşluğun felsefesidir.
+
+## Sahip olmak ile yapabilmek
+
+Kalkınmayı ölçmenin alışılmış yolu kişi başına düşen gelirdir. Nussbaum'un ve ondan önce iktisatçı Amartya Sen'in itirazı basit bir gözleme dayanır: Aynı gelir, farklı insanlar için farklı hayatlar demektir. Tekerlekli sandalye kullanan biri, aynı parayla, yürüyebilen komşusunun gidebildiği yerlere gidemez. Gebe bir kadının beslenme ihtiyacı, aynı gelirdeki bir erkeğinkiyle aynı değildir. Para bir araçtır; asıl soru, bu aracın bir insanı neye dönüştürebildiğidir.
+
+Sen bu soruyu ölçülebilir hâle getirdi; Birleşmiş Milletler'in İnsani Gelişme Endeksi onun fikrinden doğdu. Nussbaum ise soruyu felsefi bir temele oturttu ve bir adım ileri giderek bir liste yaptı. İki kavram arasındaki ayrım önemlidir. *Kapasite*, bir insanın gerçekten yapabileceği ya da olabileceği şeylerin alanıdır; *işlevsellik*, o alandan fiilen seçtiğidir. Oruç tutan ile aç kalan aynı işlevselliktedir: İkisi de yemiyor. Ama biri seçmiştir, öteki seçememektedir. Adaletin ilgilendiği şey işlevsellik değil, kapasitedir.
+
+## On kapasite
+
+*Kapasiteler Yaratmak*'ta (2011) son biçimini alan listede on madde var: yaşam; bedensel sağlık; bedensel bütünlük, yani şiddetten korunmak ve kendi bedeni üzerinde söz sahibi olmak; duyular, hayal gücü ve düşünce; duygular, sevebilmek ve yas tutabilmek; pratik akıl, kendi iyi hayat anlayışını kurabilmek; aidiyet, aşağılanmadan başkalarıyla yaşayabilmek; öteki canlılarla ve doğayla ilişki; oyun; ve kendi çevresi üzerinde siyasal ve maddi denetim.
+
+Listenin felsefi gücü, iki şeyi aynı anda yapmasındadır. Bir yandan iddialıdır: Bu on şeyden biri eksikse, öteki dokuzunun fazlası onu telafi etmez. Bol yiyeceği olan ama düşüncesini söyleyemeyen biri, adil bir hayat yaşamıyordur. Öte yandan mütevazıdır: Devletin görevi insanları bu kapasiteleri kullanmaya zorlamak değil, her birinin belli bir eşiğin üzerinde bulunmasını güvenceye almaktır. Ne yapacakları onların işidir.
+
+## Aristoteles'in sorusu, liberalizmin cevabı
+
+Nussbaum'u felsefeye Aristoteles getirdi; ilk büyük kitabı *İyiliğin Kırılganlığı* (1986), iyi bir hayatın talihe ne kadar bağlı olduğu sorusunu Yunan tragedyası ve felsefesiyle sorar. Kapasiteler listesi bu mirasın siyasal biçimidir: Aristoteles'e göre siyasetin amacı insanların iyi yaşamasını mümkün kılmaktır ve bunun için insanın neyle insan olduğunu bilmek gerekir.
+
+Ama Aristoteles'in kendisi bu soruyu yanıtlarken kadınları, köleleri ve zanaatkârları dışarıda bırakmıştı. Nussbaum'un özgünlüğü, Aristotelesçi soruyu liberal bir eşitlik ilkesiyle birleştirmesidir: Herkes için, istisnasız. Rawls'un adalet kuramına yönelttiği eleştiri de buradan gelir. Rawls'un sözleşmesi, birbirine kabaca eşit, bağımsız taraflar arasında yapılır; ağır engelliler, çocuklar ve hayvanlar o masada yoktur. Nussbaum *Adaletin Sınırları*'nda (2006) bu üç grubu sözleşmenin dışında değil, adaletin tam ortasında düşünmeyi önerir.
+
+## İtirazlar
+
+En sık itiraz paternalizmdir: Hangi kapasitelerin önemli olduğuna kim karar veriyor? Bir Amerikalı profesörün yazdığı liste, Hintli köylü kadına neyin iyi olduğunu söylemeye kalkışmıyor mu? Nussbaum'un cevabı ikili. Liste açıktır ve tartışmaya kapalı değildir; ayrıca belirli bir yaşam biçimi değil, yaşam biçimi seçebilmenin koşullarını tanımlar. Dindar bir hayatı da dinsiz bir hayatı da seçebilmek için önce okuma yazma bilmek, şiddetten korunmak, kendi aklıyla karar verebilmek gerekir.
+
+Sen ise listeye hiç karşı çıkmadı ama yapmayı reddetti: Hangi kapasitelerin önemli olduğu, ona göre, her toplumun kendi kamusal tartışmasıyla belirlenmelidir. İki düşünürün bu küçük ayrılığı, evrensel insan hakları ile demokratik özerklik arasındaki büyük gerilimin minyatürüdür.
+
+Bir başka itiraz ölçülebilirlikle ilgilidir. Gelir sayılabilir; "duygusal gelişim" ya da "oyun" nasıl ölçülecek? Nussbaum bunu bir zaaf değil, bir uyarı sayar: Ölçebildiğimizi önemli sanmak, kalkınma politikalarının en eski hatasıdır.
+
+## Bugün
+
+Seksen yaşına yaklaşan Nussbaum bu sonbahar [Kluge Ödülü'nü aldı](/haber/felsefe-odulleri-sonbahar-2026-kluge-nussbaum-leibniz-vetter-dixsaut-olimpiyat) ve [operanın siyasal özgürlükle ilişkisini](/haber/nussbaum-yeni-kitap-republic-of-love) inceleyen yeni bir kitap yayımladı. Hayvanların adaleti üzerine yazdığı son büyük çalışma, listenin sekizinci maddesini kendi başına bir kuram hâline getirdi.
+
+Kapasiteler sorusu Türkiye için soyut değil. Okullaşma oranlarının yükseldiği ama öğrencilerin düşünmek yerine sınava hazırlandığı, kadınların çalışma hakkının bulunduğu ama kreş bulunmadığı, ifade özgürlüğünün yazılı olduğu ama kullanılmasının bedelinin ağır olduğu her yerde aynı aralık açılır: tanınan ile yapılabilen arasındaki aralık. Nussbaum'un en önemli katkısı belki de o aralığa bir ad vermesidir. Adını koymadığımız eşitsizliği ölçmeyiz; ölçmediğimizi de düzeltmeyiz.`,
+  },
+  {
+    title: "İsmail Hakkı Baltacıoğlu: Eğitim İnsanı Yetiştirmek mi, Bir Toplumu Yeniden Kurmak mı?",
+    slug: "ismail-hakki-baltacioglu-egitim-ictimai-mektep",
+    summary:
+      "1886'da İstanbul'da doğan İsmail Hakkı Baltacıoğlu, Osmanlı'nın son yıllarından Cumhuriyet'in ilk yarım asrına kadar okulu yeniden düşünen bir eğitimciydi. Ezbere karşı el işini, sınava karşı kişiliği, bireye karşı değil bireyle birlikte toplumu savundu. İçtimai Mektep'in sorusu bugün de cevap bekliyor: Okul topluma uyum mu öğretir, onu değiştirmeyi mi?",
+    seoTitle: "İsmail Hakkı Baltacıoğlu: İçtimai Mektep, şahsiyet pedagojisi ve Türk eğitim felsefesi",
+    metaDescription:
+      "İsmail Hakkı Baltacıoğlu'nun eğitim felsefesi: Talim ve Terbiyede İnkılap, el işi ve iş okulu, şahsiyet pedagojisi, İçtimai Mektep (1942), Darülfünun yılları, Yeni Adam dergisi ve bugünün sınav merkezli okulu.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/%C4%B0smail%20Hakk%C4%B1%20Baltac%C4%B1o%C4%9Flu%201943.png?width=1600",
+    imageCredit: "İsmail Hakkı Baltacıoğlu, 1943 · Wikimedia Commons",
+    featured: false,
+    sourceName: "TDV İslâm Ansiklopedisi",
+    sourceUrl: "https://islamansiklopedisi.org.tr/baltacioglu-ismail-hakki",
+    publishedAt: "2026-12-09T04:25:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "turkiye",
+    tagSlugs: ["tarih", "kavram", "akademi", "siyaset-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Baltacıoğlu, İsmâil Hakkı", publisher: "TDV İslâm Ansiklopedisi", url: "https://islamansiklopedisi.org.tr/baltacioglu-ismail-hakki", primary: true },
+    ],
+    content: `İsmail Hakkı Baltacıoğlu öğretmenliğe resim ve el işi hocası olarak başladı. Bu küçük biyografik ayrıntı, bütün eğitim felsefesinin anahtarıdır. Bir çocuğun elinde kil ya da tahta olduğunda öğrendiği şeyi, bir sayfa ezberleyerek öğrenemeyeceğine inanıyordu. Elle düşünmek, ona göre, düşünmenin daha aşağı bir biçimi değil, belki de ilk biçimiydi.
+
+1886'da İstanbul'da doğan Baltacıoğlu, Meşrutiyet yıllarında Avrupa'ya gönderilip yeni pedagojik akımları yerinde gördü. 1912'de yayımladığı *Talim ve Terbiyede İnkılap* adı kendi başına bir programdı: Eğitimde reform değil, devrim. 1923-1925 yıllarında Darülfünun'un başına, bugünkü İstanbul Üniversitesi'nin eminliğine geldi. 1934'te *Yeni Adam* dergisini kurdu ve kırk yılı aşkın süre çıkardı. 1978'de öldüğünde arkasında pedagojiden sosyolojiye, hat sanatından tiyatroya uzanan yüzü aşkın kitap vardı.
+
+## Ezbere karşı
+
+Baltacıoğlu'nun karşısına aldığı okul, bilginin öğretmenden öğrenciye aktarıldığı, öğrencinin onu tekrar ederek "öğrendiği" okuldu. Bu modelin kusuru bilgiyi yanlış öğretmesi değildir; bilgiyi hayattan koparmasıdır. Tarih dersinde savaş tarihlerini ezberleyen öğrenci, yaşadığı mahallede neden bazı evlerin yıkıldığını ve bazılarının yükseldiğini sormayı öğrenmemiştir.
+
+Bu eleştiri yalnız değildi. Aynı yıllarda Amerika'da John Dewey "yaparak öğrenme"yi, Almanya'da Georg Kerschensteiner "iş okulu"nu savunuyordu. Dewey 1924'te Türkiye'ye davet edilip bir eğitim raporu yazdığında, Baltacıoğlu'nun yıllardır söylediği pek çok şey resmî bir raporda yer aldı. Baltacıoğlu'nun özgünlüğü bu akımları çevirmekte değil, onları bir imparatorluktan bir ulus devlete geçen toplumun sorunlarıyla buluşturmasındaydı.
+
+## Şahsiyet
+
+Kavramlarının merkezinde "şahsiyet" vardır. Kelime bugün kulağa eski gelir ama karşıladığı şey yenidir: bilgisi, ahlakı ve emeği birbirinden ayrılmamış bir insan. Baltacıoğlu'na göre okul bir bilgi deposu yetiştirmez; kendi elleriyle bir şey yapabilen, sorumluluk alabilen ve başkalarıyla birlikte çalışabilen bir kişi yetiştirir. Not ortalaması yüksek ama hiçbir şeyi kendi başına bitiremeyen öğrenci, bu ölçüye göre başarısızdır.
+
+Burada bir gerilim de vardır ve Baltacıoğlu'yu adil okumak onu görmeyi gerektirir. Şahsiyet kendiliğinden mi gelişir, yoksa toplumun ihtiyaçlarına göre mi biçimlendirilir? Eserlerinde iki vurgu yan yana durur: Çocuğun kendi yeteneklerinin gelişmesi ve "milli" bir kültürün kurulması. Birincisi Rousseau'ya, ikincisi Durkheim'a yakındır.
+
+## İçtimai Mektep
+
+1942'de yayımlanan *İçtimai Mektep*, Baltacıoğlu'nun pedagojik görüşlerinin en derli toplu ifadesidir. Kitabın tezi, okulun toplumun bir kopyası olması değil, toplumun canlı bir hücresi olmasıdır. Okulun bir atölyesi, bir bahçesi, bir tiyatrosu olmalı; öğrenciler orada birlikte üretmeli, birlikte karar vermeli ve sonuçlarına katlanmalıdır. Okulda demokrasiyi ders olarak değil, yaşantı olarak öğrenmeyen bir kuşak, büyüdüğünde onu nasıl işleteceğini bilemez.
+
+Sosyolojide Durkheim'ın etkisi açıktır: İnsan toplum içinde insan olur ve eğitim, toplumun kendini yeni kuşaklarda yeniden üretme biçimidir. Ama Baltacıoğlu, hocasından ayrıldığı noktada en ilginç yerdedir: Okul toplumu yalnızca yeniden üretmez, onu değiştirebilir de. Cumhuriyet'in ilk yıllarında yazan biri için bu soyut bir iddia değildi; okul gerçekten yeni bir toplumun kurulduğu yerdi.
+
+## Bugün
+
+Baltacıoğlu'nun sorusunun ikinci yarısı, bugün daha rahatsız edicidir. Toplumu yeniden kuran okul, kimin tasarladığı topluma göre kurar? Okulu toplumsal dönüşümün aracı yapmak, onu her iktidarın kendi programının aracı yapma riskini de taşır. Baltacıoğlu'nun bu tehlikeyi yeterince görüp görmediği tartışılabilir.
+
+Yine de bugünün sınav merkezli okuluna söyleyeceği şey açıktır. Liseden üniversiteye bir öğrencinin on iki yılını çoktan seçmeli sorulara hazırlanarak geçirdiği bir sistemde, el, atölye, sahne ve birlikte karar verme neredeyse yoktur. Bilgiye erişimin her yerde ve anında olduğu bir çağda, okulun tek ayırt edici değeri belki de Baltacıoğlu'nun "şahsiyet" dediği şeyi yetiştirmektir: Bilgiyle bir şey yapabilen insan.
+
+Bugünün diliyle sorulursa: Okul, cevapları bilen insanlar mı yetiştirmeli, yoksa cevabı henüz kimsenin bilmediği sorularla birlikte çalışabilen insanlar mı? Baltacıoğlu'nun tercihi açıktı ve aradan geçen seksen yıl onu eskitmedi.`,
+  },
+  {
+    title: "Hypatia: İskenderiye'nin Filozof Kadını ve Bilginin Özgürlüğü Mücadelesi",
+    slug: "hypatia-iskenderiye-filozof-kadin-bilginin-ozgurlugu",
+    summary:
+      "415 yılının Mart ayında İskenderiye'de bir kalabalık, kentin en saygın öğretmenini arabasından indirip bir kilisede öldürdü. Hypatia'dan geriye tek bir eser kalmadı; adı ise on altı yüzyıl boyunca akıl ile dogmanın kavgasının sembolü oldu. Tarih ile efsane arasındaki filozof kadın.",
+    seoTitle: "Hypatia: İskenderiye'nin filozof kadını, Yeni Platonculuk ve 415'teki ölümü",
+    metaDescription:
+      "Hypatia'nın hayatı ve mirası: Theon'un kızı, İskenderiye'de matematik, astronomi ve Yeni Platoncu felsefe, Synesios'un mektupları, Orestes ile Kyrillos arasındaki çatışma, 415'teki ölüm ve Aydınlanma'dan bugüne efsane.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Hypatia%20(Charles%20William%20Mitchell).jpg?width=1600",
+    imageCredit: "Hypatia · Charles William Mitchell (1885) · Wikimedia Commons",
+    featured: true,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/hypatia/",
+    publishedAt: "2026-12-09T04:40:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "filozoflar-hakkinda",
+    tagSlugs: ["antik-felsefe", "toplumsal-cinsiyet", "din-felsefesi", "tarih"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Hypatia", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/hypatia/", primary: true },
+    ],
+    content: `Bir filozofu tanımanın olağan yolu kitaplarını okumaktır. Hypatia'nın tek bir satırı bile kendi eliyle bize ulaşmadı. Onu, öğrencisinin mektuplarından, ölümünü anlatan kilise tarihçilerinden ve ondan yüzyıllar sonra yazılmış bir sözlük maddesinden tanıyoruz. Felsefe tarihinin en ünlü kadın filozofu, aynı zamanda en az okunan filozofudur.
+
+## Theon'un kızı
+
+Hypatia 4. yüzyılın ortasında, muhtemelen 350 ile 370 arasında İskenderiye'de doğdu. Babası Theon, kentin tanınmış matematikçisiydi; Eukleides'in *Öğeler*'ini ve Ptolemaios'un astronomi eserlerini yeniden düzenledi. Bugün elimizdeki *Öğeler* metninin büyük bölümü Theon'un baskısına dayanır. Hypatia bu çalışmalara katıldı; Ptolemaios'un *Almagest*'inin üçüncü kitabına Theon'un yazdığı şerhin başlığında "kızım filozof Hypatia tarafından gözden geçirilmiştir" notu bulunur. Diophantos'un *Aritmetik*'ine ve Apollonios'un *Konikler*'ine şerh yazdığı bildirilir; bunların hangi kısmının ona ait olduğu tartışmalıdır.
+
+Ama çağdaşları için Hypatia her şeyden önce bir felsefe öğretmeniydi. Platon'u ve Aristoteles'i okuttu; kentin dört bir yanından, Hristiyan da pagan da, öğrenci topladı. Kilise tarihçisi Sokrates Skolastikos, onun zamanının bütün filozoflarını geride bıraktığını ve kamuya açık derslerinde Platon'u ve Aristoteles'i dinlemeye gelen herkese anlattığını yazar.
+
+## Bir öğrencinin mektupları
+
+Hypatia'nın düşüncesine en yakın kaynak, öğrencisi Kyreneli Synesios'un mektuplarıdır. Synesios sonradan Hristiyan piskopos oldu, ama hocasına "anne, kız kardeş, öğretmen ve hayırsever" diye hitap etmeyi sürdürdü. Mektuplardan Hypatia'nın derslerinin bir tür ruhsal eğitim olduğunu anlıyoruz: Matematik ve astronomi, zihni duyulur dünyadan koparıp akılla kavranan düzene yükseltmenin basamaklarıdır. Bu Yeni Platonculuğun temel fikridir ve Hypatia'yı, kendi kuşağının en ünlü düşünürleri Plotinos'un ve Porphyrios'un mirasçısı yapar.
+
+Önemli bir ayrıntı: Synesios'un çevresinde Hristiyanlar da vardı. Hypatia'nın okulu, sonradan anlatılacağı gibi paganlığın son kalesi değil, farklı inançlardan seçkinlerin aynı felsefeyi paylaştığı bir çevreydi. Felsefe, inanç ayrılıklarının üzerinde ortak bir dil sunuyordu. Onu yok eden de bu ortak dilin çözülmesi oldu.
+
+## 415
+
+412'de İskenderiye piskoposluğuna Kyrillos geldi. Kentin Roma valisi Orestes ile arasında giderek sertleşen bir iktidar mücadelesi başladı: Yahudi cemaatine yönelik saldırılar, Orestes'e taş atan bir keşişin işkenceyle öldürülmesi, karşılıklı misillemeler. Hypatia, Orestes'in danıştığı kişiydi ve kentte iki adamın uzlaşmasını engelleyenin o olduğu söylentisi yayıldı. Sokrates Skolastikos'a göre büyücülükle suçlandı.
+
+415 yılının Mart ayında, oruç günlerinde, Petros adında bir okuyucunun yönettiği bir kalabalık Hypatia'yı arabasından indirdi, Kaisareion adlı kiliseye sürükledi, soydu ve keskin çömlek parçalarıyla öldürdü. Bedenini parçalayıp yaktılar. Sokrates Skolastikos, kendisi bir Hristiyan olarak, bu işin Kyrillos'a ve İskenderiye kilisesine utanç getirdiğini yazar. Kyrillos'un cinayeti emrettiğine dair kesin bir kanıt yoktur; sorumluluğu tartışma konusu olmaya devam ediyor.
+
+## Efsane
+
+Hypatia'nın asıl ikinci hayatı ölümünden sonra başladı. Aydınlanma onu aklın kilise tarafından öldürülüşünün simgesi yaptı; Voltaire ve Gibbon bu hikâyeyi kullandı. On dokuzuncu yüzyılda Charles Kingsley'nin romanı, yirminci yüzyılda feminist hareket, yirmi birinci yüzyılda sinema onu yeniden yarattı. Bazı anlatılarda genç ve güzeldir; gerçekte öldüğünde büyük olasılıkla altmışlı yaşlarındaydı. Bazılarında İskenderiye Kütüphanesi'nin son koruyucusudur; kütüphane ise ondan çok önce yok olmuştu.
+
+Tarihçi Edward Watts'ın vardığı sonuç ölçülüdür: Hypatia bilime karşı dinin kurbanı olmaktan çok, bir kentin siyasal çatışmasında hedef hâline getirilmiş, kamusal etkisi yüzünden tehlikeli görülen bir insandı. Bu daha az romantik ama daha öğretici bir hikâyedir. Bilgiyi tehdit eden şey çoğu zaman bir dogma değil, bir iktidar hesabıdır; ve bir kalabalığı harekete geçirmek için bir kadının "büyücü" olduğu söylentisi yeter.
+
+## Neden önemli?
+
+Hypatia istisnadır ve istisnalar kural hakkında çok şey söyler. Antik dünyada kadın filozof sayısı az değildi; ama adları ve eserleri neredeyse tümüyle kayboldu. Hypatia'nın kalması, şiddetli ölümünün tarihçilerin dikkatini çekmesi sayesindedir. Onu hatırlamak, kaybettiğimiz öteki sesleri de hatırlamaktır.
+
+[Takvimimizde 25 Kasım'da](/haber/felsefe-tarihinde-bugun-25-kasim-einstein-alan-denklemleri) filozofların koruyucusu sayılan İskenderiyeli Katerina'nın menkıbesinin, Hypatia'nın hikâyesinin ters çevrilmiş bir yankısı olabileceğini yazmıştık. Bir kentin, öldürdüğü filozof kadını yüzyıllar sonra felsefeyle tartışarak ölen bir azizeye dönüştürmesi, hafızanın susturulanı nasıl geri getirdiğinin tuhaf bir örneği. Hypatia'nın kendi sözü kalmadı. Ama sorusu, bir toplumun düşünenine nasıl davrandığı sorusu, her kuşakta yeniden soruluyor.`,
+  },
+  {
+    title: "Levent Alpöge, Claude ve Gödel: Matematiğin Sınırlarını Kim Belirleyecek?",
+    slug: "levent-alpoge-claude-godel-riemann-hipotezi-matematigin-sinirlari",
+    summary:
+      "20 Kasım'da Anthropic'te çalışan matematikçi Levent Alpöge, Claude ile birlikte Riemann Hipotezi'nin bir ispatını bulduğunu açıkladı. İspat insan okuru için bir makale değil, 17 milyon satırlık bir Lean kütüphanesi. Bilgisayarlar onu doğruladı; matematikçiler hâlâ anlamaya çalışıyor. İspat ile anlama arasındaki bu yeni aralık, Gödel'den beri sorulan bir soruyu değiştiriyor.",
+    seoTitle: "Levent Alpöge, Claude ve Riemann Hipotezi: Lean doğrulaması, Gödel ve matematiksel anlama",
+    metaDescription:
+      "Levent Alpöge'nin Claude ile bulduğu Riemann Hipotezi ispatı: 17 milyon satırlık Lean kütüphanesi, Lean FRO ve Mathlib onayı, Michael Rubinstein'ın incelemeleri, kısaltılmış ispat, Gödel'in eksiklik teoremleri ve doğruluk ile anlama ayrımı.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Georg%20Friedrich%20Bernhard%20Riemann.jpeg?width=1600",
+    imageCredit: "Bernhard Riemann (1826-1866) · Wikimedia Commons",
+    featured: true,
+    sourceName: "Lean FRO · Mathlib Initiative",
+    sourceUrl: "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+    publishedAt: "2026-12-09T04:55:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "dunya",
+    tagSlugs: ["yapay-zeka", "mantik", "bilim-felsefesi", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Lean verification of the Riemann Hypothesis", publisher: "Lean FRO ve Mathlib Initiative", date: "21 Kasım 2026", url: "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/", primary: true },
+      { title: "Alpöge/Claude proof of the Generalized Riemann Hypothesis", publisher: "Michael Rubinstein — University of Waterloo", url: "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/" },
+      { title: "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I (1931)", publisher: "Kurt Gödel — Monatshefte für Mathematik und Physik", url: "https://plato.stanford.edu/entries/goedel-incompleteness/" },
+    ],
+    content: `Matematik tarihinde bir ispat, okununca ispat olur. Gauss, Riemann, Wiles: Hepsi sonuçlarını, başka matematikçilerin oturup satır satır izleyebileceği bir metin olarak sundu. 20 Kasım 2026'da bu alışkanlık bozuldu. Anthropic'te çalışan sayılar kuramcısı Levent Alpöge, Riemann Hipotezi'nin bir ispatını bulduğunu açıkladı ve ispatı bir makale olarak değil, bilgisayarın denetleyebileceği bir dilde, Lean ispat asistanında yazılmış 17 milyon satırlık bir kütüphane olarak yayımladı. İspatı, şirketin yapay zekâ modeli Claude ile birlikte bulduğunu söyledi.
+
+## Soru neydi?
+
+Riemann Hipotezi 1859'dan beri matematiğin en ünlü açık problemidir. Asal sayılar, yani 2, 3, 5, 7, 11 gibi yalnızca bire ve kendisine bölünenler, sayı doğrusuna düzensiz serpilmiş görünür. Riemann, bu düzensizliğin ardındaki düzenin "zeta fonksiyonu" denen bir fonksiyonun sıfırlarına bağlı olduğunu gösterdi ve o sıfırların hepsinin karmaşık düzlemde tek bir doğru üzerinde durduğunu tahmin etti. Tahmin doğruysa asalların dağılımı, olabilecek en düzenli biçimde düzensizdir. Clay Matematik Enstitüsü bu problemi 2000'de milyon dolarlık yedi Milenyum Problemi'nden biri ilan etti. Alpöge'nin açıklaması ayrıca Dirichlet L-fonksiyonları için "Genelleştirilmiş Riemann Hipotezi"ni de kapsıyor.
+
+## Makine ne dedi?
+
+Ertesi gün, 21 Kasım'da, Lean'i geliştiren Lean FRO ile matematik kütüphanesi Mathlib'in ekibi ortak bir açıklama yayımladı. Dört ölçütün hepsinin sağlandığını bildirdiler. Riemann Hipotezi'nin ifadesi zaten Mathlib'de bulunuyor ve uzmanlarca denetlenmiş. Alpöge'nin kütüphanesi hatasız derleniyor; onlarca kişi aynı sonucu elde etti. Kütüphanenin kanıtladığı teorem, iki bağımsız araçla karşılaştırıldığında, tam olarak Mathlib'deki ifadeyle aynı. Ve ispat, Lean'in kendi çekirdeğinin yanı sıra, farklı dillerde yazılmış ve bazılarının kendisi biçimsel olarak doğrulanmış başka denetleyicilerden de geçti. Açıklama tek bir cümleyle bitiyordu: İspatın doğru olduğuna tam güvenimiz var.
+
+Waterloo Üniversitesi'nden sayılar kuramcısı Michael Rubinstein ayrıca 21 Kasım'da kendi denetimini yaptı ve kütüphanenin 175.187 modülünün tamamının sorunsuz derlendiğini, denetimlerin geçtiğini bildirdi. 25 Kasım'da Anthropic'ten Luke Sernau ve arkadaşları, aynı teoremlerin çok daha kısa bir ispatını, yaklaşık 76 bin satırlık bir sürümünü yayımladı; o da denetimden geçti.
+
+## İnsan ne anladı?
+
+İşte asıl ilginç kısım burada başlıyor. Rubinstein, ispatı insan okuru için açıklamaya çalışan iki çalışma taslağı yayımladı: kısaltılmış ispatın 45 sayfalık bir özeti ve orijinal ispatın 265 sayfalık bir rehberi. Uzun rehber kendi sınırını açıkça yazıyor: İspatın ana eşitsizliğini klasik sayılar kuramının diliyle on üç hipoteze indirgiyor, ama bu hipotezler metnin içinde baştan sona kanıtlanmıyor; dayanak, biçimsel ispatın kendisi.
+
+Yani bugünkü durum matematik tarihinde eşi görülmemiş bir durumdur: Bir teoremin doğru olduğuna dair elimizde son derece güçlü bir güvence var, ama onun *neden* doğru olduğunu bütünüyle anlatabilen bir insan metni henüz yok. Lean ekibinin açıklamasındaki son cümle bunu dürüstçe söylüyor: Matematik camiasının bu ispattaki yeni fikirleri açıklayacak çalışmalarını sabırsızlıkla bekliyoruz.
+
+## Gödel'e geri dönüş
+
+1931'de Kurt Gödel, aritmetiği ifade edebilecek kadar güçlü, tutarlı ve kuralları mekanik olarak denetlenebilen her biçimsel sistemde, sistemin kanıtlayamadığı doğru önermeler bulunduğunu gösterdi. Bu sonuç sık sık yanlış okunur: Makinelerin matematik yapamayacağı ya da matematiğin "çözülemeyeceği" anlamına geldiği söylenir. Gödel bunu söylemedi. Söylediği, hiçbir tek biçimsel sistemin bütün matematiksel doğruları yakalayamayacağıydı.
+
+Alpöge'nin ispatı Gödel'i çürütmez; Riemann Hipotezi, Lean'in sisteminde kanıtlanabilir olduğu ortaya çıkan bir önermedir. Ama [Gödel, Kuhn ve Feyerabend üzerine yazdığımız dosyada](/haber/godel-kuhn-feyerabend-matematik-bilim-sinirlari) değindiğimiz bir başka Gödel'i hatırlatır. Gödel, matematiksel nesneleri kavramanın algıya benzer bir sezgi gerektirdiğine inanıyordu; ispatın değeri yalnızca doğruluğu güvenceye almasında değil, o sezgiyi beslemesindeydi. Bir ispatın görevi iki türlüdür: İkna etmek ve aydınlatmak. Lean ilk görevi bir makineye devretti. İkincisi, en azından şimdilik, insanlarda kaldı.
+
+## Yeni bir aralık
+
+Felsefe açısından olayın asıl yeniliği budur. Yüzyıllar boyunca "bir şeyi bilmek" ile "onu anlamak" matematikte neredeyse çakışıyordu: Bir ispatı izleyen, sonucun neden doğru olduğunu da görürdü. 1976'da Dört Renk Teoremi bilgisayar yardımıyla kanıtlandığında ilk çatlak açıldı; filozof Thomas Tymoczko, bunun matematiğe deneysel bir unsur kattığını yazmıştı. Ama o ispatın insan tarafından anlaşılmayan kısmı, sonsuz sayıda durumun tek tek kontrolüydü; fikir insandaydı. Bu kez fikrin kendisi, insanların henüz tam olarak açıklayamadığı bir yerde duruyor.
+
+Matematikçiler bu durumu nasıl karşılayacak? Bir ihtimal, sonuçları kabul edip onları anlamanın yeni bir araştırma alanı olacağıdır: Makinelerin bulduklarını insanların "okuyabilir" hâle getirmesi. Bir başka ihtimal, matematikçiliğin tanımının değişmesidir: İspat bulmaktan, hangi soruların sorulmaya değer olduğuna karar vermeye.
+
+Clay ödülünün kime ve nasıl verileceği, ödülün kuralları bir hakemli dergide yayın ve iki yıllık bir bekleme süresi şart koştuğu için henüz açık bir soru. Aralık başında Türk basınında Alpöge'nin başka sayılar kuramı problemlerinde de sonuçlar açıkladığı konuşuldu; bu iddiaları doğrulayacak bir birincil kaynak bulamadık ve bu yüzden burada değerlendirmiyoruz.
+
+Başlıktaki soru, matematiğin sınırlarını kimin belirleyeceğiydi. Belki de soru şuna dönüşüyor: Bir şeyin doğru olduğunu bildiğimiz hâlde neden doğru olduğunu bilmediğimiz bir durumda, bilmek ne anlama gelir? Bu, matematiğin değil, felsefenin sorusudur. Ve Gödel'den beri ilk kez bu kadar somut bir biçimde soruluyor.`,
+  },
+  {
+    title: "Aralık rafı: Wittgenstein'da zaman, yapay zihinler ve ortak yargı",
+    slug: "aralik-2026-felsefe-rafi-wittgenstein-zaman-yapay-zihinler",
+    summary:
+      "Cambridge University Press'in aralık listesi felsefenin iki eğilimini birlikte gösteriyor: klasik metinlere geri dönüş ve yapay zekânın felsefeye girişi. Ondřej Beran'ın Wittgenstein okuması, Müller ve Löhr'ün yapay zihinler kitabı, Dietrich ve List'in yargı birleştirme kuramı.",
+    seoTitle: "Aralık 2026 felsefe kitapları: Wittgenstein on Time, Artificial Minds, Judgment Aggregation",
+    metaDescription:
+      "Aralık 2026'da çıkan felsefe kitapları: Ondřej Beran, Wittgenstein on Time; Vincent C. Müller ve Guido Löhr, Artificial Minds; Lindsay Brainard, Human Creativity and Artificial Creation; Franz Dietrich ve Christian List, Judgment Aggregation.",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Bookshelf.jpg?width=1600",
+    imageCredit: "Kitap rafı · Wikimedia Commons",
+    featured: false,
+    sourceName: "Cambridge University Press",
+    sourceUrl: "https://www.cambridge.org/universitypress/subjects/philosophy/philosophy-general-interest",
+    publishedAt: "2026-12-09T05:10:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "yeni-kitaplar",
+    tagSlugs: ["yeni-kitap", "yapay-zeka", "zihin-felsefesi", "mantik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Philosophy: general interest", publisher: "Cambridge University Press", url: "https://www.cambridge.org/universitypress/subjects/philosophy/philosophy-general-interest", primary: true },
+    ],
+    content: `Bir yayınevinin aralık listesi, o yıl felsefenin nereye baktığını özetler. Cambridge University Press'in bu ayki felsefe kitaplarında iki yön birlikte görünüyor: büyük klasiklerin yeniden okunması ve yapay zekânın felsefenin asıl sorularına yerleşmesi.
+
+**Ondřej Beran, *Wittgenstein on Time*.** Wittgenstein zaman üzerine bir kitap yazmadı, ama zaman onun en sevdiği örneklerden biriydi. *Felsefi Soruşturmalar*'ın başında anılan Augustinus'un bilmecesi, "sormazlarsa biliyorum, sorarlarsa bilmiyorum", Wittgenstein için felsefi şaşkınlığın tarifidir: Bildiğimiz bir şeyi, ona yanlış bir soru sorduğumuzda bilmez oluruz. Beran'ın kitabı bu ipi izliyor. [13 Kasım'da Augustinus'un doğum gününde](/haber/felsefe-tarihinde-bugun-13-kasim-augustinus-dogum-zaman) bu bağı kısaca anmıştık.
+
+**Vincent C. Müller ve Guido Löhr, *Artificial Minds*.** Yapay zekâ felsefesinin temel sorularına, zihin, bilinç, anlam ve ahlaki statüye, ders kitabı niteliğinde bir giriş. Aynı listede Lindsay Brainard'ın *Human Creativity and Artificial Creation*'ı da var: Bir makinenin "yaratması" ile bir insanın yaratması arasındaki fark.
+
+**Franz Dietrich ve Christian List, *Judgment Aggregation*.** Daha az dikkat çeken ama belki en kalıcı kitap. Bir kurulun üyeleri tek tek tutarlı yargılara sahipken kurulun çoğunluk yargısı tutarsız olabilir; "söylemsel ikilem" denen bu sonuç, demokratik karar alma üzerine yirmi yılın en verimli kuramsal tartışmalarından birini başlattı. İki yazar alanın kurucularındandır.
+
+Türkçede bu ay doğruladığımız yeni bir felsefe çevirisi yok. Kasım sonunda [sonbaharın Türkçe kitaplarını](/haber/dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026) toplamıştık; yayınevlerinin aralık listeleri netleştikçe rafı güncelleyeceğiz.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 9 Aralık: Milton'un doğumu ve soykırım sözleşmesi",
+    slug: "felsefe-tarihinde-bugun-9-aralik-milton-soykirim-sozlesmesi",
+    summary:
+      "9 Aralık 1608'de doğan John Milton, sansüre karşı yazılmış en güçlü metni bıraktı: Areopagitica. 9 Aralık 1948'de Birleşmiş Milletler, Raphael Lemkin'in adını koyduğu suçu, soykırımı, uluslararası hukukta tanımladı. Biri düşünceyi, öteki toplulukları koruyan iki belge.",
+    seoTitle: "9 Aralık: John Milton'ın doğumu (1608) ve Soykırım Sözleşmesi (1948)",
+    metaDescription:
+      "Felsefe tarihinde 9 Aralık: John Milton doğdu; Areopagitica ve basın özgürlüğü. 9 Aralık 1948'de Soykırım Suçunun Önlenmesi ve Cezalandırılması Sözleşmesi kabul edildi; Raphael Lemkin ve grupların hakkı.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Milton%201.jpg?width=1600",
+    imageCredit: "John Milton · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://www.britannica.com/biography/John-Milton",
+    publishedAt: "2026-12-08T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "hukuk-felsefesi", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "John Milton", publisher: "Encyclopaedia Britannica", url: "https://www.britannica.com/biography/John-Milton", primary: true },
+      { title: "Convention on the Prevention and Punishment of the Crime of Genocide", publisher: "United Nations", url: "https://www.un.org/en/genocideprevention/genocide-convention.shtml" },
+    ],
+    content: `1643'te İngiltere Parlamentosu, basılacak her kitabın önceden bir devlet görevlisinin onayından geçmesini zorunlu kılan bir yasa çıkarmıştı. Otuz beş yaşındaki John Milton buna, Kasım 1644'te izin almadan bastırdığı bir risaleyle cevap verdi. *Areopagitica*, adını Atina'nın eski meclis tepesinden alır ve sansüre karşı yazılmış en etkili metindir.
+
+## İyi bir kitabı öldürmek
+
+Milton 9 Aralık 1608'de Londra'da doğdu. Ünü bugün *Kaybolmuş Cennet*'ten gelir, ama hayatının yirmi yılını siyasi risalelere verdi: boşanma hakkını, kralın yargılanmasını, cumhuriyeti savundu. *Areopagitica*'nın en çok alıntılanan cümlesi bir benzetmedir: Bir insanı öldüren, akıllı bir yaratığı, Tanrı'nın suretini öldürür; ama iyi bir kitabı yok eden, aklın kendisini, Tanrı'nın suretini gözünden öldürür.
+
+Asıl argüman daha incedir. Erdem, kötülükle karşılaşmadan sınanmaz. Yanlış fikirlerden korunarak yetişen bir zihin iyi değildir, yalnızca deneyimsizdir. Hakikat ile yanlış açık bir dövüşe bırakıldığında, hakikat kaybetmez. Bu fikir iki yüz yıl sonra John Stuart Mill'in *Özgürlük Üzerine*'sinde sistemli biçimini bulacaktı.
+
+Milton'ın sınırları da vardı: Katoliklere hoşgörü tanımadı ve cumhuriyet döneminde kendisi bir süre sansür görevlisi olarak çalıştı. İlkenin onu yazanın tutarlılığından daha büyük olduğu nadir metinlerden biri.
+
+## Paris, 1948
+
+9 Aralık 1948'de, Paris'teki Chaillot Sarayı'nda toplanan Birleşmiş Milletler Genel Kurulu, Soykırım Suçunun Önlenmesi ve Cezalandırılması Sözleşmesi'ni oybirliğiyle kabul etti. Ertesi gün İnsan Hakları Evrensel Beyannamesi kabul edilecekti; iki belge arasında yalnızca bir gün var.
+
+"Soykırım" sözcüğü dört yıl önce yoktu. Polonyalı Yahudi hukukçu Raphael Lemkin 1944'te Yunanca *genos* (soy, kavim) ile Latince *caedere*'yi (öldürmek) birleştirerek uydurdu. Lemkin, gençliğinde 1. Dünya Savaşı'nda Anadolu'daki Ermenilere yapılanları ve sonra Talat Paşa'yı öldüren Soghomon Tehlirian'ın davasını izlemiş; bir insanı öldürmenin suç sayılıp bir halkı yok etmenin neden adının bile olmadığını sormuştu. Kendi ailesinin kırk dokuz üyesi Holokost'ta öldü.
+
+## Bireyler ve gruplar
+
+Sözleşmenin felsefi yeniliği, korunan şeyin birey değil grup olmasıdır. Soykırım, ulusal, etnik, ırksal ya da dinî bir grubu, "kısmen ya da tamamen yok etme kastıyla" işlenen eylemlerdir. Bu, liberal hukuk geleneğini zorlar: Haklar bireylerin değil midir? Lemkin'in cevabı, insan hayatının yalnızca biyolojik değil kültürel bir şey olduğu, bir dilin, bir ibadetin, bir hafızanın da öldürülebileceğiydi. Kültürel soykırım fikri son metinden çıkarıldı; ama soru yerinde duruyor.
+
+Milton'ın düşüncenin, Lemkin'in toplulukların korunmasını savunması aynı sezgiye dayanır: Bir insanın değeri, onun konuştuğu dilden, okuduğu kitaptan, ait olduğu topluluktan ayrılamaz. Birini susturmak da, bir halkı yok etmek de, insanı insan yapan şeye saldırıdır.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 8 Aralık: Herbert Spencer'ın ölümü ve modernliğe karşı bir liste",
+    slug: "felsefe-tarihinde-bugun-8-aralik-herbert-spencer-syllabus",
+    summary:
+      "8 Aralık 1903'te ölen Herbert Spencer, 'en uygun olanın hayatta kalması' sözünü icat eden ve döneminde dünyanın en çok okunan filozofu olan adamdı; bugün neredeyse hiç okunmuyor. 8 Aralık 1864'te Papa IX. Pius, modern dünyanın seksen 'hatasını' sıralayan bir liste yayımladı. İlerlemeye inanan bir çağın iki zıt sesi.",
+    seoTitle: "8 Aralık: Herbert Spencer'ın ölümü (1903) ve Syllabus Errorum (1864)",
+    metaDescription:
+      "Felsefe tarihinde 8 Aralık: Herbert Spencer öldü; evrim felsefesi, sentetik felsefe sistemi, en uygunun hayatta kalması ve sosyal Darwinizm. Papa IX. Pius'un 8 Aralık 1864 tarihli Syllabus Errorum'u ve modernlik.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Herbert%20Spencer.jpg?width=1600",
+    imageCredit: "Herbert Spencer · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://plato.stanford.edu/entries/spencer/",
+    publishedAt: "2026-12-07T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "siyaset-felsefesi", "din-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Herbert Spencer", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/spencer/", primary: true },
+    ],
+    content: `1903'te öldüğünde Herbert Spencer'ın kitapları bir milyondan fazla satmıştı. Japonya'dan Arjantin'e, Osmanlı'dan Rusya'ya okunuyordu; bazı tarihçiler onu dönemin dünyada en etkili yaşayan filozofu sayar. Otuz yıl sonra Amerikalı sosyolog Talcott Parsons, bir kitabına Crane Brinton'dan aldığı bir soruyla başlıyordu: Bugün Spencer'ı kim okuyor?
+
+## Her şey evrilir
+
+Spencer 1820'de doğdu, üniversiteye gitmedi, demiryolu mühendisi olarak çalıştı ve kendi kendini yetiştirdi. *Türlerin Kökeni*'nden yedi yıl önce, 1852'de, "evrim" sözcüğünü bugünkü anlamına yakın kullanan bir deneme yayımladı. Kırk yılını tek bir projeye verdi: *Sentetik Felsefe Sistemi*. İddiası, evrenin her düzeyinde, yıldızlardan canlılara, toplumlardan ahlaka kadar aynı yasanın işlediğiydi: basitten karmaşığa, türdeşten ayrışmışa doğru ilerleme.
+
+"En uygun olanın hayatta kalması" sözü onundur; Darwin sonradan *Türlerin Kökeni*'nin beşinci baskısında bu deyimi benimsedi. Ama ikisi aynı şeyi söylemiyordu. Darwin'de "uygun" yalnızca belirli bir çevreye uygun demektir ve evrim bir yöne gitmez. Spencer'da ise evrim bir ilerlemedir ve "uygun" olan aynı zamanda daha iyi olandır. Bu fark, Spencer'ın adıyla anılan felsefenin en tehlikeli yerine götürdü: Yoksulların ve zayıfların devlet yardımıyla korunması, ona göre doğanın ilerleyişini engellemekti. "Sosyal Darwinizm" denen şey büyük ölçüde onun mirasıdır, Darwin'inki değil.
+
+## Türkiye'de Spencer
+
+Spencer'ın Osmanlı aydınları üzerindeki etkisi büyüktü. Beşir Fuad ve Baha Tevfik onu materyalizmin ve bilimciliğin rehberi saydı; Ziya Gökalp toplumsal evrim kuramlarını önce onun üzerinden tanıdı. Toplumu bir organizma gibi düşünmek, onun parçalarını işbölümüyle birbirine bağlı organlar saymak, Gökalp'in toplumsal dayanışma anlayışında izini bırakmıştır.
+
+## Roma, 1864
+
+Spencer'ın ilerleme inancının tam karşısındaki belge, 8 Aralık 1864'te Roma'da yayımlandı. Papa IX. Pius, *Quanta cura* genelgesine eklediği *Syllabus Errorum* (Hatalar Listesi) ile modern dünyanın seksen önermesini mahkûm etti. Listede panteizm, rasyonalizm, din özgürlüğü, kilise ile devletin ayrılması ve sonuncu madde olarak, Roma papasının "ilerleme, liberalizm ve modern uygarlıkla" uzlaşması gerektiği fikri vardı.
+
+Liste, sonraki yüzyılda Katolik Kilisesi'ni modern düşünceyle uzun bir çatışmaya soktu; Vatikan II'nin (1962-1965) din özgürlüğünü kabul etmesi, bu çatışmanın bir anlamda sonu sayılır.
+
+İki belgeyi yan yana okumak öğreticidir. Biri ilerlemenin kaçınılmaz olduğuna, öteki ilerlemenin bir hata olduğuna inanıyordu. Yirminci yüzyılın iki dünya savaşı ve totaliter rejimleri ikisini de yalanladı: İlerleme ne kaçınılmazdı ne de baştan yanlış. Belki de en kalıcı ders, her iki tarafın da aynı şeyde hemfikir olmasıdır: Tarihin bir yönü olduğunda. Spencer'ın unutulması, o inancın yorulmasının da hikâyesidir.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 7 Aralık: Cicero'nun ölümü ve Chomsky'nin doğumu",
+    slug: "felsefe-tarihinde-bugun-7-aralik-cicero-chomsky",
+    summary:
+      "MÖ 43'te bugün Cumhuriyet'in son savunucusu Cicero, Marcus Antonius'un askerlerince öldürüldü; başı ve elleri Roma'daki kürsüye çivilendi. 1928'de aynı gün doğan Noam Chomsky, dilin bir alışkanlık değil insan zihninin doğuştan donanımı olduğunu savundu ve yarım asır boyunca iktidara karşı konuştu. Söz ile iktidar arasında iki hayat.",
+    seoTitle: "7 Aralık: Cicero'nun ölümü (MÖ 43) ve Noam Chomsky'nin doğumu (1928)",
+    metaDescription:
+      "Felsefe tarihinde 7 Aralık: Cicero MÖ 43'te öldürüldü; Philippica, retorik ve cumhuriyet. Noam Chomsky 1928'de doğdu; üretici dilbilim, evrensel dilbilgisi, Skinner eleştirisi ve aydınların sorumluluğu.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Maccari-Cicero.jpg?width=1600",
+    imageCredit: "Cicero, Catilina'yı suçluyor · Cesare Maccari'nin freski (1889) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://plato.stanford.edu/entries/cicero/",
+    publishedAt: "2026-12-06T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "zihin-felsefesi", "demokrasi"],
+    philosopherSlugs: ["noam-chomsky"],
+    sources: [
+      { title: "Marcus Tullius Cicero", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/cicero/", primary: true },
+    ],
+    content: `MÖ 43 yılının 7 Aralık günü, Formiae yakınlarında bir sahil yolunda, altmış üç yaşındaki Marcus Tullius Cicero tahtırevanının perdesini araladı ve boynunu askerlere uzattı. Marcus Antonius'a karşı yazdığı on dört konuşma, *Philippica*'lar, onu ölüm listesine sokmuştu. Antonius'un emriyle kesilen başı ve o konuşmaları yazan sağ eli, Roma forumundaki hatip kürsüsüne çivilendi. Anlatılana göre Antonius'un karısı Fulvia, başı kucağına alıp dilini bir saç iğnesiyle deldi.
+
+## Cumhuriyetin sesi
+
+[Cicero'yu daha önce](/haber/cicero-cumhuriyet-erdem-arabuluculuk) cumhuriyetin ne olduğunu soran hatip olarak anlatmıştık. Ölüm gününde bir şeyi vurgulamak yeter: Cicero felsefeyi Latinceye o kazandırdı. Yunanca kavramlara Latince karşılıklar uydurdu; *qualitas* ve *moralis* gibi sözcükler onun kaleminden çıktı ve Avrupa'nın bütün dillerine geçti. Felsefi düşünce, bir imparatorluğun diline onun sayesinde girdi.
+
+Retorik ona göre felsefenin karşıtı değil, kamusal yüzüdür. Hakikati bilip onu başkalarına anlatamayan filozof, sözünü ettiği şehre bir şey katmaz. Cicero'nun dili kesildiğinde susturulan, bir adamdan fazlasıydı: Roma'da konuşarak siyaset yapma çağı da sona eriyordu.
+
+## Philadelphia, 1928
+
+1928'de 7 Aralık'ta Philadelphia'da Noam Chomsky doğdu. Ana babası İbranice öğretmeniydi. 1957'de yayımladığı ince bir kitap, *Sözdizimsel Yapılar*, dilbilimi değiştirdi. İki yıl sonra yazdığı bir eleştiri yazısı, davranışçılığın lideri B. F. Skinner'ın dil kitabını parçalarken psikolojiyi de değiştirdi.
+
+Argüman basittir. Bir çocuk, duyduğu sınırlı ve kusurlu cümlelerden, hiç duymadığı sonsuz sayıda doğru cümle kurabilen bir dilbilgisi çıkarır. Bunu alışkanlık ve pekiştirmeyle açıklamak imkânsızdır; girdi çok yoksul, çıktı çok zengindir. Öyleyse zihin dile boş bir levha olarak değil, belirli bir yapıyla gelir: evrensel dilbilgisi. Chomsky bu görüşü bilerek bir felsefe tarihine yerleştirdi; kitaplarından birinin adı *Kartezyen Dilbilim*'dir ve Descartes'ın, insanı makineden ayıran şeyin dilin yaratıcı kullanımı olduğu fikrini sahiplenir.
+
+[Ekimde The Monist'in özel sayısı vesilesiyle](/haber/chomsky-monist-ozel-sayi-dil-zihin) yazdığımız gibi, sağlık sorunları yüzünden artık konuşamayan Chomsky'nin tezleri, dil modellerinin çağında yeniden tartışılıyor. Hiçbir doğuştan dilbilgisi olmadan, yalnızca devasa miktarda metinden akıcı dil üreten makineler, yoksul girdi argümanını çürütür mü? Chomsky'nin kendi cevabı hayırdı: Bu sistemler insan dilini değil, olası ve olanaksız dilleri aynı kolaylıkla öğrenebilen istatistik makineleridir; bize dil hakkında bir şey söylemezler.
+
+## Aydının sorumluluğu
+
+Chomsky'nin ikinci hayatı siyasettir. 1967'de Vietnam Savaşı sırasında yazdığı "Aydınların Sorumluluğu" denemesi şu cümleyi taşır: Hakikati söylemek ve yalanları açığa çıkarmak aydınların sorumluluğudur. Altmış yıl boyunca bu sorumluluğu, sık sık tartışmalı biçimde, kendi ülkesinin dış politikasına yöneltti.
+
+İki adamı birleştiren şey bu sorumluluk fikridir. Cicero, iktidara karşı konuşmanın bedelini canıyla ödedi. Chomsky'nin yaşadığı toplum bu bedeli istemedi; ama o da sözün, iktidarı dizginlemenin bilinen en eski aracı olduğuna inanmaya devam etti.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 6 Aralık: Max Müller ve dinlerin karşılaştırılması",
+    slug: "felsefe-tarihinde-bugun-6-aralik-max-muller",
+    summary:
+      "6 Aralık 1823'te Dessau'da doğan Friedrich Max Müller, Oxford'da Sanskrit okuttu, Kant'ın Saf Aklın Eleştirisi'ni İngilizceye çevirdi ve 'Doğu'nun Kutsal Kitapları' dizisiyle dinleri karşılaştırmalı inceleme fikrini kurdu. Tek bir dini bilen, hiçbirini bilmez, diyordu.",
+    seoTitle: "6 Aralık: Max Müller'in doğumu (1823) — karşılaştırmalı din bilimi, Sanskrit ve Kant çevirisi",
+    metaDescription:
+      "Felsefe tarihinde 6 Aralık: Friedrich Max Müller doğdu. Rigveda baskısı, Doğu'nun Kutsal Kitapları, din bilimi, 'tek dini bilen hiçbirini bilmez', Kant çevirisi, dil hastalığı olarak mitoloji ve Doğu'yu okumanın sınırları.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20M%C3%BCller.jpg?width=1600",
+    imageCredit: "Friedrich Max Müller · Wikimedia Commons",
+    featured: false,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: "https://www.britannica.com/biography/Max-Muller",
+    publishedAt: "2026-12-05T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "din-felsefesi", "ceviri", "kant"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Max Müller", publisher: "Encyclopaedia Britannica", url: "https://www.britannica.com/biography/Max-Muller", primary: true },
+    ],
+    content: `Friedrich Max Müller 6 Aralık 1823'te Dessau'da, Schubert'in bestelediği *Kış Yolculuğu* şiirlerinin şairi Wilhelm Müller'in oğlu olarak doğdu. Leipzig'de felsefe okudu, Berlin'de Schelling'i dinledi, Paris'te Sanskrit öğrendi. 1846'da Hindistan'ın en eski kutsal metni *Rigveda*'nın ilk eleştirel baskısını hazırlamak için İngiltere'ye gitti ve Doğu Hindistan Şirketi'nin desteğiyle ömrünün geri kalanını Oxford'da geçirdi.
+
+## Tek dini bilen
+
+Müller'in en çok alıntılanan cümlesi, Goethe'nin dil üzerine söylediğinden ödünçtür: Yalnızca bir dili bilen hiçbirini bilmez. Müller bunu dine uyguladı: Yalnızca bir dini bilen, hiçbirini bilmez. 1870'te verdiği konferanslarla "din bilimi" adını verdiği yeni bir alan önerdi: Dinleri doğru ya da yanlış diye değil, karşılaştırarak, dilbilimcinin dilleri incelediği gibi incelemek.
+
+Bu öneri bugün olağan görünür; o gün cüretkârdı. Hristiyanlığı öteki dinlerle aynı ölçüte vurmak, onu tek hakikat olmaktan çıkarıp bir örneğe dönüştürmek demekti. Müller'in yayınladığı *Doğu'nun Kutsal Kitapları*, Vedalar'dan Kuran'a, Avesta'dan Konfüçyüs'e kadar elli cilt çeviriyle bu karşılaştırmayı mümkün kıldı. Kuran cildini Edward Henry Palmer çevirdi.
+
+## Kant'ı İngilizceye
+
+Az bilinen bir başka işi, Kant'ın *Saf Aklın Eleştirisi*'ni 1881'de, kitabın birinci baskısının yüzüncü yılında İngilizceye çevirmesidir. Müller için Kant, insan bilgisinin sınırlarını çizen ve bu yüzden dinî deneyime yer açan filozoftu. Sonsuzluk duygusu, ona göre, bütün dinlerin ortak kökeniydi ve aklın sınırında başlıyordu.
+
+## Dilin hastalığı
+
+Mitoloji kuramı ise zamanla gülünç bulundu. Müller'e göre mitler "dilin bir hastalığı"ydı: Doğa olaylarını anlatan eski sözcükler unutulunca, güneşi ve şafağı anlatan ifadeler tanrıların ve kahramanların hikâyelerine dönüşmüştü. Eleştirmenleri, bu yöntemle her şeyin bir güneş miti olarak açıklanabileceğini göstermek için Müller'in kendisinin de bir güneş miti olduğunu kanıtlayan bir parodi yazdılar.
+
+## Doğu'yu okumak
+
+Müller hiç Hindistan'a gitmedi. Hint kültürüne hayrandı ama onu en saf hâliyle antik metinlerde arıyordu; yaşayan Hindistan'ı bu idealin bozulmuş bir sürümü saydı. Edward Said'in *Oryantalizm*'de eleştirdiği bakışın bütün özellikleri onda vardır: Doğu'yu bilmek, onu tanımlamak ve bu tanımla yönetmek arasındaki yakınlık. Yine de Hindistan'da bugün bile saygıyla anılır; Hindu kutsal metinlerini Avrupa'ya ciddiyetle tanıtan ilk büyük adlardan biri olarak.
+
+Müller'in mirası iki yüzlüdür, çünkü karşılaştırmanın kendisi iki yüzlüdür. Başka bir dini kendi dininizle yan yana koymak, ikisini de eşit kılabilir; ya da birini ötekinin ölçüsüyle tartmanıza yol açabilir. Hangisinin olacağı, karşılaştırmanın kimin elinde ve ne için yapıldığına bağlıdır.`,
+  },
+  {
     title: "Yapay zekâ çağının filozoflarını yetiştiren yaz okuluna 580 bin dolar",
     slug: "aide-summer-sloan-vakfi-580-bin-dolar-creel-basl",
     summary:
@@ -40414,6 +40843,66 @@ Ama tartışma orada kalmadı. **Amartya Sen**, Arrow'un koşullarından bazıla
 
 export const books: SeedBook[] = [
   {
+    title: "Wittgenstein on Time",
+    slug: "beran-wittgenstein-on-time",
+    originalTitle: null,
+    publisher: "Cambridge University Press",
+    translator: null,
+    language: "İngilizce",
+    isbn: null,
+    coverImage: null,
+    description: "Ondřej Beran, Wittgenstein'ın zaman üzerine dağınık düşüncelerini, Augustinus'un bilmecesinden başlayarak bir bütün olarak okuyor.",
+    year: 2026,
+    link: "https://www.cambridge.org/universitypress/subjects/philosophy/philosophy-general-interest",
+    philosopherSlug: null,
+    postSlug: "aralik-2026-felsefe-rafi-wittgenstein-zaman-yapay-zihinler",
+  },
+  {
+    title: "Artificial Minds",
+    slug: "muller-lohr-artificial-minds",
+    originalTitle: null,
+    publisher: "Cambridge University Press",
+    translator: null,
+    language: "İngilizce",
+    isbn: null,
+    coverImage: null,
+    description: "Vincent C. Müller ve Guido Löhr'den yapay zekâ felsefesinin temel sorularına, zihin, anlam ve ahlaki statüye giriş.",
+    year: 2026,
+    link: "https://www.cambridge.org/universitypress/subjects/philosophy/philosophy-general-interest",
+    philosopherSlug: null,
+    postSlug: "aralik-2026-felsefe-rafi-wittgenstein-zaman-yapay-zihinler",
+  },
+  {
+    title: "Human Creativity and Artificial Creation",
+    slug: "brainard-human-creativity-artificial-creation",
+    originalTitle: null,
+    publisher: "Cambridge University Press",
+    translator: null,
+    language: "İngilizce",
+    isbn: null,
+    coverImage: null,
+    description: "Lindsay Brainard, bir makinenin üretmesi ile bir insanın yaratması arasındaki farkı soruyor.",
+    year: 2026,
+    link: "https://www.cambridge.org/universitypress/subjects/philosophy/philosophy-general-interest",
+    philosopherSlug: null,
+    postSlug: "aralik-2026-felsefe-rafi-wittgenstein-zaman-yapay-zihinler",
+  },
+  {
+    title: "Judgment Aggregation",
+    slug: "dietrich-list-judgment-aggregation",
+    originalTitle: null,
+    publisher: "Cambridge University Press",
+    translator: null,
+    language: "İngilizce",
+    isbn: null,
+    coverImage: null,
+    description: "Franz Dietrich ve Christian List'ten, bireysel yargıların ortak bir yargıda nasıl birleştirilebileceğine dair kuramın kapsamlı sunumu.",
+    year: 2026,
+    link: "https://www.cambridge.org/universitypress/subjects/philosophy/philosophy-general-interest",
+    philosopherSlug: null,
+    postSlug: "aralik-2026-felsefe-rafi-wittgenstein-zaman-yapay-zihinler",
+  },
+  {
     title: "Think Again: A New Introduction to Philosophy",
     slug: "kaag-think-again",
     originalTitle: null,
@@ -41668,6 +42157,50 @@ export const books: SeedBook[] = [
  * Tarihi geçmiş etkinlikler silinmez; arayüz onları "geçmiş" olarak listeler.
  */
 export const events: SeedEvent[] = [
+  {
+    title: "6. Herakleitos ve İoanna Kuçuradi Felsefe Günleri",
+    slug: "herakleitos-ioanna-kucuradi-felsefe-gunleri-efes-selcuk-2026",
+    summary:
+      "Efes Selçuk Belediyesi ile Türkiye Felsefe Kurumu'nun düzenlediği felsefe günleri bu yıl \"İoanna Kuçuradi'nin Ardından Yaşamı ve Felsefesi\" temasıyla yapıldı. 5-6 Aralık 2026, Selçuk Efes Kent Belleği.",
+    description: `Herakleitos'un kenti Efes'te her yıl düzenlenen felsefe günlerinin altıncısı, bu yıl hayatını kaybeden İoanna Kuçuradi'ye ayrıldı. İki gün süren programda Harun Tepe, Cemal Güzel, Berfin Kart Tepe, Özlem Duva, Furkan Soytekin, Türkan Soman Çelik, Esra Nur Erşahin Soytekin, Buket Kurt Öztürk, Nihan Kayatürk ve İsmail Gökhan Oktay, Kuçuradi'nin değerler kuramını, insan hakları felsefesini ve Türkiye Felsefe Kurumu'nu kurma ve yaşatma çabasını tartıştı.`,
+    kind: "SEMPOZYUM",
+    organizer: "Efes Selçuk Belediyesi ve Türkiye Felsefe Kurumu",
+    speakers: "Harun Tepe, Cemal Güzel, Berfin Kart Tepe, Özlem Duva, Furkan Soytekin, Türkan Soman Çelik, Esra Nur Erşahin Soytekin, Buket Kurt Öztürk, Nihan Kayatürk, İsmail Gökhan Oktay",
+    topic: "İoanna Kuçuradi'nin ardından yaşamı ve felsefesi",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-05T00:00:00.000Z",
+    endsAt: "2026-12-06T00:00:00.000Z",
+    hasTime: false,
+    city: "İzmir (Selçuk)",
+    country: "Türkiye",
+    venue: "Selçuk Efes Kent Belleği",
+    sourceName: "Yeni Bakış Haber",
+    sourceUrl: "https://www.yenibakishaber.com/efes-selcukta-ioanna-kucuradi-anisina-felsefe-gunleri",
+    featured: true,
+    publishedAt: "2026-12-09T05:20:00.000Z",
+  },
+  {
+    title: "APA Doğu Bölümü 123. Yıllık Toplantısı",
+    slug: "apa-eastern-division-123-yillik-toplanti-boston-2027",
+    summary:
+      "Amerikan Felsefe Derneği Doğu Bölümü'nün yıllık toplantısı. 13-16 Ocak 2027, Hilton Boston Park Plaza, Boston.",
+    description: `Amerikan Felsefe Derneği'nin üç bölgesel toplantısının en kalabalığı. Dört gün boyunca yüzlerce oturum, davetli konuşmalar ve akademik iş görüşmeleri; ABD felsefe dünyasının yılın ilk büyük buluşması.`,
+    kind: "KONFERANS",
+    organizer: "American Philosophical Association",
+    topic: "Felsefenin bütün alanları",
+    format: "FIZIKSEL",
+    startsAt: "2027-01-13T00:00:00.000Z",
+    endsAt: "2027-01-16T00:00:00.000Z",
+    hasTime: false,
+    city: "Boston",
+    country: "ABD",
+    venue: "Hilton Boston Park Plaza",
+    website: "https://www.apaonline.org/page/2027E_Program",
+    sourceName: "American Philosophical Association",
+    sourceUrl: "https://www.apaonline.org/",
+    featured: false,
+    publishedAt: "2026-12-09T05:21:00.000Z",
+  },
   {
     title: "Embodiment and Cognition in Hegel's Philosophy of Mind",
     slug: "hegel-embodiment-cognition-luksemburg-2026",
