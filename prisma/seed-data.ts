@@ -3116,6 +3116,51 @@ export const philosophers: SeedPhilosopher[] = [
 
 export const posts: SeedPost[] = [
   {
+    title: "Felsefe Tarihinde Bugün — 10 Aralık: İnsan Hakları Evrensel Beyannamesi ve Russell'ın Nobel'i",
+    slug: "felsefe-tarihinde-bugun-10-aralik-insan-haklari-beyannamesi-russell",
+    summary:
+      "10 Aralık 1948'de Birleşmiş Milletler Genel Kurulu, İnsan Hakları Evrensel Beyannamesi'ni kabul etti; metni bir Lübnanlı filozof, bir Konfüçyüsçü diplomat ve bir Fransız hukukçu birlikte biçimlendirdi. İki yıl sonra aynı gün Bertrand Russell, Nobel Edebiyat Ödülü'nü aldı. Hakların temeli üzerinde anlaşamayanların hakların kendisinde nasıl anlaştığının hikâyesi.",
+    seoTitle: "10 Aralık: İnsan Hakları Evrensel Beyannamesi (1948) ve Bertrand Russell'ın Nobel Ödülü (1950)",
+    metaDescription:
+      "Felsefe tarihinde 10 Aralık: İnsan Hakları Evrensel Beyannamesi kabul edildi; Eleanor Roosevelt, René Cassin, Charles Malik, P. C. Chang, UNESCO felsefe anketi ve Maritain. Bertrand Russell 1950 Nobel Edebiyat Ödülü'nü aldı.",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Eleanor%20Roosevelt%20UDHR.jpg?width=1600",
+    imageCredit: "Eleanor Roosevelt ve İnsan Hakları Evrensel Beyannamesi · Wikimedia Commons",
+    featured: false,
+    sourceName: "Birleşmiş Milletler",
+    sourceUrl: "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+    publishedAt: "2026-12-09T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "hukuk-felsefesi", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Universal Declaration of Human Rights", publisher: "Birleşmiş Milletler", url: "https://www.un.org/en/about-us/universal-declaration-of-human-rights", primary: true },
+      { title: "Bertrand Russell — Nobel Prize in Literature 1950", publisher: "NobelPrize.org", url: "https://www.nobelprize.org/prizes/literature/1950/russell/facts/" },
+    ],
+    content: `1947'de UNESCO, dünyanın dört bir yanındaki filozoflara, din adamlarına ve yazarlara bir anket gönderdi: İnsan haklarının ortak bir temeli olabilir mi? Gandhi'den Croce'ye, Konfüçyüsçü düşünürlerden İslam hukukçularına gelen cevaplar şaşırtıcı bir sonuç verdi. Katılımcılar hakların neden var olduğu konusunda anlaşamıyordu; ama hangi hakların var olduğu konusunda büyük ölçüde anlaşıyorlardı. Komisyonda yer alan Fransız filozof Jacques Maritain bunu bir anekdotla anlattı: Haklar listesinde anlaşıyoruz, yeter ki kimse bize nedenini sormasın.
+
+## Paris, 10 Aralık 1948
+
+Bir yıl sonra, Paris'teki Chaillot Sarayı'nda toplanan Birleşmiş Milletler Genel Kurulu, İnsan Hakları Evrensel Beyannamesi'ni kırk sekiz evet oyuyla, hiç ret olmadan kabul etti. Sekiz ülke çekimser kaldı: Sovyet bloku, Güney Afrika ve Suudi Arabistan. Türkiye evet oyu verenler arasındaydı.
+
+Metni yazan komisyonun başında Eleanor Roosevelt vardı, ama beyannameyi felsefi olarak biçimlendirenler üç kişiydi. Fransız hukukçu René Cassin metne yapısını verdi; bu emeği sonradan 1968 Nobel Barış Ödülü'yle tanındı. Lübnanlı filozof Charles Malik, Harvard'da Whitehead'in, Freiburg'da Heidegger'in öğrencisi olmuştu; insanın devletten önce geldiği fikrinde ısrar etti. Çinli diplomat Peng Chun Chang ise Konfüçyüsçü bir sözcük önerdi: Birinci maddedeki "akıl ve vicdan" ifadesinin "vicdan" kısmı, onun *ren* kavramını, insanın başkalarıyla birlikte insan olduğu fikrini karşılamak için girdi.
+
+## Temelsiz bir uzlaşma mı?
+
+Beyannamenin gücü ve zaafı aynı yerdedir. Hakları Tanrı'ya, doğaya ya da akla dayandırmadı; ilk maddesi yalnızca "bütün insanlar özgür, onur ve haklar bakımından eşit doğarlar" der. Bu sessizlik, farklı inançlardan devletlerin aynı metne imza atmasını mümkün kıldı. Ama eleştirmenler hep aynı soruyu sordu: Temeli olmayan bir hak, iktidara karşı nasıl ayakta kalır?
+
+Türkiye'de bu soruyu en ısrarla soran filozof [İoanna Kuçuradi'ydi](/haber/ioanna-kucuradi-felsefe-insan-haklari). Ona göre insan hakları bir uzlaşmanın değil, insanın değerinin bilgisine dayanmalıdır; uzlaşmayla gelen, uzlaşmayla gider. Beyannameden iki yıl sonra imzalanan [Avrupa İnsan Hakları Sözleşmesi](/haber/felsefe-tarihinde-bugun-4-kasim-avrupa-insan-haklari-sozlesmesi) ise başka bir cevap verdi: Haklar ancak onları uygulayacak bir mahkeme olduğunda gerçek olur.
+
+## Stockholm, 10 Aralık 1950
+
+İki yıl sonra aynı gün, Stockholm'de Bertrand Russell Nobel Edebiyat Ödülü'nü aldı. Gerekçe, "insancıl idealleri ve düşünce özgürlüğünü savunan çeşitli ve önemli yazıları"ydı. Bir mantıkçının edebiyat ödülü alması şaşırtıcı görünebilir; ama Russell'ın İngilizcesi, felsefenin en zor konularını herkesin okuyabileceği bir dille yazmanın ölçüsü sayılırdı.
+
+Ertesi gün verdiği Nobel konuşması, siyaseti insanın arzularıyla açıkladı: edinme hırsı, rekabet, kendini beğenme ve hepsinin üstünde güç sevgisi. Russell'ın uyarısı, bu arzuların akıldan daha güçlü olduğuydu; bir siyaset kuramı onları hesaba katmıyorsa, işe yaramaz.
+
+İki tarihi yan yana koymak bir şey söylüyor. Beyanname, insanın onurunun herkes tarafından tanınacağı bir dünyayı tarif etti. Russell, o dünyanın önünde duran şeyin bilgisizlik değil, insanın kendi arzuları olduğunu hatırlattı. Hakları yazmak bir gün sürdü; onları korumak hâlâ sürüyor.`,
+  },
+  {
     title: "Martha Nussbaum: İyi Bir Hayat Yaşamak Ne Demektir?",
     slug: "martha-nussbaum-iyi-bir-hayat-kapasiteler-yaklasimi",
     summary:
@@ -3370,13 +3415,13 @@ Başlıktaki soru, matematiğin sınırlarını kimin belirleyeceğiydi. Belki d
 Türkçede bu ay doğruladığımız yeni bir felsefe çevirisi yok. Kasım sonunda [sonbaharın Türkçe kitaplarını](/haber/dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026) toplamıştık; yayınevlerinin aralık listeleri netleştikçe rafı güncelleyeceğiz.`,
   },
   {
-    title: "Felsefe Tarihinde Bugün — 9 Aralık: Milton'un doğumu ve soykırım sözleşmesi",
+    title: "Felsefe Tarihinde Bugün — 9 Aralık: Milton'un doğumu ve Areopagitica",
     slug: "felsefe-tarihinde-bugun-9-aralik-milton-soykirim-sozlesmesi",
     summary:
-      "9 Aralık 1608'de doğan John Milton, sansüre karşı yazılmış en güçlü metni bıraktı: Areopagitica. 9 Aralık 1948'de Birleşmiş Milletler, Raphael Lemkin'in adını koyduğu suçu, soykırımı, uluslararası hukukta tanımladı. Biri düşünceyi, öteki toplulukları koruyan iki belge.",
-    seoTitle: "9 Aralık: John Milton'ın doğumu (1608) ve Soykırım Sözleşmesi (1948)",
+      "9 Aralık 1608'de doğan John Milton, sansüre karşı yazılmış en güçlü metni bıraktı: Areopagitica. Erdemin yanlışla karşılaşmadan sınanamayacağını, hakikatin açık bir tartışmada kaybetmeyeceğini savunan risale, Mill'den bugüne düşünce özgürlüğünün kurucu metinlerinden biri.",
+    seoTitle: "9 Aralık: John Milton'ın doğumu (1608) — Areopagitica ve düşünce özgürlüğü",
     metaDescription:
-      "Felsefe tarihinde 9 Aralık: John Milton doğdu; Areopagitica ve basın özgürlüğü. 9 Aralık 1948'de Soykırım Suçunun Önlenmesi ve Cezalandırılması Sözleşmesi kabul edildi; Raphael Lemkin ve grupların hakkı.",
+      "Felsefe tarihinde 9 Aralık: John Milton doğdu. Areopagitica (1644), ön sansüre karşı argüman, erdem ve sınanma, hakikat ile yanlışın açık dövüşü, Mill'in Özgürlük Üzerine'si ve Milton'ın tutarsızlıkları.",
     contentType: "ANALIZ",
     coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Milton%201.jpg?width=1600",
     imageCredit: "John Milton · Wikimedia Commons",
@@ -3386,11 +3431,10 @@ Türkçede bu ay doğruladığımız yeni bir felsefe çevirisi yok. Kasım sonu
     publishedAt: "2026-12-08T23:30:00.000Z",
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
-    tagSlugs: ["tarih", "siyaset-felsefesi", "hukuk-felsefesi", "etik"],
+    tagSlugs: ["tarih", "siyaset-felsefesi", "etik", "medya"],
     philosopherSlugs: [],
     sources: [
       { title: "John Milton", publisher: "Encyclopaedia Britannica", url: "https://www.britannica.com/biography/John-Milton", primary: true },
-      { title: "Convention on the Prevention and Punishment of the Crime of Genocide", publisher: "United Nations", url: "https://www.un.org/en/genocideprevention/genocide-convention.shtml" },
     ],
     content: `1643'te İngiltere Parlamentosu, basılacak her kitabın önceden bir devlet görevlisinin onayından geçmesini zorunlu kılan bir yasa çıkarmıştı. Otuz beş yaşındaki John Milton buna, Kasım 1644'te izin almadan bastırdığı bir risaleyle cevap verdi. *Areopagitica*, adını Atina'nın eski meclis tepesinden alır ve sansüre karşı yazılmış en etkili metindir.
 
@@ -3402,17 +3446,7 @@ Asıl argüman daha incedir. Erdem, kötülükle karşılaşmadan sınanmaz. Yan
 
 Milton'ın sınırları da vardı: Katoliklere hoşgörü tanımadı ve cumhuriyet döneminde kendisi bir süre sansür görevlisi olarak çalıştı. İlkenin onu yazanın tutarlılığından daha büyük olduğu nadir metinlerden biri.
 
-## Paris, 1948
-
-9 Aralık 1948'de, Paris'teki Chaillot Sarayı'nda toplanan Birleşmiş Milletler Genel Kurulu, Soykırım Suçunun Önlenmesi ve Cezalandırılması Sözleşmesi'ni oybirliğiyle kabul etti. Ertesi gün İnsan Hakları Evrensel Beyannamesi kabul edilecekti; iki belge arasında yalnızca bir gün var.
-
-"Soykırım" sözcüğü dört yıl önce yoktu. Polonyalı Yahudi hukukçu Raphael Lemkin 1944'te Yunanca *genos* (soy, kavim) ile Latince *caedere*'yi (öldürmek) birleştirerek uydurdu. Lemkin, gençliğinde 1. Dünya Savaşı'nda Anadolu'daki Ermenilere yapılanları ve sonra Talat Paşa'yı öldüren Soghomon Tehlirian'ın davasını izlemiş; bir insanı öldürmenin suç sayılıp bir halkı yok etmenin neden adının bile olmadığını sormuştu. Kendi ailesinin kırk dokuz üyesi Holokost'ta öldü.
-
-## Bireyler ve gruplar
-
-Sözleşmenin felsefi yeniliği, korunan şeyin birey değil grup olmasıdır. Soykırım, ulusal, etnik, ırksal ya da dinî bir grubu, "kısmen ya da tamamen yok etme kastıyla" işlenen eylemlerdir. Bu, liberal hukuk geleneğini zorlar: Haklar bireylerin değil midir? Lemkin'in cevabı, insan hayatının yalnızca biyolojik değil kültürel bir şey olduğu, bir dilin, bir ibadetin, bir hafızanın da öldürülebileceğiydi. Kültürel soykırım fikri son metinden çıkarıldı; ama soru yerinde duruyor.
-
-Milton'ın düşüncenin, Lemkin'in toplulukların korunmasını savunması aynı sezgiye dayanır: Bir insanın değeri, onun konuştuğu dilden, okuduğu kitaptan, ait olduğu topluluktan ayrılamaz. Birini susturmak da, bir halkı yok etmek de, insanı insan yapan şeye saldırıdır.`,
+Bugün sansür çoğu zaman bir yasa olarak değil, bir algoritma, bir platform kuralı ya da öz-sansür olarak karşımıza çıkıyor. Milton'ın sorusu ise değişmedi: Bir topluma neyi okuyabileceğini kim söyleyecek? Onun cevabı, okurun kendisiydi.`,
   },
   {
     title: "Felsefe Tarihinde Bugün — 8 Aralık: Herbert Spencer'ın ölümü ve modernliğe karşı bir liste",
