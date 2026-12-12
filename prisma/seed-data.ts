@@ -3116,6 +3116,2810 @@ export const philosophers: SeedPhilosopher[] = [
 
 export const posts: SeedPost[] = [
   {
+    title: "Felsefe Tarihinde Bugün — 12 Mart: George Berkeley: Var olmak algılanmaktır",
+    slug: "felsefe-tarihinde-bugun-12-mart-george-berkeley",
+    summary:
+      "12 Mart 1685'te İrlanda'da doğan George Berkeley, maddenin zihinden bağımsız olarak var olmadığını savundu: Var olmak, algılanmak ya da algılamaktır. Samuel Johnson bu görüşü bir taşa tekme atarak çürüttüğünü sandı. Berkeley ise maddenin değil, materyalizmin karşısındaydı.",
+    seoTitle: "12 Mart: George Berkeley: Var olmak algılanmaktır",
+    metaDescription:
+      "Felsefe tarihinde 12 Mart: 12 Mart 1685'te İrlanda'da doğan George Berkeley, maddenin zihinden bağımsız olarak var olmadığını savundu: Var olmak,…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Berkeley%20by%20John%20Smibert.jpg?width=1600",
+    imageCredit: "George Berkeley, John Smibert · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/berkeley/",
+    publishedAt: "2027-03-11T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "epistemoloji", "din-felsefesi", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "George Berkeley", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/berkeley/", primary: true },
+    ],
+    content: `Berkeley, felsefedeki büyük eserlerini yirmili yaşlarında yazdı: *Yeni Bir Görme Kuramı Üzerine Deneme* (1709), *İnsan Bilgisinin İlkeleri Üzerine İnceleme* (1710) ve *Hylas ile Philonous Arasında Üç Konuşma* (1713). Sonra hayatını başka bir projeye adadı: Bermuda'da Amerikan sömürgecilerinin ve yerlilerin çocukları için bir kolej kurmak. Rhode Island'da üç yıl bekledi, ama söz verilen hükümet parası hiç gelmedi. Sonradan İrlanda'da piskopos oldu.
+
+Berkeley'nin felsefi tezi kısa ve kışkırtıcıdır: *Esse est percipi*, var olmak algılanmaktır. Locke, bir nesnenin renk ve tat gibi "ikincil niteliklerinin" zihnimizde olduğunu, ama biçim ve hareket gibi "birincil niteliklerinin" nesnenin kendisinde bulunduğunu savunmuştu. Berkeley, bu ayrımın tutarlı olmadığını gösterdi: Hiçbir renk taşımayan bir biçim düşünemeyiz. Eğer ikincil nitelikler zihne aitse, birincil nitelikler de öyledir. Geriye, algılanmayan bir "madde" kavramı kalır ki bu, Berkeley'ye göre anlamsız bir soyutlamadır.
+
+Peki odadan çıktığımızda masa yok mu olur? Berkeley'nin cevabı Tanrı'dır: Nesneler, her şeyi her zaman algılayan sonsuz bir zihnin, Tanrı'nın algısında var olmaya devam eder. Bu sorunu eğlenceli bir limerik özetler: Bir avludaki ağaç, kimse orada değilken var olmaya devam eder mi?
+
+Samuel Johnson, Berkeley'nin görüşünü bir taşa sertçe tekme atarak "Bunu böyle çürütüyorum!" diye cevapladı. Ama Berkeley taşın sertliğini inkâr etmiyordu; sertlik de bir algıydı. Onun hedefi, algılarımızın arkasında, onlardan bağımsız ve ulaşılamaz bir maddenin varsayılmasıydı; bu varsayımın kuşkuculuğa ve ateizme yol açtığını düşünüyordu.
+
+Kaliforniya'daki Berkeley kenti ve ünlü üniversitesi onun adını taşır; bir şiirinin "İmparatorluğun yolu batıya doğrudur" dizesinden esinlenerek.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 11 Mart: Fukuşima: Risk toplumu ve öngörülemeyenin hesabı",
+    slug: "felsefe-tarihinde-bugun-11-mart-fukusima",
+    summary:
+      "11 Mart 2011'de Japonya'nın kuzeydoğusunu 9,0 büyüklüğünde bir deprem ve ardından gelen bir tsunami vurdu; yaklaşık on sekiz bin insan hayatını kaybetti. Fukuşima Daiichi nükleer santralindeki üç reaktörde erime yaşandı. Ulrich Beck'in 'risk toplumu' kavramının en çarpıcı örneklerinden biri.",
+    seoTitle: "11 Mart: Fukuşima: Risk toplumu ve öngörülemeyenin hesabı",
+    metaDescription:
+      "Felsefe tarihinde 11 Mart: 11 Mart 2011'de Japonya'nın kuzeydoğusunu 9,0 büyüklüğünde bir deprem ve ardından gelen bir tsunami vurdu; yaklaşık on sekiz…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Fukushima%20I%20by%20Digital%20Globe.jpg?width=1600",
+    imageCredit: "Fukuşima Daiichi nükleer santrali, Mart 2011 · DigitalGlobe · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Fukushima_nuclear_accident",
+    publishedAt: "2027-03-10T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "risk", "teknoloji-felsefesi", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Fukushima nuclear accident", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Fukushima_nuclear_accident", primary: true },
+    ],
+    content: `Santral, tasarlandığı sırada en fazla yaklaşık altı metrelik dalgalara dayanacak biçimde korunuyordu. 11 Mart'taki tsunami on dört metreyi aştı. Su, reaktörleri soğutan acil durum jeneratörlerini bastı. Soğutma durunca üç reaktörün çekirdeği eridi, hidrojen patlamaları oldu ve radyasyon çevreye yayıldı. Yüz binden fazla insan evlerinden tahliye edildi; bazı bölgeler bugün hâlâ boş.
+
+Olayı soruşturan Japon parlamento komisyonu, 2012'deki raporunda kazanın "doğal bir felaket" değil, "insan yapımı" bir felaket olduğunu yazdı. Daha büyük tsunami riskine ilişkin uyarılar önceden yapılmış, ama işletmeci şirket ve denetim kurumu gerekli önlemleri almamıştı. Rapor, sorunun kökünü Japon kültürünün bazı özelliklerinde, otoriteyi sorgulamamakta ve grup uyumuna bağlılıkta arıyordu; bu yorum da tartışma yarattı.
+
+Alman sosyolog Ulrich Beck, Çernobil'den hemen sonra, 1986'da yayımladığı *Risk Toplumu*'nda modern toplumların temel sorununun artık zenginliğin dağıtımı değil, riskin dağıtımı olduğunu savundu. Modern teknolojinin ürettiği riskler, radyasyon, kimyasal kirlilik, iklim değişikliği, görünmez, sınır tanımaz ve kendi yarattığımız şeylerdir. Bu riskleri hesaplamak için kullandığımız uzmanlık, aynı zamanda onları üreten sistemin bir parçasıdır.
+
+Fukuşima, "olasılığı düşük ama sonucu felaket olan" olayların nasıl değerlendirileceği sorusunu da gündeme getirdi. Nassim Nicholas Taleb'in "siyah kuğu" dediği bu tür olaylar, geçmiş verilere dayanan risk hesaplarının dışında kalır. [Challenger faciasını anlatırken](/haber/felsefe-tarihinde-bugun-28-ocak-challenger-feynman) andığımız "sapmanın normalleşmesi" burada da işbaşındaydı. Bugün yapay zekâ güvenliği tartışmaları, aynı soruyu yeni bir teknoloji için soruyor: Henüz hiç yaşanmamış bir felaketin olasılığını nasıl hesaplarız?`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 10 Mart: İlk telefon konuşması: 'Watson, buraya gel'",
+    slug: "felsefe-tarihinde-bugun-10-mart-graham-bell-telefon",
+    summary:
+      "10 Mart 1876'da Boston'da Alexander Graham Bell, yan odadaki yardımcısına bir telle bağlı aygıttan seslendi: 'Bay Watson, buraya gelin, sizi görmek istiyorum.' İnsan sesinin ilk kez elektrikle iletildiği bu cümle, iletişimin ve yakınlığın anlamını değiştirdi.",
+    seoTitle: "10 Mart: İlk telefon konuşması: 'Watson, buraya gel'",
+    metaDescription:
+      "Felsefe tarihinde 10 Mart: 10 Mart 1876'da Boston'da Alexander Graham Bell, yan odadaki yardımcısına bir telle bağlı aygıttan seslendi: 'Bay Watson,…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20Graham%20Bell.jpg?width=1600",
+    imageCredit: "Alexander Graham Bell · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+    publishedAt: "2027-03-09T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "medya", "teknoloji-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Alexander Graham Bell", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Alexander_Graham_Bell", primary: true },
+    ],
+    content: `Bell, bir ses ve konuşma öğretmeniydi. Annesi ve karısı işitme engelliydi ve Bell, işitme engellilere konuşma öğretmek için çalışıyordu. Sesin fiziğine olan bu ilgi onu elektrikle ses iletme denemelerine götürdü. Telefon patent başvurusunu, rakibi Elisha Gray'in başvurusuyla aynı gün, 14 Şubat 1876'da yapmıştı; bu öncelik meselesi uzun yıllar mahkemelerde tartışıldı. Bir başka mucit, İtalyan Antonio Meucci'nin de benzer bir aygıtı daha önce geliştirdiği bilinir.
+
+Telefon, iletişim felsefesinde önemli bir eşiği işaret eder. Telgraf, mesajları uzağa iletmişti, ama yazıyla. Telefon ise sesi, yani bir insanın bedensel varlığının en canlı izlerinden birini taşıyordu. Bir insanla aynı mekânda bulunmadan onunla konuşmak, "yakınlık" ve "uzaklık" kavramlarını değiştirdi.
+
+Marshall McLuhan, *Medyayı Anlamak*'ta (1964) her iletişim aracının insan duyularının bir uzantısı olduğunu ve "aracın mesaj olduğunu" savundu: Bir teknolojinin toplumsal etkisi, taşıdığı içerikte değil, insanların birbiriyle ilişki kurma biçimini değiştirmesindedir. Telefon, sözlü kültürün yeni bir biçimini yarattı.
+
+Heidegger ise bir konuşmasında, modern teknolojinin bütün mesafeleri kısalttığını, ama bunun bize yakınlık getirmediğini söyledi: Mesafenin ortadan kalkması, yakınlığın gelmesi demek değildir. Bu gözlem, bugün herkesle anında iletişim kurabildiğimiz hâlde yalnızlığın bir salgın olarak konuşulduğu bir çağda yeniden anlam kazanıyor.
+
+Bell, telefonu çalışma odasında bulundurmayı reddettiği söylenen biri olarak, kendi icadının yarattığı kesintilerden rahatsızdı. Teknolojinin mucitleri, onun en sadık kullanıcıları olmayabilir.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 9 Mart: Ulusların Zenginliği: Görünmez el ve ahlaki duygular",
+    slug: "felsefe-tarihinde-bugun-9-mart-adam-smith-uluslarin-zenginligi",
+    summary:
+      "9 Mart 1776'da Londra'da Adam Smith'in Ulusların Zenginliğinin Doğası ve Nedenleri Üzerine Bir İnceleme yayımlandı. Modern iktisadın kurucu metni sayılır. Ama Smith'in kendisi, bu kitaptan daha çok, ahlak felsefesi üzerine yazdığı ilk kitabıyla gurur duyuyordu.",
+    seoTitle: "9 Mart: Ulusların Zenginliği: Görünmez el ve ahlaki duygular",
+    metaDescription:
+      "Felsefe tarihinde 9 Mart: 9 Mart 1776'da Londra'da Adam Smith'in Ulusların Zenginliğinin Doğası ve Nedenleri Üzerine Bir İnceleme yayımlandı. Modern…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Wealth%20of%20Nations.jpg?width=1600",
+    imageCredit: "Ulusların Zenginliği'nin ilk baskısının kapak sayfası (1776) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/The_Wealth_of_Nations",
+    publishedAt: "2027-03-08T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "siyaset-felsefesi", "aydinlanma"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "The Wealth of Nations", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/The_Wealth_of_Nations", primary: true },
+    ],
+    content: `Smith, Glasgow Üniversitesi'nde ahlak felsefesi profesörüydü ve ilk büyük kitabı *Ahlaki Duygular Kuramı* (1759) ahlak üzerineydi. Bu kitabın temel kavramı "sempati"dir: Başkalarının duygularını hayal gücüyle paylaşma yeteneğimiz. Ahlaki yargılarımız, kendimizi "tarafsız bir izleyici"nin yerine koyarak eylemlerimizi değerlendirmekten doğar. Kitabın ilk cümlesi, insanın ne kadar bencil olduğu varsayılırsa varsayılsın, doğasında başkalarının mutluluğuna ilgi duymasını sağlayan ilkeler bulunduğunu söyler.
+
+*Ulusların Zenginliği* ise farklı bir soruya cevap arar: Bir ulus nasıl zenginleşir? Smith'in cevabı, merkantilistlerin sandığı gibi altın biriktirmek değil, emeğin üretkenliğini artırmaktır. Ünlü toplu iğne fabrikası örneğinde, iğne üretiminin on sekiz ayrı işleme bölünmesinin, tek tek çalışan işçilere göre üretimi binlerce kat artırdığını gösterir. İşbölümü, pazarın genişliğiyle sınırlıdır.
+
+Kitabın en ünlü cümlesi ise şudur: Akşam yemeğimizi kasabın, biracının ya da fırıncının iyiliksever olmasından değil, kendi çıkarlarını gözetmesinden bekleriz. "Görünmez el" ifadesi ise kitapta yalnızca bir kez geçer: Kendi çıkarını gözeten birey, niyetinde olmayan bir amacı, toplumun yararını gerçekleştirmiş olur.
+
+Smith'i yalnızca serbest piyasanın savunucusu olarak okumak, onun düşüncesinin yarısını kaybetmektir. Smith, tüccarların ve fabrikatörlerin toplum aleyhine fiyatları artırmak için gizlice anlaşma eğiliminde olduğunu uyardı. İşbölümünün işçileri "bir insanın olabileceği kadar aptal ve cahil" hâle getirebileceğini yazdı ve bu yüzden devletin halk eğitimini desteklemesini önerdi. Görünmez el, ancak ahlaki duyguların ve adaletin çerçevesi içinde işleyebilirdi.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 8 Mart: 8 Mart: Ekmek ve güller",
+    slug: "felsefe-tarihinde-bugun-8-mart-8-mart-kadinlar-gunu",
+    summary:
+      "8 Mart Dünya Kadınlar Günü'nün kökeni, yirminci yüzyılın başındaki işçi kadınların oy hakkı ve insanca çalışma koşulları mücadelesine uzanır. Günün tarihi, 1917'de Petrograd'da 'ekmek ve barış' için sokağa çıkan kadınların başlattığı ve Rus Devrimi'ne dönüşen grevle sabitlendi.",
+    seoTitle: "8 Mart: 8 Mart: Ekmek ve güller",
+    metaDescription:
+      "Felsefe tarihinde 8 Mart: 8 Mart Dünya Kadınlar Günü'nün kökeni, yirminci yüzyılın başındaki işçi kadınların oy hakkı ve insanca çalışma koşulları…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Frauentag%201914%20Heraus%20mit%20dem%20Frauenwahlrecht.jpg?width=1600",
+    imageCredit: "1914 Kadınlar Günü afişi: 'Kadınlara oy hakkı!' · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/International_Women%27s_Day",
+    publishedAt: "2027-03-07T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "toplumsal-cinsiyet", "siyaset-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "International Women's Day", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/International_Women%27s_Day", primary: true },
+    ],
+    content: `Kadınlar günü fikri, 1910'da Kopenhag'daki Uluslararası Sosyalist Kadınlar Konferansı'nda Alman sosyalist Clara Zetkin'in önerisiyle doğdu. İlk kutlamalar 1911'de Almanya, Avusturya, Danimarka ve İsviçre'de, Mart ayının farklı günlerinde yapıldı ve bir milyondan fazla insan sokaklara çıktı. Temel talep, kadınların oy hakkıydı. Afişteki slogan bu talebi taşıyor: "Kadınlara oy hakkı!"
+
+8 Mart'ın kesin tarih olmasının hikâyesi ise Rusya'dadır. 1917'de, eski Rus takvimine göre 23 Şubat'ta, yani bugünkü takvimle 8 Mart'ta, Petrograd'daki tekstil işçisi kadınlar ekmek kuyruklarından ve savaştan bıkmış olarak greve çıktı. Grev birkaç gün içinde genel greve dönüştü, askerler göstericilere ateş açmayı reddetti ve bir hafta içinde Çar tahttan çekildi. Şubat Devrimi böyle başladı. 1977'de Birleşmiş Milletler 8 Mart'ı Uluslararası Kadın Hakları ve Dünya Barışı Günü olarak tanıdı.
+
+Sık sık anılan "ekmek ve güller" sloganı, 1912'de Massachusetts'teki Lawrence tekstil grevine atfedilir: Kadın işçiler yalnızca ekmek, yani karınlarını doyuracak bir ücret değil, güller, yani boş zaman, eğitim ve güzellik de istiyordu. Bu slogan, kadın hareketinin felsefi bir gerilimini özetler: Eşitlik yalnızca maddi koşulların iyileştirilmesi mi, yoksa insan olarak kendini gerçekleştirmenin bütün olanaklarına erişim midir?
+
+Türkiye'de kadınlar 1930'da yerel seçimlerde, 1934'te genel seçimlerde oy hakkı kazandı; birçok Avrupa ülkesinden önce. [Olympe de Gouges](/haber/felsefe-tarihinde-bugun-3-kasim-olympe-de-gouges) ve [Simone de Beauvoir](/haber/felsefe-tarihinde-bugun-9-ocak-simone-de-beauvoir) yazılarımızda, kadın hakları düşüncesinin felsefi kökenlerini tartışmıştık.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 7 Mart: Thomas Aquinas'ın ölümü: Saman gibi görünen bir külliyat",
+    slug: "felsefe-tarihinde-bugun-7-mart-thomas-aquinas-olum",
+    summary:
+      "7 Mart 1274'te Fossanova Manastırı'nda kırk dokuz yaşında ölen Thomas Aquinas, Aristoteles'in felsefesi ile Hristiyan inancını bir araya getiren büyük bir sentez kurdu. Ama ölümünden birkaç ay önce yazmayı bıraktı: Gördüğü bir şeyin yanında yazdıklarının saman gibi kaldığını söyledi.",
+    seoTitle: "7 Mart: Thomas Aquinas'ın ölümü: Saman gibi görünen bir külliyat",
+    metaDescription:
+      "Felsefe tarihinde 7 Mart: 7 Mart 1274'te Fossanova Manastırı'nda kırk dokuz yaşında ölen Thomas Aquinas, Aristoteles'in felsefesi ile Hristiyan inancını…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/St-thomas-aquinas.jpg?width=1600",
+    imageCredit: "Thomas Aquinas, Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/aquinas/",
+    publishedAt: "2027-03-06T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "ortacag-felsefesi", "din-felsefesi", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Thomas Aquinas", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/aquinas/", primary: true },
+    ],
+    content: `Aquinas, İtalya'da soylu bir ailede doğdu. Ailesi onun zengin ve saygın Benediktin tarikatında yükselmesini istiyordu; o ise yoksulluk yemini eden ve vaazla geçinen yeni Dominiken tarikatına girdi. Ağabeyleri onu kaçırıp bir yıl boyunca aile şatosunda tuttu. Aquinas kararından dönmedi. Paris'te Albertus Magnus'un öğrencisi oldu; sessiz ve iri yapılı olduğu için arkadaşları ona "dilsiz öküz" lakabını takmıştı. Albertus'un bu konuda söylediği aktarılır: Bu dilsiz öküzün böğürtüsü bir gün bütün dünyada duyulacak.
+
+On üçüncü yüzyılda Aristoteles'in eserleri, büyük ölçüde Arapça çeviriler ve İbn Rüşd'ün şerhleri aracılığıyla Avrupa'ya yeniden girmişti ve Hristiyan teolojisi için bir tehdit olarak görülüyordu. Aristoteles evrenin ezeli olduğunu, ruhun bedenin biçimi olduğunu savunuyordu. Aquinas'ın büyük projesi, akıl ile inancın çatışmadığını göstermekti: Akıl, doğal ışığıyla Tanrı'nın varlığını ve ahlakın temel ilkelerini kavrayabilirdi; vahiy ise aklın ulaşamadığı hakikatleri, teslis ya da enkarnasyon gibi, bildirirdi.
+
+*Summa Theologiae*'de, Tanrı'nın varlığı için ünlü "beş yol"u sundu ve doğal hukuk kuramını geliştirdi: İnsan aklı, kendi doğasının eğilimlerinde ahlaki yasanın ilkelerini okuyabilir. Adaletsiz bir yasa, yasa değil, yasanın bozulmasıdır; bu fikir yedi yüz yıl sonra [Martin Luther King'in Birmingham mektubunda](/haber/felsefe-tarihinde-bugun-15-ocak-king-luxemburg) yeniden yankılandı.
+
+6 Aralık 1273'te, ayin sırasında yaşadığı bir deneyimden sonra Aquinas yazmayı bıraktı. Sekreteri Reginald'ın ısrarlarına şöyle cevap verdi: Yazdığım her şey, gördüğüm şeyin yanında saman gibi geliyor. *Summa* yarım kaldı. Birkaç ay sonra öldü. Akla en çok güvenen ortaçağ düşünürünün son sözü, aklın sınırına dair bir tanıklıktı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 6 Mart: Michelangelo'nun doğumu: Taşın içindeki biçim",
+    slug: "felsefe-tarihinde-bugun-6-mart-michelangelo-dogum",
+    summary:
+      "6 Mart 1475'te Caprese'de doğan Michelangelo Buonarroti, kendisini her şeyden önce bir heykeltıraş sayıyordu. Heykeli, mermerin içinde zaten var olan biçimi fazlalıklardan kurtarmak olarak tanımladı. Bu, Rönesans Platonculuğunun sanattaki en güçlü ifadesiydi.",
+    seoTitle: "6 Mart: Michelangelo'nun doğumu: Taşın içindeki biçim",
+    metaDescription:
+      "Felsefe tarihinde 6 Mart: 6 Mart 1475'te Caprese'de doğan Michelangelo Buonarroti, kendisini her şeyden önce bir heykeltıraş sayıyordu. Heykeli, mermerin…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Miguel%20%C3%81ngel%2C%20por%20Daniele%20da%20Volterra%20%28detalle%29.jpg?width=1600",
+    imageCredit: "Michelangelo, Daniele da Volterra · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Michelangelo",
+    publishedAt: "2027-03-05T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "estetik", "ronesans"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Michelangelo", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Michelangelo", primary: true },
+    ],
+    content: `Michelangelo, gençliğini Floransa'da Lorenzo de' Medici'nin sarayında geçirdi. Orada Marsilio Ficino ve Pico della Mirandola'nın çevresindeki Platoncu filozoflarla tanıştı. [Pico'nun insanın onuru üzerine söylevini 17 Kasım'da anmıştık](/haber/felsefe-tarihinde-bugun-17-kasim-pico-della-mirandola). Floransa Platoncularına göre güzellik, duyulur dünyada ilahi olanın yansımasıydı; insan ruhu, güzel bir bedeni sevmekten başlayarak ilahi güzelliğe yükselebilirdi.
+
+Michelangelo'nun şiirleri bu düşünceyi taşır. En ünlü sonelerinden birinde, en iyi sanatçının bile mermerin içinde zaten bulunmayan bir düşünceye sahip olamayacağını, elin ancak zihne hizmet ederek o biçimi ortaya çıkarabileceğini yazar. Heykel, eklemek değil, çıkarmaktır. Bitmemiş "Tutsaklar" heykelleri, taştan kurtulmaya çalışan bedenleriyle, bu fikrin en dokunaklı ifadesidir: Ruh, maddenin hapishanesinden kurtulmaya çalışır.
+
+Sistina Şapeli'nin tavanını 1508-1512 yılları arasında, çoğu zaman bir iskele üzerinde başını geriye atarak boyadı. Adem'in yaratılışı sahnesinde, Tanrı'nın ve Adem'in neredeyse birbirine değen parmakları, Batı sanatının en çok çoğaltılan görüntülerinden biridir. Yirmi beş yıl sonra aynı şapelin sunak duvarına yaptığı *Son Yargı*, karanlık ve dehşet dolu bir dünyadır; çıplak figürleri Karşı Reform döneminde skandal sayıldı ve öğrencisi Daniele da Volterra, onların üzerine örtüler boyamakla görevlendirildi. Bu yüzden ona "pantolon ustası" lakabı takıldı.
+
+Michelangelo seksen sekiz yaşına kadar yaşadı ve son günlerine kadar çalıştı. Son eseri, bitmemiş *Rondanini Pietà*'sıdır: Neredeyse soyut, birbirine kaynamış iki beden. Ölümüne yakın yazdığı bir şiirde, sanatı bir put gibi taptığı için pişmanlık duyduğunu ve artık ne resmin ne heykelin ruhunu yatıştırabileceğini yazdı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 5 Mart: 1616 kararnamesi: Kopernik'in kitabı yasaklı listede",
+    slug: "felsefe-tarihinde-bugun-5-mart-kopernik-yasak-1616",
+    summary:
+      "5 Mart 1616'da Katolik Kilisesi'nin Index Kongregasyonu, Dünya'nın hareket ettiği ve Güneş'in sabit olduğu öğretisini 'yanlış ve kutsal metinlere tamamen aykırı' ilan etti. Kopernik'in kitabı 'düzeltilinceye kadar' yasaklandı. Bilim ile otorite arasındaki çatışmanın kurucu belgesi.",
+    seoTitle: "5 Mart: 1616 kararnamesi: Kopernik'in kitabı yasaklı listede",
+    metaDescription:
+      "Felsefe tarihinde 5 Mart: 5 Mart 1616'da Katolik Kilisesi'nin Index Kongregasyonu, Dünya'nın hareket ettiği ve Güneş'in sabit olduğu öğretisini 'yanlış ve…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Index%20Librorum%20Prohibitorum%201.jpg?width=1600",
+    imageCredit: "Index Librorum Prohibitorum · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Galileo_affair",
+    publishedAt: "2027-03-04T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "din-felsefesi", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Galileo affair", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Galileo_affair", primary: true },
+    ],
+    content: `[Kopernik'in doğumunu 19 Şubat'ta anmıştık](/haber/felsefe-tarihinde-bugun-19-subat-kopernik-dogum). Kitabı yayımlandığında yetmiş yıl boyunca ciddi bir dinî itirazla karşılaşmamıştı. Durumu değiştiren, Galileo'nun teleskop gözlemleri ve Kopernik sistemini bir hesap aracı olarak değil, gerçeğin betimlemesi olarak açıkça savunmasıydı.
+
+1616 başında Engizisyon'un ilahiyatçıları, Güneş'in evrenin merkezinde durduğu önermesinin felsefi olarak saçma ve kutsal metinlere aykırı olduğuna karar verdi. Kardinal Robert Bellarmino, Galileo'yu çağırıp bu görüşü savunmamasını resmen bildirdi. 5 Mart kararnamesi, Kopernik'in kitabını belirli pasajlar düzeltilinceye kadar yasakladı ve Dünya'nın hareketini kutsal metinlerle uyumlu göstermeye çalışan Paolo Foscarini'nin kitabını tamamen yasakladı.
+
+Kararnamenin arkasındaki en ilginç metin, Bellarmino'nun 1615'te Foscarini'ye yazdığı mektuptur. Bellarmino, Kopernik sistemini bir hipotez olarak, yani hesaplamaları kolaylaştıran bir araç olarak savunmakta sakınca görmüyordu. Ama eğer Dünya'nın hareketine ilişkin gerçek bir kanıt bulunursa, kutsal metinlerin yorumunun dikkatle gözden geçirilmesi gerekeceğini yazdı; böyle bir kanıt gösterilmedikçe geleneksel yorum korunmalıydı.
+
+Bilim felsefecisi Pierre Duhem, bu tutumu bir bakıma haklı buldu: Bellarmino, kuramların kesin hakikat değil, olguları kurtaran hipotezler olduğunu söylerken, araççı bir bilim anlayışını savunuyordu. Galileo ise gerçekçiydi. Ama Galileo'nun elinde o tarihte kesin bir kanıt da yoktu. Tartışma, bir kuramın ne zaman doğru sayılabileceğiyle ilgiliydi.
+
+Kopernik'in kitabı 1835'e kadar Index'te kaldı. Katolik Kilisesi, Galileo'nun mahkûmiyetinin bir hata olduğunu 1992'de resmen kabul etti.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 4 Mart: ABD Anayasası yürürlükte: İnsanlar melek olsaydı",
+    slug: "felsefe-tarihinde-bugun-4-mart-abd-anayasasi-yururluk",
+    summary:
+      "4 Mart 1789'da Amerika Birleşik Devletleri Anayasası yürürlüğe girdi ve ilk Kongre toplandı. Bugün yürürlükteki en eski yazılı ulusal anayasa. Arkasındaki felsefe, Madison'ın bir cümlesinde özetlenir: İnsanlar melek olsaydı, hiçbir hükümete gerek olmazdı.",
+    seoTitle: "4 Mart: ABD Anayasası yürürlükte: İnsanlar melek olsaydı",
+    metaDescription:
+      "Felsefe tarihinde 4 Mart: 4 Mart 1789'da Amerika Birleşik Devletleri Anayasası yürürlüğe girdi ve ilk Kongre toplandı. Bugün yürürlükteki en eski yazılı…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Constitution%20of%20the%20United%20States%2C%20page%201.jpg?width=1600",
+    imageCredit: "ABD Anayasası'nın ilk sayfası · Ulusal Arşivler · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Federalist_No._51",
+    publishedAt: "2027-03-03T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "hukuk-felsefesi", "demokrasi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Federalist No. 51", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Federalist_No._51", primary: true },
+    ],
+    content: `Anayasa 1787 yazında Philadelphia'da yazıldı ve eyaletlerde uzun ve sert tartışmalardan sonra onaylandı. Bu tartışmalar sırasında Alexander Hamilton, James Madison ve John Jay, "Publius" takma adıyla New York gazetelerinde seksen beş makale yayımladı: *Federalist Yazılar*. Bu makaleler, siyaset felsefesi tarihinin en önemli metinlerinden biri oldu.
+
+Madison'ın 51. makalesi, anayasanın temel mantığını açıklar. İktidarın kötüye kullanılmasını önlemek için iyi niyete güvenmek yetmez; hükümetin yapısı öyle kurulmalıdır ki farklı iktidar odakları birbirini denetlesin. Hırs, hırsa karşı koymak için kullanılmalıdır. Ve ardından gelen ünlü cümleler: İnsanlar melek olsaydı, hiçbir hükümete gerek olmazdı. Melekler insanları yönetseydi, hükümet üzerinde hiçbir denetime gerek olmazdı. İnsanların insanları yönettiği bir hükümet kurarken büyük zorluk şudur: Önce hükümetin yönetilenleri denetlemesini sağlamalı, sonra onu kendi kendini denetlemeye zorlamalısınız.
+
+Bu, [Montesquieu'nün](/haber/felsefe-tarihinde-bugun-18-ocak-montesquieu) kuvvetler ayrılığı ilkesinin uygulamaya geçirilmesiydi. Madison'ın 10. makalesi ise başka bir soruna, "fraksiyonlar"a, yani çoğunluğun azınlığa tiranlık etmesi tehlikesine odaklanır.
+
+Anayasa'nın büyük ahlaki kusuru da onun metnindeydi: Köleliği açıkça adlandırmadan korudu ve kölelerin nüfus hesabında "beşte üç insan" sayılmasını kabul etti. Bu kusur ancak bir iç savaş ve [On Üçüncü Değişiklik](/haber/felsefe-tarihinde-bugun-31-ocak-on-ucuncu-degisiklik-douglass) ile düzeltildi. Bir anayasanın ilkeleri, onu yazanların ahlaki sınırlarını aşabilir; ama bunun için mücadele gerekir.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 3 Mart: Hilafetin kaldırılması ve Tevhid-i Tedrisat",
+    slug: "felsefe-tarihinde-bugun-3-mart-hilafetin-kaldirilmasi-tevhid-i-tedrisat",
+    summary:
+      "3 Mart 1924'te Türkiye Büyük Millet Meclisi aynı gün üç yasa çıkardı: Hilafet kaldırıldı, Şeriye ve Evkaf Vekâleti lağvedildi ve Tevhid-i Tedrisat Kanunu ile bütün eğitim kurumları Maarif Vekâleti'ne bağlandı. Cumhuriyet'in laikleşme sürecinin belki en belirleyici günü.",
+    seoTitle: "3 Mart: Hilafetin kaldırılması ve Tevhid-i Tedrisat",
+    metaDescription:
+      "Felsefe tarihinde 3 Mart: 3 Mart 1924'te Türkiye Büyük Millet Meclisi aynı gün üç yasa çıkardı: Hilafet kaldırıldı, Şeriye ve Evkaf Vekâleti lağvedildi ve…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20Caliph%20Abdulmecid%20II.jpg?width=1600",
+    imageCredit: "Son halife Abdülmecid Efendi · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Abolition_of_the_Caliphate",
+    publishedAt: "2027-03-02T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "din-felsefesi", "akademi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Abolition of the Ottoman Caliphate", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Abolition_of_the_Caliphate", primary: true },
+    ],
+    content: `Saltanat 1922'de kaldırılmış, ama halifelik Osmanlı hanedanından Abdülmecid Efendi'de bırakılmıştı. Ankara hükümeti için bu durum belirsizlik yaratıyordu: Halife, cumhuriyetin içinde ikinci bir meşruiyet kaynağı olarak görülebilirdi. 3 Mart'ta kabul edilen yasayla halifelik kaldırıldı ve Osmanlı hanedanının üyeleri yurt dışına çıkarıldı. Abdülmecid Efendi ertesi sabah İstanbul'dan ayrıldı ve hayatının geri kalanını sürgünde geçirdi; aynı zamanda yetenekli bir ressamdı.
+
+Aynı gün çıkarılan Tevhid-i Tedrisat Kanunu, yani öğretimin birleştirilmesi, felsefi açıdan belki daha derin bir değişikliktir. Osmanlı'da eğitim, medreseler, mektepler, yabancı okullar ve azınlık okulları arasında bölünmüştü. Yasa, bütün eğitim kurumlarını tek bir devlet otoritesine bağladı ve medreselerin kapanmasının yolunu açtı.
+
+Bu adımın arkasında, eğitimin bir milleti kurmanın aracı olduğu fikri vardı. [İsmail Hakkı Baltacıoğlu'nu yazarken](/haber/ismail-hakki-baltacioglu-egitim-ictimai-mektep) değindiğimiz gibi, Cumhuriyet'in ilk yıllarında okul yeni bir toplumun kurulduğu yer olarak düşünülüyordu. Aynı yıl John Dewey Türkiye'ye davet edildi ve bir eğitim raporu hazırladı.
+
+Bu gün, Türkiye'de laiklik tartışmalarının hâlâ dönüp geldiği bir noktadır. Bir yorum, din ile devletin ayrılmasının modern bir yurttaşlığın ve bilimsel eğitimin koşulu olduğunu vurgular. Bir başka yorum, sürecin yukarıdan aşağı ve toplumun dinî hayatını devlet denetimine bağlayacak biçimde gerçekleştiğini, bu yüzden Fransız laikliğinden çok devletin dini düzenlemesine yakın olduğunu söyler. Diyanet İşleri Başkanlığı da aynı gün kuruldu. Bu iki okuma, Türkiye'nin modernleşmesine dair tartışmaların iki ucunu oluşturuyor.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 2 Mart: Gorbaçov'un doğumu: Açıklık ve bir imparatorluğun barışçıl sonu",
+    slug: "felsefe-tarihinde-bugun-2-mart-gorbacov-glasnost",
+    summary:
+      "2 Mart 1931'de Stavropol'de doğan Mihail Gorbaçov, Sovyetler Birliği'ni reform yoluyla kurtarmaya çalıştı: açıklık (glasnost) ve yeniden yapılanma (perestroyka). Sonuç, Birliğin dağılmasıydı. Bir imparatorluğun büyük bir savaş olmadan çözülmesi, tarihte nadir görülen bir olaydı.",
+    seoTitle: "2 Mart: Gorbaçov'un doğumu: Açıklık ve bir imparatorluğun barışçıl sonu",
+    metaDescription:
+      "Felsefe tarihinde 2 Mart: 2 Mart 1931'de Stavropol'de doğan Mihail Gorbaçov, Sovyetler Birliği'ni reform yoluyla kurtarmaya çalıştı: açıklık (glasnost) ve…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Mikhail%20Gorbachev%201987.jpg?width=1600",
+    imageCredit: "Mihail Gorbaçov, 1987 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
+    publishedAt: "2027-03-01T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "demokrasi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Mikhail Gorbachev", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Mikhail_Gorbachev", primary: true },
+    ],
+    content: `Gorbaçov, Stalin döneminde tasfiyelerden ve kıtlıktan geçmiş bir köylü ailesinde doğdu; iki dedesi de baskıya uğramıştı. 1985'te elli dört yaşında Komünist Parti genel sekreteri olduğunda, Sovyet ekonomisi durgunluk içindeydi ve Afganistan savaşı ülkeyi tüketiyordu.
+
+Gorbaçov'un iki temel kavramı birbirini tamamlıyordu. Perestroyka, merkezi planlı ekonomiyi kısmen piyasa mekanizmalarıyla canlandırmayı amaçlıyordu. Glasnost, yani açıklık, basına ve kamuoyuna sorunları tartışma özgürlüğü veriyordu. Gorbaçov, ekonomik reformun ancak toplumun gerçeği bilmesiyle mümkün olacağını düşünüyordu. 1986'daki Çernobil nükleer felaketinin başlangıçta gizlenmesi, bu ihtiyacı acı biçimde göstermişti.
+
+Ama açıklık, Gorbaçov'un hesaplamadığı sonuçlar doğurdu. İnsanlar Stalin'in suçlarını, kıtlıkları ve gizlenen tarihi özgürce konuşmaya başladığında, sistemin meşruiyeti çöktü. Baltık cumhuriyetlerinden Kafkasya'ya kadar ulusal hareketler yükseldi. 1989'da Doğu Avrupa'daki halklar ayaklandığında, Gorbaçov Sovyet ordusunu müdahaleye göndermedi; 1956'da Macaristan'da ve 1968'de Çekoslovakya'da yapılanın tersine. Berlin Duvarı yıkıldı. 1991 Aralık'ında Sovyetler Birliği dağıldı.
+
+Gorbaçov'un mirası Batı'da ve Rusya'da çok farklı değerlendirilir. Batı'da Soğuk Savaş'ı barışçıl biçimde bitiren ve 1990 Nobel Barış Ödülü'nü alan bir lider olarak anılır. Rusya'da ise birçokları için bir imparatorluğun kaybının ve 1990'ların ekonomik felaketinin sorumlusudur.
+
+Felsefi açıdan onun hikâyesi, Tocqueville'in Fransız Devrimi üzerine bir gözlemini hatırlatır: Kötü bir hükümet için en tehlikeli an, genellikle kendini reforma başladığı andır.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 1 Mart: Kore'nin 1 Mart Hareketi: Kendi kaderini tayin hakkı",
+    slug: "felsefe-tarihinde-bugun-1-mart-kore-1-mart-hareketi",
+    summary:
+      "1 Mart 1919'da Seul'de otuz üç dinî ve toplumsal önder, Japon sömürge yönetimine karşı Kore'nin Bağımsızlık Bildirgesi'ni okudu. Barışçıl gösteriler bütün ülkeye yayıldı ve kanla bastırıldı. Hareket, Wilson'ın ilan ettiği 'ulusların kendi kaderini tayin hakkı'nın sömürge halkları için ne anlama geldiğini sınadı.",
+    seoTitle: "1 Mart: Kore'nin 1 Mart Hareketi: Kendi kaderini tayin hakkı",
+    metaDescription:
+      "Felsefe tarihinde 1 Mart: 1 Mart 1919'da Seul'de otuz üç dinî ve toplumsal önder, Japon sömürge yönetimine karşı Kore'nin Bağımsızlık Bildirgesi'ni okudu.…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Korean%20Declaration%20of%20Independence.jpg?width=1600",
+    imageCredit: "Kore Bağımsızlık Bildirgesi (1919) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/March_1st_Movement",
+    publishedAt: "2027-02-28T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "postkolonyalizm"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "March 1st Movement", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/March_1st_Movement", primary: true },
+    ],
+    content: `Kore, 1910'dan beri Japonya'nın sömürgesiydi. Birinci Dünya Savaşı'nın sonunda ABD Başkanı Woodrow Wilson'ın "On Dört İlke"si, halkların kendi kaderini tayin hakkını uluslararası düzenin temel ilkesi olarak ilan etmişti. Sömürge altındaki halklar bunu kendileri için de bir vaat olarak okudu.
+
+1 Mart'ta okunan bildiri, şiddet içermeyen, hatta Japonya'ya karşı nefret dili kullanmayan bir metindi. Bağımsızlığı, hem Kore halkının hem de Doğu Asya'da barışın ve Japonya'nın kendi ahlaki onurunun gereği olarak sunuyordu. Bildiriyi imzalayanlar Budist, Hristiyan ve yerel Cheondogyo dininin önderleriydi. Okumadan sonra polise teslim oldular.
+
+Sonraki aylarda iki milyondan fazla Koreli gösterilere katıldı. Japon yönetiminin baskısı acımasızdı; binlerce kişi öldürüldü, on binlerce kişi tutuklandı. On yedi yaşındaki öğrenci Yu Gwan-sun, gösterileri örgütlediği için hapsedildi ve işkenceyle öldü; bugün Kore'nin ulusal kahramanlarından biridir.
+
+Aynı yıl Paris Barış Konferansı'nda Kore'nin sesi duyulmadı. Wilson'ın ilkesi, Avrupa'nın yenilen imparatorluklarının halklarına uygulandı, ama galip güçlerin sömürgelerine uygulanmadı. Aynı hayal kırıklığını Mısır, Hindistan ve Çin de yaşadı; Çin'de 4 Mayıs Hareketi bundan doğdu. Tarihçi Erez Manela bu ânı "Wilsoncu an" diye adlandırdı: Evrensel bir ilkenin seçici uygulanması, sömürge karşıtı milliyetçiliklerin radikalleşmesine yol açtı.
+
+Hareket bağımsızlığı getirmedi, ama Şanghay'da sürgündeki Kore Geçici Hükümeti'nin kurulmasını sağladı. 1 Mart bugün Güney Kore'de ulusal bayramdır.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 28 Şubat: Montaigne'in doğumu: Ne biliyorum?",
+    slug: "felsefe-tarihinde-bugun-28-subat-montaigne-dogum",
+    summary:
+      "28 Şubat 1533'te Bordeaux yakınlarında doğan Michel de Montaigne, otuz sekiz yaşında kamusal hayattan çekilip şatosunun kulesindeki kütüphaneye kapandı ve kendini yazdı. Denemeler, yeni bir edebi türü ve kuşkunun yeni bir ahlakını doğurdu.",
+    seoTitle: "28 Şubat: Montaigne'in doğumu: Ne biliyorum?",
+    metaDescription:
+      "Felsefe tarihinde 28 Şubat: 28 Şubat 1533'te Bordeaux yakınlarında doğan Michel de Montaigne, otuz sekiz yaşında kamusal hayattan çekilip şatosunun…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Michel%20de%20Montaigne%201.jpg?width=1600",
+    imageCredit: "Michel de Montaigne · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/montaigne/",
+    publishedAt: "2027-02-27T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "epistemoloji", "ronesans", "etik"],
+    philosopherSlugs: ["michel-de-montaigne"],
+    sources: [
+      { title: "Michel de Montaigne", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/montaigne/", primary: true },
+    ],
+    content: `[Montaigne'in ölümünü 13 Eylül'de anmıştık](/haber/felsefe-tarihinde-bugun-13-eylul-midgley-montaigne-feuerbach). Doğum günü, onun tuhaf eğitimini hatırlamak için iyi bir fırsat.
+
+Babası Pierre Eyquem, İtalya savaşlarından hümanist fikirlerle dönmüştü ve oğlu için deneysel bir eğitim tasarladı. Bebek Michel ilk yıllarını, sıradan insanların hayatını tanısın diye bir köylü ailesinin yanında geçirdi. Sonra eve döndüğünde, babası ona Latinceyi anadili olarak öğretmek için Fransızca bilmeyen Alman bir öğretmen tuttu ve evdeki herkesin, hizmetçiler dahil, çocukla yalnızca Latince konuşmasını emretti. Montaigne altı yaşına kadar Fransızca bilmiyordu. Babası onu sabahları uyandırmak için odasında müzik çaldırırdı, ani uyanmanın çocuğun beynine zarar vereceğine inandığı için.
+
+Bu özenli eğitim, Montaigne'i bir bilge değil, bir kuşkucu yaptı. Bordeaux parlamentosunda yargıç olarak çalıştı ve yakın dostu Étienne de La Boétie'nin erken ölümünden derinden etkilendi. 1571'de, kendi deyişiyle "özgürlüğüne, sükûnetine ve boş zamanına" çekildi.
+
+*Denemeler*'in başındaki okura sesleniş ünlüdür: Bu kitabın konusu benim. Montaigne kendini yazdı, ama bunu bir itiraf ya da otobiyografi olarak değil, insan doğasını incelemek için yaptı: Her insan, insanlık durumunun bütün biçimini taşır. Kendini gözlemleyerek gördüğü şey, tutarsızlık, değişkenlik ve belirsizlikti.
+
+Sextus Empiricus'tan aldığı kuşkuculuk, onun sloganında yaşar: *Que sais-je?* Ne biliyorum? Bu kuşku, bir hoşgörü etiğine dönüştü. Din savaşlarının ortasında, insanları kendi kesinlikleri adına yakmanın, kendi görüşlerimize çok yüksek bir değer biçmek olduğunu yazdı. Yamyamlar üzerine denemesinde ise kendi toplumunun barbarlığını yeni dünyanın "barbarlarıyla" karşılaştırdı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 27 Şubat: Reichstag yangını: Olağanüstü hâl ve demokrasinin askıya alınması",
+    slug: "felsefe-tarihinde-bugun-27-subat-reichstag-yangini",
+    summary:
+      "27 Şubat 1933 gecesi Berlin'deki Alman parlamento binası Reichstag alev aldı. Hitler'in başbakan olmasının üzerinden dört hafta geçmişti. Ertesi gün imzalanan bir kararname, temel hakları askıya aldı ve hiçbir zaman geri getirilmedi. Olağanüstü hâlin kalıcı hâle gelmesinin klasik örneği.",
+    seoTitle: "27 Şubat: Reichstag yangını: Olağanüstü hâl ve demokrasinin askıya alınması",
+    metaDescription:
+      "Felsefe tarihinde 27 Şubat: 27 Şubat 1933 gecesi Berlin'deki Alman parlamento binası Reichstag alev aldı. Hitler'in başbakan olmasının üzerinden dört…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Reichstagsbrand.jpg?width=1600",
+    imageCredit: "Reichstag yangını, 27 Şubat 1933 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Reichstag_fire",
+    publishedAt: "2027-02-26T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "hukuk-felsefesi", "demokrasi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Reichstag fire", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Reichstag_fire", primary: true },
+    ],
+    content: `Yangın yerinde yakalanan Hollandalı genç komünist Marinus van der Lubbe, yangını tek başına çıkardığını söyledi. Naziler ise yangının komünist bir ayaklanmanın başlangıcı olduğunu ilan etti. Yangını Nazilerin kendilerinin çıkarıp çıkarmadığı tarihçiler arasında hâlâ tartışmalı; ama Nazilerin yangını nasıl kullandığı tartışmasızdır.
+
+28 Şubat'ta Cumhurbaşkanı Hindenburg, Weimar Anayasası'nın 48. maddesindeki olağanüstü hâl yetkisine dayanarak "Halkın ve Devletin Korunması İçin Kararname"yi imzaladı. Kararname, kişi özgürlüğünü, ifade, basın, toplanma ve örgütlenme özgürlüğünü, haberleşmenin gizliliğini ve konut dokunulmazlığını askıya aldı. Binlerce komünist ve sosyal demokrat birkaç gün içinde tutuklandı. Bir ay sonra, 23 Mart'ta çıkarılan Yetki Yasası, hükümete parlamentoyu atlayarak yasa yapma yetkisi verdi. Weimar Cumhuriyeti, bir darbeyle değil, kendi anayasasının hükümleriyle sona erdi.
+
+[Weimar Anayasası'nı 11 Ağustos'ta anmıştık](/haber/felsefe-tarihinde-bugun-11-agustos-weimar-anayasasi). Hukukçu Carl Schmitt, 1922'de yazdığı *Siyasal İlahiyat*'ın ünlü ilk cümlesiyle bu durumun kuramını önceden yazmıştı: Egemen, olağanüstü hâle karar verendir. Schmitt 1933'te Nazi partisine katıldı ve yeni rejimin hukukçusu oldu.
+
+Giorgio Agamben, *İstisna Hâli*'nde (2003) bu tarihi modern siyasetin bir kuralı olarak okudu: Geçici olması gereken olağanüstü yetkiler, kalıcı bir yönetim tekniğine dönüşme eğilimindedir. Kararname, Nazi rejiminin sonuna kadar on iki yıl yürürlükte kaldı. Bir anayasanın içine, onu askıya alma yetkisi yazıldığında, o yetkiyi kimin kullanacağı her şeyi belirler.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 26 Şubat: Victor Hugo: Sefiller ve ölüm cezasına karşı bir ömür",
+    slug: "felsefe-tarihinde-bugun-26-subat-victor-hugo",
+    summary:
+      "26 Şubat 1802'de Besançon'da doğan Victor Hugo, yüzyılın en büyük Fransız yazarı oldu. Sefiller'de bir ekmek çalan adamın on dokuz yıllık kürek cezasını anlattı. Ölüm cezasına karşı yazdığı metinler, ceza felsefesinin edebi klasikleridir.",
+    seoTitle: "26 Şubat: Victor Hugo: Sefiller ve ölüm cezasına karşı bir ömür",
+    metaDescription:
+      "Felsefe tarihinde 26 Şubat: 26 Şubat 1802'de Besançon'da doğan Victor Hugo, yüzyılın en büyük Fransız yazarı oldu. Sefiller'de bir ekmek çalan adamın on…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Victor%20Hugo%20by%20%C3%89tienne%20Carjat%201876%20-%20full.jpg?width=1600",
+    imageCredit: "Victor Hugo, Étienne Carjat (1876) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Victor_Hugo",
+    publishedAt: "2027-02-25T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "siyaset-felsefesi", "hukuk-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Victor Hugo", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Victor_Hugo", primary: true },
+    ],
+    content: `Hugo, yirmi yedi yaşında yayımladığı *Bir İdam Mahkûmunun Son Günü* (1829) ile ölüm cezasına karşı mücadelesine başladı. Kısa roman, giyotine gönderilecek adsız bir mahkûmun son yirmi dört saatini birinci tekil şahısla anlatır. Mahkûmun suçunu hiç öğrenmeyiz. Hugo bunu bilerek yaptığını önsözde açıkladı: Mesele bu suçlunun ne yaptığı değil, toplumun bir insanı soğukkanlılıkla öldürme hakkı olup olmadığıdır.
+
+*Sefiller* (1862), bu sorunun romanıdır. Jean Valjean, aç kalan yeğenleri için bir ekmek çaldığı ve kaçmaya çalıştığı için on dokuz yıl kürek mahkûmu olur. Serbest bırakıldıktan sonra toplumun her kapısı yüzüne kapanır. Onu değiştiren, gümüşlerini çaldığı Piskopos Myriel'in onu jandarmaya teslim etmek yerine gümüş şamdanları da ona hediye etmesidir. Bu karşılıksız bağışlama, Valjean'ı yeni bir insan yapar.
+
+Valjean'ın peşindeki müfettiş Javert ise yasaya mutlak bir sadakatin simgesidir. Javert için suçlu her zaman suçludur. Valjean ona hayatını bağışladığında, Javert yasanın ve vicdanın çatışmasına dayanamaz ve kendini Seine'e atar. Hugo, bu iki karakter aracılığıyla, adaletin cezayla değil dönüşümle, kuralın mekanik uygulanmasıyla değil merhametle gerçekleşebileceğini savunur.
+
+Hugo, III. Napolyon'un darbesine karşı çıktığı için on dokuz yıl sürgünde yaşadı. 1885'te öldüğünde Paris'te iki milyon kişinin katıldığı bir cenaze töreni yapıldı ve Panthéon'a gömüldü. Fransa ölüm cezasını ancak 1981'de, Hugo'nun ilk romanından yüz elli iki yıl sonra kaldırdı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 25 Şubat: Kruşçev'in gizli konuşması: Bir kült ve onun çöküşü",
+    slug: "felsefe-tarihinde-bugun-25-subat-kruscev-gizli-konusma",
+    summary:
+      "25 Şubat 1956 sabahı Moskova'da, Sovyet Komünist Partisi'nin Yirminci Kongresi'nin kapalı oturumunda Nikita Kruşçev dört saat konuştu. Konuşmanın konusu, üç yıl önce ölen Stalin'in suçlarıydı. Salondaki delegelerden bazılarının bayıldığı aktarılır.",
+    seoTitle: "25 Şubat: Kruşçev'in gizli konuşması: Bir kült ve onun çöküşü",
+    metaDescription:
+      "Felsefe tarihinde 25 Şubat: 25 Şubat 1956 sabahı Moskova'da, Sovyet Komünist Partisi'nin Yirminci Kongresi'nin kapalı oturumunda Nikita Kruşçev dört saat…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Nikita%20Khrushchev%201962.jpg?width=1600",
+    imageCredit: "Nikita Kruşçev, 1962 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/On_the_Cult_of_Personality_and_Its_Consequences",
+    publishedAt: "2027-02-24T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "marksizm"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "On the Cult of Personality and Its Consequences", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/On_the_Cult_of_Personality_and_Its_Consequences", primary: true },
+    ],
+    content: `Konuşmanın adı "Kişilik Kültü ve Sonuçları Üzerine"ydi. Kruşçev, Stalin'in Lenin'in vasiyetinde uyarıldığı gibi kaba ve sadakatsiz biri olduğunu, 1930'ların büyük tasfiyelerinde yüz binlerce masum parti üyesini ve askeri işkenceyle sahte itiraflar aldırarak öldürttüğünü, savaşın başındaki felaketlerden sorumlu olduğunu anlattı. Konuşma gizliydi, ama birkaç ay içinde İsrail istihbaratı aracılığıyla Batı'ya ulaştı ve *New York Times*'ta yayımlandı.
+
+Konuşmanın etkisi büyük oldu. Sovyetler Birliği'nde siyasi tutukluların bir kısmı serbest bırakıldı ve "Çözülme" denen görece bir serbestlik dönemi başladı. Ama Doğu Avrupa'da beklenmedik sonuçlar doğurdu: Aynı yılın sonbaharında Macar ayaklanması patlak verdi ve Sovyet tankları tarafından kanlı biçimde bastırıldı. Batı'daki birçok komünist aydın partiden ayrıldı.
+
+Konuşmanın felsefi açıdan ilginç yanı, neyi söylemediğidir. Kruşçev, suçları Stalin'in kişiliğine ve "kişilik kültü"ne bağladı. Sistemin kendisi, tek parti yönetimi, bağımsız bir yargının ve basının yokluğu sorgulanmadı. Kruşçev de bu sistemin içinde yükselmişti; tasfiyelerde kendi imzası da vardı.
+
+Hannah Arendt, *Totalitarizmin Kaynakları*'nın 1958 baskısına eklediği bölümde bu konuşmayı tartıştı. Ona göre totalitarizmin özü, tek bir liderin kişiliğinde değil, bir ideolojinin tutarlılığı adına gerçekliği yok sayan bir yönetim biçimindeydi. Bir sistemi yalnızca liderinin kötülüğüyle açıklamak, sistemin kendisini temize çıkarmanın bir yoludur. Bu ders, otoriter rejimlerden çıkış süreçlerinde hâlâ geçerli.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 24 Şubat: Monteverdi'nin Orfeo'su: Operanın doğuşu ve şarkının gücü",
+    slug: "felsefe-tarihinde-bugun-24-subat-monteverdi-orfeo",
+    summary:
+      "24 Şubat 1607'de Mantova'daki Gonzaga sarayında Claudio Monteverdi'nin L'Orfeo'su sahnelendi. Bugün hâlâ düzenli olarak sahnelenen en eski opera. Ölen sevgilisini şarkısıyla geri almaya çalışan Orpheus mitinin sorusu: Sanat ölüme karşı ne yapabilir?",
+    seoTitle: "24 Şubat: Monteverdi'nin Orfeo'su: Operanın doğuşu ve şarkının gücü",
+    metaDescription:
+      "Felsefe tarihinde 24 Şubat: 24 Şubat 1607'de Mantova'daki Gonzaga sarayında Claudio Monteverdi'nin L'Orfeo'su sahnelendi. Bugün hâlâ düzenli olarak…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Bernardo%20Strozzi%20-%20Claudio%20Monteverdi%20%28c.1630%29.jpg?width=1600",
+    imageCredit: "Claudio Monteverdi, Bernardo Strozzi (y. 1630) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/L%27Orfeo",
+    publishedAt: "2027-02-23T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "estetik", "antik-felsefe"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "L'Orfeo", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/L%27Orfeo", primary: true },
+    ],
+    content: `Opera, Floransa'da on altıncı yüzyılın sonlarında bir grup hümanist bilginin, Camerata'nın, antik Yunan tragedyasının nasıl icra edildiğini yeniden kurma çabasından doğdu. Yunan tragedyalarının baştan sona şarkıyla söylendiğine inanıyorlardı. Bu inanç muhtemelen yanlıştı, ama ortaya yeni bir sanat çıktı.
+
+Monteverdi'nin *Orfeo*'su bu deneylerin ilk başyapıtıdır. Hikâye Ovidius ve Vergilius'tan bilinir: Ozan Orpheus'un karısı Euridike yılan sokmasıyla ölür. Orpheus, şarkısıyla yeraltı dünyasının bekçilerini büyüler ve Euridike'yi geri almak için izin alır; tek şart, yeryüzüne çıkana kadar arkasına bakmamasıdır. Orpheus dayanamaz, bakar ve Euridike'yi sonsuza kadar kaybeder. Monteverdi'nin üçüncü perdedeki aryası "Possente spirto", Orpheus'un yeraltı kayıkçısı Kharon'u ikna etmek için söylediği ve müziğin bütün süslerini kullandığı bir yalvarıştır: Müzik burada kendi gücünü sergiler.
+
+Orpheus miti felsefe tarihinde sık sık yorumlandı. Platon, *Şölen*'de Orpheus'u, sevgilisi için ölmeyi göze alamayan ve onun yerine canlı olarak yeraltına sızmaya çalışan bir korkak olarak eleştirir; tanrılar ona Euridike'nin yalnızca bir hayaletini gösterir. Rilke'nin *Orpheus'a Soneler*'i ve Blanchot'nun "Orpheus'un Bakışı" denemesi ise bakışı, sanatçının yaratma anındaki kaçınılmaz ihlali olarak okur: Eser, ancak kaybedilen şeye bakılarak yapılır.
+
+[Martha Nussbaum'un opera ve siyasal özgürlük üzerine yeni kitabını](/haber/nussbaum-yeni-kitap-republic-of-love) da hatırlatalım: Operanın duygusal yoğunluğu, ona göre bir demokratik eğitim aracı olabilir. Orfeo'nun sorusu, sanatın ölümü yenemeyeceği, ama onunla yüzleşmenin bir biçimi olabileceğidir.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 23 Şubat: Karl Jaspers: Sınır durumları ve suçluluk sorunu",
+    slug: "felsefe-tarihinde-bugun-23-subat-karl-jaspers",
+    summary:
+      "23 Şubat 1883'te Oldenburg'da doğan Karl Jaspers, psikiyatriden felsefeye geçen bir varoluş filozofuydu. Ölüm, acı, suç ve mücadele gibi 'sınır durumları'nda insanın kendi varoluşuyla yüz yüze geldiğini savundu. Savaştan sonra Almanların suçluluğunu sorgulayan ilk filozoflardandı.",
+    seoTitle: "23 Şubat: Karl Jaspers: Sınır durumları ve suçluluk sorunu",
+    metaDescription:
+      "Felsefe tarihinde 23 Şubat: 23 Şubat 1883'te Oldenburg'da doğan Karl Jaspers, psikiyatriden felsefeye geçen bir varoluş filozofuydu. Ölüm, acı, suç ve…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Jaspers%201910.jpg?width=1600",
+    imageCredit: "Karl Jaspers, 1910 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/jaspers/",
+    publishedAt: "2027-02-22T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "siyaset-felsefesi", "fenomenoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Karl Jaspers", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/jaspers/", primary: true },
+    ],
+    content: `Jaspers tıp okudu ve Heidelberg'de psikiyatr olarak çalıştı. Otuz yaşında yayımladığı *Genel Psikopatoloji* (1913), psikiyatrinin temel metinlerinden biri oldu. Kitap, hastaların deneyimlerini dışarıdan nedensel olarak açıklamanın yanında, onları içeriden, fenomenolojik olarak "anlamak" gerektiğini savunuyordu; açıklamak ile anlamak arasındaki ayrımı Dilthey'dan almıştı.
+
+Sonra felsefeye geçti. Üç ciltlik *Felsefe*'de (1932), "sınır durumları" kavramını geliştirdi. Gündelik hayatta durumlarımızı değiştirebilir, sorunlarımızı çözebiliriz. Ama bazı durumlar aşılamaz: ölmek zorunda olmak, acı çekmek, mücadele etmek, suçlu olmak. Bu duvarlara çarptığımızda, insan ya kaçar ya da kendi "varoluşu"nun farkına varır. Felsefe, bu sınırlarda başlar.
+
+Jaspers'in karısı Gertrud Yahudiydi. Naziler onu üniversiteden uzaklaştırdı ve çift, savaşın sonunda sürgüne gönderilme tehlikesiyle karşı karşıyaydı; ellerinde zehir hazır bekliyordu. Amerikan ordusu Heidelberg'e, sürgün tarihinden birkaç gün önce girdi.
+
+Savaştan hemen sonra, 1946'da verdiği derslerden oluşan *Suçluluk Sorunu*, Almanların Nazi suçları karşısındaki sorumluluğunu dört ayrı suçluluk türüyle inceledi: Suç işleyenlerin cezai suçluluğu, rejime boyun eğen yurttaşların siyasal suçluluğu, kişinin kendi eylemleri ve ihmalleri karşısındaki ahlaki suçluluğu ve hayatta kalmış olmanın metafizik suçluluğu. Kolektif bir cezai suçu reddetti, ama kimsenin kendini tamamen temize çıkaramayacağını savundu.
+
+Jaspers, [Hannah Arendt](/haber/felsefe-tarihinde-bugun-14-ekim-hannah-arendt)'in doktora hocası ve hayat boyu dostuydu. Yazışmaları, yirminci yüzyılın en güzel düşünce dostluklarından birinin belgesidir. Heidegger'le ilişkisi ise 1933'te kopmuştu.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 22 Şubat: Schopenhauer'in doğumu: İrade, acı ve sanatın tesellisi",
+    slug: "felsefe-tarihinde-bugun-22-subat-schopenhauer-dogum",
+    summary:
+      "22 Şubat 1788'de Danzig'de doğan Arthur Schopenhauer, dünyanın özünün kör ve doyumsuz bir irade olduğunu ve hayatın acı ile can sıkıntısı arasında gidip gelen bir sarkaç olduğunu savundu. Kurtuluşu ise sanatta, merhamette ve isteklerden vazgeçişte buldu.",
+    seoTitle: "22 Şubat: Schopenhauer'in doğumu: İrade, acı ve sanatın tesellisi",
+    metaDescription:
+      "Felsefe tarihinde 22 Şubat: 22 Şubat 1788'de Danzig'de doğan Arthur Schopenhauer, dünyanın özünün kör ve doyumsuz bir irade olduğunu ve hayatın acı ile…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Schopenhauer.jpg?width=1600",
+    imageCredit: "Arthur Schopenhauer · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/schopenhauer/",
+    publishedAt: "2027-02-21T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "estetik", "alman-idealizmi"],
+    philosopherSlugs: ["arthur-schopenhauer"],
+    sources: [
+      { title: "Arthur Schopenhauer", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/schopenhauer/", primary: true },
+    ],
+    content: `[Schopenhauer'in ölümünü 21 Eylül'de anmış](/haber/felsefe-tarihinde-bugun-21-eylul-schopenhauer-williams-bunge), [düşüncesini ayrıca incelemiştik](/haber/schopenhauer-irade-arzu-merhamet). Doğum günü, onun hayatının ilk yıllarına bakmak için bir fırsat.
+
+Schopenhauer zengin bir tüccar ailesinde doğdu. Babası onun da tüccar olmasını istiyordu ve on beş yaşındayken onu iki yıllık bir Avrupa yolculuğuna çıkardı; bu yolculukta genç Schopenhauer, Toulon'daki kürek mahkûmlarının sefaletini ve Lyon'daki devrim sonrası katliamların izlerini gördü. Sonradan, Buda gibi gençliğinde hastalığı, yaşlılığı, acıyı ve ölümü gördüğünü yazdı.
+
+Babası 1805'te, muhtemelen kendi canına kıyarak öldü. Annesi Johanna, Weimar'a taşındı ve Goethe'nin de katıldığı bir edebiyat salonu açarak başarılı bir romancı oldu. Ana oğul ilişkisi gergindi; Johanna, oğlunun doktora tezini okuyunca bunun eczacılar için bir kitap olduğunu söylediği, Schopenhauer'in de annesinin kitapları unutulduğunda kendi kitabının okunacağını söylediği aktarılır. İkinci kehanet doğru çıktı.
+
+*İrade ve Tasarım Olarak Dünya* 1818'de, Schopenhauer otuz yaşındayken yayımlandı ve neredeyse hiç satmadı. Berlin Üniversitesi'nde derslerini Hegel'in dersleriyle aynı saate koydu; dinleyici bulamadı ve akademiden çekildi. Ünü, ancak hayatının son on yılında, 1851'de yayımlanan *Parerga ve Paralipomena* ile geldi. Wagner, Nietzsche, Tolstoy, Freud, Thomas Mann ve Wittgenstein onun okurları arasındaydı. Batı felsefesinde Hint ve Budist düşüncesini ciddiye alan ilk büyük filozoftu.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 21 Şubat: Spinoza'nın ölümü ve Komünist Manifesto",
+    slug: "felsefe-tarihinde-bugun-21-subat-spinoza-olum-komunist-manifesto",
+    summary:
+      "21 Şubat 1677'de Lahey'de Baruch Spinoza kırk dört yaşında öldü; Etika ölümünden sonra yayımlanacaktı. 21 Şubat 1848'de Londra'da Marx ve Engels'in Komünist Partisi Manifestosu yayımlandı. İki metin, Avrupa düşüncesinde iki farklı devrimin başlangıcı.",
+    seoTitle: "21 Şubat: Spinoza'nın ölümü ve Komünist Manifesto",
+    metaDescription:
+      "Felsefe tarihinde 21 Şubat: 21 Şubat 1677'de Lahey'de Baruch Spinoza kırk dört yaşında öldü; Etika ölümünden sonra yayımlanacaktı. 21 Şubat 1848'de…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Communist-manifesto.png?width=1600",
+    imageCredit: "Komünist Manifesto'nun ilk baskısının kapağı (1848) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/The_Communist_Manifesto",
+    publishedAt: "2027-02-20T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "marksizm", "siyaset-felsefesi", "din-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "The Communist Manifesto", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/The_Communist_Manifesto", primary: true },
+    ],
+    content: `[Spinoza'nın doğumunu 24 Kasım'da anmıştık](/haber/felsefe-tarihinde-bugun-24-kasim-spinoza-rawls-darwin). Ölümü sessiz bir ölümdü. Lahey'de bir ressamın evinde kiralık bir odada yaşıyordu ve geçimini optik mercekler parlatarak sağlıyordu. Cam tozunun ciğerlerine zarar verdiği ve tüberkülozdan öldüğü düşünülür. Dostu hekim Lodewijk Meyer başında bulunuyordu. Arkadaşları, onun yazılarını gizlice yayımlamak için masasını boşalttı; *Etika* aynı yıl, yazarının adının yalnızca baş harfleriyle basıldı.
+
+Spinoza'nın devrimi metafizikti: Tanrı ile doğanın aynı şey olduğu, *Deus sive Natura*; insanın doğanın bir parçası olduğu ve özgürlüğün, kendi tutkularımızın nedenlerini anlayarak onlardan kurtulmak olduğu. Ama Spinoza aynı zamanda siyasal bir düşünürdü. *Teolojik-Politik İnceleme*'de düşünce özgürlüğünü, demokrasiyi ve kutsal metinlerin tarihsel eleştirisini savundu.
+
+Yüz yetmiş bir yıl sonra yayımlanan *Komünist Manifesto*, yirmi üç sayfalık bir broşürdü ve devrimci bir işçi örgütü, Komünistler Birliği için yazılmıştı. İlk cümlesi, tarihin en ünlü siyasal metinlerinden birinin açılışıdır: Avrupa'da bir hayalet dolaşıyor, komünizm hayaleti. Manifesto, bütün toplumların tarihinin sınıf mücadeleleri tarihi olduğunu savunur ve burjuvazinin feodal düzeni yıkarak dünyayı devrimci biçimde dönüştürdüğünü, ama aynı zamanda kendi mezar kazıcılarını, proleteryayı yarattığını ilan eder.
+
+Manifesto, yayımlandığı günlerde Avrupa'yı saran 1848 devrimlerinde neredeyse hiç etkili olmadı; ama sonraki yüzyılda İncil'den sonra en çok çevrilen kitaplardan biri oldu. İlginç bir bağ: Marx, gençliğinde Spinoza'nın *Teolojik-Politik İnceleme*'sinden uzun alıntılar çıkarmıştı. Althusser ve Negri, sonradan Spinoza'yı Marx'ın gizli atası olarak okudu.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 20 Şubat: Fütürist Manifesto: Hız, makine ve savaşın estetiği",
+    slug: "felsefe-tarihinde-bugun-20-subat-futurist-manifesto",
+    summary:
+      "20 Şubat 1909'da Paris'teki Le Figaro gazetesinin ilk sayfasında İtalyan şair Filippo Tommaso Marinetti'nin Fütürizm Manifestosu yayımlandı. Manifesto, müzeleri yıkmayı, hızı ve makineyi yüceltmeyi ve savaşı 'dünyanın tek hijyeni' olarak övmeyi öneriyordu.",
+    seoTitle: "20 Şubat: Fütürist Manifesto: Hız, makine ve savaşın estetiği",
+    metaDescription:
+      "Felsefe tarihinde 20 Şubat: 20 Şubat 1909'da Paris'teki Le Figaro gazetesinin ilk sayfasında İtalyan şair Filippo Tommaso Marinetti'nin Fütürizm…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Filippo%20Tommaso%20Marinetti.jpg?width=1600",
+    imageCredit: "Filippo Tommaso Marinetti · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Manifesto_of_Futurism",
+    publishedAt: "2027-02-19T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "estetik", "teknoloji-felsefesi", "siyaset-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Manifesto of Futurism", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Manifesto_of_Futurism", primary: true },
+    ],
+    content: `Marinetti'nin manifestosu, kendi yazdığı bir otomobil kazası anlatısıyla başlar: Arkadaşlarıyla gece boyunca tartıştıktan sonra arabalara binerler, hız yaparlar ve bir hendeğe yuvarlanırlar. Çamurdan çıkan Marinetti, yeni bir çağın doğuşunu ilan eder.
+
+On bir maddelik programın bazı cümleleri hâlâ çarpıcıdır: Dünyanın görkemi yeni bir güzellikle zenginleşti, hızın güzelliği. Kükreyen bir yarış arabası, Semadirek Nike'sinden daha güzeldir. Fütüristler müzeleri mezarlıklara benzetti; geçmişe duyulan saygıyı, İtalya'yı turistlere hizmet eden bir antikacı dükkânına dönüştüren bir hastalık olarak gördüler.
+
+Fütürizm, yirminci yüzyılın ilk büyük avangart hareketiydi ve resim, heykel, mimari, müzik ve tipografiyi etkiledi. Boccioni ve Balla'nın resimleri, hareketin ve hızın kendisini resmetmeye çalıştı. Rusya'da Mayakovski'nin çevresinde ayrı bir Rus fütürizmi doğdu ve devrimci sanatla birleşti.
+
+Ama manifestonun karanlık maddeleri de vardı: Savaşı dünyanın tek hijyeni olarak yüceltmek, militarizm, yurtseverlik, anarşistlerin yıkıcı eylemi ve "kadın küçümsemesi". Marinetti, Birinci Dünya Savaşı'nı coşkuyla karşıladı; birçok fütürist cephede öldü. 1919'da Marinetti, Mussolini'nin kurduğu faşist hareketin kuruluşunda yer aldı.
+
+Walter Benjamin, "Tekniğin Olanaklarıyla Yeniden Üretilebildiği Çağda Sanat Yapıtı" (1935) denemesinin sonunda Marinetti'nin savaşı estetikleştiren sözlerini alıntıladı ve faşizmin siyaseti estetikleştirdiğini, komünizmin ise sanatı siyasallaştırarak buna cevap verdiğini yazdı. Teknolojiye duyulan coşkunun hangi siyasete hizmet ettiği sorusu, bugün de teknoloji tartışmalarının sessiz arka planında duruyor.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 19 Şubat: Kopernik'in doğumu: Dünyayı merkezden çıkaran adam",
+    slug: "felsefe-tarihinde-bugun-19-subat-kopernik-dogum",
+    summary:
+      "19 Şubat 1473'te Toruń'da doğan Nikolaus Kopernik, Güneş'i evrenin merkezine, Dünya'yı ise onun etrafında dönen bir gezegene dönüştürdü. Freud, bunu insan narsisizmine indirilen ilk büyük darbe saydı.",
+    seoTitle: "19 Şubat: Kopernik'in doğumu: Dünyayı merkezden çıkaran adam",
+    metaDescription:
+      "Felsefe tarihinde 19 Şubat: 19 Şubat 1473'te Toruń'da doğan Nikolaus Kopernik, Güneş'i evrenin merkezine, Dünya'yı ise onun etrafında dönen bir gezegene…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Nikolaus%20Kopernikus.jpg?width=1600",
+    imageCredit: "Nikolaus Kopernik · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/copernicus/",
+    publishedAt: "2027-02-18T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "ronesans"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Nicolaus Copernicus", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/copernicus/", primary: true },
+    ],
+    content: `Kopernik, bir astronomdan çok bir Rönesans insanıydı: Krakov, Bologna, Padova ve Ferrara'da hukuk, tıp ve astronomi okudu, Frombork Katedrali'nde kanonik olarak çalıştı, para reformu üzerine bir inceleme yazdı. Kötü paranın iyi parayı piyasadan kovduğu ilkesini, sonradan Gresham yasası diye anılacak gözlemi, ondan önce formüle edenlerden biridir.
+
+Güneş merkezli sistem fikri yeni değildi; Samoslu Aristarkhos MÖ üçüncü yüzyılda benzer bir şey önermişti. Ama Kopernik bunu ilk kez matematiksel olarak ayrıntılı bir sisteme dönüştürdü. *Göksel Kürelerin Dönüşleri Üzerine* 1543'te, onun ölüm yılında yayımlandı. Anlatılana göre basılı ilk kopya ona ölüm döşeğinde getirildi.
+
+Kitabın önsözü bir sorundur. Lutherci teolog Andreas Osiander, Kopernik'in bilgisi olmadan imzasız bir önsöz ekledi ve sistemin gerçeği değil, yalnızca hesaplamaları kolaylaştıran bir hipotezi temsil ettiğini yazdı. Bu, bilim felsefesinin büyük tartışmasını, araççılık ile gerçekçilik arasındaki tartışmayı başlattı: Bir kuram gerçeği mi betimler, yoksa yalnızca doğru tahminler yapmaya mı yarar? Kepler, Osiander'in önsözünü açıkça eleştirdi; Kopernik'in sistemi gerçekten doğru olduğunu düşündüğünü savundu.
+
+Kopernik'in sistemi kendi döneminde Ptolemaios'unkinden daha doğru tahminler yapmıyordu; çünkü o da gezegenlerin kusursuz çemberler çizdiğini varsayıyordu. Üstünlüğü, daha sade ve uyumlu olmasıydı. Kuhn, bu yüzden Kopernik devrimini, yeni bir kuramın gözlem üstünlüğüyle değil, estetik ve kavramsal nedenlerle benimsenmeye başlanmasının örneği olarak inceledi.
+
+Kant, kendi felsefesindeki dönüşümü bu olaya benzeterek "Kopernikçi devrim" adını verdi: Bilginin nesnelere değil, nesnelerin bilgimize uyduğunu varsaymak.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 18 Şubat: Ernst Mach: Görmediğimiz şeylere inanmamak",
+    slug: "felsefe-tarihinde-bugun-18-subat-ernst-mach",
+    summary:
+      "18 Şubat 1838'de Moravya'da doğan Ernst Mach, ses hızının biriminde adı yaşayan fizikçiydi. Ama asıl etkisi felsefedeydi: Bilimin yalnızca duyumlar arasındaki ilişkileri betimlemesi gerektiğini savundu. Einstein'ı etkiledi, Viyana Çevresi'ni doğurdu ve atomlara hiç inanmadı.",
+    seoTitle: "18 Şubat: Ernst Mach: Görmediğimiz şeylere inanmamak",
+    metaDescription:
+      "Felsefe tarihinde 18 Şubat: 18 Şubat 1838'de Moravya'da doğan Ernst Mach, ses hızının biriminde adı yaşayan fizikçiydi. Ama asıl etkisi felsefedeydi:…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Ernst%20Mach%2001.jpg?width=1600",
+    imageCredit: "Ernst Mach · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/ernst-mach/",
+    publishedAt: "2027-02-17T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Ernst Mach", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/ernst-mach/", primary: true },
+    ],
+    content: `Mach, ses hızını aşan cisimlerin yarattığı şok dalgalarını ilk kez fotoğraflayan bilim insanıdır; bir cismin hızının ses hızına oranı bugün "Mach sayısı" diye anılır. Ama onun büyük tutkusu, bilimi metafizikten arındırmaktı.
+
+*Mekaniğin Gelişimi* (1883), Newton'un mutlak uzay ve mutlak zaman kavramlarını eleştirdi. Mach'a göre gözlemlenemeyen bir mutlak uzay bilimsel bir kavram değildi; hareket ancak başka cisimlere göre tanımlanabilirdi. Newton'un ünlü kova deneyinde, dönen suyun yüzeyinin çukurlaşmasını mutlak uzaya göre dönmekle açıklamıştı; Mach ise bunun evrendeki bütün uzak kütlelere göre dönmekten kaynaklandığını önerdi. Einstein bu fikre "Mach ilkesi" adını verdi ve genel görelilik kuramını geliştirirken ondan esinlendi.
+
+Mach'ın bilgi kuramı radikaldi. *Duyumların Çözümlenmesi*'nde (1886), dünyanın yalnızca renkler, sesler, basınçlar gibi duyum öğelerinden oluştuğunu savundu. Nesneler de, hatta "ben" de, bu öğelerin görece kararlı kümeleridir. "Ben kurtarılamaz" cümlesi ona aittir. Bilimsel yasalar, bu öğeler arasındaki ilişkilerin en ekonomik özetidir.
+
+Bu görüş, Mach'ı atomların varlığını reddetmeye götürdü: Atomlar gözlemlenemiyordu, dolayısıyla yalnızca yararlı kurgulardı. Boltzmann'la bu konudaki tartışmaları sertti. Mach 1916'da öldüğünde atomların varlığı deneysel olarak çoktan kanıtlanmıştı. Lenin ise *Materyalizm ve Ampiryokritisizm*'de onu idealizmle suçladı.
+
+Viyana Çevresi 1928'de kurulduğunda kendi derneğine "Ernst Mach Derneği" adını verdi. Mach'ın mirası iki yönlüdür: Bilime metafizik yük taşımamayı öğretti; ama gözlemlenemeyenin gerçek olamayacağı fikri, bilimin ileri gitmesini de zaman zaman engelledi.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 17 Şubat: Giordano Bruno'nun yakılışı: Sonsuz evrenler ve düşüncenin bedeli",
+    slug: "felsefe-tarihinde-bugun-17-subat-giordano-bruno",
+    summary:
+      "17 Şubat 1600'de Roma'daki Campo de' Fiori meydanında Dominiken rahip ve filozof Giordano Bruno, Engizisyon tarafından diri diri yakıldı. Sonsuz bir evrende sayısız dünya olduğunu savunmuştu. Yargıçlarına son sözü şu oldu: Bu hükmü okurken siz benden daha çok korkuyorsunuz.",
+    seoTitle: "17 Şubat: Giordano Bruno'nun yakılışı: Sonsuz evrenler ve düşüncenin bedeli",
+    metaDescription:
+      "Felsefe tarihinde 17 Şubat: 17 Şubat 1600'de Roma'daki Campo de' Fiori meydanında Dominiken rahip ve filozof Giordano Bruno, Engizisyon tarafından diri…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Giordano%20Bruno%20Campo%20dei%20Fiori.jpg?width=1600",
+    imageCredit: "Giordano Bruno heykeli, Campo de' Fiori, Roma · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/bruno/",
+    publishedAt: "2027-02-16T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "ronesans", "din-felsefesi", "bilim-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Giordano Bruno", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/bruno/", primary: true },
+    ],
+    content: `Bruno, Napoli yakınlarındaki Nola'da doğdu ve genç yaşta Dominiken tarikatına girdi. Kuşkucu düşünceleri yüzünden 1576'da tarikattan kaçtı ve hayatının sonraki on beş yılını Avrupa'yı dolaşarak geçirdi: Cenevre, Paris, Londra, Wittenberg, Prag. Her yerde ders verdi, kitap yazdı ve her yerde kavga etti; Kalvinistler de Lutherciler de onu sonunda aforoz etti.
+
+Bruno'nun kozmolojisi, Kopernik'in güneş merkezli sisteminden çok daha ileri gidiyordu. Kopernik'in evreni hâlâ sabit yıldızlar küresiyle sınırlıydı. Bruno ise evrenin sonsuz olduğunu, yıldızların kendi gezegenleri olan başka güneşler olduğunu ve bu gezegenlerde de yaşam olabileceğini savundu. Evrenin merkezi yoktu, ya da her yer merkezdi. Bu görüş, sonsuz bir Tanrı'nın ancak sonsuz bir evren yaratabileceği metafizik inancından geliyordu.
+
+1592'de Venedik'e döndüğünde, kendisini ev sahibi olarak ağırlayan bir soylu tarafından Engizisyon'a ihbar edildi ve Roma'ya teslim edildi. Yargılaması sekiz yıl sürdü. Suçlamaların çoğu kozmolojisiyle değil, teolojik görüşleriyle, teslis, İsa'nın tanrısallığı ve ruh göçü hakkındaki görüşleriyle ilgiliydi. Bruno, görüşlerini geri almayı reddetti. Yakılırken önüne tutulan haçı geri çevirdiği ve dili konuşmasın diye bir kıskaçla bağlandığı aktarılır.
+
+1889'da, birleşik İtalya'nın laik hükümeti, Vatikan'ın itirazlarına rağmen Campo de' Fiori'ye Bruno'nun heykelini dikti. Heykel bugün hâlâ, kapüşonlu başıyla Vatikan'a doğru bakıyor ve düşünce özgürlüğünün simgesi olarak duruyor. Bilim tarihçileri Bruno'nun bir bilim şehidinden çok bir metafizikçi olduğunu vurgular; ama yakılmasının nedeni, hangi fikir olursa olsun, düşünmesiydi.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 16 Şubat: Yedinci Mühür: Ölümle satranç oynayan şövalye",
+    slug: "felsefe-tarihinde-bugun-16-subat-bergman-yedinci-muhur",
+    summary:
+      "16 Şubat 1957'de Ingmar Bergman'ın Yedinci Mühür filmi Stockholm'de gösterime girdi. Haçlı Seferi'nden dönen bir şövalye, vebanın kasıp kavurduğu İsveç'te Ölüm'le satranç oynar. Tanrı'nın sessizliği üzerine sinema tarihinin en felsefi filmlerinden biri.",
+    seoTitle: "16 Şubat: Yedinci Mühür: Ölümle satranç oynayan şövalye",
+    metaDescription:
+      "Felsefe tarihinde 16 Şubat: 16 Şubat 1957'de Ingmar Bergman'ın Yedinci Mühür filmi Stockholm'de gösterime girdi. Haçlı Seferi'nden dönen bir şövalye,…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Ingmar%20Bergman%201957.jpg?width=1600",
+    imageCredit: "Ingmar Bergman, 1957 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/The_Seventh_Seal",
+    publishedAt: "2027-02-15T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "sinema", "din-felsefesi", "estetik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "The Seventh Seal", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/The_Seventh_Seal", primary: true },
+    ],
+    content: `Şövalye Antonius Block, on yıllık bir Haçlı Seferi'nden yorgun ve inancını yitirmiş olarak döner. Deniz kıyısında, siyah pelerinli Ölüm onu almaya gelir. Block zaman kazanmak için Ölüm'e satranç oynamayı önerir; oyun sürdükçe yaşayacaktır. Bu sahne, bir İsveç kilisesindeki on beşinci yüzyıl duvar resminden, Albertus Pictor'un Ölüm'ü satranç oynarken gösteren freskinden esinlenmiştir.
+
+Block'un aradığı şey hayatta kalmak değil, bilgidir. Bir kilisede günah çıkardığı sahnede, perdenin arkasındaki rahibe, Tanrı'nın sessizliğine dayanamadığını söyler: Tanrı'yı görmek, onun elini tutmak, yüzünü görmek ister. İnanmak istemektedir ama inanamamaktadır. Perdenin arkasındaki rahibin aslında Ölüm olduğu ortaya çıkar ve Block ona satranç stratejisini açıklamış olur.
+
+Filmin felsefi yapısı, Kierkegaard'ın inanç ile kuşku arasındaki gerilimine, Camus'nün absürdüne ve Pascal'ın Tanrı'nın gizliliği kavramına yakındır. Block'un yanındaki silahtar Jöns, kuşkucu ve alaycı bir materyalisttir; Ölüm onun için hiçliktir. Filmin umut taşıyan figürleri ise gezgin oyuncular Jof ve Mia'dır: Basit, sevgi dolu ve gündelik bir hayat. Block'un filmdeki tek anlamlı eylemi, Ölüm'ün dikkatini dağıtarak bu küçük aileyi kurtarmaktır.
+
+Bergman, Lüteriyen bir papazın oğluydu ve inanç sorunu bütün filmlerinde döndüğü bir yaraydı. Film, ölüm korkusunu metafizik bir argümanla değil, bir anlık iyilikle cevaplar. Son sahnede, ufuk çizgisinde Ölüm'ün peşinden dans ederek giden figürlerin siluetleri, sinemanın en tanınmış görüntülerinden biri oldu.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 15 Şubat: Bentham ve Whitehead: Mutluluğun hesabı ve sürecin metafiziği",
+    slug: "felsefe-tarihinde-bugun-15-subat-bentham-whitehead",
+    summary:
+      "15 Şubat 1748'de Londra'da Jeremy Bentham doğdu; ahlakın tek ölçütünün en çok sayıda insanın en büyük mutluluğu olduğunu savundu. 15 Şubat 1861'de Alfred North Whitehead doğdu; Batı felsefesinin Platon'a düşülmüş dipnotlardan ibaret olduğunu söyledi.",
+    seoTitle: "15 Şubat: Bentham ve Whitehead: Mutluluğun hesabı ve sürecin metafiziği",
+    metaDescription:
+      "Felsefe tarihinde 15 Şubat: 15 Şubat 1748'de Londra'da Jeremy Bentham doğdu; ahlakın tek ölçütünün en çok sayıda insanın en büyük mutluluğu olduğunu…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Jeremy%20Bentham%20by%20Henry%20William%20Pickersgill%20detail.jpg?width=1600",
+    imageCredit: "Jeremy Bentham, Henry William Pickersgill · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/bentham/",
+    publishedAt: "2027-02-14T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "hukuk-felsefesi", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Jeremy Bentham", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/bentham/", primary: true },
+    ],
+    content: `Bentham, *Ahlak ve Yasama İlkelerine Giriş*'in (1789) ilk cümlesiyle yarım yüzyılın tartışmasını başlattı: Doğa, insanoğlunu iki egemen efendinin, acı ile hazzın yönetimi altına koymuştur. Bir eylemin doğru olup olmadığı, onun etkilediği herkesin hazlarını ve acılarını artırıp azaltmasına bağlıdır. Bentham bu hesabı yapmak için ayrıntılı bir "haz hesabı" bile önerdi: yoğunluk, süre, kesinlik, yakınlık.
+
+Bentham'ın asıl ilgisi yasaydı. Sıradan hukukun, yargıçların kararlarına dayanan geleneksel ve karmaşık yapısını eleştirdi ve yasaların açıkça yazılması gerektiğini savundu; "kodifikasyon" kelimesini o uydurdu. Doğal haklar fikrine de karşıydı: "Ayaklıklar üzerindeki saçmalık" diye adlandırdı. Hayvanların da acı çekebildiği için ahlaki dikkate değer olduğunu savunan ilk filozoflardandır: Soru, akıl yürütebilirler mi ya da konuşabilirler mi değil, acı çekebilirler mi?
+
+Bentham'ın tasarladığı Panoptikon hapishanesi, merkezdeki bir gözetleme kulesinden bütün hücrelerin görülebildiği bir yapıydı. Foucault, *Gözetlemek ve Cezalandırmak*'ta bu tasarımı modern disiplin toplumunun simgesi yaptı. Bentham'ın kendisi ise vasiyetiyle, iskeletinin giydirilip mumyalanmış başıyla birlikte sergilenmesini istedi; bu "oto-ikon" bugün University College London'da duruyor.
+
+Whitehead ise Russell'la birlikte *Principia Mathematica*'yı yazdıktan sonra metafiziğe döndü. *Süreç ve Gerçeklik*'te (1929), dünyanın kalıcı tözlerden değil, birbirine bağlı olaylardan oluştuğunu savundu. Gerçek olan şeyler değil, oluşlardır. Bu süreç felsefesi, Bergson ve Herakleitos'la akrabadır ve bugün çevre felsefesinde yeniden okunuyor.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 14 Şubat: Rushdie'ye fetva: İfade özgürlüğü ve kutsalın sınırı",
+    slug: "felsefe-tarihinde-bugun-14-subat-rushdie-fetva",
+    summary:
+      "14 Şubat 1989'da İran'ın dinî lideri Ayetullah Humeyni, Şeytan Ayetleri romanı nedeniyle Salman Rushdie'nin öldürülmesi için fetva verdi. Rushdie on yıl saklanarak yaşadı. Olay, ifade özgürlüğü ile dinî duyguların korunması arasındaki tartışmanın modern simgesi oldu.",
+    seoTitle: "14 Şubat: Rushdie'ye fetva: İfade özgürlüğü ve kutsalın sınırı",
+    metaDescription:
+      "Felsefe tarihinde 14 Şubat: 14 Şubat 1989'da İran'ın dinî lideri Ayetullah Humeyni, Şeytan Ayetleri romanı nedeniyle Salman Rushdie'nin öldürülmesi için…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Salman%20Rushdie%202014.jpg?width=1600",
+    imageCredit: "Salman Rushdie, 2014 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/The_Satanic_Verses_controversy",
+    publishedAt: "2027-02-13T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "din-felsefesi", "medya"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "The Satanic Verses controversy", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/The_Satanic_Verses_controversy", primary: true },
+    ],
+    content: `*Şeytan Ayetleri* Eylül 1988'de yayımlandı. Roman, göçmenliği, kimliği ve inancı büyülü gerçekçi bir dille anlatıyordu; ama bazı bölümleri, Hz. Muhammed'in hayatına ilişkin bir rivayeti ve peygamberin eşlerinin adlarını taşıyan karakterleri kurgusal biçimde ele aldığı için birçok Müslüman tarafından ağır bir hakaret olarak algılandı. Kitap Hindistan'da ve birçok ülkede yasaklandı; İngiltere'de kitap yakıldı ve gösteriler düzenlendi.
+
+Humeyni'nin fetvası olayı uluslararası bir krize dönüştürdü. Romanın Japonca çevirmeni Hitoshi Igarashi 1991'de öldürüldü; İtalyanca çevirmeni ve Norveççe yayıncısı ağır yaralandı. 1993'te Sivas'ta Madımak Oteli'nde otuz üç aydın ve sanatçının ve iki otel çalışanının hayatını kaybettiği kundaklamadan önce, kalabalığı kışkırtan gerekçelerden biri de romanın bazı bölümlerini yayımlayan Aziz Nesin'in toplantıda bulunmasıydı. Rushdie, 2022'de New York'ta bir konuşma sırasında bıçaklı saldırıya uğradı ve bir gözünü kaybetti.
+
+Tartışmanın felsefi merkezi şu sorudur: İfade özgürlüğünün sınırı var mıdır, varsa neresidir? John Stuart Mill'in zarar ilkesine göre, ifade ancak başkalarına doğrudan zarar verdiğinde sınırlanabilir; birinin duygularını incitmek zarar sayılmaz. Bu yaklaşıma göre bir romanı yasaklamak, şiddet tehdidine boyun eğmektir. Öte yandan Tariq Modood ve Charles Taylor gibi düşünürler, azınlık toplulukların kutsal saydığı değerlere yönelik aşağılamanın, onları toplumsal olarak dışlayan bir zarar biçimi olabileceğini tartıştı.
+
+Ama bu tartışmanın hangi tarafında olunursa olunsun, bir yazar hakkında ölüm fermanı çıkarmak, tartışmanın kendisini ortadan kaldırır. Söz ile kılıç arasındaki çizgi, düşünce özgürlüğünün en temel çizgisidir.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 13 Şubat: Dresden'in bombalanması: Savaşta masumların öldürülmesi",
+    slug: "felsefe-tarihinde-bugun-13-subat-dresden-bombalamasi",
+    summary:
+      "13-15 Şubat 1945'te İngiliz ve Amerikan bombardıman uçakları Dresden'i yaktı; yaklaşık yirmi beş bin kişi öldü. Savaşın bitmesine üç ay vardı. Dresden, haklı savaş kuramının en zor sorusunun simgesi oldu: Bir zafer, sivillerin bilerek öldürülmesini meşru kılar mı?",
+    seoTitle: "13 Şubat: Dresden'in bombalanması: Savaşta masumların öldürülmesi",
+    metaDescription:
+      "Felsefe tarihinde 13 Şubat: 13-15 Şubat 1945'te İngiliz ve Amerikan bombardıman uçakları Dresden'i yaktı; yaklaşık yirmi beş bin kişi öldü. Savaşın…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Fotothek%20df%20ps%200000010%20Blick%20vom%20Rathausturm.jpg?width=1600",
+    imageCredit: "Bombalamadan sonra Dresden, Richard Peter (1945) · Deutsche Fotothek · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Bombing_of_Dresden_in_World_War_II",
+    publishedAt: "2027-02-12T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "siyaset-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Bombing of Dresden", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Bombing_of_Dresden_in_World_War_II", primary: true },
+    ],
+    content: `Dresden, barok mimarisiyle "Elbe'nin Floransası" diye anılan bir kültür kentiydi ve o kışın doğudan kaçan mültecilerle doluydu. 13 Şubat gecesi başlayan saldırılar, kentin merkezinde bir ateş fırtınası yarattı. Uzun süre ölü sayısının yüz binleri bulduğu iddia edildi; bu rakamlar Nazi propagandası tarafından şişirilmişti. 2010'da yayımlanan bir resmî araştırma komisyonu raporu, ölü sayısını en fazla yirmi beş bin olarak belirledi.
+
+Bombalamanın askerî gerekçesi sonradan çok tartışıldı. Kent önemli bir demiryolu kavşağıydı ve Sovyet ilerleyişini desteklemek amaçlanıyordu. Ama saldırının hedefi açıkça kent merkeziydi ve amaç, Alman halkının moralini kırmaktı. Churchill bile birkaç hafta sonra yazdığı bir notta, "yalnızca terör yaratmak için" yapılan bombalamaların gözden geçirilmesi gerektiğini yazdı.
+
+Haklı savaş geleneği, Augustinus ve Aquinas'tan beri, savaşta bile bazı sınırların korunması gerektiğini savunur. Bunların en önemlisi ayrım ilkesidir: Savaşanlar ile savaşmayanlar ayırt edilmeli ve siviller doğrudan hedef alınmamalıdır. Filozof Elizabeth Anscombe, 1956'da Oxford Üniversitesi Truman'a fahri doktora verdiğinde, Hiroşima ve Nagazaki'yi gerekçe göstererek buna karşı çıktı: Masumları amaç ya da araç olarak öldürmek her zaman cinayettir.
+
+Michael Walzer *Haklı ve Haksız Savaşlar*'da (1977) daha karmaşık bir yanıt verdi: Bir ulusun varlığı tehdit altındayken "en uç acil durum" sınırları esnetebilir; ama 1945 başında Almanya'nın yenilgisi kesinleşmişti ve Dresden bu gerekçeye uymuyordu. Kurt Vonnegut, Dresden'de savaş esiri olarak bombalamayı bir mezbahanın bodrumunda atlattı ve *Mezbaha 5*'te bunu anlattı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 12 Şubat: Kant'ın ölümü ve Darwin'in doğumu",
+    slug: "felsefe-tarihinde-bugun-12-subat-kant-olum-darwin-dogum",
+    summary:
+      "12 Şubat 1804'te Königsberg'de Immanuel Kant öldü; son sözünün 'Es ist gut', 'iyi' olduğu anlatılır. Beş yıl sonra aynı gün, 1809'da Charles Darwin doğdu. Biri ahlakı aklın evrensel yasasına dayandırdı, öteki insanı doğanın tarihi içine yerleştirdi.",
+    seoTitle: "12 Şubat: Kant'ın ölümü ve Darwin'in doğumu",
+    metaDescription:
+      "Felsefe tarihinde 12 Şubat: 12 Şubat 1804'te Königsberg'de Immanuel Kant öldü; son sözünün 'Es ist gut', 'iyi' olduğu anlatılır. Beş yıl sonra aynı gün,…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Immanuel%20Kant%203.jpg?width=1600",
+    imageCredit: "Immanuel Kant · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/kant/",
+    publishedAt: "2027-02-11T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "kant", "bilim-felsefesi", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Immanuel Kant", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/kant/", primary: true },
+    ],
+    content: `Kant seksen yaşında, doğduğu ve hemen hiç ayrılmadığı Königsberg'de öldü. Son yıllarında zihni giderek zayıflamıştı; sonradan Alzheimer olabileceği düşünüldü. Ölmeden önce, hizmetkârının verdiği bir kaşık şarap ve suyla karışık içeceği aldığında "Es ist gut" dediği aktarılır. Mezar taşına, *Pratik Aklın Eleştirisi*'nin sonundaki cümle yazıldı: İki şey zihni her zaman yeni ve artan bir hayranlık ve saygıyla doldurur: üstümdeki yıldızlı gök ve içimdeki ahlak yasası.
+
+Bu cümle, Kant'ın bütün felsefesinin özetidir. Yıldızlı gök, doğa yasalarının dünyasıdır; ahlak yasası ise özgürlüğün dünyası. Doğada her şey nedenlerle belirlenir; ama ahlaki bir varlık olarak insan, kendi aklının koyduğu yasaya uyabilir. [Kant'ın kesin buyruğunu daha önce ayrıntılı ele almıştık](/haber/kantin-kesin-buyrugu-nedir).
+
+Charles Darwin, Kant'ın ölümünden tam beş yıl sonra İngiltere'de doğdu. Aynı gün, okyanusun öbür yakasında Abraham Lincoln da doğdu. Darwin'in *Türlerin Kökeni* (1859) ve özellikle *İnsanın Türeyişi* (1871), Kant'ın iki dünyası arasındaki sınırı sorgulattı. Eğer insan doğal seçilimle evrilmiş bir hayvan türüyse, ahlak duygusu da evrimin bir ürünü olabilir miydi? Darwin, *İnsanın Türeyişi*'nde ahlak duygusunun sosyal içgüdülerden geliştiğini öne sürdü ve bunu açıklarken Kant'ın ödev kavramını anarak, bu duygunun doğal kökenini arayacağını yazdı.
+
+Bu soru bugün de yanıtlanmış değil. Evrimsel etik, ahlakın kökenini açıklayabilir; ama bir şeyin nasıl ortaya çıktığını açıklamak, onun neden bağlayıcı olduğunu göstermez. Kant bunu biliyordu: Olandan olması gerekene geçilemez.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 11 Şubat: Descartes'ın Stockholm'deki ölümü",
+    slug: "felsefe-tarihinde-bugun-11-subat-descartes-olum-stockholm",
+    summary:
+      "11 Şubat 1650'de René Descartes, İsveç Kraliçesi Kristina'ya ders vermek için gittiği Stockholm'de zatürreden öldü. Ömrü boyunca öğlene kadar yatakta düşünmeyi seven filozof, kraliçenin sabah beşteki derslerine dayanamamıştı.",
+    seoTitle: "11 Şubat: Descartes'ın Stockholm'deki ölümü",
+    metaDescription:
+      "Felsefe tarihinde 11 Şubat: 11 Şubat 1650'de René Descartes, İsveç Kraliçesi Kristina'ya ders vermek için gittiği Stockholm'de zatürreden öldü. Ömrü…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Ren%C3%A9%20Descartes%20i%20samtal%20med%20Sveriges%20drottning%2C%20Kristina.jpg?width=1600",
+    imageCredit: "Descartes, Kraliçe Kristina'nın sarayında, Pierre Louis Dumesnil · Versailles · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/descartes/",
+    publishedAt: "2027-02-10T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "epistemoloji", "zihin-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "René Descartes", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/descartes/", primary: true },
+    ],
+    content: `[Descartes'ın 1619'daki üç rüyasını 10 Kasım'da anlatmıştık](/haber/felsefe-tarihinde-bugun-10-kasim-descartes-uc-ruya); felsefesini başlatan o kış gecesinden otuz yıl sonra, başka bir kış onun sonu oldu.
+
+Kraliçe Kristina, yirmi iki yaşında, Avrupa'nın en kültürlü hükümdarlarından biriydi. Latince, Yunanca ve birkaç modern dil biliyordu ve sarayını bilginlerle doldurmak istiyordu. Descartes'ı Stockholm'e davet etti ve onu ikna etmek için bir savaş gemisi gönderdi. Descartes, "ayıların, kayaların ve buzların ülkesine" gitmekte uzun süre tereddüt etti, sonunda 1649 sonbaharında yola çıktı.
+
+Kristina felsefe derslerini sabah beşte, kütüphanesinde almak istiyordu. Descartes ise çocukluğundan beri, sağlığı zayıf olduğu için öğlene kadar yatakta kalıp düşünmeye alışmıştı; en önemli fikirlerinin yatakta geldiğini söylerdi. İskandinav kışının ortasında sabahın karanlığında saraya yürümek, onu birkaç hafta içinde hasta etti. Zatürre teşhisi kondu ve on gün sonra öldü.
+
+Ölümüyle ilgili bir başka kuram da vardır: Alman bir araştırmacı, 2009'da yayımladığı bir kitapta Descartes'ın, kraliçenin Katolikliğe geçmesini önlemek isteyen bir rahip tarafından arsenikle zehirlendiğini öne sürdü. Bu iddia tarihçilerin çoğu tarafından kanıtsız bulunuyor. Kristina birkaç yıl sonra tahttan çekildi, Katolikliğe geçti ve Roma'ya yerleşti.
+
+Descartes'ın kafatası tuhaf bir yolculuk yaptı: Bedeni Fransa'ya taşındığında kafatasının ayrıldığı ortaya çıktı ve bugün Paris'teki İnsan Müzesi'nde sergileniyor. Zihin ile bedenin ayrılığını savunan filozofun kafatası ile bedeni de birbirinden ayrı düştü.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 10 Şubat: Deep Blue, Kasparov'u yeniyor: Zekâ nedir?",
+    slug: "felsefe-tarihinde-bugun-10-subat-deep-blue-kasparov",
+    summary:
+      "10 Şubat 1996'da Philadelphia'da IBM'in Deep Blue bilgisayarı, dünya şampiyonu Garri Kasparov'u standart turnuva koşullarında bir oyunda yendi. Kasparov o maçı kazandı, ama bir yıl sonraki rövanşı kaybetti. Satrancın zekânın ölçüsü olduğu inancı da onunla birlikte çöktü.",
+    seoTitle: "10 Şubat: Deep Blue, Kasparov'u yeniyor: Zekâ nedir?",
+    metaDescription:
+      "Felsefe tarihinde 10 Şubat: 10 Şubat 1996'da Philadelphia'da IBM'in Deep Blue bilgisayarı, dünya şampiyonu Garri Kasparov'u standart turnuva koşullarında…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Deep%20Blue.jpg?width=1600",
+    imageCredit: "IBM Deep Blue, Bilgisayar Tarihi Müzesi · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov",
+    publishedAt: "2027-02-09T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "yapay-zeka", "zihin-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Deep Blue versus Garry Kasparov", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov", primary: true },
+    ],
+    content: `Satranç, yapay zekânın ilk günlerinden beri onun en sevdiği sınavdı. Alan Turing 1950'lerde kâğıt üzerinde bir satranç programı yazmıştı; Herbert Simon 1957'de on yıl içinde bir bilgisayarın dünya şampiyonu olacağını öngördü. Öngörü kırk yıl gecikti.
+
+1996 maçının ilk oyununu Deep Blue kazandı; Kasparov ise sonraki oyunların üçünü kazanıp ikisini berabere bitirerek maçı 4-2 aldı. Mayıs 1997'deki rövanşta, saniyede iki yüz milyon pozisyon değerlendirebilen geliştirilmiş Deep Blue, maçı 3,5-2,5 kazandı. Kasparov makinenin bazı hamlelerinin fazla "insanca" olduğunu ve insan müdahalesi olabileceğini öne sürdü; IBM bunu reddetti ve rövanş talebini kabul etmeden makineyi emekliye ayırdı.
+
+Felsefi açıdan bu olay, "zekâ" kavramının ne kadar kaygan olduğunu gösterdi. Daha önce satranç, yüksek zekânın simgesi sayılıyordu. Deep Blue kazandığında ise birçok kişi, makinenin "gerçekten düşünmediğini", yalnızca kaba kuvvetle hesap yaptığını söyledi. Bu, yapay zekâ tarihinde tekrar eden bir örüntüdür: Bir makine bir şeyi başardığı anda, o şey artık "gerçek zekâ" sayılmaz. Buna bazen "yapay zekâ etkisi" denir.
+
+John Searle'ün Çin Odası argümanı bu tartışmanın merkezindeydi: Doğru çıktılar üretmek, anlamak demek değildir. Deep Blue satranç oynuyordu, ama satrancın ne olduğunu biliyor muydu?
+
+Bugün telefonlardaki satranç programları Deep Blue'dan çok daha güçlü ve dünya şampiyonları onlarla antrenman yapıyor. Satranç ölmedi; tersine, hiç olmadığı kadar popüler. Makineler insanlardan iyi oynadığı hâlde insanların birbiriyle oynamayı sürdürmesi, belki de oyunun anlamının kazanmaktan ibaret olmadığını gösteriyor.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 9 Şubat: Dostoyevski'nin ölümü: Tanrı yoksa her şey mubah mı?",
+    slug: "felsefe-tarihinde-bugun-9-subat-dostoyevski-olum",
+    summary:
+      "9 Şubat 1881'de (eski takvimle 28 Ocak) Petersburg'da ölen Fyodor Dostoyevski, Karamazov Kardeşler'i bitirdikten üç ay sonra hayatını kaybetti. Nietzsche ondan öğrenecek bir şeyi olan tek psikolog olduğunu söylemişti.",
+    seoTitle: "9 Şubat: Dostoyevski'nin ölümü: Tanrı yoksa her şey mubah mı?",
+    metaDescription:
+      "Felsefe tarihinde 9 Şubat: 9 Şubat 1881'de (eski takvimle 28 Ocak) Petersburg'da ölen Fyodor Dostoyevski, Karamazov Kardeşler'i bitirdikten üç ay sonra…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Vasily%20Perov%20-%20%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82%20%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20-%20Google%20Art%20Project.jpg?width=1600",
+    imageCredit: "Fyodor Dostoyevski, Vasili Perov (1872) · Tretyakov Galerisi · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+    publishedAt: "2027-02-08T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "din-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Fyodor Dostoevsky", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky", primary: true },
+    ],
+    content: `Dostoyevski'nin hayatının en belirleyici anı, 1849 Aralık'ında Petersburg'daki Semyonovsky Meydanı'nda yaşandı. Sosyalist bir okuma grubuna katıldığı için ölüm cezasına çarptırılmıştı. Kurşuna dizilmek üzere direklere bağlanan ilk mahkûmların gözleri bağlanmıştı ki son anda Çar'ın affı okundu. Ceza, Sibirya'da dört yıl ağır çalışmaya çevrildi. Bu deneyim, *Budala*'da Prens Mışkin'in anlattığı idam sahnesinde yeniden yaşar.
+
+Dostoyevski'nin büyük romanları, felsefi fikirleri karakterlere dönüştürür. *Yeraltından Notlar*'ın (1864) adsız anlatıcısı, aklın ve çıkarın hesaplanabilir düzenine karşı, sırf özgür olduğunu kanıtlamak için kendi zararına davranma hakkını savunur. İki kere ikinin dört etmesine karşı isyan eder. *Suç ve Ceza*'da Raskolnikov, olağanüstü insanların ahlak kurallarını aşma hakkı olduğu kuramını bir cinayetle sınar ve kuramın vicdanın ağırlığı altında çöktüğünü görür.
+
+*Karamazov Kardeşler*'de (1880) İvan Karamazov, Tanrı'yı değil, Tanrı'nın yarattığı dünyayı reddeder: Masum çocukların acısıyla ödenen bir uyumu kabul etmez ve "biletini geri verir". Romanın en ünlü bölümü, İvan'ın anlattığı "Büyük Engizitör" hikâyesidir: İsa yeniden dünyaya gelir ve Engizisyon onu tutuklar, çünkü insanlara verdiği özgürlük onları mutsuz etmiştir. İnsanlar özgürlük değil ekmek, mucize ve otorite ister.
+
+"Tanrı yoksa her şey mubahtır" cümlesi romanda tam bu sözcüklerle geçmez, ama İvan'ın düşüncesinin özetidir. Dostoyevski'nin cevabı bir argüman değil, bir kişidir: İvan'ın kardeşi Alyoşa ve onun karşılıksız sevgisi. Sartre bu cümleyi varoluşçuluğun hareket noktası saydı; Camus ise İvan'ın isyanını başkaldıran insanın ilk örneği olarak okudu.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 8 Şubat: Martin Buber: Ben ve Sen",
+    slug: "felsefe-tarihinde-bugun-8-subat-martin-buber",
+    summary:
+      "8 Şubat 1878'de Viyana'da doğan Martin Buber, Ben ve Sen'de iki temel ilişki biçimini ayırdı: dünyayı nesneler olarak deneyimlediğimiz 'Ben-O' ilişkisi ve bir başkasıyla bütün varlığımızla karşılaştığımız 'Ben-Sen' ilişkisi. Diyalog felsefesinin kurucu metni.",
+    seoTitle: "8 Şubat: Martin Buber: Ben ve Sen",
+    metaDescription:
+      "Felsefe tarihinde 8 Şubat: 8 Şubat 1878'de Viyana'da doğan Martin Buber, Ben ve Sen'de iki temel ilişki biçimini ayırdı: dünyayı nesneler olarak…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Buber%20portrait.jpg?width=1600",
+    imageCredit: "Martin Buber · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/buber/",
+    publishedAt: "2027-02-07T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "din-felsefesi", "etik", "fenomenoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Martin Buber", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/buber/", primary: true },
+    ],
+    content: `Buber, Lemberg'de dedesinin yanında büyüdü; dedesi Hasidik ve rabbinik metinlerin önemli bir bilginiydi. Gençliğinde Hasidizmin, yani on sekizinci yüzyılda Doğu Avrupa'da doğan coşkulu ve mistik Yahudi hareketinin hikâyelerini toplayıp Almancaya aktardı.
+
+*Ben ve Sen* (1923), kısa, şiirsel ve yoğun bir kitaptır. Buber'e göre insan dünyaya iki temel tutumla yaklaşır ve bu tutumlar iki "temel sözcük" çiftiyle ifade edilir. Ben-O ilişkisinde, karşımdakini bir nesne olarak, özellikleri, işlevleri ve kullanılabilirliği açısından deneyimlerim. Bilim, teknik ve ekonomi bu ilişkiye dayanır ve bu ilişki gereklidir. Ben-Sen ilişkisinde ise karşımdakini bir bütün olarak, onu bir şeye indirgemeden karşılarım. Bu karşılaşma bir insanla, ama bir ağaçla ya da bir sanat eseriyle de mümkündür.
+
+Buber'in en önemli tezi, "Ben"in bu ilişkilerden önce var olmadığıdır. Ben-O'nun "Ben"i ile Ben-Sen'in "Ben"i farklıdır. İnsan, ancak bir "Sen"le karşılaşarak "Ben" olur. Modern toplumun sorunu, Ben-O ilişkisinin her şeyi kaplaması ve Sen'in dünyasının daralmasıdır. Her Ben-Sen ilişkisi ise, Buber'e göre, sonsuz Sen'e, Tanrı'ya açılan bir kapıdır.
+
+Buber 1938'de Nazi Almanyası'ndan Filistin'e göç etti ve Kudüs İbrani Üniversitesi'nde ders verdi. Siyonistti, ama Yahudiler ile Araplar arasında iki ulusun eşit olarak yaşayacağı tek bir devlet önerdi ve Arap halkına yapılan haksızlıklara karşı ses çıkardı. Bu tutum onu kendi toplumunda yalnızlaştırdı. Ben-Sen ilişkisi onun için yalnızca kişisel değil, siyasal bir idealdi: Ötekini nesneye dönüştürmeden karşılamak.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 7 Şubat: Thomas More ve Ütopya: Hiçbir yerde olmayan iyi ülke",
+    slug: "felsefe-tarihinde-bugun-7-subat-thomas-more-utopya",
+    summary:
+      "7 Şubat 1478'de Londra'da doğan Thomas More, 1516'da yazdığı kitaba bir ada adı verdi: Ütopya. Kelime hem 'iyi yer' hem de 'hiçbir yer' anlamına geliyordu. More, kralına karşı vicdanını savunduğu için başı kesilerek öldürüldü.",
+    seoTitle: "7 Şubat: Thomas More ve Ütopya: Hiçbir yerde olmayan iyi ülke",
+    metaDescription:
+      "Felsefe tarihinde 7 Şubat: 7 Şubat 1478'de Londra'da doğan Thomas More, 1516'da yazdığı kitaba bir ada adı verdi: Ütopya. Kelime hem 'iyi yer' hem de…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%2C%20the%20Younger%20-%20Sir%20Thomas%20More%20-%20Google%20Art%20Project.jpg?width=1600",
+    imageCredit: "Sir Thomas More, Hans Holbein (1527) · Frick Collection · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/thomas-more/",
+    publishedAt: "2027-02-06T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "ronesans", "din-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Thomas More", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/thomas-more/", primary: true },
+    ],
+    content: `More, Henry VIII'in en yakın danışmanlarından biri ve İngiltere'nin Lord Şansölyesiydi. Aynı zamanda Erasmus'un yakın dostu ve Rönesans hümanizminin önde gelen isimlerinden biriydi. Erasmus *Deliliğe Övgü*'yü onun evinde yazdı ve kitabın Latince adı, *Moriae Encomium*, More'un adına bir kelime oyunudur.
+
+*Ütopya*, Raphael Hythlodaeus adlı bir gezginin anlattığı uzak bir adanın tasviridir. Adada özel mülkiyet yoktur; her şey ortaktır, herkes günde yalnızca altı saat çalışır ve kalan zamanını öğrenmeye ayırır. Altın, değersiz bir madde olarak görülür ve tuvaletler ile kölelerin zincirleri altından yapılır. Din hoşgörüsü vardır; ama Tanrı'ya ve ruhun ölümsüzlüğüne inanmayanlar kamu görevine getirilmez.
+
+Kitabın ilk bölümü ise ütopyadan çok bir eleştiridir. Hythlodaeus, İngiltere'de köylülerin topraklarından sürülüp otlakların koyunlara verilmesini anlatır: Koyunlar insanları yiyor, der. Yoksulluğun nedeni bireysel ahlaksızlık değil, toplumsal düzendir; açlıktan hırsızlık yapanı asmak adaletsizliktir.
+
+More'un ütopyayı ciddiye alıp almadığı tartışmalıdır. İsimler ironiktir: Hythlodaeus "saçma sapan konuşan" anlamına gelir. Belki de kitap bir program değil, bir aynadır: Olmayan bir yeri hayal ederek, olanın değişebileceğini görmek.
+
+More, Henry VIII'in Katolik Kilisesi'nden ayrılıp kendisini İngiltere Kilisesi'nin başı ilan etmesini tanıyan yemini reddetti. 1535'te idam edildi. Son sözlerinin, kralın iyi bir hizmetkârı ama önce Tanrı'nın hizmetkârı olarak öldüğü olduğu aktarılır.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 6 Şubat: Joseph Priestley: Oksijeni bulan ve evi yakılan filozof",
+    slug: "felsefe-tarihinde-bugun-6-subat-joseph-priestley",
+    summary:
+      "6 Şubat 1804'te Pennsylvania'da ölen Joseph Priestley, oksijeni ayrıştıran kimyagerlerden biri, materyalist bir filozof ve Üniteryan bir din adamıydı. Fransız Devrimi'ni desteklediği için Birmingham'daki evi ve laboratuvarı bir kalabalık tarafından yakıldı.",
+    seoTitle: "6 Şubat: Joseph Priestley: Oksijeni bulan ve evi yakılan filozof",
+    metaDescription:
+      "Felsefe tarihinde 6 Şubat: 6 Şubat 1804'te Pennsylvania'da ölen Joseph Priestley, oksijeni ayrıştıran kimyagerlerden biri, materyalist bir filozof ve…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Priestley.jpg?width=1600",
+    imageCredit: "Joseph Priestley · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/joseph-priestley/",
+    publishedAt: "2027-02-05T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "din-felsefesi", "aydinlanma"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Joseph Priestley", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/joseph-priestley/", primary: true },
+    ],
+    content: `Priestley, sodalı suyu icat etmesiyle bilinir: Bira fabrikasının yanında yaşarken, fermantasyon sırasında çıkan gazı suda çözmeyi denedi. 1774'te cıva oksidi ısıtarak, mum alevinin içinde parlak biçimde yandığı ve farelerin daha uzun yaşadığı bir "hava" elde etti. Bu, oksijendi. Ama Priestley onu döneminin flojiston kuramına göre yorumladı ve "flojistonsuz hava" diye adlandırdı. Lavoisier aynı gazı yeni bir kimya kuramının temeli yaptı ve ona oksijen adını verdi.
+
+Thomas Kuhn, *Bilimsel Devrimlerin Yapısı*'nda bu olayı bir örnek olarak kullandı: Oksijeni kim keşfetti? Gazı ilk elde eden Priestley mi, yoksa onun ne olduğunu anlayan Lavoisier mi? Kuhn'a göre bir keşif, yalnızca bir şeyi görmek değil, onu doğru bir kavramsal çerçeveye yerleştirmektir. Priestley ömrünün sonuna kadar flojiston kuramını savundu.
+
+Priestley felsefede materyalist bir ruh öğretisini savundu: Zihin, beynin bir işleviydi ve ayrı bir ruh tözü yoktu. Ama bu, onu inançsız yapmadı. Üniteryan bir Hristiyandı: Teslisi reddediyor ve İsa'nın tanrısallığını kabul etmiyordu. Materyalizm ile inanç arasında bir çelişki görmedi; ölümden sonra diriliş, ruhun değil bedenin dirilmesiydi.
+
+Priestley aynı zamanda siyasi bir radikaldi: Amerikan ve Fransız devrimlerini destekledi, din özgürlüğünü savundu. 14 Temmuz 1791'de, Bastille'in ikinci yıldönümünü kutlayan bir yemekten sonra, "Kilise ve Kral" diye bağıran bir kalabalık Birmingham'daki evini, kütüphanesini ve laboratuvarını yaktı. Priestley 1794'te Amerika'ya göç etti. Aklın ve hoşgörünün savunucusu, hoşgörüsüzlüğün kurbanı oldu.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 5 Şubat: Thomas Carlyle: Kahramanlar ve tarihin kim tarafından yapıldığı",
+    slug: "felsefe-tarihinde-bugun-5-subat-thomas-carlyle",
+    summary:
+      "5 Şubat 1881'de ölen İskoç tarihçi ve düşünür Thomas Carlyle'a göre dünya tarihi büyük adamların biyografisinden ibaretti. Kahraman kültü kuramı yirminci yüzyılda ağır bedeller ödettiği için eleştirildi, ama Carlyle'ın sanayi toplumuna yönelttiği eleştiriler hâlâ okunuyor.",
+    seoTitle: "5 Şubat: Thomas Carlyle: Kahramanlar ve tarihin kim tarafından yapıldığı",
+    metaDescription:
+      "Felsefe tarihinde 5 Şubat: 5 Şubat 1881'de ölen İskoç tarihçi ve düşünür Thomas Carlyle'a göre dünya tarihi büyük adamların biyografisinden ibaretti.…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Carlyle.jpg?width=1600",
+    imageCredit: "Thomas Carlyle · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Thomas_Carlyle",
+    publishedAt: "2027-02-04T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Thomas Carlyle", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Thomas_Carlyle", primary: true },
+    ],
+    content: `Carlyle, Viktorya döneminin en etkili yazarlarından biriydi. Alman romantizmini ve idealizmini İngiliz okurlarına tanıtan ilk büyük isimlerdendi; Goethe'yi çevirdi ve onunla yazıştı. *Fransız Devrimi* (1837) tarihini dramatik, neredeyse şiirsel bir dille yazdı. Kitabın ilk cildinin elyazması, John Stuart Mill'e ödünç verildiğinde Mill'in hizmetçisi tarafından yanlışlıkla ateşe atıldı ve Carlyle bütün cildi yeniden yazmak zorunda kaldı.
+
+En çok tartışılan eseri, 1840'ta verdiği konferanslardan oluşan *Kahramanlar ve Kahramana Tapma*'dır. Carlyle, tarihin büyük kişiliklerin eseri olduğunu savundu ve kahramanları türlerine göre sıraladı: tanrı olarak kahraman (Odin), peygamber olarak kahraman, şair olarak kahraman (Dante ve Shakespeare), rahip olarak kahraman (Luther), edebiyatçı olarak kahraman ve kral olarak kahraman (Cromwell ve Napolyon). Peygamber olarak kahraman bölümü, Hz. Muhammed'i Avrupalı okurlara anlayışla anlatan ilk metinlerden biri olarak ayrıca dikkat çeker.
+
+Herbert Spencer, tarihin büyük adamları değil, büyük adamları yaratan toplumsal koşulları incelemesi gerektiğini söyleyerek Carlyle'a karşı çıktı. Yirminci yüzyılda kahraman kültünün otoriter liderlerin propagandasında kullanılması, Carlyle'ı faşizmin habercisi gibi gösterdi.
+
+Ama Carlyle'ın bir başka yüzü daha vardı. *Geçmiş ve Şimdi*'de (1843) sanayi kapitalizmini, insanlar arasındaki tek ilişkinin "nakit bağı" hâline gelmesini sert biçimde eleştirdi. "Nakit bağı" deyimini Marx ve Engels de kullandı. Ekonomiyi "kasvetli bilim" diye adlandıran da odur. Bir düşünürün kötü sonuçlara varan bir fikri, başka bir fikrinin isabetini silmez.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 4 Şubat: Betty Friedan: Adı olmayan sorun",
+    slug: "felsefe-tarihinde-bugun-4-subat-betty-friedan",
+    summary:
+      "4 Şubat 1921'de doğan Betty Friedan, 1963'te yayımlanan Kadınlık Gizemi'nde Amerikan banliyölerindeki eğitimli ev kadınlarının yaşadığı derin hoşnutsuzluğu anlattı. Ona 'adı olmayan sorun' dedi. Kitap, kadın hareketinin ikinci dalgasını başlattı.",
+    seoTitle: "4 Şubat: Betty Friedan: Adı olmayan sorun",
+    metaDescription:
+      "Felsefe tarihinde 4 Şubat: 4 Şubat 1921'de doğan Betty Friedan, 1963'te yayımlanan Kadınlık Gizemi'nde Amerikan banliyölerindeki eğitimli ev kadınlarının…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Betty%20Friedan%201960.jpg?width=1600",
+    imageCredit: "Betty Friedan, 1960 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Betty_Friedan",
+    publishedAt: "2027-02-03T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "toplumsal-cinsiyet", "siyaset-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Betty Friedan", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Betty_Friedan", primary: true },
+    ],
+    content: `Friedan, Smith Koleji'nden psikoloji mezunu, gazeteci ve üç çocuk annesi bir ev kadınıydı. 1957'de, mezuniyetlerinin on beşinci yılında eski sınıf arkadaşlarına bir anket gönderdi. Cevaplar, bir şaşkınlığı ortaya koydu: Bu kadınlar, dönemin ideallerine göre her şeye sahipti, yani bir koca, çocuklar, banliyöde bir ev, modern ev aletleri. Ama birçoğu derin bir boşluk ve anlamsızlık duygusundan söz ediyordu.
+
+*Kadınlık Gizemi*, bu duyguyu sistematik biçimde inceledi. Friedan'a göre İkinci Dünya Savaşı'ndan sonra Amerikan toplumu, reklamcılar, kadın dergileri, psikanalistler ve eğitimciler aracılığıyla, kadının tek gerçek mutluluğunun ev hanımlığı ve annelik olduğu inancını yaydı. Bu "gizem", kadınların kendi kimliklerini ve yeteneklerini geliştirmesini engelliyordu. Sorunun bir adı yoktu, çünkü kadınlar bunu bireysel bir başarısızlık olarak yaşıyordu.
+
+Kitabın felsefi temeli, Beauvoir'ın *İkinci Cins*'inin Amerikan bağlamındaki bir uygulamasıdır, ama Friedan kuramdan çok gazetecilikle ilerler. Önerisi de pragmatikti: Kadınlar eğitim ve anlamlı bir iş aracılığıyla kendilerini gerçekleştirmelidir. 1966'da Ulusal Kadın Örgütü'nü (NOW) kurdu ve ilk başkanı oldu.
+
+Friedan sonradan eleştirildi: Analizi yalnızca beyaz, orta sınıf, eğitimli kadınların deneyimine dayanıyordu. Çalışmak zorunda olan yoksul ve siyah kadınlar için banliyö ev hanımlığı bir hapishane değil, ulaşılamaz bir ayrıcalıktı. bell hooks bu eleştiriyi en keskin biçimde dile getirdi. Bu tartışma, feminizmin tek bir kadın deneyiminden değil, kesişen farklı deneyimlerden yola çıkması gerektiği fikrini doğurdu.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 3 Şubat: Gutenberg'in ölümü: Matbaa ve bilginin çoğalması",
+    slug: "felsefe-tarihinde-bugun-3-subat-gutenberg-matbaa",
+    summary:
+      "3 Şubat 1468'de Mainz'da ölen Johannes Gutenberg'in hareketli harflerle baskı yöntemi, elli yıl içinde Avrupa'da milyonlarca kitabın basılmasını sağladı. Reform'dan bilimsel devrime kadar modern dünyanın altyapısı. Osmanlı'da ise ilk Türkçe matbaa ancak 1727'de kuruldu.",
+    seoTitle: "3 Şubat: Gutenberg'in ölümü: Matbaa ve bilginin çoğalması",
+    metaDescription:
+      "Felsefe tarihinde 3 Şubat: 3 Şubat 1468'de Mainz'da ölen Johannes Gutenberg'in hareketli harflerle baskı yöntemi, elli yıl içinde Avrupa'da milyonlarca…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Gutenberg.jpg?width=1600",
+    imageCredit: "Johannes Gutenberg (temsili portre) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+    publishedAt: "2027-02-02T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "medya", "teknoloji-felsefesi", "ronesans"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Johannes Gutenberg", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Johannes_Gutenberg", primary: true },
+    ],
+    content: `Gutenberg'in hayatı hakkında çok az şey biliyoruz; elimizdeki portrelerin hepsi ölümünden sonra yapılmış tasvirlerdir. Bildiğimiz, 1450'lerde Mainz'da metal harfleri dökmek için bir kalıp sistemi, yağ bazlı bir mürekkep ve şarap preslerinden uyarlanmış bir baskı makinesi geliştirdiğidir. Yaklaşık 1455'te basılan *Gutenberg İncili*, tarihin ilk büyük basılı kitabıdır. Gutenberg ise ortağı Johann Fust'la girdiği bir dava sonucunda atölyesini kaybetti ve buluşundan zengin olamadı.
+
+Matbaanın etkisi hızlı ve derin oldu. 1500'e gelindiğinde Avrupa'da yaklaşık on bin farklı kitap basılmıştı. Bunun felsefi sonuçlarını tarihçi Elizabeth Eisenstein, "değişimin bir etkeni olarak matbaa" kavramıyla inceledi. Birincisi standartlaşmaydı: Aynı metnin binlerce özdeş kopyası, bilginlerin aynı kitabı tartışmasını sağladı. İkincisi korumaydı: Elyazmaları kopyalandıkça bozulurken, basılı metinler hatalarıyla birlikte sabitlendi ve düzeltilebildi. Üçüncüsü yayılmaydı: Luther'in tezleri birkaç hafta içinde Almanya'nın her yerine ulaştı.
+
+Marshall McLuhan, *Gutenberg Galaksisi*'nde (1962) daha radikal bir tez öne sürdü: Matbaa yalnızca bilgiyi yaymadı, düşünme biçimimizi de değiştirdi. Doğrusal, sıralı ve bireysel okuma, bireyciliği ve ulusalcılığı besledi.
+
+Osmanlı'da ise Arap harfleriyle Türkçe kitap basımı, İbrahim Müteferrika'nın 1727'de aldığı izinle başladı. Bu gecikmenin nedenleri, hattatların direnişinden kutsal metnin basılmasına ilişkin dinî kaygılara kadar uzanan uzun bir tartışmanın konusudur. Her yeni bilgi teknolojisinin karşısına çıkan soru aynıdır: Bilginin çoğalması, kimin otoritesini sarsar?`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 2 Şubat: James Joyce ve Ulysses: Bir günün içine sığan dünya",
+    slug: "felsefe-tarihinde-bugun-2-subat-james-joyce-ulysses",
+    summary:
+      "2 Şubat 1882'de Dublin'de doğan James Joyce, kırkıncı doğum gününde, 2 Şubat 1922'de Ulysses'in ilk baskısını eline aldı. Bir reklam ajanının 16 Haziran 1904'te Dublin'de geçirdiği sıradan bir gün, yirminci yüzyıl edebiyatının en büyük deneyine dönüştü.",
+    seoTitle: "2 Şubat: James Joyce ve Ulysses: Bir günün içine sığan dünya",
+    metaDescription:
+      "Felsefe tarihinde 2 Şubat: 2 Şubat 1882'de Dublin'de doğan James Joyce, kırkıncı doğum gününde, 2 Şubat 1922'de Ulysses'in ilk baskısını eline aldı. Bir…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Joyce%20by%20Alex%20Ehrenzweig%2C%201915%20restored.jpg?width=1600",
+    imageCredit: "James Joyce, 1915 · Alex Ehrenzweig · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Ulysses_(novel)",
+    publishedAt: "2027-02-01T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "estetik", "zihin-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Ulysses (novel)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Ulysses_(novel)", primary: true },
+    ],
+    content: `Joyce, doğum gününde kitabının yayımlanmasını istemişti ve Paris'teki Shakespeare and Company kitabevinin sahibi Sylvia Beach, matbaadan ilk iki kopyayı trenle getirterek bu isteği yerine getirdi. Kitap, Amerika ve İngiltere'de müstehcenlik gerekçesiyle yasaklandı; ABD'deki yasak 1933'te bir mahkeme kararıyla kalktı.
+
+*Ulysses*, Homeros'un *Odysseia*'sının bölümlerini Dublin'in bir gününe taşır. Odysseus'un on yıllık yolculuğu, Leopold Bloom'un kentte dolaştığı on sekiz saate dönüşür. Her bölüm farklı bir üslupla yazılmıştır: Biri gazete manşetleriyle, biri İngiliz düzyazısının tarihini taklit ederek, biri bir tiyatro metni gibi. Son bölüm, Molly Bloom'un noktalama işareti olmadan akan iç monoloğudur ve "evet" sözcüğüyle biter.
+
+Felsefi açıdan *Ulysses*, sıradan hayatın kahramanlık destanı kadar derin olabileceğini savunur. Bloom bir kahraman değildir; Yahudi kökenli olduğu için dışlanan, karısının sadakatsizliğini bilen, nazik ve meraklı bir adamdır. Joyce, bir insanın tek bir gününün bütün evreni taşıyabileceğini gösterir. Bilincin akışı tekniği, düşüncelerin, algıların ve anıların mantıksal bir sırayla değil, çağrışımlarla birbirine bağlandığı bir zihni yansıtır.
+
+Romanın başında Stephen Dedalus'un söylediği bir cümle sık sık alıntılanır: Tarih, uyanmaya çalıştığım bir kâbustur. Joyce'un kendisi İrlanda'yı genç yaşta terk etti ve hayatının geri kalanını sürgünde geçirdi; ama bütün kitapları Dublin'i anlattı. Uzaklaşmak, bazen bir yeri en iyi görebilmenin koşuludur.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 1 Şubat: Oxford İngilizce Sözlüğü'nün ilk cüzü: Bir dilin hafızası",
+    slug: "felsefe-tarihinde-bugun-1-subat-oxford-sozluk-ilk-cuz",
+    summary:
+      "1 Şubat 1884'te, sonradan Oxford İngilizce Sözlüğü adını alacak sözlüğün ilk cüzü yayımlandı: 'A'dan 'Ant'a. Sözlüğün tamamlanması kırk dört yıl sürdü. Bir dilin bütün sözcüklerini, ilk kullanıldıkları cümlelerle birlikte kaydetmek isteyen bir proje.",
+    seoTitle: "1 Şubat: Oxford İngilizce Sözlüğü'nün ilk cüzü: Bir dilin hafızası",
+    metaDescription:
+      "Felsefe tarihinde 1 Şubat: 1 Şubat 1884'te, sonradan Oxford İngilizce Sözlüğü adını alacak sözlüğün ilk cüzü yayımlandı: 'A'dan 'Ant'a. Sözlüğün…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/OED2%20volumes.jpg?width=1600",
+    imageCredit: "Oxford English Dictionary ciltleri · Wikimedia Commons (CC BY 2.0)",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Oxford_English_Dictionary",
+    publishedAt: "2027-01-31T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "kavram", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Oxford English Dictionary", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Oxford_English_Dictionary", primary: true },
+    ],
+    content: `Proje 1857'de Londra Filoloji Derneği'nin bir kararıyla başladı: Mevcut İngilizce sözlükler eksikti. Yeni sözlük, her sözcüğün tarihini, ilk kullanıldığı yerden itibaren anlamının nasıl değiştiğini, gerçek alıntılarla göstermeliydi. Bu, sözlüğü bir kural kitabı olmaktan çıkarıp bir dilin tarihsel belgesine dönüştürüyordu.
+
+İskoç filolog James Murray 1879'da editör oldu. Evinin bahçesine "Scriptorium" adını verdiği bir baraka yaptırdı ve İngiliz dünyasının dört bir yanından gönüllülerin kâğıt fişlere yazıp gönderdiği milyonlarca alıntıyı burada düzenledi. Gönüllülerden biri, en verimli katkıcılardan olan William Chester Minor, cinayetten mahkûm edilip bir akıl hastanesine kapatılmış Amerikalı bir askerî doktordu.
+
+Murray 1915'te öldüğünde sözlük ancak "T" harfine gelmişti. Tamamlanması 1928'i buldu; yaklaşık dört yüz bin sözcük ve iki milyona yakın alıntı.
+
+Sözlüğün felsefi önemi, anlamın doğası hakkındaki örtük kuramındadır. Bir sözcüğün anlamı, onun bir tanımla sabitlenen özü değil, kullanımlarının tarihidir. Bu fikir, Wittgenstein'ın sonraki felsefesinin merkezindeki tezle, anlamın kullanım olduğu teziyle akrabadır. Sözlüğün yöntemi aynı zamanda betimleyicidir: Dilin nasıl kullanılması gerektiğini değil, nasıl kullanıldığını kaydeder.
+
+Bugün büyük dil modelleri de bir dili, milyarlarca kullanım örneğinden öğreniyor. Murray'in fişleri ile bir modelin eğitim verisi arasındaki fark, bir yanda insan yargısıyla seçilmiş tanıklar, öte yanda ayıklanmamış bir okyanus. Hangisinin bir dili "bildiği" sorusu, felsefe için açık bir soru.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 31 Ocak: On Üçüncü Değişiklik ve Frederick Douglass: Köleliğin yasal sonu",
+    slug: "felsefe-tarihinde-bugun-31-ocak-on-ucuncu-degisiklik-douglass",
+    summary:
+      "31 Ocak 1865'te ABD Temsilciler Meclisi, köleliği yasaklayan On Üçüncü Anayasa Değişikliği'ni kabul etti. Kölelikten kaçarak dönemin en etkili hatibi ve yazarı olan Frederick Douglass, bu kararın yalnızca bir başlangıç olduğunu biliyordu.",
+    seoTitle: "31 Ocak: On Üçüncü Değişiklik ve Frederick Douglass: Köleliğin yasal sonu",
+    metaDescription:
+      "Felsefe tarihinde 31 Ocak: 31 Ocak 1865'te ABD Temsilciler Meclisi, köleliği yasaklayan On Üçüncü Anayasa Değişikliği'ni kabul etti. Kölelikten kaçarak…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Douglass%20%28circa%201879%29.jpg?width=1600",
+    imageCredit: "Frederick Douglass, y. 1879 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution",
+    publishedAt: "2027-01-30T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "hukuk-felsefesi", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Thirteenth Amendment to the United States Constitution", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution", primary: true },
+    ],
+    content: `Oylama, Lincoln'ün yoğun siyasi pazarlıklarıyla gerekli üçte iki çoğunluğu ancak birkaç oyla geçti. Galeride izleyen siyah Amerikalılar sevinçle ayağa kalktı. Değişiklik, eyaletlerin onayıyla Aralık 1865'te yürürlüğe girdi. Ama metinde bir istisna vardı: Kölelik ve zorla çalıştırma, "suç cezası olarak" hâlâ mümkündü. Bu boşluk, sonraki on yıllarda siyahların küçük suçlardan hapsedilip kiralık iş gücü olarak çalıştırılmasına yol açtı.
+
+Frederick Douglass, 1818 civarında Maryland'de köle olarak doğdu. Okuma yazmayı gizlice öğrendi; okumanın, kendi deyişiyle, "kölelikten özgürlüğe giden yol" olduğunu anladı. 1838'de kaçtı ve kölelik karşıtı hareketin en güçlü sesi oldu. 1845'te yayımladığı otobiyografisi, kölelerin insanlıktan yoksun olduğu iddiasını, yazarının dehasıyla çürütüyordu.
+
+1852'de yaptığı "Bir Köle İçin Temmuz'un Dördü Nedir?" konuşması, Amerikan siyaset felsefesinin en keskin metinlerinden biridir. Douglass, Bağımsızlık Bildirgesi'nin özgürlük ve eşitlik ilkelerini över, ama bu ilkeleri kutlayan bir ulusun milyonlarca insanı köle olarak tutmasını ikiyüzlülük diye mahkûm eder. Sizin bayramınız, der, benim için bir yas günüdür.
+
+Douglass'ın düşüncesi önemli bir dönüşüm geçirdi: Başlangıçta Anayasa'yı köleliği koruyan bir belge olarak görürken, sonra onu doğru okunduğunda köleliğe karşı bir belge olarak yorumladı. Bu, ilkelerin, onları yazanların sınırlarını aşabileceği inancıydı. Douglass, doğum gününü bilmediği için 14 Şubat'ı kendi doğum günü olarak seçmişti.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 30 Ocak: Gandhi'nin öldürülüşü: Hakikat gücü ve şiddetsizlik",
+    slug: "felsefe-tarihinde-bugun-30-ocak-gandhi-olum",
+    summary:
+      "30 Ocak 1948'de Delhi'de akşam duasına giderken Mahatma Gandhi, bir Hindu milliyetçisi tarafından üç kurşunla öldürüldü. Hindistan'ı bağımsızlığa götüren adam, bağımsızlığın beşinci ayında, dinler arası barışı savunduğu için hayatını kaybetti.",
+    seoTitle: "30 Ocak: Gandhi'nin öldürülüşü: Hakikat gücü ve şiddetsizlik",
+    metaDescription:
+      "Felsefe tarihinde 30 Ocak: 30 Ocak 1948'de Delhi'de akşam duasına giderken Mahatma Gandhi, bir Hindu milliyetçisi tarafından üç kurşunla öldürüldü.…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20Gandhi.jpg?width=1600",
+    imageCredit: "Mahatma Gandhi · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+    publishedAt: "2027-01-29T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "etik", "din-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Mahatma Gandhi", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Mahatma_Gandhi", primary: true },
+    ],
+    content: `[Gandhi'nin doğumunu 2 Ekim'de anmıştık](/haber/felsefe-tarihinde-bugun-2-ekim-gandhi-simondon-abhedananda). Ölüm günü ise onun düşüncesinin en ağır sınavını hatırlatır.
+
+1947'de Hindistan'ın bağımsızlığı, ülkenin Hindistan ve Pakistan olarak bölünmesiyle geldi. Bölünme, tarihin en büyük göçlerinden birine ve korkunç bir toplumsal şiddete yol açtı; yüz binlerce insan öldü, milyonlarca insan yurtlarından edildi. Gandhi bu süreçte Kalküta ve Delhi'de şiddeti durdurmak için oruç tuttu. Ocak 1948'deki son orucu, Hindistan hükümetini Pakistan'a borçlu olduğu parayı ödemeye ve Delhi'deki Müslümanlara güvence vermeye yöneltti. Hindu milliyetçileri onu Müslümanları kayırmakla suçladı. Katili Nathuram Godse, bu suçlamayı mahkemede de savundu.
+
+Gandhi'nin siyaset felsefesinin merkezinde *satyagraha* kavramı vardır: hakikat gücü ya da hakikate sarılmak. Şiddetsizlik, *ahimsa*, onun için bir taktik değil, bir varlık biçimiydi. Haksızlığa karşı direnmek, ama karşıdakinin insanlığını yok saymadan, acı çekmeye razı olarak ve onu ikna etmeyi amaçlayarak direnmek. Thoreau'nun sivil itaatsizlik denemesinden, Tolstoy'un Hristiyan anarşizminden ve Hindu metinlerinden beslenen bu düşünce, Martin Luther King'den Nelson Mandela'ya kadar yirminci yüzyılın özgürlük hareketlerini etkiledi.
+
+Gandhi'nin mirası tartışmasız değildir. Güney Afrika yıllarındaki Afrikalılarla ilgili ifadeleri, kast sistemi konusundaki tutumu ve Ambedkar'la tartışmaları, bugün eleştirel biçimde yeniden okunuyor. Ama ölümü, şiddetsizliğin en büyük sınavının yabancı bir iktidar değil, kendi toplumunun öfkesi olduğunu gösterdi.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 29 Ocak: Swedenborg: Kant'ın alay ettiği ruh görücü",
+    slug: "felsefe-tarihinde-bugun-29-ocak-swedenborg-kant",
+    summary:
+      "29 Ocak 1688'de Stockholm'de doğan Emanuel Swedenborg, saygın bir bilim insanı ve mühendisken elli altı yaşında melekler ve ruhlarla konuştuğunu ilan etti. Genç Kant, ona bir kitap ayırdı ve bu kitap, eleştirel felsefenin yolunu açtı.",
+    seoTitle: "29 Ocak: Swedenborg: Kant'ın alay ettiği ruh görücü",
+    metaDescription:
+      "Felsefe tarihinde 29 Ocak: 29 Ocak 1688'de Stockholm'de doğan Emanuel Swedenborg, saygın bir bilim insanı ve mühendisken elli altı yaşında melekler ve…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Emanuel%20Swedenborg%20full%20portrait.jpg?width=1600",
+    imageCredit: "Emanuel Swedenborg · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Emanuel_Swedenborg",
+    publishedAt: "2027-01-28T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "kant", "din-felsefesi", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Emanuel Swedenborg", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Emanuel_Swedenborg", primary: true },
+    ],
+    content: `Swedenborg, hayatının ilk yarısında İsveç'in en önemli bilim insanlarından biriydi. Maden mühendisliği, anatomi, astronomi ve metalurji üzerine kitaplar yazdı; beynin farklı bölgelerinin farklı işlevler gördüğü fikrini erken bir tarihte öne sürdü. 1744-45'te ise bir dizi rüya ve görüden sonra, Tanrı'nın kendisini kutsal metinlerin gerçek anlamını açıklamak için seçtiğine ve ruhlar dünyasını ziyaret edebildiğine inanmaya başladı. Sonraki yıllarda cennet, cehennem ve öteki dünya üzerine ciltler dolusu kitap yayımladı.
+
+Swedenborg'un ünü, bazı olağanüstü olaylarla yayıldı. En ünlüsü 1759'daki Stockholm yangınıydı: Göteborg'da bir akşam yemeğinde, yaklaşık dört yüz kilometre ötedeki yangını anlattığı ve yangının evine üç kapı kala durduğunu söylediği aktarılır.
+
+Genç Kant bu hikâyeleri duydu, araştırdı ve Swedenborg'un pahalı eserlerini satın aldı. 1766'da yayımladığı *Metafiziğin Düşleriyle Açıklanan Bir Ruh Görücünün Düşleri*, felsefe tarihinin en tuhaf ve en önemli kitaplarından biridir. Kant, Swedenborg'la alay eder; ama asıl hedefi metafiziğin kendisidir. Ruh görücünün deneyimin ötesindeki dünyalar hakkında konuşması ile rasyonalist metafizikçilerin Tanrı ve ruh hakkında akıl yürütmesi arasında, Kant'a göre, ilke olarak bir fark yoktur. İkisi de bilginin sınırlarını aşıyordu.
+
+Bu kitap, on beş yıl sonra yayımlanacak *Saf Aklın Eleştirisi*'nin ilk adımıdır. Swedenborg'un görüleri, istemeden, modern felsefenin en büyük sınırlama projesini başlattı. Swedenborg ise Blake, Balzac, Emerson ve Borges gibi şair ve yazarlar üzerinde derin bir iz bıraktı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 28 Ocak: Challenger faciası: Feynman'ın buzlu suyu ve kurumsal körlük",
+    slug: "felsefe-tarihinde-bugun-28-ocak-challenger-feynman",
+    summary:
+      "28 Ocak 1986'da Challenger uzay mekiği fırlatıldıktan 73 saniye sonra parçalandı ve yedi astronot öldü. Mühendisler tehlike konusunda uyarmıştı. Fizikçi Richard Feynman, kurumların riski nasıl görmezden gelebildiğini bir bardak buzlu suyla gösterdi.",
+    seoTitle: "28 Ocak: Challenger faciası: Feynman'ın buzlu suyu ve kurumsal körlük",
+    metaDescription:
+      "Felsefe tarihinde 28 Ocak: 28 Ocak 1986'da Challenger uzay mekiği fırlatıldıktan 73 saniye sonra parçalandı ve yedi astronot öldü. Mühendisler tehlike…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Challenger%20explosion.jpg?width=1600",
+    imageCredit: "Challenger uzay mekiği, 28 Ocak 1986 · NASA · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster",
+    publishedAt: "2027-01-27T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "teknoloji-felsefesi", "etik", "risk"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Space Shuttle Challenger disaster", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster", primary: true },
+    ],
+    content: `Fırlatma sabahı Florida'da hava olağandışı soğuktu. Roketin yakıt bölümlerinin birleşim yerlerindeki lastik halkalar, O-ringler, soğukta esnekliğini yitiriyordu. Üretici firma Morton Thiokol'un mühendisleri, özellikle Roger Boisjoly, önceki gece fırlatmanın ertelenmesini istedi. Firma yöneticileri, NASA'nın baskısı altında, mühendislere "mühendis şapkanızı çıkarıp yönetici şapkanızı takın" dedi ve onay verildi.
+
+Mekikte ilk kez uzaya gidecek bir öğretmen, Christa McAuliffe vardı ve fırlatmayı milyonlarca öğrenci okullarda canlı izliyordu.
+
+Faciayı soruşturan Rogers Komisyonu'nun üyesi Richard Feynman, bir televizyon oturumunda O-ring malzemesinden bir parçayı bir bardak buzlu suya batırdı ve esnekliğini kaybettiğini gösterdi. Bu basit deney, aylardır süren teknik tartışmaları birkaç saniyede özetledi.
+
+Feynman'ın raporuna eklediği kişisel değerlendirme daha derindi. NASA yöneticilerinin mekiğin kaybolma riskini yüz binde bir olarak tahmin ettiğini, mühendislerin ise yüzde bir civarında düşündüğünü buldu. Bu fark, bir kurumun kendi başarısına ve takvimine nasıl inandığını gösteriyordu. Feynman'ın son cümlesi teknoloji etiğinin en çok alıntılanan cümlelerinden biridir: Başarılı bir teknoloji için gerçeklik halkla ilişkilerin önüne geçmelidir, çünkü doğa kandırılamaz.
+
+Sosyolog Diane Vaughan, olayı "sapmanın normalleşmesi" kavramıyla açıkladı: Küçük sorunlar her seferinde sorunsuz atlatıldıkça, kabul edilebilir risk sınırı sessizce kayar. Bu kavram, bugün yapay zekâ güvenliği tartışmalarında da sık sık anılıyor.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 27 Ocak: Auschwitz'in kurtuluşu: Tanıklık ve düşünmenin sınırı",
+    slug: "felsefe-tarihinde-bugun-27-ocak-auschwitz-kurtulus",
+    summary:
+      "27 Ocak 1945'te Sovyet askerleri Auschwitz'e girdi ve geride kalan yaklaşık yedi bin tutsağı buldu. Bu tarih bugün Uluslararası Holokost Anma Günü. Primo Levi ve Adorno, bu olayın ardından felsefenin ve dilin neyi söyleyebileceğini sordular.",
+    seoTitle: "27 Ocak: Auschwitz'in kurtuluşu: Tanıklık ve düşünmenin sınırı",
+    metaDescription:
+      "Felsefe tarihinde 27 Ocak: 27 Ocak 1945'te Sovyet askerleri Auschwitz'e girdi ve geride kalan yaklaşık yedi bin tutsağı buldu. Bu tarih bugün Uluslararası…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Auschwitz%20I%20entrance%20snow.jpg?width=1600",
+    imageCredit: "Auschwitz I girişi · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Auschwitz_concentration_camp#Liberation",
+    publishedAt: "2027-01-26T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "siyaset-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Liberation of Auschwitz", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Auschwitz_concentration_camp#Liberation", primary: true },
+    ],
+    content: `Auschwitz-Birkenau'da bir milyondan fazla insan öldürüldü; büyük çoğunluğu Yahudiydi, ama Romanlar, Polonyalılar ve Sovyet savaş esirleri de oradaydı. Kurtuluştan birkaç gün önce SS, yürüyebilen yaklaşık altmış bin tutsağı batıya, "ölüm yürüyüşleri"ne çıkarmıştı. Kampta geride bırakılanlar, çoğu hasta ve bitkin olanlardı.
+
+Onlardan biri, kampın hastane barakasında kızıl hastalığıyla yatan yirmi beş yaşındaki İtalyan kimyager Primo Levi'ydi. Levi'nin *Bunlar da mı İnsan?* (1947) kitabı, kampın gündelik hayatını sakin ve kesin bir dille anlatır. Felsefi açıdan en derin kitabı, kırk yıl sonra yazdığı *Batanlar ve Kurtulanlar*'dır. Burada Levi, gerçek tanıkların, yani dibe kadar inenlerin, geri dönemediğini yazar. Hayatta kalanlar, bir şekilde ayrıcalıklı olanlardır. Levi ayrıca kurbanlar ile failler arasındaki "gri bölge"yi, kampın düzenine katılmak zorunda kalan tutsakları inceler ve onları yargılamak konusunda ölçülü olmamızı ister.
+
+Theodor Adorno 1949'da yazdığı bir cümleyle bu soruyu felsefeye taşıdı: Auschwitz'ten sonra şiir yazmak barbarlıktır. Adorno sonradan bu cümleyi açtı ve kısmen geri aldı; ama sorduğu soru kaldı: Bir kültür, kendi içinden böyle bir şey çıkarabildiyse, bu kültürün değerleri hâlâ geçerli olabilir mi? *Negatif Diyalektik*'te Hitler'in insanlığa yeni bir kesin buyruk dayattığını yazdı: Düşünce ve eylemi, Auschwitz bir daha yaşanmayacak biçimde düzenlemek.
+
+Anma, bu buyruğun bir parçasıdır. Kampın girişindeki "Çalışmak özgürleştirir" yazısı, dilin yalan söylemek için nasıl kullanılabileceğini hatırlatmaya devam ediyor.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 26 Ocak: Edward Jenner'in ölümü: Aşı, risk ve toplumsal sözleşme",
+    slug: "felsefe-tarihinde-bugun-26-ocak-edward-jenner",
+    summary:
+      "26 Ocak 1823'te ölen İngiliz hekim Edward Jenner, inek çiçeğinin insanları çiçek hastalığından koruduğunu gösterdi. Bulduğu yöntem, tarihte ilk kez bir hastalığın yeryüzünden silinmesini sağladı. Ama aşının etiği, ilk günden beri tartışmalıydı.",
+    seoTitle: "26 Ocak: Edward Jenner'in ölümü: Aşı, risk ve toplumsal sözleşme",
+    metaDescription:
+      "Felsefe tarihinde 26 Ocak: 26 Ocak 1823'te ölen İngiliz hekim Edward Jenner, inek çiçeğinin insanları çiçek hastalığından koruduğunu gösterdi. Bulduğu…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Jenner.jpg?width=1600",
+    imageCredit: "Edward Jenner · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Edward_Jenner",
+    publishedAt: "2027-01-25T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "bilim-felsefesi", "risk"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Edward Jenner", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Edward_Jenner", primary: true },
+    ],
+    content: `Çiçek hastalığı on sekizinci yüzyılda Avrupa'da her yıl yüz binlerce insanı öldürüyordu. Hayatta kalanların çoğu yüzlerinde derin izler taşıyordu. Osmanlı'da uygulanan "aşılama", yani hastalıklı bir kişinin yarasından alınan maddeyle sağlıklı birini hafifçe enfekte etme yöntemi, Lady Mary Wortley Montagu'nun İstanbul'dan yazdığı mektuplarla 1720'lerde İngiltere'ye taşınmıştı. Ama bu yöntem risklidir: Aşılananların bir kısmı ölüyor ve hastalığı başkalarına bulaştırabiliyordu.
+
+Jenner, sağmal kızların, inek çiçeğine yakalandıktan sonra çiçek hastalığına yakalanmadığı yolundaki köylü inancını ciddiye aldı. 1796'da sekiz yaşındaki James Phipps'e bir sağmal kızın elindeki inek çiçeği yarasından aldığı maddeyi aşıladı; birkaç hafta sonra çocuğa çiçek hastalığı maddesi verdi ve hastalanmadı. Aşı kelimesi, *vaccine*, Latince *vacca*, yani inekten gelir.
+
+Bugünün bakışıyla bu deney ciddi etik sorular doğurur: Bir çocuk, kendi rızası olmadan, sonucu bilinmeyen bir deneyin nesnesi yapıldı. Tıp etiğinin aydınlatılmış onam ilkesi ancak yirminci yüzyılda, Nürnberg davalarından sonra kuruldu.
+
+Aşı, toplumsal bir etik sorununu da doğurdu. 1853'te İngiltere'de çocuklara aşı zorunlu kılındığında, büyük bir aşı karşıtı hareket ortaya çıktı. Tartışma, John Stuart Mill'in zarar ilkesiyle ilgiliydi: Devlet bir bireyi, başkalarına zarar vermemek için zorlayabilir mi? Aşı, bireyin kendi riskini toplumun korunmasıyla dengeleyen bir toplumsal sözleşmedir. Çiçek hastalığı, 1980'de Dünya Sağlık Örgütü tarafından yeryüzünden silindiği ilan edilen ilk hastalık oldu.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 25 Ocak: Virginia Woolf: Kendine ait bir oda ve bilincin akışı",
+    slug: "felsefe-tarihinde-bugun-25-ocak-virginia-woolf",
+    summary:
+      "25 Ocak 1882'de Londra'da doğan Virginia Woolf, bir kadının yazabilmesi için 'para ve kendine ait bir oda' gerektiğini yazdı. Romanlarında ise bilincin içeriden nasıl göründüğünü, zamanın bir zihnin içinde nasıl aktığını anlattı.",
+    seoTitle: "25 Ocak: Virginia Woolf: Kendine ait bir oda ve bilincin akışı",
+    metaDescription:
+      "Felsefe tarihinde 25 Ocak: 25 Ocak 1882'de Londra'da doğan Virginia Woolf, bir kadının yazabilmesi için 'para ve kendine ait bir oda' gerektiğini yazdı.…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Charles%20Beresford%20-%20Virginia%20Woolf%20in%201902%20-%20Restoration.jpg?width=1600",
+    imageCredit: "Virginia Woolf, 1902 · George Charles Beresford · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Virginia_Woolf",
+    publishedAt: "2027-01-24T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "toplumsal-cinsiyet", "estetik", "zihin-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Virginia Woolf", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Virginia_Woolf", primary: true },
+    ],
+    content: `Woolf, Victoria döneminin önemli bir edebiyat adamı olan Leslie Stephen'ın kızıydı. Erkek kardeşleri Cambridge'e giderken o evde, babasının kütüphanesinde okudu. Bu eşitsizlik bütün hayatı boyunca düşüncesini besledi.
+
+1928'de Cambridge'deki iki kadın kolejinde verdiği konuşmalardan doğan *Kendine Ait Bir Oda* (1929), bir düşünce deneyiyle ünlüdür: Shakespeare'in aynı yetenekte bir kız kardeşi, Judith olsaydı ne olurdu? Woolf'un cevabı acıdır: Okula gönderilmez, evlenmeye zorlanır, tiyatroya girmeye çalıştığında alay edilir ve sonunda kendini öldürürdü. Deha yalnızca bireysel bir yetenek değil, maddi koşulların ürünüdür. Kadınların edebiyat tarihindeki yokluğu, yeteneksizliklerinden değil, paralarının, zamanlarının ve odalarının olmamasından kaynaklanıyordu.
+
+Woolf'un romanları ise felsefi bir başka soruyla ilgilenir: Bilinç içeriden nasıl görünür? *Mrs Dalloway* (1925) tek bir Haziran gününü, birkaç karakterin zihninden geçen düşüncelerin, anıların ve algıların akışıyla anlatır. *Deniz Feneri*'nde (1927) on yıl birkaç sayfada geçerken bir akşam yemeği yüz sayfa sürer. Bu, Bergson'un saat zamanı ile yaşanan süre arasındaki ayrımının edebi bir karşılığıdır ve William James'in "bilinç akışı" dediği şeyin en ustalıklı denemelerinden biridir.
+
+Woolf ağır depresyon nöbetleri geçirdi ve 1941'de, İkinci Dünya Savaşı'nın ortasında, ceplerine taş doldurup Ouse Nehri'ne yürüdü. Kocası Leonard'a bıraktığı mektup, edebiyat tarihinin en dokunaklı vedalarından biridir. Bu konu size de ağır geliyorsa, güvendiğiniz biriyle ya da bir uzmanla konuşmak iyi gelebilir.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 24 Ocak: Hadrianus: Filozof imparator ve Yourcenar'ın anıları",
+    slug: "felsefe-tarihinde-bugun-24-ocak-hadrianus",
+    summary:
+      "24 Ocak 76'da doğan Roma İmparatoru Hadrianus, Yunan felsefesine ve kültürüne tutkun, sakal bırakan ilk imparatordu. Atina'da felsefe okullarını destekledi. Marguerite Yourcenar'ın romanı, onu yirminci yüzyılın en sevilen tarihsel figürlerinden birine dönüştürdü.",
+    seoTitle: "24 Ocak: Hadrianus: Filozof imparator ve Yourcenar'ın anıları",
+    metaDescription:
+      "Felsefe tarihinde 24 Ocak: 24 Ocak 76'da doğan Roma İmparatoru Hadrianus, Yunan felsefesine ve kültürüne tutkun, sakal bırakan ilk imparatordu. Atina'da…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Bust%20Hadrian%20Musei%20Capitolini%20MC817.jpg?width=1600",
+    imageCredit: "Hadrianus büstü, Capitolini Müzeleri · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Hadrian",
+    publishedAt: "2027-01-23T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "antik-felsefe", "siyaset-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Hadrian", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Hadrian", primary: true },
+    ],
+    content: `Hadrianus, gençliğinde Yunan kültürüne düşkünlüğü yüzünden "Graeculus", küçük Yunanlı lakabıyla anılıyordu. İmparator olduktan sonra, 117'den 138'e kadar, imparatorluğun sınırlarını genişletmek yerine sağlamlaştırmayı seçti. Britanya'da kendi adıyla anılan duvarı yaptırdı ve hükümdarlığının neredeyse yarısını eyaletleri dolaşarak geçirdi.
+
+Atina'ya özel bir sevgi besledi. Kente kütüphane, tapınak ve yeni bir mahalle kazandırdı; Zeus Olympios Tapınağı'nı altı yüzyıl sonra tamamlattı. Yunan sakalını Roma imparatorlarının modası hâline getirdi; bunun bir filozof imajı olduğu düşünülür. Stoacı filozof Epiktetos'u tanıdığı ve onunla konuştuğu söylenir; ondan sonra gelen Marcus Aurelius'un yetişmesini dolaylı olarak o hazırladı, çünkü halefi Antoninus Pius'a Marcus'u evlat edinmesi şartını koştu.
+
+Hadrianus'un karanlık yüzü de vardı. Yahudiye'de patlak veren Bar Kohba isyanını kanlı biçimde bastırdı, Kudüs'ü pagan bir kent olarak yeniden kurdu ve Yahudilerin kente girmesini yasakladı. Genç sevgilisi Antinous Nil'de boğulduğunda onu tanrılaştırdı ve adına bir kent kurdurdu.
+
+Ölüm döşeğinde yazdığı söylenen kısa şiir, "Animula vagula blandula", küçük, gezgin, sevimli ruhum, Latince şiirin en dokunaklı dizelerinden biridir. Marguerite Yourcenar, *Hadrianus'un Anıları* (1951) romanını bu şiirden yola çıkarak yazdı. Roman, ölmekte olan imparatorun genç Marcus Aurelius'a yazdığı uzun bir mektuptur ve iktidar, ölüm, aşk ve bilgelik üzerine bir meditasyondur. Yourcenar sonradan Fransız Akademisi'ne seçilen ilk kadın oldu.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 23 Ocak: David Hilbert: 'Bilmeliyiz, bileceğiz'",
+    slug: "felsefe-tarihinde-bugun-23-ocak-david-hilbert",
+    summary:
+      "23 Ocak 1862'de Königsberg'de doğan David Hilbert, matematiğin bütününü tutarlı ve eksiksiz bir aksiyom sistemine dayandırmayı amaçladı. Mezar taşında 'Bilmeliyiz, bileceğiz' yazar. Aynı yıl genç Kurt Gödel bu programın ana hedefinin ulaşılamaz olduğunu gösterdi.",
+    seoTitle: "23 Ocak: David Hilbert: 'Bilmeliyiz, bileceğiz'",
+    metaDescription:
+      "Felsefe tarihinde 23 Ocak: 23 Ocak 1862'de Königsberg'de doğan David Hilbert, matematiğin bütününü tutarlı ve eksiksiz bir aksiyom sistemine dayandırmayı…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Hilbert.jpg?width=1600",
+    imageCredit: "David Hilbert · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/hilbert-program/",
+    publishedAt: "2027-01-22T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "mantik", "bilim-felsefesi", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Hilbert's program", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/hilbert-program/", primary: true },
+    ],
+    content: `Hilbert, yirminci yüzyılın başında dünyanın en etkili matematikçisiydi. 1900'de Paris'teki Uluslararası Matematikçiler Kongresi'nde yüzyılın çözülmesi gereken yirmi üç problemini sıraladı; bu liste, bir asır boyunca matematik araştırmalarının yönünü belirledi. Sekizinci problem, Riemann Hipotezi'ydi.
+
+Hilbert'in felsefi projesi, matematiğin temelleri krizine bir cevaptı. Kümeler kuramında Russell'ın keşfettiği paradokslar, matematiğin kendisinin çelişkili olabileceği korkusunu doğurmuştu. Brouwer gibi sezgiciler, sonsuzlukla ilgili bazı akıl yürütmelerin terk edilmesini öneriyordu. Hilbert ise buna şiddetle karşı çıktı: Cantor'un bize açtığı cennetten kimse bizi kovamaz.
+
+Programı şuydu: Matematiğin bütününü biçimsel bir aksiyom sistemi olarak yazmak ve sonra bu sistemin tutarlı olduğunu, yani hiçbir çelişkinin türetilemeyeceğini, yalnızca sonlu ve tartışmasız yöntemlerle kanıtlamak. Ayrıca her matematiksel önermenin bu sistem içinde ya kanıtlanabileceği ya da çürütülebileceği gösterilmeliydi.
+
+1930'da Königsberg'de, emekliliği vesilesiyle yaptığı bir radyo konuşmasında Hilbert, matematikte cevaplanamayacak soru olmadığını söyledi ve ünlü cümlesiyle bitirdi: *Wir müssen wissen, wir werden wissen.* Bilmeliyiz, bileceğiz. Bir gün önce, aynı kentteki bir konferansta, genç Kurt Gödel eksiklik teoremini ilk kez kısaca duyurmuştu. Programın ana hedefi, olduğu biçimiyle, ulaşılamazdı.
+
+Ama Hilbert'in mirası yıkılmadı. Biçimsel ispat fikri, bilgisayar biliminin ve bugünün Lean gibi ispat doğrulama sistemlerinin temelidir. Hilbert'in hayali, bir makinenin denetleyebileceği matematik, beklenmedik bir yoldan gerçekleşiyor.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 22 Ocak: Francis Bacon: Bilgi güçtür ve zihnin putları",
+    slug: "felsefe-tarihinde-bugun-22-ocak-francis-bacon",
+    summary:
+      "22 Ocak 1561'de Londra'da doğan Francis Bacon, bilimin amacının doğayı anlamak ve insan hayatını iyileştirmek olduğunu savundu. Novum Organum'da, insan zihnini yanıltan dört 'put'u sıraladı: bugün bilişsel yanlılıklar dediğimiz şeylerin ilk sistemli listesi.",
+    seoTitle: "22 Ocak: Francis Bacon: Bilgi güçtür ve zihnin putları",
+    metaDescription:
+      "Felsefe tarihinde 22 Ocak: 22 Ocak 1561'de Londra'da doğan Francis Bacon, bilimin amacının doğayı anlamak ve insan hayatını iyileştirmek olduğunu savundu.…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Somer%20Francis%20Bacon.jpg?width=1600",
+    imageCredit: "Francis Bacon, Paul van Somer · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/francis-bacon/",
+    publishedAt: "2027-01-21T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "epistemoloji", "ronesans"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Francis Bacon", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/francis-bacon/", primary: true },
+    ],
+    content: `Bacon hem bir filozof hem de bir siyasetçiydi: İngiltere'nin Lord Şansölyesi oldu, ama 1621'de rüşvet almakla suçlanıp görevinden düşürüldü. Bilimin ahlakını savunan adam, kendi ahlakıyla tartışmalı bir yerde durdu.
+
+Bacon'ın felsefi projesi, *Büyük Yenilenme* adını verdiği bir bütün bilgi reformuydu. Aristoteles'in mantık eserlerine *Organon* deniyordu; Bacon kendi yöntem kitabına *Novum Organum*, yani Yeni Araç adını verdi (1620). Ona göre skolastik bilim, birkaç genel ilkeden aceleyle sonuçlar çıkarıyordu. Doğru yöntem, dikkatli gözlemlerden ve deneylerden yavaş yavaş genellemelere yükselmekti: tümevarım.
+
+Kitabın en kalıcı bölümü, insan zihnini yanıltan dört put üzerinedir. Soyun putları, insan doğasının ortak eğilimleridir, örneğin doğada gerçekte olduğundan fazla düzen görmek. Mağaranın putları, bireyin kendi eğitiminden ve mizacından gelen yanılgılardır. Pazar yerinin putları, dilin yarattığı karışıklıklardır: var olmayan şeylere ad vermek ya da aynı sözcüğü farklı anlamlarda kullanmak. Tiyatronun putları ise felsefi sistemlerin ve geleneğin dayattığı yanılgılardır. Bacon'ın listesi, yirminci yüzyıl psikolojisinin doğrulama yanlılığı dediği şeyi de içerir: İnsan zihni bir görüşü benimsediğinde, ona uyan kanıtları arar ve uymayanları görmezden gelir.
+
+"Bilgi güçtür" sözü Bacon'a atfedilir. Bacon için bu, insanın doğa üzerinde hâkimiyetinin hayatı iyileştireceği umudunu ifade ediyordu. Adorno ve Horkheimer ise *Aydınlanmanın Diyalektiği*'nde bu cümleyi modern aklın doğayı ve insanı tahakküm nesnesine dönüştürmesinin başlangıcı olarak okudular.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 21 Ocak: George Orwell'in ölümü: Dilin siyaseti ve hakikatin kırılganlığı",
+    slug: "felsefe-tarihinde-bugun-21-ocak-george-orwell",
+    summary:
+      "21 Ocak 1950'de Londra'da kırk altı yaşında ölen George Orwell, Bin Dokuz Yüz Seksen Dört'ü yayımlamasının üzerinden yedi ay geçmişti. Totalitarizmin en derin tehlikesinin, insanları yalnızca susturmak değil, iki artı ikinin dört ettiğini söyleyemez hâle getirmek olduğunu gösterdi.",
+    seoTitle: "21 Ocak: George Orwell'in ölümü: Dilin siyaseti ve hakikatin kırılganlığı",
+    metaDescription:
+      "Felsefe tarihinde 21 Ocak: 21 Ocak 1950'de Londra'da kırk altı yaşında ölen George Orwell, Bin Dokuz Yüz Seksen Dört'ü yayımlamasının üzerinden yedi ay…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/George-orwell-BBC.jpg?width=1600",
+    imageCredit: "George Orwell · BBC · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/George_Orwell",
+    publishedAt: "2027-01-20T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "medya", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "George Orwell", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/George_Orwell", primary: true },
+    ],
+    content: `Eric Arthur Blair, 1903'te Britanya Hindistanı'nda doğdu. Burma'da imparatorluk polisi olarak çalıştı ve bu deneyimden emperyalizme derin bir tiksintiyle döndü. Paris ve Londra'nın yoksulları arasında yaşadı, İspanya İç Savaşı'nda Cumhuriyetçiler safında savaştı ve boğazından vuruldu. İspanya'da Stalinist komünistlerin kendi müttefikleri olan anarşist ve Troçkist milisleri nasıl tasfiye ettiğini gördü. Bu deneyim, hayatının geri kalanındaki iki tutkuyu belirledi: demokratik sosyalizm ve totalitarizme karşı mücadele.
+
+*Hayvan Çiftliği* (1945) ve *Bin Dokuz Yüz Seksen Dört* (1949), Orwell'i dünyaca ünlü yaptı. İkinci romanın en derin felsefi katmanı, hakikat ve dil üzerinedir. Parti, yalnızca davranışları değil, geçmişi de denetler: Arşivler sürekli yeniden yazılır, dünün düşmanı bugünün dostu olur. Yeni Konuşma (Newspeak), düşünülebilecek şeyleri sınırlamak için tasarlanmış bir dildir. O'Brien, Winston'a beş parmağı dört olarak görmeyi öğretmeye çalışır; amaç, nesnel gerçekliğin kendisini Parti'nin iradesine bağımlı kılmaktır.
+
+1946 tarihli "Siyaset ve İngiliz Dili" denemesi, bu fikrin günlük hayattaki karşılığını anlatır. Siyasi dil, yalanları doğru, cinayeti saygın göstermek için tasarlanmıştır. Bombalanan köylere "pasifikasyon" denir. Orwell'in önerisi basittir: Kısa sözcükler kullanın, gereksiz sözcükleri silin, kalıp ifadelerden kaçının. Açık yazmak, açık düşünmenin ve dolayısıyla özgür düşünmenin koşuludur.
+
+Orwell tüberkülozdan öldü. Bugün "hakikat sonrası" çağ ve yapay zekânın ürettiği sahte görüntüler tartışılırken en çok alıntılanan yazarlardan biri olmaya devam ediyor.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 20 Ocak: Wannsee Konferansı: Kötülüğün bir toplantı gündemi olması",
+    slug: "felsefe-tarihinde-bugun-20-ocak-wannsee-konferansi",
+    summary:
+      "20 Ocak 1942'de Berlin'in Wannsee semtindeki bir villada on beş Nazi yetkilisi doksan dakika toplandı. Gündem, Avrupa Yahudilerinin 'nihai çözümü'nün idari koordinasyonuydu. Toplantının tutanağını Adolf Eichmann yazdı.",
+    seoTitle: "20 Ocak: Wannsee Konferansı: Kötülüğün bir toplantı gündemi olması",
+    metaDescription:
+      "Felsefe tarihinde 20 Ocak: 20 Ocak 1942'de Berlin'in Wannsee semtindeki bir villada on beş Nazi yetkilisi doksan dakika toplandı. Gündem, Avrupa…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Haus%20der%20Wannsee-Konferenz.jpg?width=1600",
+    imageCredit: "Wannsee Konferansı Evi, Berlin · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Wannsee_Conference",
+    publishedAt: "2027-01-19T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "siyaset-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Wannsee Conference", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Wannsee_Conference", primary: true },
+    ],
+    content: `Toplantıyı Reinhard Heydrich yönetti. Katılımcıların çoğu, SS subaylarının yanında bakanlıkların müsteşarları ve hukukçulardı; yarıdan fazlası doktora derecesine sahipti. Toplantının amacı, öldürme kararını almak değildi; o karar zaten alınmış ve kitlesel katliamlar başlamıştı. Amaç, devletin farklı kurumlarının bu süreçte nasıl işbirliği yapacağını düzenlemekti. Tutanakta on bir milyon Yahudinin sayısı ülke ülke listelenmişti; Türkiye'nin Avrupa kısmındaki elli beş bin Yahudi de bu listede yer alıyordu.
+
+Tutanak, hiçbir yerde "öldürmek" kelimesini kullanmaz. "Tahliye", "uygun muamele", "doğal azalma" gibi ifadeler geçer. Bu bürokratik dil, kötülüğün tarihindeki en ürkütücü belgelerden birini oluşturur. Toplantıdan sonra katılımcıların konyak içip sohbet ettiği bilinir.
+
+[Hannah Arendt](/haber/felsefe-tarihinde-bugun-14-ekim-hannah-arendt), 1961'de Kudüs'te Eichmann davasını izlerken bu tutanakları da gördü. Vardığı sonuç ünlüdür: Kötülüğün sıradanlığı. Eichmann şeytani bir canavar değildi; kariyerini düşünen, emirlere uyan, kendi eylemlerinin anlamını düşünmeyen bir memurdu. Arendt'e göre büyük kötülük, büyük kötü niyetten çok, düşünmeyi bırakmış sıradan insanlar tarafından işlenir.
+
+Bu tez çok eleştirildi; sonraki araştırmalar Eichmann'ın Arendt'in sandığından daha ideolojik ve antisemit olduğunu gösterdi. Ama Wannsee'nin dersi yerinde duruyor: Modern devlet, örgütlenme ve işbölümü, sorumluluğu öyle parçalayabilir ki herkes yalnızca kendi küçük görevini yapar ve kimse sonuçtan sorumlu hissetmez. Bir toplantı gündemi, bir soykırımın aracı olabilir. Villa bugün bir anma ve eğitim merkezidir.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 19 Ocak: Cézanne'ın doğumu ve Merleau-Ponty'nin 'Cézanne'ın Kuşkusu'",
+    slug: "felsefe-tarihinde-bugun-19-ocak-cezanne",
+    summary:
+      "19 Ocak 1839'da Aix-en-Provence'ta doğan Paul Cézanne, aynı dağı, Sainte-Victoire'ı, onlarca kez resmetti. Maurice Merleau-Ponty, onun resminde felsefenin aradığı şeyi buldu: dünyanın, biz onu kavramlarla düzenlemeden önce nasıl göründüğü.",
+    seoTitle: "19 Ocak: Cézanne'ın doğumu ve Merleau-Ponty'nin 'Cézanne'ın Kuşkusu'",
+    metaDescription:
+      "Felsefe tarihinde 19 Ocak: 19 Ocak 1839'da Aix-en-Provence'ta doğan Paul Cézanne, aynı dağı, Sainte-Victoire'ı, onlarca kez resmetti. Maurice…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Cezanne.jpg?width=1600",
+    imageCredit: "Paul Cézanne · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne",
+    publishedAt: "2027-01-18T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "estetik", "fenomenoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Paul Cézanne", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne", primary: true },
+    ],
+    content: `Cézanne'ın hayatı bir başarısızlık hikâyesi gibi başladı. Paris Salonu resimlerini yıllarca reddetti; çocukluk arkadaşı Émile Zola, 1886'da yazdığı *Başyapıt* romanında başarısız bir ressamı anlatınca Cézanne kendisinin hedef alındığını düşündü ve dostluk bitti. Hayatının son yıllarında Aix'e çekildi ve neredeyse her gün dışarıda, aynı manzaraların karşısında çalıştı.
+
+Cézanne izlenimcilerden çıktı, ama onlardan ayrıldı. İzlenimciler ışığın anlık oyununu yakalamak istiyordu; Cézanne ise doğayı "silindir, küre ve koni" aracılığıyla ele almayı ve izlenimciliği "müzelerdeki sanat kadar sağlam ve kalıcı" bir şeye dönüştürmeyi istiyordu. Resimlerinde perspektif kurallarını ihlal etti: Bir masanın iki kenarı aynı hizada değildir, bir kâsenin ağzı yandan ve yukarıdan aynı anda görünür.
+
+Merleau-Ponty 1945'te yazdığı "Cézanne'ın Kuşkusu" denemesinde bu "hataların" aslında bir hakikati yakaladığını savundu. Gerçek algımız fotoğraf makinesinin geometrik perspektifine benzemez; nesneleri bedenimizin hareketleri içinde, birden fazla açıdan ve zamana yayılmış olarak deneyimleriz. Cézanne, bilimin ve alışkanlığın üzerine çektiği düzeni kaldırıp dünyanın kendini bize ilk kez sunduğu anı resmetmeye çalışıyordu. Merleau-Ponty'ye göre ressam, filozofun aradığı şeyi arıyordu: Algının, düşünceden önceki dünyası.
+
+Cézanne'ın kuşkusu, kendi yeteneğinden kuşkuydu: Ölümüne kadar, aradığını bulup bulamadığından emin olmadı. 1906'da açık havada resim yaparken yağmura yakalandı ve birkaç gün sonra öldü. Picasso ve Matisse ona aynı adı verdi: hepimizin babası.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 18 Ocak: Montesquieu: İktidarı iktidarla durdurmak",
+    slug: "felsefe-tarihinde-bugun-18-ocak-montesquieu",
+    summary:
+      "18 Ocak 1689'da Bordeaux yakınlarında doğan Montesquieu, Kanunların Ruhu'nda özgürlüğün ancak iktidarın iktidarı sınırladığı bir düzende korunabileceğini savundu. Kuvvetler ayrılığı, modern anayasaların temel taşı oldu.",
+    seoTitle: "18 Ocak: Montesquieu: İktidarı iktidarla durdurmak",
+    metaDescription:
+      "Felsefe tarihinde 18 Ocak: 18 Ocak 1689'da Bordeaux yakınlarında doğan Montesquieu, Kanunların Ruhu'nda özgürlüğün ancak iktidarın iktidarı sınırladığı…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Montesquieu%201.png?width=1600",
+    imageCredit: "Montesquieu · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/montesquieu/",
+    publishedAt: "2027-01-17T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "hukuk-felsefesi", "aydinlanma"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Montesquieu", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/montesquieu/", primary: true },
+    ],
+    content: `Charles-Louis de Secondat, Montesquieu Baronu, bir soylu ve Bordeaux parlamentosunda yargıçtı. İlk ünü 1721'de yayımladığı *İran Mektupları*'yla kazandı. Paris'i ziyaret eden iki İranlının memleketlerine yazdığı mektuplar biçimindeki bu roman, Fransız toplumunu dışarıdan bir gözle göstererek kilisenin, monarşinin ve toplumsal âdetlerin tuhaflıklarını hicvetti. "Bir insan nasıl İranlı olabilir?" sorusu, kendi alışkanlıklarımızın da başkalarına ne kadar yabancı görünebileceğini hatırlatıyordu.
+
+Başyapıtı *Kanunların Ruhu* (1748), yirmi yıllık bir çalışmanın ürünüdür. Montesquieu yasaları tek bir evrensel akıldan türetmek yerine, onları iklim, coğrafya, din, ticaret ve gelenekle ilişkisi içinde inceledi. Bu, siyaset biliminin karşılaştırmalı yöntemiyle yazılmış ilk eserlerden biridir.
+
+Kitabın en etkili bölümü, İngiliz anayasasını anlatan on birinci kitabın altıncı bölümüdür. Montesquieu, yasama, yürütme ve yargı güçlerinin aynı ellerde toplandığı her yerde özgürlüğün yok olacağını yazdı. İktidara sahip her insan onu kötüye kullanmaya yatkındır; iktidarın kötüye kullanılmaması için şeylerin düzeni öyle kurulmalıdır ki iktidar iktidarı durdursun.
+
+Bu ilke Amerikan Anayasası'nın yazarlarını doğrudan etkiledi; *Federalist Yazılar*'da en çok alıntılanan yazar Montesquieu'dür. Bugün hâlâ bir rejimin demokratik olup olmadığını tartışırken sorduğumuz ilk soru onun sorusudur: Yargı yürütmeden bağımsız mı? Montesquieu'nün dersi şudur: Özgürlük, iyi yöneticilere güvenmekle değil, kötü yöneticilerin bile kötülük yapamayacağı kurumlar kurmakla korunur.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 17 Ocak: Benjamin Franklin: Yıldırımı yakalayan ve erdemi defterle izleyen adam",
+    slug: "felsefe-tarihinde-bugun-17-ocak-benjamin-franklin",
+    summary:
+      "17 Ocak 1706'da Boston'da doğan Benjamin Franklin matbaacı, bilim insanı, diplomat ve Amerikan Bağımsızlık Bildirgesi'nin imzacısıydı. En ilginç felsefi denemesi ise kendi üzerine yaptığı bir deneydi: on üç erdemlik bir defter.",
+    seoTitle: "17 Ocak: Benjamin Franklin: Yıldırımı yakalayan ve erdemi defterle izleyen adam",
+    metaDescription:
+      "Felsefe tarihinde 17 Ocak: 17 Ocak 1706'da Boston'da doğan Benjamin Franklin matbaacı, bilim insanı, diplomat ve Amerikan Bağımsızlık Bildirgesi'nin…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin%20Franklin%20by%20Joseph%20Siffred%20Duplessis.jpg?width=1600",
+    imageCredit: "Benjamin Franklin, Joseph Siffred Duplessis · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+    publishedAt: "2027-01-16T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "aydinlanma", "etik", "bilim-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Benjamin Franklin", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Benjamin_Franklin", primary: true },
+    ],
+    content: `Franklin on yedi çocuklu bir sabun ve mum yapımcısının on beşinci çocuğuydu ve resmî okul eğitimi yalnızca iki yıl sürdü. Ağabeyinin matbaasında çırak olarak başladı, Philadelphia'da kendi gazetesini kurdu ve kırk iki yaşında bilime adanabilecek kadar zengin olarak işlerinden çekildi.
+
+Bilimsel ününü elektrikle kazandı. Yıldırımın elektrik olduğunu gösteren uçurtma deneyi, paratonerin icadı ve "pozitif" ve "negatif" yük terimleri ona aittir. Kant, onu "yeni Prometheus" diye anmıştır, çünkü gökten ateşi indirmişti.
+
+Felsefi açıdan en ilginç metni *Otobiyografi*'sindeki ahlaki mükemmellik projesidir. Franklin yirmi yaşlarında, ahlaki kusursuzluğa ulaşmak için bir yöntem tasarladı. On üç erdem belirledi: ölçülülük, sessizlik, düzen, kararlılık, tutumluluk, çalışkanlık, içtenlik, adalet, ılımlılık, temizlik, sükûnet, iffet ve alçakgönüllülük. Her hafta birine odaklanıyor ve bir defterde her gün bu erdemlere karşı işlediği hataları işaretliyordu.
+
+Sonuç ironiktir ve Franklin bunu kendisi itiraf eder: Mükemmelliğe ulaşamadı, ama çabanın kendisi onu daha iyi bir insan yaptı. Alçakgönüllülüğü ise listeye sonradan eklemişti ve onu edinemediğini, ama edinmiş gibi görünmeyi öğrendiğini yazar.
+
+Max Weber, *Protestan Ahlakı ve Kapitalizmin Ruhu*'nda Franklin'in "zaman paradır" öğütlerini kapitalist zihniyetin saf örneği olarak kullandı. Ama Franklin'in erdem defteri, bugünün öz-gelişim kültürünün de atasıdır. Ahlakı ölçülebilir bir projeye dönüştürmek, Aristoteles'in alışkanlık yoluyla erdem edinme fikrinin modern ve biraz da mekanik bir yorumudur.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 16 Ocak: Edward Gibbon: Bir imparatorluğun çöküşünü yazan kuşkucu",
+    slug: "felsefe-tarihinde-bugun-16-ocak-edward-gibbon",
+    summary:
+      "16 Ocak 1794'te ölen Edward Gibbon, Roma İmparatorluğu'nun Gerileyişi ve Çöküşü'nün yazarıdır. Aydınlanma tarihçiliğinin bu anıtı, Hristiyanlığın yükselişini ilk kez inançla değil, toplumsal nedenlerle açıklamaya çalıştı.",
+    seoTitle: "16 Ocak: Edward Gibbon: Bir imparatorluğun çöküşünü yazan kuşkucu",
+    metaDescription:
+      "Felsefe tarihinde 16 Ocak: 16 Ocak 1794'te ölen Edward Gibbon, Roma İmparatorluğu'nun Gerileyişi ve Çöküşü'nün yazarıdır. Aydınlanma tarihçiliğinin bu…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Gibbon%20by%20Henry%20Walton%20cleaned.jpg?width=1600",
+    imageCredit: "Edward Gibbon, Henry Walton · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Edward_Gibbon",
+    publishedAt: "2027-01-15T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "aydinlanma", "din-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Edward Gibbon", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Edward_Gibbon", primary: true },
+    ],
+    content: `Gibbon kendi anlatısına göre büyük eserinin fikri ona 15 Ekim 1764'te Roma'da, Capitolium'un yıkıntıları arasında otururken, yalınayak keşişlerin Jüpiter Tapınağı'nın yerinde akşam ilahisi söylediğini dinlerken geldi. Bu sahne, bütün eserin temasını taşır: Pagan bir dünyanın yerini nasıl Hristiyan bir dünya aldı?
+
+*Roma İmparatorluğu'nun Gerileyişi ve Çöküşü* altı cilt hâlinde 1776 ile 1789 arasında yayımlandı. İlk cilt, Amerikan Bağımsızlık Bildirgesi'yle ve Adam Smith'in *Ulusların Zenginliği*'yle aynı yıl çıktı. Kitap, Marcus Aurelius'un ölümünden Konstantinopolis'in 1453'teki düşüşüne kadar bin üç yüz yılı kapsar.
+
+En çok tartışma yaratan bölümler, on beşinci ve on altıncı bölümlerdi. Gibbon, Hristiyanlığın yayılmasını ilahi bir mucizeyle değil, tarihsel nedenlerle açıkladı: ilk Hristiyanların coşkusu, ölümden sonraki hayat vaadi, örgütlenme yetenekleri. Üslubu ironiktir; kiliseyi açıkça saldırmaz, ama nezaketle alaya alır. Çöküşün nedenini de kısmen dinde gördü: Hristiyanlık, yurttaşlık erdemlerini ve askerî ruhu öteki dünyaya yönlendirmişti. Kendi deyişiyle anlattığı, "barbarlığın ve dinin zaferi"ydi.
+
+[Hypatia yazımızda](/haber/hypatia-iskenderiye-filozof-kadin-bilginin-ozgurlugu) değindiğimiz gibi, Gibbon Hypatia'nın ölümünü Aydınlanma'nın kilise eleştirisinin simgesi hâline getirenlerden biriydi.
+
+Gibbon'un tarih anlayışı tartışılmaya devam ediyor; bugün tarihçilerin çoğu Roma'nın bir "çöküş"ten çok bir dönüşüm geçirdiğini düşünüyor. Ama onun sorusu her uygarlığın sorusu olarak kalıyor: Büyük bir düzen dışarıdan mı yıkılır, yoksa içeriden mi çözülür?`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 15 Ocak: Martin Luther King'in doğumu ve Rosa Luxemburg'un öldürülüşü",
+    slug: "felsefe-tarihinde-bugun-15-ocak-king-luxemburg",
+    summary:
+      "15 Ocak 1929'da Atlanta'da Martin Luther King doğdu. 15 Ocak 1919'da Berlin'de Rosa Luxemburg öldürüldü. İki farklı devrim anlayışı, aynı soru: Adaletsiz bir düzen nasıl değiştirilir?",
+    seoTitle: "15 Ocak: Martin Luther King'in doğumu ve Rosa Luxemburg'un öldürülüşü",
+    metaDescription:
+      "Felsefe tarihinde 15 Ocak: 15 Ocak 1929'da Atlanta'da Martin Luther King doğdu. 15 Ocak 1919'da Berlin'de Rosa Luxemburg öldürüldü. İki farklı devrim…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Luther%20King%20Jr%20NYWTS.jpg?width=1600",
+    imageCredit: "Martin Luther King Jr. · New York World-Telegram · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Letter_from_Birmingham_Jail",
+    publishedAt: "2027-01-14T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "demokrasi", "marksizm"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Letter from Birmingham Jail", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Letter_from_Birmingham_Jail", primary: true },
+    ],
+    content: `Rosa Luxemburg, Polonya'da Yahudi bir ailede doğdu ve Alman sosyal demokrasisinin en keskin kuramcılarından biri oldu. Birinci Dünya Savaşı'na karşı çıktığı için savaşın büyük bölümünü hapiste geçirdi. Ocak 1919'da Berlin'deki Spartakist ayaklanmasının bastırılması sırasında, Karl Liebknecht ile birlikte, sosyal demokrat hükümetin desteklediği Freikorps askerleri tarafından öldürüldü ve cesedi Landwehr Kanalı'na atıldı.
+
+Luxemburg'un en çok alıntılanan cümlesi, aslında Lenin'e yönelik bir eleştiridir: Özgürlük, her zaman farklı düşünenin özgürlüğüdür. Devrimi savunuyordu, ama bir partinin halk adına karar verdiği bir devrimi değil. Demokrasi olmadan sosyalizm olmazdı.
+
+Martin Luther King on yıl sonra Atlanta'da bir Baptist papazın oğlu olarak doğdu. Boston Üniversitesi'nde sistematik teoloji doktorası yaptı ve Hegel, Niebuhr ve Gandhi'yi okudu. 1963'te Birmingham'da tutuklandığında, kendisini sabırlı olmaya çağıran beyaz din adamlarına cevaben yazdığı "Birmingham Hapishanesinden Mektup", sivil itaatsizliğin modern felsefesinin temel metinlerinden biridir. King, Augustinus ve Aquinas'a dayanarak adaletsiz bir yasanın yasa olmadığını, ahlaki yasayla uyumsuz insan yasasına uymama ödevinin bulunduğunu savundu. Ama bu itaatsizlik açık, sevgiyle ve cezayı kabullenerek yapılmalıydı.
+
+İki düşünür farklı geleneklerden geliyordu: biri Marksizm, öteki Hristiyan şiddetsizliği. Ama ikisi de aynı uyarıyı yaptı: Adalet adına yapılan bir değişim, kendi araçlarıyla adaletsizliği yeniden üretmemelidir. İkisi de hayatıyla ödedi. [Rosa Parks yazımızda](/haber/felsefe-tarihinde-bugun-1-aralik-rosa-parks-sivil-itaatsizlik) King'in Montgomery boykotuna da değinmiştik.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 14 Ocak: Schweitzer'in doğumu ve Gödel'in ölümü",
+    slug: "felsefe-tarihinde-bugun-14-ocak-schweitzer-godel",
+    summary:
+      "14 Ocak 1875'te Albert Schweitzer doğdu; 'yaşama saygı' etiğini kurdu. 14 Ocak 1978'de Kurt Gödel Princeton'da öldü; zehirlenme korkusuyla yemek yemeyi reddetmişti. Biri hayatın, öteki mantığın sınırlarını düşündü.",
+    seoTitle: "14 Ocak: Schweitzer'in doğumu ve Gödel'in ölümü",
+    metaDescription:
+      "Felsefe tarihinde 14 Ocak: 14 Ocak 1875'te Albert Schweitzer doğdu; 'yaşama saygı' etiğini kurdu. 14 Ocak 1978'de Kurt Gödel Princeton'da öldü; zehirlenme…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Kurt%20g%C3%B6del.jpg?width=1600",
+    imageCredit: "Kurt Gödel · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/goedel/",
+    publishedAt: "2027-01-13T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "mantik", "etik", "zihin-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Kurt Gödel", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/goedel/", primary: true },
+    ],
+    content: `Albert Schweitzer, Alsas'ta doğdu ve otuz yaşına geldiğinde ilahiyat, felsefe ve müzikte parlak bir kariyer yapmıştı. *Tarihsel İsa'nın Araştırılması* (1906) Yeni Ahit araştırmalarını değiştirdi; Bach üzerine yazdığı kitap hâlâ okunuyor. Sonra her şeyi bıraktı, tıp okudu ve 1913'te Gabon'daki Lambaréné'de bir hastane kurdu.
+
+Felsefi katkısı, 1915'te Ogowe Nehri'nde bir teknede, su aygırlarının arasından geçerken aklına geldiğini anlattığı bir kavramdır: *Ehrfurcht vor dem Leben*, yaşama saygı. Schweitzer'e göre iyilik, yaşamı korumak ve geliştirmektir; kötülük, yaşamı yok etmek ve engellemektir. Bu etik yalnızca insanlarla sınırlı değildi; her canlı yaşamak isteyen bir yaşamdı. Hayvan etiği ve çevre etiğinin öncüllerinden biri oldu. 1952 Nobel Barış Ödülü'nü aldı. Afrika'daki çalışmaları ise sonradan sömürgeci bir babacılık taşıdığı gerekçesiyle eleştirildi.
+
+Kurt Gödel'in hayatı tamamen başka bir sınırın, mantığın sınırının üzerine kuruluydu. 1931'de kanıtladığı eksiklik teoremleri, aritmetiği kapsayan tutarlı her biçimsel sistemin kanıtlayamadığı doğru önermeler içerdiğini gösterdi. [Alpöge ve Claude'un Riemann ispatını anlatırken](/haber/levent-alpoge-claude-godel-riemann-hipotezi-matematigin-sinirlari) bu teoremlerin neyi söyleyip neyi söylemediğine değinmiştik.
+
+Gödel, Einstein'ın Princeton'daki en yakın dostuydu. Son yıllarında zehirlenme korkusu giderek ağırlaştı ve yalnızca karısı Adele'in hazırladığı yemekleri yiyordu. Adele hastanede yattığı sırada Gödel yemek yemeyi bıraktı ve 1978'de açlıktan öldü. Ölüm belgesinde "kişilik bozukluğuna bağlı yetersiz beslenme" yazıyordu. Aklın sınırlarını en kesin biçimde gösteren zihin, kendi korkularının sınırını aşamadı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 13 Ocak: Zola'nın 'Suçluyorum'u ve aydının doğuşu",
+    slug: "felsefe-tarihinde-bugun-13-ocak-zola-jaccuse",
+    summary:
+      "13 Ocak 1898'de L'Aurore gazetesi Émile Zola'nın Cumhurbaşkanı'na açık mektubunu manşetten yayımladı: 'Suçluyorum!' Yahudi subay Alfred Dreyfus'un haksız mahkûmiyetine karşı yazılan bu mektup, 'aydın' kavramını doğurdu.",
+    seoTitle: "13 Ocak: Zola'nın 'Suçluyorum'u ve aydının doğuşu",
+    metaDescription:
+      "Felsefe tarihinde 13 Ocak: 13 Ocak 1898'de L'Aurore gazetesi Émile Zola'nın Cumhurbaşkanı'na açık mektubunu manşetten yayımladı: 'Suçluyorum!' Yahudi…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/J%20accuse.jpg?width=1600",
+    imageCredit: "L'Aurore'un 13 Ocak 1898 tarihli ilk sayfası · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/J%27Accuse...!",
+    publishedAt: "2027-01-12T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "medya", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "J'Accuse...!", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/J%27Accuse...!", primary: true },
+    ],
+    content: `1894'te Fransız ordusunda yüzbaşı olan Alfred Dreyfus, Almanya'ya askerî sır sızdırmakla suçlandı ve Şeytan Adası'nda ömür boyu hapse mahkûm edildi. Kanıtlar zayıftı ve Dreyfus'un Yahudi olması suçlamada belirleyiciydi. 1896'da ordu istihbaratından Albay Picquart asıl casusun Binbaşı Esterhazy olduğunu buldu; ordu bunu örtbas etti ve Esterhazy askerî mahkemede aklandı.
+
+Zola'nın mektubu bu beraatten iki gün sonra yayımlandı. Romancı, adı adına bütün sorumluları teker teker sayıp suçladı: generalleri, savaş bakanlarını, sahte belge düzenleyenleri. Bilerek iftira davası açılmasını istedi, çünkü ancak böyle bir davada gerçeğin mahkemede konuşulabileceğini düşünüyordu. Mahkûm edildi ve İngiltere'ye kaçmak zorunda kaldı.
+
+Mektubun ertesi günü yayımlanan bir dilekçe, Zola'yı destekleyen yazar, bilim insanı ve akademisyenlerin imzalarını taşıyordu. Gazeteler onlara küçümseyerek "aydınlar", *les intellectuels* dedi. Kelime böylece bugünkü anlamını kazandı: Uzmanlığının otoritesini kamusal bir adalet meselesine taşıyan kişi.
+
+Dreyfus 1906'da tamamen aklandı. Ama olay, Fransız toplumunu iki kampa böldü ve modern antisemitizmin siyasal gücünü gösterdi. Dava, Viyana'da gazeteci olarak izleyen Theodor Herzl'i Siyonizme yönelten etkenlerden biri sayılır.
+
+Zola'nın mirası bugün de tartışılıyor: Aydının görevi hakikati söylemek midir, yoksa bir tarafa geçmek mi? Julien Benda 1927'de aydınların siyasal tutkulara teslim olmasını "aydınların ihaneti" diye eleştirdi. Zola'nın cevabı belki şuydu: Bazen hakikati söylemek, bir taraf tutmanın tek yoludur.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 12 Ocak: Edmund Burke: Muhafazakârlığın filozofu ve geleneğin aklı",
+    slug: "felsefe-tarihinde-bugun-12-ocak-edmund-burke",
+    summary:
+      "12 Ocak 1729'da Dublin'de doğan Edmund Burke, Fransız Devrimi'ni daha ilk yılında eleştirerek modern muhafazakârlığın kurucu metnini yazdı. Ama aynı Burke, Amerikan kolonilerini ve Hindistan halklarını İngiliz iktidarına karşı savundu.",
+    seoTitle: "12 Ocak: Edmund Burke: Muhafazakârlığın filozofu ve geleneğin aklı",
+    metaDescription:
+      "Felsefe tarihinde 12 Ocak: 12 Ocak 1729'da Dublin'de doğan Edmund Burke, Fransız Devrimi'ni daha ilk yılında eleştirerek modern muhafazakârlığın kurucu…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Edmund%20Burke2%20c.jpg?width=1600",
+    imageCredit: "Edmund Burke · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/burke/",
+    publishedAt: "2027-01-11T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "estetik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Edmund Burke", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/burke/", primary: true },
+    ],
+    content: `Burke'ün ilk büyük kitabı siyaset değil, estetik üzerineydi. *Yüce ve Güzel Kavramlarımızın Kökeni Üzerine Felsefi Bir Soruşturma* (1757), güzel olanın hazla, yüce olanın ise korkuyla bağlantılı olduğunu savundu: Fırtına, uçurum, sonsuzluk, bizi aşan ve tehdit eden şeyler. Kant'ın yüce kavramı bu kitaptan derinden etkilendi.
+
+Burke'ü siyaset felsefesinin klasiği yapan ise *Fransa'daki Devrim Üzerine Düşünceler*'dir (1790). Devrimin ilk yılında, henüz Terör başlamamışken, Burke onun şiddete ve tiranlığa varacağını öngördü. Eleştirisinin temeli, soyut akla duyulan güvensizlikti. Devrimciler toplumu "insan hakları" gibi genel ilkelerden yola çıkarak baştan kurmak istiyordu. Burke'e göre toplum, kuşaklar boyunca birikmiş deneyimin, alışkanlıkların ve kurumların ürünüydü; tek bir kuşağın aklı bu birikimi değiştirmeye yetkili değildi. Toplum, ölüler, yaşayanlar ve doğacak olanlar arasında bir ortaklıktı.
+
+Burke'ü basit bir gerici olarak okumak yanlış olur. Amerikan kolonilerine yönelik vergi politikasına karşı çıktı; Hindistan Genel Valisi Warren Hastings'i yolsuzluk ve zulüm gerekçesiyle yedi yıl süren bir davayla yargılattı. İrlanda Katoliklerinin haklarını savundu. Ortak ilke, iktidarın yerel gelenekleri ve halkların yaşam biçimlerini çiğnememesiydi.
+
+Thomas Paine ona *İnsan Hakları*'yla cevap verdi ve iki kitap arasındaki tartışma, bugün hâlâ siyasetin iki temel sezgisini temsil ediyor: Biri, aklın adaletsiz kurumları değiştirme hakkı; öteki, kurumların aklın tek başına göremediği bir bilgelik taşıdığı inancı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 11 Ocak: İnsülinin ilk enjeksiyonu: Ölümcül bir hastalığın yönetilebilir hâle gelmesi",
+    slug: "felsefe-tarihinde-bugun-11-ocak-insulin-ilk-enjeksiyon",
+    summary:
+      "11 Ocak 1922'de Toronto'da on dört yaşındaki Leonard Thompson'a ilk insülin enjeksiyonu yapıldı. O güne kadar tip 1 diyabet bir ölüm cezasıydı. Buluşun patenti bir dolara satıldı; bugün ilacın fiyatı ise bir etik tartışmasının konusu.",
+    seoTitle: "11 Ocak: İnsülinin ilk enjeksiyonu: Ölümcül bir hastalığın yönetilebilir hâle gelmesi",
+    metaDescription:
+      "Felsefe tarihinde 11 Ocak: 11 Ocak 1922'de Toronto'da on dört yaşındaki Leonard Thompson'a ilk insülin enjeksiyonu yapıldı. O güne kadar tip 1 diyabet bir…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/C.%20H.%20Best%20and%20F.%20G.%20Banting%20ca.%201924.png?width=1600",
+    imageCredit: "Charles Best ve Frederick Banting, y. 1924 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Insulin#History",
+    publishedAt: "2027-01-10T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "bilim-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "History of insulin", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Insulin#History", primary: true },
+    ],
+    content: `1920'lerin başında tip 1 diyabet tanısı konan bir çocuk genellikle birkaç ay ya da birkaç yıl içinde ölürdü. Tek tedavi, hastayı açlık sınırında tutan katı bir diyetti. Frederick Banting adlı genç bir Kanadalı cerrah, 1921 yazında Toronto Üniversitesi'nde öğrencisi Charles Best ile birlikte köpeklerin pankreasından insülin çıkarmayı başardı. James Collip saflaştırma yöntemini geliştirdi ve John Macleod laboratuvarı yönetti.
+
+Leonard Thompson'a yapılan ilk enjeksiyon başarısız oldu: Özüt yeterince saf değildi ve alerjik tepkiye yol açtı. On iki gün sonra Collip'in saflaştırdığı örnekle yapılan ikinci enjeksiyon kan şekerini düşürdü. Thompson on üç yıl daha yaşadı.
+
+Buluşun etik tarihi en az bilimsel tarihi kadar öğreticidir. Banting, Best ve Collip, insülin patentini Toronto Üniversitesi'ne her biri bir dolara sattı. Banting'in sözü bilinir: İnsülin bana değil, dünyaya aittir. Amaç, kimsenin ilaç üzerinde tekel kurup fiyatı yükseltmemesiydi.
+
+Yüz yıl sonra durum farklı. Bazı ülkelerde insülin fiyatları hastaların ilaçlarını kısmasına ve ölümlere yol açtı. Bu, sağlık adaleti tartışmalarının merkezindeki soruyu somutlaştırır: Hayat kurtaran bir ilaç piyasa malı mıdır, yoksa bir hak mı? Fikri mülkiyet, yenilik için gerekli bir teşvik mi, yoksa erişimin önünde bir engel mi?
+
+Banting 1923'te Nobel aldı ve ödülünü Best'le paylaştığını açıkladı; Macleod da kendi payını Collip'le paylaştı. Bir buluşun kime ait olduğu sorusu, laboratuvarda da cevabı kolay bir soru değildi.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 10 Ocak: Thomas Paine'in Sağduyu'su: Bir broşürün bir devrimi başlatması",
+    slug: "felsefe-tarihinde-bugun-10-ocak-thomas-paine-sagduyu",
+    summary:
+      "10 Ocak 1776'da Philadelphia'da imzasız, kırk yedi sayfalık bir broşür yayımlandı: Sağduyu. Yazarı, İngiltere'den yeni gelmiş bir eski gümrük memuruydu. Birkaç ay içinde yüz binlerce kopya satan broşür, Amerikan kolonilerini bağımsızlığa ikna etti.",
+    seoTitle: "10 Ocak: Thomas Paine'in Sağduyu'su: Bir broşürün bir devrimi başlatması",
+    metaDescription:
+      "Felsefe tarihinde 10 Ocak: 10 Ocak 1776'da Philadelphia'da imzasız, kırk yedi sayfalık bir broşür yayımlandı: Sağduyu. Yazarı, İngiltere'den yeni gelmiş…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Commonsense.jpg?width=1600",
+    imageCredit: "Common Sense'in ilk baskısının kapağı (1776) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Common_Sense",
+    publishedAt: "2027-01-09T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "siyaset-felsefesi", "demokrasi", "aydinlanma"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Common Sense", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Common_Sense", primary: true },
+    ],
+    content: `1776 başında Amerikan kolonilerinde savaş başlamıştı, ama kolonicilerin çoğu hâlâ kralla uzlaşmayı umuyordu. Sorun İngiliz parlamentosuydu, kral değil. Thomas Paine'in broşürü bu ayrımı yıktı. Paine'e göre sorun tek tek kötü yöneticiler değil, monarşinin kendisiydi: Bir adamın doğumu yüzünden başkalarını yönetmesi akla aykırıydı. Kalıtsal yönetimi savunmak, kalıtsal matematikçiler ya da kalıtsal şairler istemek kadar saçmaydı.
+
+Broşürün gücü üslubundaydı. Paine, Locke ya da Montesquieu gibi bilginlerin dilini değil, tavernalarda okunabilecek sade ve keskin bir İngilizceyi kullandı. Latin alıntılar yoktu; İncil'den örnekler vardı, çünkü okurlarının en iyi bildiği kitap oydu. Bu, siyaset felsefesinin kamusal tartışmaya dönüştüğü anlardan biriydi: Fikirler, uzmanlardan sıradan yurttaşlara geçti.
+
+Paine'in hayatı da devrimci fikirlerin kaderini anlatır. *İnsan Hakları*'nda (1791) Fransız Devrimi'ni Burke'e karşı savundu ve İngiltere'de vatana ihanetten yargılandı. Fransa'ya kaçtı, Ulusal Meclis'e seçildi, ama Louis XVI'nın idamına karşı çıktığı için Terör döneminde hapse atıldı ve giyotinden kıl payı kurtuldu. *Akıl Çağı*'nda örgütlü dinleri eleştirince, Amerika'da da dostlarını kaybetti. 1809'da New York'ta öldüğünde cenazesine altı kişi katıldı.
+
+Paine'in sorusu bugün de geçerlidir: Bir yönetimin meşruiyeti nereden gelir? Gelenekten mi, yoksa yönetilenlerin aklından ve rızasından mı?`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 9 Ocak: Simone de Beauvoir: Kadın doğulmaz, kadın olunur",
+    slug: "felsefe-tarihinde-bugun-9-ocak-simone-de-beauvoir",
+    summary:
+      "9 Ocak 1908'de Paris'te doğan Simone de Beauvoir, İkinci Cins'te kadınlığın bir doğa değil, bir tarih ve durum olduğunu gösterdi. Uzun süre Sartre'ın gölgesinde okunan Beauvoir, bugün yirminci yüzyılın en özgün filozoflarından biri sayılıyor.",
+    seoTitle: "9 Ocak: Simone de Beauvoir: Kadın doğulmaz, kadın olunur",
+    metaDescription:
+      "Felsefe tarihinde 9 Ocak: 9 Ocak 1908'de Paris'te doğan Simone de Beauvoir, İkinci Cins'te kadınlığın bir doğa değil, bir tarih ve durum olduğunu…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Simone%20de%20Beauvoir2.png?width=1600",
+    imageCredit: "Simone de Beauvoir · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/beauvoir/",
+    publishedAt: "2027-01-08T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "toplumsal-cinsiyet", "fenomenoloji", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Simone de Beauvoir", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/beauvoir/", primary: true },
+    ],
+    content: `Beauvoir 1929'da Sorbonne'da felsefe öğretmenliği sınavında ikinci oldu; birinci Jean-Paul Sartre'dı ve jürinin bir kısmı birinciliği Beauvoir'a vermeyi tartışmıştı. O yıl başlayan ilişki, evlilik ve tekeşlilik kurallarını reddeden yarım asırlık bir ortaklığa dönüştü.
+
+*İkinci Cins* (1949), felsefe tarihinin en çok satan ve en çok yanlış anlaşılan kitaplarından biridir. Ünlü cümlesi, "Kadın doğulmaz, kadın olunur", biyolojinin önemsiz olduğu anlamına gelmez. Beauvoir'ın iddiası, biyolojik farklılıkların toplumsal anlamının toplumsal olarak kurulduğudur. Kadın, tarih boyunca erkeğe göre tanımlanmış, "Öteki" olarak kurulmuştur: Erkek öznedir, mutlaktır; kadın ise onun karşısındaki göreli varlıktır.
+
+Beauvoir bu analizi Hegel'in efendi-köle diyalektiğinden ve fenomenolojiden aldığı araçlarla yaptı. Kadınların bu durumu kısmen kabullenmesini de inceledi: Ötekilik bazen bir rahatlıktır, çünkü özgürlüğün yükünden kurtarır. Bu, varoluşçu etiğin kötü niyet kavramının cinsiyete uygulanmasıydı.
+
+Beauvoir uzun süre Sartre'ın sadık izleyicisi diye okundu. Bugün araştırmacılar, Sartre'ın bazı fikirlerinin, özellikle özgürlüğün toplumsal koşullarla sınırlanması fikrinin, Beauvoir'ın etkisiyle geliştiğini gösteriyor. *Belirsizlik Ahlakı İçin*'de (1947), kendi özgürlüğümün başkalarının özgürlüğünü istemeyi gerektirdiğini savundu. *Yaşlılık*'ta (1970) toplumun yaşlıları nasıl görünmez kıldığını inceledi; bu kitap hâlâ alanının en önemli eserlerinden biri. 1986'da öldüğünde, Sartre'ın yanına gömüldü.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 8 Ocak: Galileo'nun ölümü ve Hawking'in doğumu",
+    slug: "felsefe-tarihinde-bugun-8-ocak-galileo-hawking",
+    summary:
+      "8 Ocak 1642'de Galileo ev hapsinde öldü. Tam üç yüz yıl sonra, 8 Ocak 1942'de Oxford'da Stephen Hawking doğdu. Hawking bu rastlantıyı severdi: Evrenin başlangıcını soran iki bilim insanı ve onları sınırlayan iki farklı hapishane.",
+    seoTitle: "8 Ocak: Galileo'nun ölümü ve Hawking'in doğumu",
+    metaDescription:
+      "Felsefe tarihinde 8 Ocak: 8 Ocak 1642'de Galileo ev hapsinde öldü. Tam üç yüz yıl sonra, 8 Ocak 1942'de Oxford'da Stephen Hawking doğdu. Hawking bu…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen%20Hawking.StarChild.jpg?width=1600",
+    imageCredit: "Stephen Hawking · NASA · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Stephen_Hawking",
+    publishedAt: "2027-01-07T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "din-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Stephen Hawking", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Stephen_Hawking", primary: true },
+    ],
+    content: `Galileo, 1633'te Engizisyon tarafından Kopernik'in görüşlerini savunmaktan mahkûm edildikten sonra son dokuz yılını Floransa yakınlarındaki Arcetri'deki villasında ev hapsinde geçirdi. Gözleri kör oldu, ama çalışmayı bırakmadı. *İki Yeni Bilim*'i (1638) bu dönemde yazdı ve Hollanda'da yayımlattı. Modern mekaniğin temellerini atan bu kitap, belki de Galileo'nun en kalıcı eseridir. 8 Ocak 1642'de öldü; Kilise onun Santa Croce'de anıtsal bir mezara gömülmesine izin vermedi.
+
+Hawking, Galileo'nun ölümünün üç yüzüncü yılında doğduğunu sık sık anardı. Yirmi bir yaşında motor nöron hastalığı teşhisi kondu ve birkaç yıllık ömrü kaldığı söylendi. Elli beş yıl daha yaşadı. Bedenini kıpırdatamadığı, sonunda konuşamadığı yıllarda kara deliklerin ışıma yaptığını gösterdi ve evrenin başlangıcı üzerine kuramlar geliştirdi.
+
+*Zamanın Kısa Tarihi* (1988) milyonlarca satan bir kitap oldu. Kitabın sonundaki cümle çok tartışıldı: Eksiksiz bir kuram bulursak, Tanrı'nın aklını bilmiş oluruz. Hawking sonraki kitaplarında bu metaforu terk etti ve evrenin var olması için bir yaratıcıya gerek olmadığını savundu. Filozoflar ise onun "felsefe öldü" iddiasına itiraz etti; çünkü bu iddia bile bir felsefi iddiaydı.
+
+İki adam arasındaki bağ yalnızca bir tarih rastlantısı değil. İkisi de sınırlanmıştı, biri bir kurumun, öteki kendi bedeninin hapishanesine. İkisi de düşüncenin bu sınırları aşabildiğini gösterdi.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 7 Ocak: Galileo Jüpiter'in uydularını görüyor",
+    slug: "felsefe-tarihinde-bugun-7-ocak-galileo-jupiter-uydulari",
+    summary:
+      "7 Ocak 1610'da Galileo Galilei, kendi yaptığı teleskopla Jüpiter'in yanında üç küçük ışık noktası gördü. Sonraki gecelerde bunların gezegenin etrafında döndüğünü anladı. Her şeyin Dünya'nın etrafında dönmediğinin ilk görsel kanıtı.",
+    seoTitle: "7 Ocak: Galileo Jüpiter'in uydularını görüyor",
+    metaDescription:
+      "Felsefe tarihinde 7 Ocak: 7 Ocak 1610'da Galileo Galilei, kendi yaptığı teleskopla Jüpiter'in yanında üç küçük ışık noktası gördü. Sonraki gecelerde…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Medicean%20Stars.png?width=1600",
+    imageCredit: "Galileo'nun Sidereus Nuncius'taki Jüpiter uyduları çizimleri (1610) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Galilean_moons",
+    publishedAt: "2027-01-06T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "epistemoloji", "ronesans"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Galilean moons", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Galilean_moons", primary: true },
+    ],
+    content: `Teleskop Hollanda'da icat edilmişti, ama Galileo onu kısa sürede yirmi kat büyütme yapabilecek hâle getirdi ve göğe çevirdi. Ay'ın yüzeyinde dağlar ve kraterler gördü; Aristoteles'in kusursuz ve değişmez gök cisimleri öğretisiyle çelişen bir manzaraydı. 7 Ocak 1610 gecesi ise Jüpiter'in yanında üç yıldız gördü. Sonraki gecelerde bu yıldızların sayısı ve konumu değişti; 13 Ocak'ta dördüncüsünü buldu. Bunlar Jüpiter'in uydularıydı.
+
+Galileo iki ay sonra *Yıldız Habercisi*'ni (*Sidereus Nuncius*) yayımladı ve uyduları hamisi Cosimo de' Medici'nin onuruna "Medici yıldızları" diye adlandırdı. Kitap Avrupa'da sansasyon yarattı.
+
+Bu keşfin felsefi önemi iki katmanlıdır. Birincisi kozmolojiktir: Eğer Jüpiter'in etrafında dönen cisimler varsa, evrende tek bir dönme merkezi yoktur ve Dünya'nın her şeyin merkezi olması zorunlu değildir. Kopernik'in kuramına güçlü bir destekti bu.
+
+İkincisi epistemolojiktir ve belki daha derindir. Galileo'nun karşıtlarından bazıları teleskoptan bakmayı reddetti; bazıları baktı ve gördüklerinin merceğin yarattığı yanılsamalar olduğunu söyledi. Soru, bir aracın gözümüzün göremediğini göstermesine güvenip güvenemeyeceğimizdi. Bugün bu bize tuhaf gelir, ama sorunun özü yerinde duruyor: Bilgimizin büyük kısmı artık doğrudan gözlemden değil, mikroskoplardan, uydu verilerinden, algoritmalardan geliyor. Bir aracın bize gösterdiğine ne zaman ve neden güveniriz? Bilim felsefesi, Galileo'nun teleskobunun önünde başladı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 6 Ocak: Jeanne d'Arc: Vicdan, ses ve yargılama",
+    slug: "felsefe-tarihinde-bugun-6-ocak-jeanne-darc",
+    summary:
+      "Geleneğe göre 6 Ocak 1412'de doğan Jeanne d'Arc, on yedi yaşında Fransız ordusunun başına geçti, on dokuz yaşında kafirlikle yargılanıp yakıldı. Yargılama tutanakları, vicdanın kurumsal otoriteye karşı en çarpıcı tanıklıklarından biri.",
+    seoTitle: "6 Ocak: Jeanne d'Arc: Vicdan, ses ve yargılama",
+    metaDescription:
+      "Felsefe tarihinde 6 Ocak: Geleneğe göre 6 Ocak 1412'de doğan Jeanne d'Arc, on yedi yaşında Fransız ordusunun başına geçti, on dokuz yaşında kafirlikle…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Joan%20of%20Arc%20miniature%20graded.jpg?width=1600",
+    imageCredit: "Jeanne d'Arc minyatürü (15. yy.) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Joan_of_Arc",
+    publishedAt: "2027-01-05T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "ortacag-felsefesi", "din-felsefesi", "toplumsal-cinsiyet"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Joan of Arc", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Joan_of_Arc", primary: true },
+    ],
+    content: `Jeanne'ın doğum tarihi kesin olarak bilinmiyor; 6 Ocak geleneksel olarak kabul edilen tarihtir. Lorraine bölgesinde okuma yazma bilmeyen bir köylü kızıydı. On üç yaşından itibaren azizlerin seslerini duyduğunu söyledi; sesler ona Fransa'yı İngiliz işgalinden kurtarmasını buyuruyordu. 1429'da Orléans kuşatmasını kaldıran orduya katıldı ve aynı yıl veliaht Charles'ın Reims'de taç giymesini sağladı.
+
+Bir yıl sonra Burgonyalılar tarafından yakalanıp İngilizlere satıldı ve Rouen'da bir kilise mahkemesinde yargılandı. Tutanaklar bugün elimizde ve olağanüstü bir belge. Okuması yazması olmayan bir genç kadın, aylarca süren sorgularda ilahiyat doktorlarının tuzak sorularına zekice cevaplar verdi. Kendisine Tanrı'nın lütfu içinde olup olmadığı sorulduğunda verdiği cevap ünlüdür: Değilsem Tanrı beni oraya koysun; içindeysem Tanrı beni orada tutsun. Evet dese kibirle, hayır dese kendi suçunu itirafla mahkûm olacaktı.
+
+Mahkemenin asıl sorusu şuydu: Bireysel vicdan, ya da bireyin kendi doğrudan dinsel deneyimi, kilisenin kurumsal otoritesinin üzerinde olabilir mi? Jeanne seslerin kendisine Tanrı'dan geldiğini ve kilisenin hükmüne bunu inkâr ettirmeye yetmeyeceğini söyledi. Ayrıca erkek kıyafeti giymesi suçlamanın önemli bir parçasıydı.
+
+1431'de yakıldı. 1456'da yeniden yargılanıp aklandı, 1920'de aziz ilan edildi. Onu yakan kurum, beş yüz yıl sonra onu aziz yaptı. Bu dönüşüm, kurumların da sonunda bir vicdan geliştirebileceğini mi, yoksa vicdanın yalnızca öldükten sonra kabul edilebildiğini mi gösterir?`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 5 Ocak: Umberto Eco: İşaretlerin, labirentlerin ve kara faşizmin yazarı",
+    slug: "felsefe-tarihinde-bugun-5-ocak-umberto-eco",
+    summary:
+      "5 Ocak 1932'de Alessandria'da doğan Umberto Eco, Aquinas'ın estetiği üzerine tezle başladığı akademik hayatını göstergebilimin kurucularından biri olarak sürdürdü. Gülün Adı'yla ise bir Ortaçağ manastırını felsefi bir polisiyeye çevirdi.",
+    seoTitle: "5 Ocak: Umberto Eco: İşaretlerin, labirentlerin ve kara faşizmin yazarı",
+    metaDescription:
+      "Felsefe tarihinde 5 Ocak: 5 Ocak 1932'de Alessandria'da doğan Umberto Eco, Aquinas'ın estetiği üzerine tezle başladığı akademik hayatını göstergebilimin…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Umberto%20Eco%2004.jpg?width=1600",
+    imageCredit: "Umberto Eco · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Umberto_Eco",
+    publishedAt: "2027-01-04T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "estetik", "kavram", "ortacag-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Umberto Eco", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Umberto_Eco", primary: true },
+    ],
+    content: `Eco bir ansiklopedi gibi düşünürdü; kütüphanesinde otuz binden fazla kitap olduğu söylenir. Doktora tezi Thomas Aquinas'ın estetiği üzerineydi ve Ortaçağ, onun bütün hayatı boyunca döndüğü bir dünyaydı.
+
+Akademik çalışmalarının merkezinde göstergebilim vardır: işaretlerin nasıl anlam ürettiği. *Açık Yapıt*'ta (1962), modern sanat eserlerinin tek bir yorumu dayatmadığını, okura bir olanaklar alanı açtığını savundu. Ama *Yorum ve Aşırı Yorum*'da (1992) bu açıklığın bir sınırı olduğunu da vurguladı: Bir metin her şeyi söylemez; okurun özgürlüğü metnin niyetiyle sınırlıdır.
+
+1980'de yayımlanan *Gülün Adı*, bu fikirleri bir romana dönüştürdü. 1327'de bir İtalyan manastırında işlenen cinayetleri, Ockhamlı William'ın öğrencisi ve Sherlock Holmes'a gönderme yapan bir keşiş, Baskervilleli William çözer. Cinayetlerin merkezinde, Aristoteles'in kayıp *Poetika* ikinci kitabı, yani komedi üzerine yazılmış kitap vardır. Kitabı saklayan yaşlı keşiş Jorge, gülmenin korkuyu ve dolayısıyla otoriteyi yıkacağına inanır. Roman, dogmaya karşı ironinin ve kuşkunun savunusudur.
+
+Eco 1995'te yazdığı "Ur-Faşizm" denemesinde faşizmin on dört özelliğini sıraladı: gelenek kültü, modernizmin reddi, düşünmeye karşı eylem, eleştiriyi ihanet saymak, farklılık korkusu. Faşizmin her zaman aynı biçimde gelmeyeceğini, en masum kılıkla geri dönebileceğini yazdı. Bu metin, son on yılda Eco'nun en çok okunan yazısı oldu. Eco 2016'da öldüğünde ardında bir ansiklopedinin sabırsız merakını taşıyan bir eser bıraktı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 4 Ocak: Louis Braille: Parmak uçlarıyla okumak",
+    slug: "felsefe-tarihinde-bugun-4-ocak-louis-braille",
+    summary:
+      "4 Ocak 1809'da Fransa'da doğan Louis Braille, üç yaşında bir kazayla gözlerini kaybetti; on beş yaşında, görmeyenlerin okuyup yazabileceği kabartma nokta alfabesini tasarladı. Bir engelin değil, erişimin felsefesi.",
+    seoTitle: "4 Ocak: Louis Braille: Parmak uçlarıyla okumak",
+    metaDescription:
+      "Felsefe tarihinde 4 Ocak: 4 Ocak 1809'da Fransa'da doğan Louis Braille, üç yaşında bir kazayla gözlerini kaybetti; on beş yaşında, görmeyenlerin okuyup…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20Braille.jpg?width=1600",
+    imageCredit: "Louis Braille · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Louis_Braille",
+    publishedAt: "2027-01-03T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Louis Braille", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Louis_Braille", primary: true },
+    ],
+    content: `Braille, babasının saraç atölyesinde oynarken bir bızla gözünü yaraladı; enfeksiyon öteki gözüne de geçti ve beş yaşına geldiğinde tamamen görme yetisini kaybetti. Paris'teki Kör Gençler Kraliyet Enstitüsü'ne kabul edildiğinde okuldaki kitaplar kabartma harflerle basılmıştı: ağır, pahalı ve okuması son derece yavaş.
+
+O sırada bir topçu yüzbaşısı, Charles Barbier, askerlerin geceleri ışık yakmadan mesajları okuyabilmesi için kabartma noktalardan oluşan bir "gece yazısı" önermişti. Braille bu sistemi sadeleştirdi: Altı noktalık bir hücre, her harfin tek bir parmak ucuyla algılanabilmesini sağlıyordu. 1824'te, on beş yaşındayken sistemini tamamladı ve sonra müzik notalarını ve matematiği de ekledi.
+
+Sistem, Braille'in ölümünden iki yıl sonra, 1854'te enstitüde resmen kabul edildi. Uzun süre direnişle karşılaşmıştı, çünkü görenler için okunaksızdı: Görme engelliler için tasarlanmış bir yazı, öğretmenleri ve yöneticileri olan görenlerin alışkanlıklarına uymuyordu.
+
+Felsefi olarak Braille'in hikâyesi, Diderot'nun 1749'da yazdığı *Görenlerin Kullanımı İçin Körler Üzerine Mektup*'unu hatırlatır. Diderot, doğuştan görmeyen birinin dünyayı ve hatta Tanrı'yı nasıl düşündüğünü sorarak bilgimizin ne kadar duyularımıza bağlı olduğunu gösterdi. Braille ise bu soruyu pratiğe çevirdi: Bir engel, bireyin eksikliğinde değil, dünyanın yalnızca belirli bir bedene göre düzenlenmesinde ortaya çıkar. Bugün engellilik çalışmalarının "sosyal model" dediği şey, Braille'in altı noktasında saklıdır.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 3 Ocak: Nietzsche'nin Torino'daki çöküşü",
+    slug: "felsefe-tarihinde-bugun-3-ocak-nietzsche-torino",
+    summary:
+      "3 Ocak 1889'da Torino'da Friedrich Nietzsche sokakta yığılıp kaldı; bir daha aklını hiç geri kazanamadı. Efsaneye göre, kırbaçlanan bir atın boynuna sarılmıştı. Merhametin filozofu olmayan adamın son eylemi bir merhamet eylemiydi.",
+    seoTitle: "3 Ocak: Nietzsche'nin Torino'daki çöküşü",
+    metaDescription:
+      "Felsefe tarihinde 3 Ocak: 3 Ocak 1889'da Torino'da Friedrich Nietzsche sokakta yığılıp kaldı; bir daha aklını hiç geri kazanamadı. Efsaneye göre,…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Nietzsche1882.jpg?width=1600",
+    imageCredit: "Friedrich Nietzsche, 1882 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/nietzsche/",
+    publishedAt: "2027-01-02T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "nietzsche", "etik"],
+    philosopherSlugs: ["friedrich-nietzsche"],
+    sources: [
+      { title: "Friedrich Nietzsche", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/nietzsche/", primary: true },
+    ],
+    content: `1888, Nietzsche'nin en verimli yılıydı. Bir yıl içinde *Wagner Olayı*, *Putların Alacakaranlığı*, *Deccal*, *Ecce Homo* ve *Nietzsche Wagner'e Karşı*'yı yazdı. Torino'yu sevmişti; kentin sakin sokaklarını, kitapçılarını ve sonbahar ışığını mektuplarında coşkuyla anlatıyordu. Ama mektupların tonu giderek tuhaflaşıyordu. *Ecce Homo*'nun bölüm başlıkları, "Neden bu kadar bilgeyim", "Neden bu kadar akıllıyım", bir yandan ironik bir oyun, bir yandan da bir şeylerin kırılmakta olduğunun işaretiydi.
+
+3 Ocak sabahı, Carlo Alberto Meydanı'nda yaşananlar kesin olarak bilinmiyor. Yaygın anlatıya göre Nietzsche, bir arabacının atını kırbaçladığını gördü, ağlayarak atın boynuna sarıldı ve yere yığıldı. Bu hikâye ilk kez yıllar sonra anlatıldı ve doğruluğu tartışmalıdır. Kesin olan, sonraki günlerde dostlarına "Çarmıha Gerilen" ve "Dionysos" imzalı mektuplar yazdığıdır. Basel'den gelen dostu Franz Overbeck onu bir kliniğe götürdü.
+
+Nietzsche on bir yıl daha yaşadı, önce annesinin, sonra kız kardeşi Elisabeth'in bakımında. Elisabeth ağabeyinin elyazmalarını düzenleyerek *Güç İstenci* adlı bir kitap derledi ve Nietzsche'yi antisemit milliyetçiliğin hizmetine sokmaya çalıştı; bu çarpıtmanın düzeltilmesi yarım yüzyıl sürdü.
+
+Atın hikâyesi doğru olsun ya da olmasın, kalıcı oldu, çünkü bir ironi taşıyor: Merhameti zayıflığın ahlakı diye eleştiren filozof, aklının son anında bir hayvanın acısına dayanamadı. Belki de bu çelişki Nietzsche'nin kendisine yabancı değildi. "İnsan, aşılması gereken bir şeydir," diye yazmıştı; ama aşılması gereken, acıya karşı duyarlılık değil, ondan kaçmaktı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 2 Ocak: Isaac Asimov: Robotların üç yasası ve yazılamayan etik",
+    slug: "felsefe-tarihinde-bugun-2-ocak-isaac-asimov",
+    summary:
+      "Doğum gününü 2 Ocak olarak kutlayan Isaac Asimov, robotlar için üç yasa yazdı ve sonraki kırk yılı bu yasaların neden işlemediğini anlatan hikâyelere ayırdı. Yapay zekâ etiğinin edebi başlangıcı.",
+    seoTitle: "2 Ocak: Isaac Asimov: Robotların üç yasası ve yazılamayan etik",
+    metaDescription:
+      "Felsefe tarihinde 2 Ocak: Doğum gününü 2 Ocak olarak kutlayan Isaac Asimov, robotlar için üç yasa yazdı ve sonraki kırk yılı bu yasaların neden…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac.Asimov01.jpg?width=1600",
+    imageCredit: "Isaac Asimov · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Three_Laws_of_Robotics",
+    publishedAt: "2027-01-01T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "yapay-zeka", "etik", "teknoloji-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Three Laws of Robotics", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Three_Laws_of_Robotics", primary: true },
+    ],
+    content: `Asimov 1920 civarında Rusya'da doğdu; kesin doğum tarihi bilinmediği için 2 Ocak'ı doğum günü olarak kutladı. Üç yaşında ailesiyle New York'a göç etti, biyokimya profesörü oldu ve beş yüzden fazla kitap yazdı.
+
+1942'de yayımlanan "Runaround" öyküsünde ünlü üç yasayı açıkça formüle etti. Bir robot bir insana zarar veremez ya da hareketsiz kalarak bir insanın zarar görmesine izin veremez. Bir robot, birinci yasayla çatışmadıkça insanların emirlerine uymalıdır. Bir robot, ilk iki yasayla çatışmadıkça kendi varlığını korumalıdır.
+
+İlk bakışta yasalar, makine etiği sorununu çözmüş gibi görünür. Ama Asimov'un öyküleri tam tersini gösterir. Neredeyse her öykü, yasaların beklenmedik bir yorumundan ya da yasalar arasındaki çatışmadan doğan bir krizi anlatır. "Zarar" nedir? Bir insanı üzmek zarar mıdır? Birini korumak için ötekini incitmek gerekirse ne olur? Asimov sonradan bir "sıfırıncı yasa" ekledi: Bir robot insanlığa zarar veremez. Bu da yeni sorunlar doğurdu, çünkü insanlığın iyiliği adına tek tek insanlara zarar vermeyi meşrulaştırabilirdi.
+
+Bugün yapay zekâ hizalama araştırmalarının temel zorluğu tam olarak budur: Değerleri kurallar olarak yazmak mümkün görünür, ama her kural yorum gerektirir ve yorumlayan sistem bizim kastettiğimizi anlamayabilir. Asimov'un öyküleri, Wittgenstein'ın kural izleme paradoksunun edebi bir laboratuvarı gibidir. Hiçbir kural, kendi uygulamasını belirleyemez.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 1 Ocak: Ceres'in keşfi ve Hegel'in gezegen tezi",
+    slug: "felsefe-tarihinde-bugun-1-ocak-ceres-hegel",
+    summary:
+      "1 Ocak 1801'de Palermo'da Giuseppe Piazzi, Mars ile Jüpiter arasında yeni bir gök cismi buldu: Ceres. Aynı yıl genç Hegel'in gezegenler üzerine tezi yayımlandı. Felsefenin bilime ders vermeye kalkıştığı ünlü bir yanlış anlamanın hikâyesi.",
+    seoTitle: "1 Ocak: Ceres'in keşfi ve Hegel'in gezegen tezi",
+    metaDescription:
+      "Felsefe tarihinde 1 Ocak: 1 Ocak 1801'de Palermo'da Giuseppe Piazzi, Mars ile Jüpiter arasında yeni bir gök cismi buldu: Ceres. Aynı yıl genç Hegel'in…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20Piazzi.jpg?width=1600",
+    imageCredit: "Giuseppe Piazzi · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+    publishedAt: "2026-12-31T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "alman-idealizmi", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Ceres (dwarf planet)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)", primary: true },
+    ],
+    content: `On dokuzuncu yüzyılın ilk gecesinde, rahip ve astronom Giuseppe Piazzi, bir yıldız kataloğu hazırlarken kataloğa uymayan ve her gece yer değiştiren küçük bir ışık noktası fark etti. Bu, ilk keşfedilen asteroit, bugünkü adıyla cüce gezegen Ceres'ti. Astronomlar uzun süredir Mars ile Jüpiter arasında bir gezegen arıyordu, çünkü Titius-Bode adı verilen sayısal bir kural orada bir boşluk olduğunu öngörüyordu.
+
+Aynı yıl Jena'da Hegel, *Gezegenlerin Yörüngeleri Üzerine* adlı Latince tezini savundu. Tezde, Titius-Bode kuralının yalnızca deneysel bir sayı dizisi olduğunu, felsefi bir gerekçesi olmadığını savundu ve Platon'un *Timaios*'undaki bir sayı dizisinin daha anlamlı olabileceğini ima etti; bu diziye göre Mars ile Jüpiter arasında bir gezegen aramaya gerek yoktu.
+
+Sonraki iki yüzyılda bu tez, Hegel'in felsefenin a priori olarak gezegenlerin sayısını "kanıtladığı" bir skandal olarak anlatıldı. Hegel'e karşı pozitivistlerin en sevdiği örnek buydu. Ama tarihçilerin sonradan gösterdiği gibi Hegel gezegen sayısının yedi olduğunu kanıtlamaya çalışmıyordu; boşluğu dolduran keşfin habercisi sayılan Titius-Bode kuralının kendisini eleştiriyordu. Ve kural gerçekten de sonradan Neptün'le çöktü.
+
+Hikâyenin dersi iki yönlüdür. Felsefe, deneyim karşısında ölçülü olmalıdır; ama bilim de felsefe hakkında anlatılan karikatürlere karşı ölçülü olmalıdır. Bir efsane, bazen bir yanılgıdan daha uzun yaşar.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 31 Aralık: John Wyclif'in ölümü: İncil'i halkın diline çevirmek",
+    slug: "felsefe-tarihinde-bugun-31-aralik-john-wyclif",
+    summary:
+      "31 Aralık 1384'te ölen Oxford'lu filozof John Wyclif, kilisenin servetine ve papalığın otoritesine karşı çıktı, İncil'in İngilizceye çevrilmesini savundu. Ölümünden otuz yıl sonra kafir ilan edildi; kemikleri mezarından çıkarılıp yakıldı.",
+    seoTitle: "31 Aralık: John Wyclif'in ölümü: İncil'i halkın diline çevirmek",
+    metaDescription:
+      "Felsefe tarihinde 31 Aralık: 31 Aralık 1384'te ölen Oxford'lu filozof John Wyclif, kilisenin servetine ve papalığın otoritesine karşı çıktı, İncil'in…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Wycliffe.jpg?width=1600",
+    imageCredit: "John Wyclif · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/wyclif/",
+    publishedAt: "2026-12-30T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "ortacag-felsefesi", "din-felsefesi", "ceviri"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "John Wycliffe", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/wyclif/", primary: true },
+    ],
+    content: `Wyclif'i "Reform'un sabah yıldızı" diye anmak âdettir, ama bu unvan onu Luther'in habercisine indirger. Oysa Wyclif her şeyden önce Oxford'un önde gelen skolastik filozoflarından biriydi ve felsefi görüşleri siyasi görüşlerinin temeliydi.
+
+Wyclif katı bir gerçekçiydi: Ockham ve takipçilerinin nominalizmine karşı, tümellerin, yani "insan" ya da "iyilik" gibi genel kavramların gerçek varlığını savundu. Bu metafizik tutum, onun kutsal metin anlayışını da belirledi. Kutsal metin, Tanrı'nın aklındaki ezeli hakikatin ifadesiydi; onu anlamak için kilisenin yorumuna değil, metnin kendisine başvurmak gerekiyordu.
+
+Siyasi sonuçlar buradan çıktı. "Egemenlik" üzerine yazdığı incelemelerde, mülkiyet ve iktidarın ancak Tanrı'nın lütfu içinde olanlara ait olabileceğini savundu; günah içindeki bir din adamının serveti meşru değildi. Bu görüş, İngiliz soylularının kilise mülklerine göz dikmesi için kullanışlıydı ve Wyclif bir süre onların korumasını gördü. Ama transubstantiasyon öğretisine, yani ekmeğin ve şarabın İsa'nın bedenine dönüştüğü inancına karşı çıkınca bu korumayı kaybetti.
+
+Onun çevresindeki bilginler İncil'i ilk kez bütünüyle İngilizceye çevirdi. Halkın kutsal metni kendi dilinde okuması, hem dini hem dili dönüştürecek bir adımdı. Wyclif'in düşünceleri Prag'da Jan Hus'u etkiledi; Hus 1415'te Konstanz Konsili'nde yakıldı. Aynı konsil Wyclif'i de kafir ilan etti ve 1428'de kemikleri yakılıp külleri bir nehre atıldı. Bir fikri susturmak için ölüleri bile cezalandırmak gerekiyordu.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 30 Aralık: Sovyetler Birliği'nin kuruluşu: Bir felsefenin devlet olması",
+    slug: "felsefe-tarihinde-bugun-30-aralik-sovyetler-birligi-kurulus",
+    summary:
+      "30 Aralık 1922'de Moskova'da Rusya, Ukrayna, Beyaz Rusya ve Kafkasya cumhuriyetleri Sovyet Sosyalist Cumhuriyetler Birliği'ni kurdu. Tarihte ilk kez bir felsefi sistem, diyalektik materyalizm, bir devletin resmî öğretisi oldu.",
+    seoTitle: "30 Aralık: Sovyetler Birliği'nin kuruluşu: Bir felsefenin devlet olması",
+    metaDescription:
+      "Felsefe tarihinde 30 Aralık: 30 Aralık 1922'de Moskova'da Rusya, Ukrayna, Beyaz Rusya ve Kafkasya cumhuriyetleri Sovyet Sosyalist Cumhuriyetler Birliği'ni…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20the%20Soviet%20Union.svg?width=1600",
+    imageCredit: "Sovyetler Birliği bayrağı · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Treaty_on_the_Creation_of_the_USSR",
+    publishedAt: "2026-12-29T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "marksizm", "siyaset-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Treaty on the Creation of the USSR", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Treaty_on_the_Creation_of_the_USSR", primary: true },
+    ],
+    content: `Marx, kendi döneminin felsefecilerini dünyayı yorumlamakla yetinmekle eleştirmişti; mesele onu değiştirmekti. 1922'de kurulan Sovyetler Birliği, bu cümlenin tarihteki en büyük denemesiydi. Ama bir eleştirel kuramın devlet ideolojisine dönüşmesi, onu kökünden değiştirdi.
+
+Sovyet döneminde "diyalektik ve tarihsel materyalizm" üniversitelerde zorunlu ders oldu. 1938'de Stalin'in adıyla yayımlanan kısa bir metin, felsefenin bütün sorularına resmî cevaplar veren bir katekizm işlevi gördü. Felsefe, sorular soran bir etkinlikten, doğru cevapları ezberleten bir kuruma dönüştü. Genetik, sibernetik ve görelilik kuramı bir dönem "burjuva bilimi" diye kuşkuyla karşılandı.
+
+Batı Marksizmi bu dönüşümü eleştirerek doğdu. Lukács, Korsch ve sonra Frankfurt Okulu, Marx'ın düşüncesini bir doğa bilimi gibi okuyan Sovyet yorumuna karşı onun Hegelci ve eleştirel kökenlerine döndü. Sovyetler içinde de Mikhail Bakhtin, Lev Vygotsky ve Evald İlyenkov gibi düşünürler, resmî çerçevenin içinde ya da kenarında özgün eserler verdi.
+
+Birliğin kuruluşunun felsefi dersi, ütopyaların uygulanma biçimiyle ilgilidir. Popper *Açık Toplum ve Düşmanları*'nda, tarihin kaçınılmaz yasalarını bildiğini iddia eden her siyasetin totalitarizme kayacağını savundu. Sovyetler Birliği 1991'de dağıldığında, geride hem büyük bir eşitlik vaadinin hem de onun adına işlenen suçların hatırası kaldı. İki mirası birbirinden ayırmak, bugün hâlâ siyaset felsefesinin zor işlerinden biri.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 29 Aralık: Thomas Becket'in öldürülüşü: Kilise mi, kral mı?",
+    slug: "felsefe-tarihinde-bugun-29-aralik-thomas-becket",
+    summary:
+      "29 Aralık 1170'te Canterbury Başpiskoposu Thomas Becket, katedralinde kral II. Henry'nin dört şövalyesi tarafından öldürüldü. Kralın eski dostu ve şansölyesi, kilisenin bağımsızlığını savunduğu için ölmüştü.",
+    seoTitle: "29 Aralık: Thomas Becket'in öldürülüşü: Kilise mi, kral mı?",
+    metaDescription:
+      "Felsefe tarihinde 29 Aralık: 29 Aralık 1170'te Canterbury Başpiskoposu Thomas Becket, katedralinde kral II. Henry'nin dört şövalyesi tarafından öldürüldü.…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Becket.jpg?width=1600",
+    imageCredit: "Thomas Becket · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Thomas_Becket",
+    publishedAt: "2026-12-28T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "ortacag-felsefesi", "siyaset-felsefesi", "din-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Thomas Becket", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Thomas_Becket", primary: true },
+    ],
+    content: `Becket'in hikâyesi bir dostluğun dönüşümüdür. Londralı bir tüccarın oğlu olan Becket, genç Kral II. Henry'nin şansölyesi ve en yakın arkadaşı oldu. Henry onu 1162'de Canterbury Başpiskoposu yaptığında, kilise üzerindeki denetimini güçlendirecek sadık bir adam kazandığını düşünüyordu. Becket ise başpiskopos olur olmaz şansölyelikten istifa etti ve kilisenin haklarını kraldan bile sert bir biçimde savunmaya başladı.
+
+Anlaşmazlığın merkezinde din adamlarının yargılanması vardı. Henry, suç işleyen din adamlarının kraliyet mahkemelerinde yargılanmasını istiyordu; Becket ise onların yalnızca kilise mahkemelerinde yargılanabileceğini savundu. Bu teknik görünen tartışma, Ortaçağ siyaset felsefesinin temel sorusuydu: Ruhani ve dünyevi iktidar arasında sınır nerededir?
+
+Altı yıllık sürgünden sonra İngiltere'ye dönen Becket, kraliyet yanlısı piskoposları aforoz etti. Henry'nin öfkeyle söylediği bir sözü, bir rivayete göre "Kimse beni bu baş belası rahipten kurtarmayacak mı?" cümlesini, dört şövalye bir emir olarak anladı. Becket akşam ayini sırasında katedralde öldürüldü. Üç yıl içinde aziz ilan edildi, Henry halka açık bir kefaret töreniyle kendini kırbaçlattı ve Canterbury Avrupa'nın en büyük hac merkezlerinden biri oldu; Chaucer'ın *Canterbury Hikâyeleri*'nin hacıları oraya gider.
+
+T. S. Eliot'ın *Katedralde Cinayet*'i (1935) bu hikâyeyi bir vicdan sorusuna dönüştürür: Becket'i şehitliğe iten erdem miydi, yoksa kendi kibri mi? Bir iktidara karşı durmak ile onun yerine başka bir iktidar koymak arasındaki çizgi, her çağın sorusudur.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 28 Aralık: John von Neumann ve sinemanın doğuşu",
+    slug: "felsefe-tarihinde-bugun-28-aralik-von-neumann-lumiere",
+    summary:
+      "28 Aralık 1903'te Budapeşte'de John von Neumann doğdu; oyun kuramını, bilgisayar mimarisini ve kuantum mekaniğinin matematiksel temellerini kurdu. 28 Aralık 1895'te Lumière kardeşler Paris'te ilk sinema gösterimini yaptı.",
+    seoTitle: "28 Aralık: John von Neumann ve sinemanın doğuşu",
+    metaDescription:
+      "Felsefe tarihinde 28 Aralık: 28 Aralık 1903'te Budapeşte'de John von Neumann doğdu; oyun kuramını, bilgisayar mimarisini ve kuantum mekaniğinin…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/JohnvonNeumann-LosAlamos.gif?width=1600",
+    imageCredit: "John von Neumann, Los Alamos · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/John_von_Neumann",
+    publishedAt: "2026-12-27T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "mantik", "yapay-zeka", "sinema"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "John von Neumann", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/John_von_Neumann", primary: true },
+    ],
+    content: `Von Neumann'ı tanıyanlar onu "insanüstü" diye anlatırdı. Altı yaşında sekiz basamaklı sayıları zihninden bölebildiği, sekiz yaşında diferansiyel hesabı bildiği söylenir. Yetişkinliğinde katkıda bulunmadığı alan neredeyse yoktu: kümeler kuramının aksiyomları, kuantum mekaniğinin matematiksel temelleri (1932), Oskar Morgenstern'le birlikte oyun kuramı (1944), atom bombasının patlatma mekanizması ve bugün hâlâ kullandığımız bilgisayar mimarisi.
+
+Felsefe için iki katkısı öne çıkar. Birincisi oyun kuramıdır: Rasyonel aktörlerin birbirlerinin kararlarını hesaba katarak nasıl seçim yaptığını inceleyen bu kuram, etik, siyaset felsefesi ve ekonomide toplumsal sözleşme tartışmalarını değiştirdi. Soğuk Savaş'ın nükleer caydırıcılık stratejileri de onun mantığıyla kuruldu. İkincisi, ölümünden sonra yayımlanan *Bilgisayar ve Beyin*'dir (1958): Beyni bir hesap makinesi olarak düşünmenin olanakları ve sınırları üzerine ilk sistemli denemelerden biri. Kendini kopyalayan otomatlar üzerine çalışmaları ise yapay yaşamın başlangıcı sayılır.
+
+Von Neumann 1957'de kanserden öldü; son aylarında Katolikliğe döndüğü ve Pascal'ın bahsine benzer bir gerekçe öne sürdüğü anlatılır.
+
+Sekiz yıl önce aynı gün, 1895'te Paris'teki Grand Café'nin bodrumunda Auguste ve Louis Lumière, paralı ilk halka açık film gösterimini yaptı. Biri dünyayı hesaplanabilir hâle getirmeye çalıştı, öteki onu kaydedilebilir. Yirminci yüzyılın iki büyük makinesi, bilgisayar ve kamera, aynı tarihte başlayan iki hikâyedir.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 27 Aralık: Kepler'in doğumu ve Beagle'ın yola çıkışı",
+    slug: "felsefe-tarihinde-bugun-27-aralik-kepler-beagle",
+    summary:
+      "27 Aralık 1571'de Johannes Kepler doğdu; gezegenlerin çember değil elips çizdiğini gösterdi. 27 Aralık 1831'de genç Charles Darwin, Beagle gemisiyle beş yıllık yolculuğuna çıktı. Kusursuz biçimlerden vazgeçen iki bilim.",
+    seoTitle: "27 Aralık: Kepler'in doğumu ve Beagle'ın yola çıkışı",
+    metaDescription:
+      "Felsefe tarihinde 27 Aralık: 27 Aralık 1571'de Johannes Kepler doğdu; gezegenlerin çember değil elips çizdiğini gösterdi. 27 Aralık 1831'de genç Charles…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Kepler.jpg?width=1600",
+    imageCredit: "Johannes Kepler · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/kepler/",
+    publishedAt: "2026-12-26T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "din-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Johannes Kepler", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/kepler/", primary: true },
+    ],
+    content: `Kepler, Platon'un *Timaios*'undan aldığı bir inançla işe başladı: Evren bir geometrinin eseridir. İlk kitabı *Kozmografik Gizem*'de (1596), altı gezegenin yörüngelerini beş düzenli Platon cismi arasına yerleştirdi. Güzel bir kuramdı ve yanlıştı.
+
+Kepler'in büyüklüğü, bu güzelliği verilere feda edebilmesindeydi. Tycho Brahe'nin titiz gözlemleriyle çalışırken, Mars'ın yörüngesinin çember olmadığını gösteren sekiz yay dakikalık bir farkla karşılaştı. İki bin yıldır gökyüzünün kusursuz çemberlerden oluştuğuna inanılıyordu. Kepler sekiz dakikalık sapmayı görmezden gelmek yerine çemberden vazgeçti: Gezegenler elips çiziyordu. *Yeni Astronomi* (1609) böyle doğdu.
+
+Bilim felsefesi açısından bu an, bir kuramın estetik çekiciliği ile gözlem arasındaki çatışmanın ölçüyle çözülmesinin örneğidir. Kepler yine de Platoncu kaldı; son büyük eseri *Dünyanın Uyumu*'nda gezegenlerin hızlarını müzik aralıklarına bağladı ve üçüncü yasası bu arayışın içinden çıktı. [Kepler'in ölümünü 15 Kasım'da anmıştık](/haber/felsefe-tarihinde-bugun-15-kasim-albertus-magnus-kepler).
+
+Aynı gün, 1831'de Plymouth'tan ayrılan HMS Beagle'da yirmi iki yaşında bir teoloji mezunu vardı: Charles Darwin. Beş yıllık yolculukta topladığı gözlemler, özellikle Galapagos'taki kuşlar ve kaplumbağalar, onu türlerin sabit olmadığı fikrine götürdü. Kepler gökyüzünün, Darwin ise canlıların kusursuz ve değişmez bir tasarımın ürünü olmadığını gösterdi. İkisi de güzelliği kaybetmedi; onu başka bir yerde, değişimin yasalarında buldular.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 26 Aralık: Charles Babbage: Düşünen makinenin bitmemiş tasarımı",
+    slug: "felsefe-tarihinde-bugun-26-aralik-charles-babbage",
+    summary:
+      "26 Aralık 1791'de Londra'da doğan Charles Babbage, programlanabilir bir hesap makinesini, Analitik Motor'u tasarladı ama hiçbir zaman tamamlayamadı. Bilgisayarın atası, kendi çağında bir başarısızlık hikâyesiydi.",
+    seoTitle: "26 Aralık: Charles Babbage: Düşünen makinenin bitmemiş tasarımı",
+    metaDescription:
+      "Felsefe tarihinde 26 Aralık: 26 Aralık 1791'de Londra'da doğan Charles Babbage, programlanabilir bir hesap makinesini, Analitik Motor'u tasarladı ama…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Babbage%20-%201860.jpg?width=1600",
+    imageCredit: "Charles Babbage, 1860 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Charles_Babbage",
+    publishedAt: "2026-12-25T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "yapay-zeka", "teknoloji-felsefesi", "mantik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Charles Babbage", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Charles_Babbage", primary: true },
+    ],
+    content: `Babbage'ın hikâyesi bir hatayla başlar: Logaritma tablolarındaki hatalar. On dokuzuncu yüzyılda denizcilik, bankacılık ve mühendislik, insanların elle hesapladığı tablolara dayanıyordu ve bu tablolar yanlışlarla doluydu. Babbage, hesabı buharla yapacak bir makine hayal etti. Hükümetten büyük destek aldığı Fark Makinesi hiçbir zaman tamamlanmadı; o ise daha iddialı bir projeye, Analitik Motor'a geçti.
+
+Analitik Motor, bugünkü bilgisayarın temel mimarisini taşıyordu: verilerin saklandığı bir "ambar", işlemlerin yapıldığı bir "değirmen", Jacquard dokuma tezgâhından alınmış delikli kartlarla verilen talimatlar ve bir sonuca göre farklı bir yol izleyebilme yeteneği, yani koşullu dallanma. [Ada Lovelace](/haber/felsefe-tarihinde-bugun-27-kasim-ada-lovelace) bu makine için yazdığı notlarda ilk bilgisayar programını tasarladı ve makinenin yalnızca kendisine söyleneni yapabileceğini, hiçbir şey "yaratamayacağını" yazdı.
+
+Babbage'ın felsefi ilgileri de vardı. *Dokuzuncu Bridgewater İncelemesi*'nde (1837), Tanrı'yı doğa yasalarını önceden programlamış bir makine tasarımcısına benzetti; mucizeler bile önceden yazılmış koşullu talimatlar olabilirdi. Bu, Leibniz'in önceden kurulmuş uyumunun mekanik bir yorumuydu.
+
+Babbage 1871'de öldüğünde projeleri yarım kalmıştı. 1991'de Londra Bilim Müzesi, onun çizimlerine sadık kalarak Fark Makinesi No. 2'yi inşa etti ve makine çalıştı. Sorun fikirde değil, dönemin mühendislik hassasiyetinde ve parasındaydı. Bir fikrin zamanından önce gelmesi, yanlış olması anlamına gelmez.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 25 Aralık: Newton'un doğumu: Doğanın matematiksel ilkeleri",
+    slug: "felsefe-tarihinde-bugun-25-aralik-isaac-newton-dogum",
+    summary:
+      "Eski takvime göre 25 Aralık 1642'de doğan Isaac Newton, Principia'da evrenin aynı yasalarla işlediğini gösterdi. 'Hipotez kurmam' diyen fizikçi, ömrünün büyük bölümünü simya ve kutsal metin yorumuyla geçirdi.",
+    seoTitle: "25 Aralık: Newton'un doğumu: Doğanın matematiksel ilkeleri",
+    metaDescription:
+      "Felsefe tarihinde 25 Aralık: Eski takvime göre 25 Aralık 1642'de doğan Isaac Newton, Principia'da evrenin aynı yasalarla işlediğini gösterdi. 'Hipotez…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/GodfreyKneller-IsaacNewton-1689.jpg?width=1600",
+    imageCredit: "Isaac Newton, Godfrey Kneller (1689) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/newton/",
+    publishedAt: "2026-12-24T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "din-felsefesi", "aydinlanma"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Isaac Newton", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/newton/", primary: true },
+    ],
+    content: `Newton, İngiltere'nin o sırada kullandığı Jülyen takvimine göre 25 Aralık 1642'de, babasının ölümünden üç ay sonra doğdu; bugünkü takvimle 4 Ocak 1643'tür. Galileo'nun öldüğü yıl doğması, sonradan bilim tarihinin sevilen rastlantılarından biri oldu.
+
+1687'de yayımlanan *Doğa Felsefesinin Matematiksel İlkeleri*, kısaca *Principia*, bir elmanın düşüşüyle Ay'ın yörüngesinin aynı yasayla açıklanabileceğini gösterdi. Aristoteles'ten beri gök ile yer arasında kurulan ayrım çöktü: Evren tek bir mekanik düzendi. Kitabın adındaki "doğa felsefesi" ifadesi önemlidir; fizik henüz felsefeden ayrılmamıştı.
+
+Newton'un yöntemi felsefi bir tartışmayı da başlattı. Yerçekimi, aradaki boşluktan nasıl etki ediyordu? Newton bu soruya cevap vermeyi reddetti ve ünlü sözünü söyledi: *Hypotheses non fingo*, hipotez kurmam. Görevi olguları matematiksel yasalarla betimlemekti, nedenlerini değil. Leibniz bunu bilimin geri çekilmesi, gizli niteliklere dönüş diye eleştirdi; Newton'un sözcüsü Samuel Clarke ile yazışmaları uzay, zaman ve Tanrı üzerine modern felsefenin temel metinlerinden biri oldu.
+
+Yirminci yüzyılda Keynes'in satın aldığı Newton elyazmaları şaşırtıcı bir tablo ortaya koydu: Newton'un yazdıklarının büyük kısmı simya, kronoloji ve İncil kehanetleri üzerineydi. Keynes onu "aklın çağının ilki değil, büyücülerin sonuncusu" diye tanımladı. Bu çelişki aslında Newton'un dünyasında çelişki değildi: Doğanın düzenini okumak, onu yaratan aklı okumaktı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 24 Aralık: Dünya'nın doğuşu: Apollo 8'den çekilen fotoğraf",
+    slug: "felsefe-tarihinde-bugun-24-aralik-apollo-8-earthrise",
+    summary:
+      "24 Aralık 1968'de Ay'ın yörüngesindeki Apollo 8 astronotu William Anders, Ay ufkunun üzerinde yükselen Dünya'yı fotoğrafladı. Ay'ı keşfetmeye giden insanlar, asıl olarak Dünya'yı keşfetti.",
+    seoTitle: "24 Aralık: Dünya'nın doğuşu: Apollo 8'den çekilen fotoğraf",
+    metaDescription:
+      "Felsefe tarihinde 24 Aralık: 24 Aralık 1968'de Ay'ın yörüngesindeki Apollo 8 astronotu William Anders, Ay ufkunun üzerinde yükselen Dünya'yı fotoğrafladı.…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg?width=1600",
+    imageCredit: "Earthrise, Apollo 8, 24 Aralık 1968 · William Anders / NASA · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Earthrise",
+    publishedAt: "2026-12-23T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Earthrise", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Earthrise", primary: true },
+    ],
+    content: `Apollo 8, Ay'ın yörüngesine giren ilk insanlı uzay aracıydı. Frank Borman, Jim Lovell ve William Anders, dördüncü turlarında Ay'ın karanlık yüzünden çıkarken ufukta mavi beyaz bir kürenin yükseldiğini gördü. Anders'in heyecanla çektiği fotoğraf, "Earthrise", yani Dünya'nın doğuşu adıyla tarihe geçti. Aynı akşam astronotlar Noel arifesi yayınında *Yaratılış*'ın ilk satırlarını okudular.
+
+Anders sonradan şunu söyleyecekti: Ay'ı keşfetmek için bütün o yolu gittik ve keşfettiğimiz en önemli şey Dünya oldu. Fotoğraf, çevre hareketinin simgesine dönüştü; 1970'te ilk Dünya Günü kutlandı. Şair Archibald MacLeish, bu görüntünün insanlara kendilerini sonsuz soğuklukta birlikte yolculuk eden kardeşler olarak görmeyi öğrettiğini yazdı.
+
+Felsefi açıdan fotoğraf, Husserl'in "yaşam dünyası" dediği şeyin dışarıdan ilk kez görülmesiydi. İnsan, kendi zeminini, bütün deneyimlerinin sabit arka planını bir nesne olarak karşısında buldu. Hannah Arendt *İnsanlık Durumu*'nun (1958) girişinde, Sputnik'in fırlatılmasını insanın Dünya'dan kaçma arzusunun ilk adımı olarak yorumlamıştı. On yıl sonraki fotoğraf ise tam tersi bir duyguyu, bir aidiyet duygusunu doğurdu.
+
+Bugün iklim krizi tartışmalarında, Dünya'yı tek ve kırılgan bir bütün olarak düşünmemizi sağlayan bu imge hâlâ en güçlü argümanlardan biri. Bazen bir fotoğraf, binlerce sayfalık bir kuramın yapamadığını yapar.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 23 Aralık: Champollion: Hiyeroglifleri okuyan adam ve anlamanın sınırı",
+    slug: "felsefe-tarihinde-bugun-23-aralik-champollion",
+    summary:
+      "23 Aralık 1790'da doğan Jean-François Champollion, 1822'de Mısır hiyerogliflerinin hem ses hem anlam işaretlerinden oluştuğunu göstererek bin dört yüz yılı aşkın süredir okunamayan bir yazıyı çözdü. Bir dili anlamak, onu çevirmekten fazlası mıdır?",
+    seoTitle: "23 Aralık: Champollion: Hiyeroglifleri okuyan adam ve anlamanın sınırı",
+    metaDescription:
+      "Felsefe tarihinde 23 Aralık: 23 Aralık 1790'da doğan Jean-François Champollion, 1822'de Mısır hiyerogliflerinin hem ses hem anlam işaretlerinden…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Champollion.jpg?width=1600",
+    imageCredit: "Jean-François Champollion · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion",
+    publishedAt: "2026-12-22T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "kavram", "ceviri", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Jean-François Champollion", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion", primary: true },
+    ],
+    content: `Rönesans'tan beri Avrupalılar hiyeroglifleri sembolik bir bilgelik dili sanıyordu: Her işaret derin bir felsefi ya da mistik anlam taşıyan bir resimdi. Bu inanç, geç antik çağda Horapollon'un yazdığı yanıltıcı bir kitaba dayanıyordu ve on dört yüzyıl boyunca kimse işaretleri okuyamadı.
+
+1799'da Napolyon'un askerleri Reşit yakınlarında, aynı metni hiyeroglif, demotik ve Yunanca olarak taşıyan bir taş buldu. İngiliz bilgin Thomas Young işaretlerin bir kısmının ses değeri olduğunu fark etti. Ama asıl buluş Champollion'a aitti. On altı yaşına kadar on iki dil öğrenmiş olan Champollion, Kıpti dilinin eski Mısırcanın son evresi olduğunu görerek, hiyerogliflerin bir arada hem harf, hem hece, hem de kavram işaretlerinden oluşan karma bir sistem olduğunu kanıtladı. 1822'de buluşunu açıkladığı mektup, Mısırbilimin kuruluş belgesi sayılır. Anlatılana göre buluşunu fark ettiği gün kardeşinin odasına koşup "Buldum!" diye bağırdı ve bayıldı.
+
+Champollion'un başarısı, yorumbilimin önemli bir dersini içerir. Hiyeroglifleri okuyabilmek için önce yanlış bir ön kabulden, onların yalnızca sembol olduğu fikrinden vazgeçmek gerekiyordu. Gadamer'in deyişiyle anlamak, kendi önyargılarımızı tanıyıp onları metinle karşılaşmada sınamaktır.
+
+Champollion 1832'de, kırk bir yaşında öldü. Okuyabildiği metinler sayesinde Mısır, Yunan kaynaklarının aktardığı egzotik bir masal olmaktan çıktı ve kendi sesiyle konuşmaya başladı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 22 Aralık: Ramanujan: Formülleri rüyasında gören matematikçi",
+    slug: "felsefe-tarihinde-bugun-22-aralik-ramanujan",
+    summary:
+      "22 Aralık 1887'de Hindistan'ın Erode kentinde doğan Srinivasa Ramanujan, neredeyse hiç biçimsel eğitim almadan binlerce formül buldu. Çoğunu ispat etmeden yazdı. Matematiksel sezgi ile ispat arasındaki ilişkinin en çarpıcı örneği.",
+    seoTitle: "22 Aralık: Ramanujan: Formülleri rüyasında gören matematikçi",
+    metaDescription:
+      "Felsefe tarihinde 22 Aralık: 22 Aralık 1887'de Hindistan'ın Erode kentinde doğan Srinivasa Ramanujan, neredeyse hiç biçimsel eğitim almadan binlerce…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Srinivasa%20Ramanujan%20-%20OPC%20-%201.jpg?width=1600",
+    imageCredit: "Srinivasa Ramanujan · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+    publishedAt: "2026-12-21T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "mantik", "epistemoloji", "bilim-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Srinivasa Ramanujan", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan", primary: true },
+    ],
+    content: `1913'te Cambridge'li matematikçi G. H. Hardy, Madras'taki bir liman bürosunda çalışan genç bir Hintli memurdan dokuz sayfalık bir mektup aldı. Mektupta ispatsız onlarca formül vardı. Hardy önce bir sahtekârlıkla karşı karşıya olduğunu düşündü; sonra bazı formüllerin doğru olması gerektiğine karar verdi, çünkü hiç kimse onları uyduracak kadar hayal gücüne sahip olamazdı.
+
+Ramanujan 1914'te Cambridge'e geldi ve Hardy ile beş yıl çalıştı. Sayıların bölüntüleri, sonsuz seriler ve sürekli kesirler üzerine bulduğu sonuçlar bugün de yeni araştırmalara kaynaklık ediyor. Ama yöntemi Hardy için bir muammaydı. Ramanujan formüllerinin ailesinin tanrıçası Namagiri tarafından rüyasında kendisine gösterildiğini söylerdi ve ispatın gerekliliğini tam olarak kabullenmedi.
+
+Bu durum matematik felsefesinin merkezindeki bir soruyu açar: Matematiksel bilgi nereden gelir? Platoncular, Ramanujan'ı matematiksel nesnelerin dünyasını doğrudan gören bir zihin olarak okur; Gödel de matematiksel sezgiyi bir tür algı gibi düşünüyordu. Biçimciler ise ispat olmadan bilginin olmadığını söyler: Ramanujan'ın formüllerinden bazılarının yanlış çıkması da bunu gösterir.
+
+[Alpöge ve Claude'un Riemann ispatı](/haber/levent-alpoge-claude-godel-riemann-hipotezi-matematigin-sinirlari) bu tartışmayı tersine çevirdi: Bugün elimizde, anlamadan doğrulanmış ispatlar var. Ramanujan'da ise anlaşılmış ama ispatlanmamış sezgiler vardı.
+
+Ramanujan İngiltere'nin iklimi ve savaş yıllarının kıtlığı içinde hastalandı, Hindistan'a döndü ve 1920'de otuz iki yaşında öldü. Son mektubunda, "kayıp defter" denen notlarında, bugün "sahte teta fonksiyonları" denen yeni bir matematiğin taslağı vardı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 21 Aralık: Boccaccio'nun ölümü: Vebadan kaçan on gencin yüz hikâyesi",
+    slug: "felsefe-tarihinde-bugun-21-aralik-boccaccio-decameron",
+    summary:
+      "21 Aralık 1375'te Certaldo'da ölen Giovanni Boccaccio, 1348 vebasının ortasında yazdığı Decameron'la ölüm korkusuna karşı anlatmanın gücünü savundu. Yılın en uzun gecesinde, karanlığa karşı anlatılan hikâyeler.",
+    seoTitle: "21 Aralık: Boccaccio'nun ölümü: Vebadan kaçan on gencin yüz hikâyesi",
+    metaDescription:
+      "Felsefe tarihinde 21 Aralık: 21 Aralık 1375'te Certaldo'da ölen Giovanni Boccaccio, 1348 vebasının ortasında yazdığı Decameron'la ölüm korkusuna karşı…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20del%20Castagno%20Giovanni%20Boccaccio%20c%201450.jpg?width=1600",
+    imageCredit: "Giovanni Boccaccio, Andrea del Castagno (y. 1450) · Uffizi · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Giovanni_Boccaccio",
+    publishedAt: "2026-12-20T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "ronesans", "estetik", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Giovanni Boccaccio", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Giovanni_Boccaccio", primary: true },
+    ],
+    content: `1348'de Kara Ölüm Floransa'ya ulaştığında kentin nüfusunun belki yarısı birkaç ay içinde öldü. Boccaccio *Decameron*'a bu dehşetin soğukkanlı bir tasviriyle başlar: Ölüleri gömecek kimse kalmamıştır, aileler birbirini terk etmiştir, yasalar ve dinsel kurallar çözülmüştür.
+
+Ardından kurgu başlar. Yedi genç kadın ve üç genç erkek, kentin dışındaki bir villaya çekilir ve on gün boyunca her biri her gün bir hikâye anlatır: yüz hikâye. Hikâyeler aşkı, kurnazlığı, talihi, din adamlarının ikiyüzlülüğünü anlatır; bazıları kaba ve müstehcen, bazıları zarif ve hüzünlüdür.
+
+Bu yapının felsefi bir anlamı vardır. Gençler kaçmıştır, ama kaçtıkları yerde bir düzen kurarlar: her gün bir kral ya da kraliçe seçerler, bir konu belirlerler, kurallara uyarlar. Toplum çökerken, küçük bir topluluk anlatı ve kural aracılığıyla kendini yeniden kurar. Boccaccio'nun yaptığı, Ortaçağ'ın ölümün karşısında *memento mori* diyen tavrına karşı, yaşamın, hazzın ve zekânın değerini savunmaktır. Hümanizmin erken bir sesidir bu.
+
+Boccaccio aynı zamanda Dante'nin ilk büyük yorumcusu ve Petrarca'nın dostuydu; Yunanca öğrenen ve Homeros'un Latinceye çevrilmesini destekleyen ilk İtalyan aydınlardandır. Ömrünün sonlarında *Decameron*'un müstehcenliğinden pişmanlık duydu ve kitabını yakmayı düşündü; Petrarca onu vazgeçirdi.
+
+Kış gündönümüne yakın bir günde ölmesi rastlantıdır, ama uygun bir rastlantı: Yılın en uzun gecesi, insanların hikâye anlatmak için toplandığı gecedir.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 20 Aralık: Carl Sagan: Soluk mavi nokta ve kuşkunun erdemi",
+    slug: "felsefe-tarihinde-bugun-20-aralik-carl-sagan-olum",
+    summary:
+      "20 Aralık 1996'da ölen Carl Sagan, bilimi milyonlara anlatan bir astronomdu. Bıraktığı en önemli miras bir yöntem: olağanüstü iddialar olağanüstü kanıt ister.",
+    seoTitle: "20 Aralık: Carl Sagan: Soluk mavi nokta ve kuşkunun erdemi",
+    metaDescription:
+      "Felsefe tarihinde 20 Aralık: 20 Aralık 1996'da ölen Carl Sagan, bilimi milyonlara anlatan bir astronomdu. Bıraktığı en önemli miras bir yöntem: olağanüstü…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Sagan%20Planetary%20Society.JPG?width=1600",
+    imageCredit: "Carl Sagan · The Planetary Society · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Carl_Sagan",
+    publishedAt: "2026-12-19T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Carl Sagan", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Carl_Sagan", primary: true },
+    ],
+    content: `Carl Sagan 1980'de yayımlanan *Kozmos* dizisiyle bilimi televizyona taşıdı; dizi altmıştan fazla ülkede yüz milyonlarca kişi tarafından izlendi. Ama Sagan'ın felsefe tarihindeki yeri, ölümünden bir yıl önce yayımlanan *Cinlerin Cirit Attığı Dünya*'ya (1995) dayanır.
+
+Kitabın merkezinde bir araç kutusu vardır: Sagan'ın "saçmalık tespit kiti" dediği şey. Bağımsız doğrulama arayın; birden fazla hipotez düşünün; bir fikre bağlanmayın, çünkü sizin fikrinizdir; ölçün; zincirdeki her halkanın sağlam olduğundan emin olun; Ockham'ın usturasını kullanın; ve en önemlisi, bir iddianın yanlışlanabilir olup olmadığını sorun. Popper'ın bilim felsefesinin halka açık bir sürümüdür bu. Kitaba adını veren uyarı ise bugün daha da güncel: Bilim ve teknolojiye tümüyle bağımlı olan ama onları anlamayan bir toplum, felakete hazırdır.
+
+Sagan'ın en çok hatırlanan metni ise bir fotoğrafın açıklamasıdır. 1990'da onun ısrarıyla Voyager 1 uzay aracı, altı milyar kilometre uzaktan Dünya'nın fotoğrafını çekti: bir piksel büyüklüğünde, soluk mavi bir nokta. Sagan bu noktanın üzerinde yaşamış her insanı, her imparatoru, her savaşı sayar ve bütün kibrin bu ölçek karşısında nasıl küçüldüğünü yazar.
+
+Sagan'ın Pascal'a yakın bir duyarlılığı vardı: sonsuz uzayların sessizliği karşısında hem dehşet hem hayranlık. Ama ondan farklı olarak cevabı inançta değil, merakta arıyordu. Kemik iliği hastalığından altmış iki yaşında öldü.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 19 Aralık: Noel Şarkısı: Dickens'ın cimrisi ve ahlaki dönüşüm",
+    slug: "felsefe-tarihinde-bugun-19-aralik-dickens-noel-sarkisi",
+    summary:
+      "19 Aralık 1843'te Charles Dickens'ın Noel Şarkısı yayımlandı ve Noel'e kadar ilk baskısı tükendi. Ebenezer Scrooge'un bir gecede değişen ruhu, ahlak felsefesinin eski bir sorusunu soruyor: İnsan gerçekten değişebilir mi?",
+    seoTitle: "19 Aralık: Noel Şarkısı: Dickens'ın cimrisi ve ahlaki dönüşüm",
+    metaDescription:
+      "Felsefe tarihinde 19 Aralık: 19 Aralık 1843'te Charles Dickens'ın Noel Şarkısı yayımlandı ve Noel'e kadar ilk baskısı tükendi. Ebenezer Scrooge'un bir…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Scrooges%20third%20visitor-John%20Leech%2C1843.jpg?width=1600",
+    imageCredit: "John Leech'in A Christmas Carol için çizimi (1843) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/A_Christmas_Carol",
+    publishedAt: "2026-12-18T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "siyaset-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "A Christmas Carol", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/A_Christmas_Carol", primary: true },
+    ],
+    content: `Dickens kitabı altı haftada yazdı ve basım masraflarını kendisi karşıladı. Hikâyeyi herkes bilir: Cimri tefeci Ebenezer Scrooge, Noel arifesinde eski ortağı Marley'nin hayaletinin ve ardından Geçmiş, Şimdi ve Gelecek Noel hayaletlerinin ziyaretine uğrar ve sabah başka bir adam olarak uyanır.
+
+Kitabın arka planı, Dickens'ın aynı yıl okuduğu bir hükümet raporudur: İngiltere'de maden ve fabrikalarda çalışan çocukların koşulları. Scrooge'un ağzından çıkan "Hapishaneler yok mu? Darülacezeler yok mu?" sorusu, dönemin Yoksullar Yasası'nı ve Malthus'un yoksulların fazla nüfus olduğu görüşünü taşlar. Scrooge, "fazla nüfusu azaltsınlar" der; Şimdiki Noel Hayaleti ona bu sözü geri verir.
+
+Felsefi olarak kitap, bir ahlaki dönüşüm teorisi sunar. Scrooge'u değiştiren bir argüman değildir; ne Kant'ın ödevi ne Bentham'ın hesabı. Onu değiştiren görmektir: kendi geçmişini, başkalarının şimdisini ve kendi ölümünü görmek. Bu, Aristoteles'in erdemlerin alışkanlıkla edinildiği görüşünden çok, Iris Murdoch'un ahlaki dikkat fikrine yakındır: İyi olmak, önce başkalarını gerçekten görmeyi öğrenmektir.
+
+Eleştirmenler Dickens'ı sorunları bireysel hayırseverliğe indirgemekle suçladı; zengin bir adamın iyi kalpliliği bir toplumsal sistemi düzeltmez. Bu eleştiri yerindedir. Ama kitap her yıl yeniden okunuyor, çünkü sorduğu soru eskimedi: Bir insanın kalbini değiştirmek için ne gerekir?`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 18 Aralık: Lamarck'ın ölümü: Darwin'den önce evrimi düşünen adam",
+    slug: "felsefe-tarihinde-bugun-18-aralik-lamarck-olum",
+    summary:
+      "18 Aralık 1829'da Paris'te yoksul ve kör olarak ölen Jean-Baptiste Lamarck, türlerin değiştiğini Darwin'den elli yıl önce sistemli biçimde savundu. Adı yanlış bir fikirle anılır, ama sorduğu soru doğruydu.",
+    seoTitle: "18 Aralık: Lamarck'ın ölümü: Darwin'den önce evrimi düşünen adam",
+    metaDescription:
+      "Felsefe tarihinde 18 Aralık: 18 Aralık 1829'da Paris'te yoksul ve kör olarak ölen Jean-Baptiste Lamarck, türlerin değiştiğini Darwin'den elli yıl önce…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste%20de%20Lamarck.jpg?width=1600",
+    imageCredit: "Jean-Baptiste de Lamarck · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Jean-Baptiste_Lamarck",
+    publishedAt: "2026-12-17T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Jean-Baptiste Lamarck", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Jean-Baptiste_Lamarck", primary: true },
+    ],
+    content: `Lamarck'ı çoğumuz tek bir örnekten tanırız: Zürafalar yüksek dallara uzanmak için boyunlarını gerdikçe boyunları uzadı ve bu özelliği yavrularına aktardılar. Edinilmiş özelliklerin kalıtımı denen bu fikir sonradan yanlış çıktı ve Lamarck'ın adı bir yanılgının etiketine dönüştü. Ama bu tablo adil değil.
+
+Lamarck 1809'da yayımladığı *Zooloji Felsefesi*'nde, türlerin sabit olmadığını ve zaman içinde basitten karmaşığa doğru değiştiğini öne sürdü. Bu, Linnaeus'un ve Cuvier'nin dünyasında cüretkâr bir iddiaydı. "Omurgasızlar" kavramını o kurdu, "biyoloji" sözcüğünü bugünkü anlamıyla ilk kullananlardan biri oldu.
+
+Döneminin en güçlü bilim insanı Georges Cuvier onunla alay etti ve Lamarck'ın ölümünden sonra okuduğu anma konuşması bir övgüden çok bir mahkûmiyet gibiydi. Lamarck son yıllarını kör, yoksul ve kızlarının bakımında geçirdi; mezarı bile kayboldu.
+
+Felsefi açıdan Lamarck'ın hikâyesi, bilimde yanlış bir mekanizmanın doğru bir soruyu nasıl gölgede bırakabileceğini gösterir. Darwin *Türlerin Kökeni*'nin sonraki baskılarında Lamarck'ı öncüllerinden biri olarak andı ve kendisi de edinilmiş özelliklerin kalıtımına tamamen karşı değildi. Yirminci yüzyılda Sovyetler'de Lısenko'nun Lamarckçılığı resmî bilim yapması ise bir başka dersi verir: Bilimsel bir kuram, ideolojinin hizmetine girdiğinde felakete dönüşebilir. Bugün epigenetik, Lamarck'ın sezgisinin küçük bir kısmını yeniden tartışmaya açmış durumda.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 17 Aralık: Wright kardeşlerin on iki saniyesi ve tekniğin hızı",
+    slug: "felsefe-tarihinde-bugun-17-aralik-wright-kardesler-ilk-ucus",
+    summary:
+      "17 Aralık 1903'te Kuzey Carolina'da Orville Wright, motorlu bir uçakla on iki saniye havada kaldı. Kırk iki yıl sonra uçaklar atom bombası taşıyordu. Teknik ilerlemenin hızı ve onu yönetme kapasitemiz üzerine bir hatırlatma.",
+    seoTitle: "17 Aralık: Wright kardeşlerin on iki saniyesi ve tekniğin hızı",
+    metaDescription:
+      "Felsefe tarihinde 17 Aralık: 17 Aralık 1903'te Kuzey Carolina'da Orville Wright, motorlu bir uçakla on iki saniye havada kaldı. Kırk iki yıl sonra uçaklar…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/First%20flight2.jpg?width=1600",
+    imageCredit: "Wright Flyer'ın ilk uçuşu, Kitty Hawk, 17 Aralık 1903 · John T. Daniels · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Wright_Flyer",
+    publishedAt: "2026-12-16T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "teknoloji-felsefesi", "risk"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Wright Flyer", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Wright_Flyer", primary: true },
+    ],
+    content: `Kitty Hawk yakınlarındaki kumullarda, rüzgârlı bir sabah, Orville Wright motorlu ve kontrollü bir uçakla yaklaşık on iki saniye uçtu ve otuz altı metre ilerledi. O gün dördüncü denemede Wilbur 59 saniye havada kaldı. Fotoğraf bir yerel kurtarma görevlisine çektirilmişti; insanlığın en çok çoğaltılan görüntülerinden biri oldu.
+
+Bu tarih, teknoloji felsefesinin en çarpıcı örneklerinden birine başlangıç oluşturur: hız. İlk uçuştan Ay'a inişe yalnızca altmış altı yıl geçti. Hiroşima'ya bomba bırakan uçak, ilk uçuştan kırk iki yıl sonra havalandı. Wright kardeşler uçağın savaşları imkânsız kılacağını, çünkü düşman hatlarını görünür kılarak sürprizi ortadan kaldıracağını umuyordu. Teknolojinin mucitlerinin niyetleri, onun tarihteki kullanımını belirlemez.
+
+Hans Jonas'ın yarım yüzyıl sonra yazdığı gibi, modern tekniğin ahlaki sorunu tek tek kararlarda değil, birikmiş sonuçlardadır: Hiç kimsenin istemediği bir dünyayı, herkesin makul gördüğü adımların toplamı yaratabilir. Wright kardeşler bir uçak yaptı; havacılık, hava savaşı ve küresel turizm ise milyonlarca başka kararın ürünüydü.
+
+Bugün yapay zekâ tartışmalarında sıkça başvurulan "teknoloji yasaları kendinden hızlıdır" iddiası, havacılığın tarihine bakıldığında hem doğru hem yanlıştır. Uçaklar hızla gelişti, ama sivil havacılığı güvenli kılan, 1944 Chicago Sözleşmesi'yle kurulan uluslararası kurallar ve sertifikasyon sistemleri oldu. Teknoloji hızlıdır; kurumlar ancak ısrarla kurulur.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 16 Aralık: George Santayana: Geçmişi hatırlamayanlar ve hayvan inancı",
+    slug: "felsefe-tarihinde-bugun-16-aralik-george-santayana",
+    summary:
+      "16 Aralık 1863'te Madrid'de doğan George Santayana, Harvard'da William James'in meslektaşıydı, ama ömrünü bir Roma manastırında bitirdi. En ünlü cümlesi bir uyarıdır: Geçmişi hatırlayamayanlar onu tekrarlamaya mahkûmdur.",
+    seoTitle: "16 Aralık: George Santayana: Geçmişi hatırlamayanlar ve hayvan inancı",
+    metaDescription:
+      "Felsefe tarihinde 16 Aralık: 16 Aralık 1863'te Madrid'de doğan George Santayana, Harvard'da William James'in meslektaşıydı, ama ömrünü bir Roma…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Santayana.jpg?width=1600",
+    imageCredit: "George Santayana · Wikimedia Commons",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/santayana/",
+    publishedAt: "2026-12-15T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "epistemoloji", "estetik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "George Santayana", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/santayana/", primary: true },
+    ],
+    content: `Santayana İspanyol doğdu, Amerika'da büyüdü, İngilizce yazdı ama hiçbir zaman İspanyol pasaportundan vazgeçmedi. Harvard'da T. S. Eliot ve Walter Lippmann'ın hocası oldu; 1912'de bir mirasın verdiği özgürlükle kürsüsünü bırakıp Avrupa'ya döndü ve bir daha Amerika'ya gitmedi.
+
+En çok alıntılanan cümlesi, *Aklın Hayatı*'nın (1905) ilk cildindedir ve bağlamı genellikle unutulur. Santayana ilerlemeyi bir birikim olarak düşünür: Bir toplum deneyimini korumazsa, her kuşak aynı başlangıç noktasından başlar; bu bir ilerleme değil, sonsuz bir çocukluktur. Cümle, tarihin bir ahlak dersi olduğu değil, hafızanın aklın koşulu olduğu anlamına gelir.
+
+Felsefi olarak en özgün kitabı *Kuşkuculuk ve Hayvan İnancı*'dır (1923). Santayana kuşkuyu Descartes'tan daha ileri götürür: Mantıksal olarak kuşkulanamayacağımız tek şey o anda zihnimizde beliren biçimlerdir; dış dünyanın, geçmişin, hatta kendi benliğimizin varlığı kanıtlanamaz. Ama yaşamak bu kanıtı beklemez. Bir hayvan, yiyeceğin gerçek olduğuna inanarak ona uzanır. Bilgimiz de, en sonunda, böyle bir "hayvan inancına" dayanır.
+
+Santayana aynı zamanda güzellik üzerine Amerika'da yazılmış ilk sistemli kitabın, *Güzellik Duygusu*'nun (1896) yazarıdır. Güzelliği, nesnenin bir özelliği olarak nesneye yansıttığımız bir haz diye tanımladı. 1952'de Roma'da, kendisine bakan rahibelerin manastırında öldü; inançsız ama Katolikliğin şiirine sadık bir adam olarak.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 15 Aralık: Zamenhof ve Esperanto: Herkesin dili olan ama kimsenin anadili olmayan dil",
+    slug: "felsefe-tarihinde-bugun-15-aralik-zamenhof-esperanto",
+    summary:
+      "15 Aralık 1859'da Białystok'ta doğan Ludwik Zamenhof, Polonyalı, Rus, Alman ve Yahudi toplulukların birbirini anlamadığı bir kentte büyüdü ve bütün insanlığın ikinci dili olacak bir dil tasarladı: Esperanto.",
+    seoTitle: "15 Aralık: Zamenhof ve Esperanto: Herkesin dili olan ama kimsenin anadili olmayan dil",
+    metaDescription:
+      "Felsefe tarihinde 15 Aralık: 15 Aralık 1859'da Białystok'ta doğan Ludwik Zamenhof, Polonyalı, Rus, Alman ve Yahudi toplulukların birbirini anlamadığı bir…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Zamenhof.jpg?width=1600",
+    imageCredit: "Ludwik Lejzer Zamenhof · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/L._L._Zamenhof",
+    publishedAt: "2026-12-14T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "kavram", "ceviri"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "L. L. Zamenhof", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/L._L._Zamenhof", primary: true },
+    ],
+    content: `Zamenhof'un doğduğu Białystok'ta dört dil konuşuluyordu ve her dil bir topluluğu ötekilerden ayıran bir duvardı. Göz doktoru olan Zamenhof, 1887'de "Doktoro Esperanto", yani "umut eden doktor" takma adıyla küçük bir kitap yayımladı. Önerdiği dil, düzensiz fiilleri olmayan, on altı kurallık bir dilbilgisine ve Avrupa dillerinden alınmış köklere dayanıyordu.
+
+Evrensel dil fikri felsefede eskidir. Descartes bir mektubunda böyle bir dilin mümkün olduğunu düşündü; Leibniz bütün düşünceleri hesaplanabilir işaretlere çevirecek bir *characteristica universalis* hayal etti; John Wilkins 1668'de kavramları sınıflandıran felsefi bir dil önerdi. Zamenhof'un projesi daha mütevazıydı: Mantıksal mükemmellik değil, kolay öğrenilebilirlik ve tarafsızlık. Esperanto kimsenin anadili olmayacağı için, kimseye öncelik tanımayacaktı.
+
+Zamenhof dilin ötesinde bir etik de önerdi: farklı dinler arasında ortak ahlaki ilkelere dayanan "Homaranismo", yani insanlıkçılık. Yirminci yüzyıl bu umuda acımasız davrandı. Hitler *Kavgam*'da Esperanto'yu bir Yahudi komplosu olarak andı; Stalin döneminde Esperanto konuşanlar casuslukla suçlandı. Zamenhof'un üç çocuğu Holokost'ta öldürüldü.
+
+Bugün yapay zekânın her dili anında çevirdiği bir çağda Zamenhof'un sorusu başka bir biçimde yaşıyor: Ortak bir dil, ortak bir dünya kurmaya yeter mi? Yoksa anlaşmazlığın kaynağı sözcüklerde değil, başka bir yerde midir?`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 14 Aralık: Planck'ın kuantumu: Doğanın sürekli olmadığı gün",
+    slug: "felsefe-tarihinde-bugun-14-aralik-planck-kuantum",
+    summary:
+      "14 Aralık 1900'de Max Planck, Berlin'de Alman Fizik Derneği'ne enerjinin sürekli değil, küçük paketler hâlinde yayıldığını gösteren hesabını sundu. Kuantum fiziğinin doğum günü sayılan bu tarih, doğanın 'sıçrama yapmadığı' inancını da sarstı.",
+    seoTitle: "14 Aralık: Planck'ın kuantumu: Doğanın sürekli olmadığı gün",
+    metaDescription:
+      "Felsefe tarihinde 14 Aralık: 14 Aralık 1900'de Max Planck, Berlin'de Alman Fizik Derneği'ne enerjinin sürekli değil, küçük paketler hâlinde yayıldığını…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Planck%201933.jpg?width=1600",
+    imageCredit: "Max Planck, 1933 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Max_Planck",
+    publishedAt: "2026-12-13T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "bilim-felsefesi", "epistemoloji"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Max Planck", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Max_Planck", primary: true },
+    ],
+    content: `Leibniz'den beri Batı düşüncesinin sessiz ilkelerinden biri şuydu: *Natura non facit saltus*, doğa sıçrama yapmaz. Değişim süreklidir; her ara değer bir yerde gerçekleşir. 14 Aralık 1900'de Max Planck bu ilkeyi istemeden yıktı.
+
+Planck kara cisim ışımasının deneysel verilerine uyan bir formül arıyordu. Bulduğu tek çözüm, enerjinin belirli bir minimum birimin, bir "kuantum"un katları hâlinde salındığını varsaymaktı. Planck bunu başlangıçta bir hesap hilesi saydı; kendisi muhafazakâr bir fizikçiydi ve sonradan bunu bir "umutsuzluk eylemi" diye anacaktı. Ama beş yıl sonra Einstein ışığın gerçekten paketlerden oluştuğunu öne sürdü ve yeni fizik başladı.
+
+Felsefi sonuçlar sonradan geldi: Bohr'un tamamlayıcılığı, Heisenberg'in belirsizliği, Born'un olasılık yorumu. Planck'ın kendisi ise bu sonuçlardan rahatsız oldu. Ömrünün sonuna kadar doğanın insan zihninden bağımsız, nesnel bir düzeni olduğuna inandı ve pozitivizmle tartıştı.
+
+Planck'ın bilim tarihine bıraktığı en çok alıntılanan cümle ise bir sosyoloji gözlemidir: Yeni bir bilimsel hakikat, muhaliflerini ikna ederek değil, muhalifleri sonunda öldüğü ve yeni bir kuşak onu tanıyarak büyüdüğü için kazanır. Thomas Kuhn'un paradigma değişimi fikri bu cümlede tohum hâlinde vardır.
+
+Kişisel hayatı yüzyılın trajedilerini taşıdı: Oğlu Erwin, Hitler'e yönelik 1944 suikast girişimiyle ilişkilendirilerek idam edildi.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 13 Aralık: Heinrich Heine: Kant'ı Robespierre'le karşılaştıran şair",
+    slug: "felsefe-tarihinde-bugun-13-aralik-heinrich-heine",
+    summary:
+      "13 Aralık 1797'de Düsseldorf'ta doğan Heinrich Heine, Alman felsefesini Fransız okurlarına anlatırken onun en keskin yorumcularından biri oldu: Kant'ın Saf Aklın Eleştirisi, ona göre Tanrı'nın başını kesen bir giyotindi.",
+    seoTitle: "13 Aralık: Heinrich Heine: Kant'ı Robespierre'le karşılaştıran şair",
+    metaDescription:
+      "Felsefe tarihinde 13 Aralık: 13 Aralık 1797'de Düsseldorf'ta doğan Heinrich Heine, Alman felsefesini Fransız okurlarına anlatırken onun en keskin…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Heine-Oppenheim.jpg?width=1600",
+    imageCredit: "Heinrich Heine, Moritz Daniel Oppenheim (1831) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Heinrich_Heine",
+    publishedAt: "2026-12-12T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "kant", "din-felsefesi", "alman-idealizmi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Heinrich Heine", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Heinrich_Heine", primary: true },
+    ],
+    content: `Heinrich Heine Alman şiirinin en sevilen seslerinden biridir; Schubert ve Schumann'ın en çok bestelediği şairlerdendir. Ama 1831'de Paris'e yerleştikten sonra yazdığı *Almanya'da Din ve Felsefe Tarihi Üzerine* (1834), bir felsefe tarihinin olabileceği en edebi ve en kışkırtıcı hâlidir.
+
+Heine'nin en ünlü benzetmesi Kant üzerinedir. Robespierre bir kralın başını kesti, der; Kant ise Tanrı'nın kanıtlarını ortadan kaldırarak çok daha büyük bir şeyi yaptı. Saatleri ayarlanacak kadar düzenli yaşayan Königsberg'li profesörün dünya tarihinin en yıkıcı kitabını yazdığını anlatırken, felsefenin sessiz çalışma odalarında başlayan devrimlerin sokaktakilerden daha derin olduğunu ima eder. Kitap bir uyarıyla biter: Alman düşüncesinin gök gürültüsü bir gün gelecek ve Fransız Devrimi onun yanında masum bir idil gibi kalacak.
+
+Heine'nin bir başka cümlesi yüz yıl sonra korkunç biçimde doğrulandı. 1821'de yazdığı *Almansor* oyununda bir karakter şöyle der: Kitap yakılan yerde sonunda insanlar da yakılır. Bu cümle bugün Berlin'deki 1933 kitap yakma anıtının yanında yazılıdır.
+
+Yahudi doğan, Protestanlığa geçen ve bunu bir "Avrupa kültürüne giriş bileti" diye alaya alan Heine, hayatının son sekiz yılını felç içinde, kendi deyişiyle "yatak mezarında" geçirdi. Gençliğinde Hegel'in derslerini dinlemişti; ölümüne yakın, felsefenin Tanrı'sızlığından şiirin yarı ironik bir inancına döndüğünü yazdı.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 12 Aralık: Flaubert ve Munch: Aptallığın ansiklopedisi ve kaygının çığlığı",
+    slug: "felsefe-tarihinde-bugun-12-aralik-flaubert-munch",
+    summary:
+      "1821'de bugün Gustave Flaubert, 1863'te bugün Edvard Munch doğdu. Biri modern insanın hazır fikirlerle düşünmesini, öteki bu dünyanın içinde duyulan adsız kaygıyı resmetti.",
+    seoTitle: "12 Aralık: Flaubert ve Munch: Aptallığın ansiklopedisi ve kaygının çığlığı",
+    metaDescription:
+      "Felsefe tarihinde 12 Aralık: 1821'de bugün Gustave Flaubert, 1863'te bugün Edvard Munch doğdu. Biri modern insanın hazır fikirlerle düşünmesini, öteki bu…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%2C%201893%2C%20The%20Scream%2C%20oil%2C%20tempera%20and%20pastel%20on%20cardboard%2C%2091%20x%2073%20cm%2C%20National%20Gallery%20of%20Norway.jpg?width=1600",
+    imageCredit: "Edvard Munch, Çığlık (1893) · Norveç Ulusal Galerisi · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Edvard_Munch",
+    publishedAt: "2026-12-11T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "estetik", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Edvard Munch", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Edvard_Munch", primary: true },
+    ],
+    content: `Gustave Flaubert 12 Aralık 1821'de Rouen'da doğdu. *Madame Bovary* (1857) yayımlandığında ahlaka aykırılık gerekçesiyle yargılandı ve beraat etti. Ama Flaubert'in asıl takıntısı ahlak değil, *bêtise*'ti: aptallık. Ölümünden sonra yayımlanan *Hazır Fikirler Sözlüğü*, burjuva konuşmasının kalıp cümlelerini alfabetik sıraya dizer. Aptallık, Flaubert için bilgisizlik değildir; tam tersine, herkesin bildiği şeyleri hiç düşünmeden tekrarlamaktır. Arendt'in "düşünmemek" dediği şeyin edebi atasıdır.
+
+Edvard Munch 12 Aralık 1863'te Norveç'te doğdu. 1893'te yaptığı *Çığlık*, gün batımında bir köprüde kulaklarını kapatan figürüyle modern kaygının simgesi oldu. Munch kendi notlarında, bir akşam yürürken doğanın içinden geçen sonsuz bir çığlık duyduğunu yazar. Kierkegaard'ın *Kaygı Kavramı*'nda tarif ettiği nesnesiz korku, burada bir resme dönüşür: Figür neden korktuğunu bilmez; korkunun nesnesi dünyanın kendisidir.
+
+İki sanatçı aynı yüzyılın iki yüzünü gösterir. Flaubert'in dünyası fazla emin, fazla konuşkan; Munch'unki ise sözcüklerin bittiği yer. Biri kalabalığın kendinden emin gevezeliğini, öteki tek başına kalan bireyin sessiz dehşetini gördü. Belki de modernlik ikisinin birlikte yaşanmasıdır: Herkesin her şeyi bildiği bir dünyada kimsenin neden korktuğunu bilmemesi.`,
+  },
+  {
+    title: "Felsefe Tarihinde Bugün — 11 Aralık: Soljenitsin ve Max Born: Yalanla yaşamamak ve olasılığın fiziği",
+    slug: "felsefe-tarihinde-bugun-11-aralik-soljenitsin-max-born",
+    summary:
+      "11 Aralık iki farklı hakikat arayıcısının doğum günü: 1918'de doğan Aleksandr Soljenitsin, Sovyet kamplarını yazarak bir rejimin yalanını belgeledi; 1882'de doğan Max Born, kuantum mekaniğinde dalga fonksiyonunun bir olasılık olduğunu gösterdi.",
+    seoTitle: "11 Aralık: Soljenitsin ve Max Born: Yalanla yaşamamak ve olasılığın fiziği",
+    metaDescription:
+      "Felsefe tarihinde 11 Aralık: 11 Aralık iki farklı hakikat arayıcısının doğum günü: 1918'de doğan Aleksandr Soljenitsin, Sovyet kamplarını yazarak bir…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Aleksandr%20Solzhenitsyn%201974b.jpg?width=1600",
+    imageCredit: "Aleksandr Soljenitsin, 1974 · Wikimedia Commons",
+    featured: false,
+    sourceName: "Wikipedia",
+    sourceUrl: "https://en.wikipedia.org/wiki/Aleksandr_Solzhenitsyn",
+    publishedAt: "2026-12-10T23:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "felsefe-tarihinde-bugun",
+    tagSlugs: ["tarih", "etik", "bilim-felsefesi", "siyaset-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Aleksandr Solzhenitsyn", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Aleksandr_Solzhenitsyn", primary: true },
+    ],
+    content: `1918'de Kislovodsk'ta doğan Aleksandr Soljenitsin, topçu yüzbaşısıyken bir arkadaşına yazdığı mektupta Stalin'i eleştirdiği için sekiz yıl çalışma kampına mahkûm edildi. *İvan Denisoviç'in Bir Günü* (1962) bu deneyimi tek bir mahkûmun tek bir günü içine sığdırdı; *Gulag Takımadaları* ise kampların bütün düzenini binlerce tanıklıkla kayda geçirdi. 1970'te Nobel Edebiyat Ödülü'nü aldı, 1974'te sınır dışı edildi.
+
+Sürgüne gönderilmeden hemen önce yazdığı kısa metin, "Yalanla Yaşamayın", siyaset felsefesinin en yalın ilkelerinden birini koyar: Bir rejimi devirecek gücünüz olmayabilir, ama onun yalanına katılmamak elinizdedir. Havel'in "hakikat içinde yaşamak" fikri bu metinle akrabadır. Soljenitsin'in sonraki yıllarda Batı'nın tüketim kültürüne yönelttiği sert eleştiriler ve Rus milliyetçiliği ise onu hayranlarının bir bölümünden uzaklaştırdı.
+
+Aynı gün, 1882'de Breslau'da doğan Max Born, 1926'da Schrödinger'in dalga fonksiyonunun fiziksel bir dalga değil, bir parçacığı belirli bir yerde bulma olasılığının ölçüsü olduğunu önerdi. Bu yorum, doğa yasalarının kesin olaylar değil olasılıklar öngördüğü anlamına geliyordu. Einstein'ın "Tanrı zar atmaz" itirazı Born'a yazdığı bir mektupta geçer. Born'un 1954'te aldığı Nobel, determinizm üzerine yüzyıllık felsefi tartışmayı fiziğin içine taşıyan bir fikri ödüllendirdi.
+
+İki adamı birleştiren, kolay bir kesinliği reddetmeleriydi: biri bir ideolojinin, öteki klasik fiziğin kesinliğini.`,
+  },
+  {
     title: "Yapay zekâ yarışında alarm zilleri: İnsanlık kendi yarattığı zekânın gerisinde mi kalıyor?",
     slug: "yapay-zeka-yarisinda-alarm-zilleri-insanlik-kendi-yarattigi-zekanin-gerisinde-mi",
     summary:

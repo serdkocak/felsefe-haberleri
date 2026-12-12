@@ -225,11 +225,25 @@ events.forEach((event) => {
  */
 const now = Date.now();
 
+/**
+ * İstisna: "Felsefe Tarihinde Bugün" haberleri bilerek ileri tarihle yazılır ve
+ * günü gelince kendiliğinden yayına girer (bkz. src/lib/queries.ts CACHE_SECONDS).
+ * Bu haberlerin tarihi en fazla 120 gün ileride olabilir.
+ */
+const SCHEDULED_CATEGORY = "felsefe-tarihinde-bugun";
+const MAX_SCHEDULE_MS = 120 * 24 * 60 * 60 * 1000;
+
 posts.forEach((post) => {
   if (!post.publishedAt) return;
   const at = new Date(post.publishedAt).getTime();
   if (Number.isNaN(at)) {
     problems.push(`Haber '${post.slug}': yayın tarihi okunamadı (${post.publishedAt}).`);
+  } else if (post.categorySlug === SCHEDULED_CATEGORY) {
+    if (at > now + MAX_SCHEDULE_MS) {
+      problems.push(
+        `Haber '${post.slug}': zamanlanmış yayın tarihi 120 günden daha ileride (${post.publishedAt}).`,
+      );
+    }
   } else if (at > now) {
     problems.push(
       `Haber '${post.slug}': yayın tarihi ileride (${post.publishedAt}). ` +
