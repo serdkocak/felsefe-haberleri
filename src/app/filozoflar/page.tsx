@@ -9,6 +9,7 @@ import { getPhilosophers } from "@/lib/queries";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/filozoflar" },
   title: "Filozoflar",
   description: "Sitede haberleri takip edilen çağdaş filozoflar.",
 };

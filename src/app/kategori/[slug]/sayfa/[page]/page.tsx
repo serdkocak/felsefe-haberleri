@@ -8,7 +8,7 @@ import { parsePageParam } from "@/lib/utils";
 // Sayfa önceden üretilir ve CDN'den sunulur; ziyaretler sunucuyu ve veritabanını
 // çalıştırmaz. Tarihe bağlı bölümler (yaklaşan etkinlikler, ödül takvimi) için
 // günde bir kez arka planda yenilenir.
-export const revalidate = 86400;
+export const revalidate = 10800;
 
 /** Arşiv sayfaları ilk ziyarette üretilir, sonra önbellekten sunulur. */
 export function generateStaticParams() {
@@ -22,7 +22,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const category = await getCategoryBySlug(slug);
   if (!category) return { title: "Bölüm bulunamadı" };
 
-  return { title: `${category.name} — Sayfa ${page}` };
+  return {
+    title: `${category.name} — Sayfa ${page}`,
+    alternates: { canonical: `/kategori/${slug}/sayfa/${page}` },
+  };
 }
 
 export default async function CategoryArchivePage({ params }: Props) {

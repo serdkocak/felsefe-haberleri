@@ -14,6 +14,7 @@ import { SourceNote } from "@/components/source-note";
 import { SubscribeForm } from "@/components/subscribe-form";
 import { TagPill } from "@/components/tag-pill";
 import { getAllPostSlugs, getPostBySlug, getRelatedPosts } from "@/lib/queries";
+import { SITE_URL, absoluteUrl, jsonLd } from "@/lib/seo";
 import { formatDate, readingTime } from "@/lib/utils";
 
 // Sayfa derleme sırasında bir kez üretilir ve CDN'den sunulur; ziyaretler sunucuyu
@@ -37,7 +38,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // SEO alanları doldurulmuşsa onlar, değilse başlık ve özet kullanılır.
     title: post.seoTitle ?? post.title,
     description: post.metaDescription ?? post.summary,
+    alternates: { canonical: `/haber/${slug}` },
     openGraph: {
+      url: `/haber/${slug}`,
+      modifiedTime: post.updatedAt?.toISOString(),
+      section: post.category.name,
       title: post.title,
       description: post.summary,
       type: "article",
@@ -55,8 +60,32 @@ export default async function ArticlePage({ params }: Props) {
 
   const related = await getRelatedPosts(post.slug, post.category.slug, 3);
 
+  // Google'ın sayfayı haber olarak tanıması için yapısal veri (schema.org/NewsArticle).
+  const articleUrl = `${SITE_URL}/haber/${post.slug}`;
+  const articleLd = {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    mainEntityOfPage: { "@type": "WebPage", "@id": articleUrl },
+    url: articleUrl,
+    headline: post.title.slice(0, 110),
+    description: post.summary,
+    inLanguage: "tr-TR",
+    datePublished: post.publishedAt?.toISOString(),
+    dateModified: (post.updatedAt ?? post.publishedAt)?.toISOString(),
+    articleSection: post.category.name,
+    image: post.coverImage ? [absoluteUrl(post.coverImage)] : undefined,
+    author: [{ "@type": "Organization", name: `Felsefe Haberleri — ${post.author.name}`, url: SITE_URL }],
+    publisher: { "@id": `${SITE_URL}/#yayinci` },
+    about: post.philosophers.map((philosopher) => ({
+      "@type": "Person",
+      name: philosopher.name,
+      url: `${SITE_URL}/filozof/${philosopher.slug}`,
+    })),
+  };
+
   return (
     <article className="pb-16">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(articleLd) }} />
       <Container size="reading" className="pt-12 sm:pt-16">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-muted">
           <Link

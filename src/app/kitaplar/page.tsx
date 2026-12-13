@@ -9,6 +9,7 @@ import { getBooks } from "@/lib/queries";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/kitaplar" },
   title: "Felsefe Kitapları",
   description: "Çağdaş filozofların yeni kitapları, çeviriler ve temel eserler.",
 };

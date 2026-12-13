@@ -5,6 +5,7 @@ import { Container } from "@/components/container";
 import { Logo } from "@/components/logo";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/hakkinda" },
   title: "Hakkında",
   description:
     "Felsefe Haberleri, çağdaş felsefe dünyasındaki gelişmeleri takip eden bağımsız bir dijital haber ve yayın platformudur. Yayın anlayışımız, ilkelerimiz ve bölümlerimiz.",

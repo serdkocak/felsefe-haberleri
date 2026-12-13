@@ -6,7 +6,7 @@ import { getCategories, getCategoryBySlug } from "@/lib/queries";
 // Sayfa önceden üretilir ve CDN'den sunulur; ziyaretler sunucuyu ve veritabanını
 // çalıştırmaz. Tarihe bağlı bölümler (yaklaşan etkinlikler, ödül takvimi) için
 // günde bir kez arka planda yenilenir.
-export const revalidate = 86400;
+export const revalidate = 10800;
 
 export async function generateStaticParams() {
   const categories = await getCategories();
@@ -23,6 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: category.name,
     description: category.description ?? undefined,
+    alternates: { canonical: `/kategori/${slug}` },
   };
 }
 

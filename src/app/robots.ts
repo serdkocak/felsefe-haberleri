@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
       // Yapay zekâ veri toplayıcıları siteyi sürekli tarayıp sunucu kaynağı tüketiyor.
       { userAgent: ["GPTBot", "CCBot", "ClaudeBot", "Bytespider", "Amazonbot", "PetalBot", "meta-externalagent"], disallow: "/" },
     ],
-    sitemap: `${siteUrl}/sitemap.xml`,
+    sitemap: [`${siteUrl}/sitemap.xml`, `${siteUrl}/news-sitemap.xml`],
   };
 }

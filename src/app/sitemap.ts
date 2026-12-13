@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { getAllPhilosopherSlugs, getAllPostSlugs, getCategories } from "@/lib/queries";
+import { getAllPhilosopherSlugs, getCategories, getPostFeed } from "@/lib/queries";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
@@ -12,7 +12,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
  *
  * Veritabanına ulaşılamazsa yalnızca sabit sayfaları içeren küçük bir harita döner.
  */
-export const revalidate = 86400;
+export const revalidate = 10800;
 
 /** Veritabanından bağımsız, her zaman geçerli sayfalar. */
 const staticEntries: MetadataRoute.Sitemap = [
@@ -26,8 +26,8 @@ const staticEntries: MetadataRoute.Sitemap = [
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   try {
-    const [postSlugs, philosopherSlugs, categories] = await Promise.all([
-      getAllPostSlugs(),
+    const [posts, philosopherSlugs, categories] = await Promise.all([
+      getPostFeed(),
       getAllPhilosopherSlugs(),
       getCategories(),
     ]);
@@ -44,8 +44,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         changeFrequency: "weekly" as const,
         priority: 0.6,
       })),
-      ...postSlugs.map((slug) => ({
-        url: `${siteUrl}/haber/${slug}`,
+      ...posts.map((post) => ({
+        url: `${siteUrl}/haber/${post.slug}`,
+        lastModified: post.publishedAt ?? undefined,
         changeFrequency: "monthly" as const,
         priority: 0.8,
       })),

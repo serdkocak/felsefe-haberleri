@@ -41,7 +41,9 @@ export const MAX_PAGE_SIZE = 50;
  * `reviveDates` bilinen tarih alanlarını geri Date yapar; bileşenler ve API
  * serileştiricileri `toISOString()` çağırdığı için bu gerekli.
  */
-const CACHE_SECONDS = 86400;
+// 3 saat: ileri tarihli (zamanlanmış) "Felsefe Tarihinde Bugün" haberleri,
+// günü geldiğinde yeni bir yayın gerekmeden birkaç saat içinde görünür.
+const CACHE_SECONDS = 10800;
 
 /** Yayın kimliği: Vercel ve Netlify her derlemede commit SHA'sını verir; yerelde sabit. */
 const DEPLOY_ID =
@@ -485,6 +487,19 @@ async function getAllPostSlugsRaw(): Promise<string[]> {
   return rows.map((row) => row.slug);
 }
 export const getAllPostSlugs = cached("getAllPostSlugs", getAllPostSlugsRaw);
+
+/** Site haritaları ve RSS için: slug, başlık ve yayın tarihi (en yeni önce). */
+async function getPostFeedRaw(take = 5000): Promise<
+  { slug: string; title: string; summary: string; publishedAt: Date | null; category: { name: string } }[]
+> {
+  return prisma.post.findMany({
+    where: publishedFilter(),
+    orderBy: { publishedAt: "desc" },
+    select: { slug: true, title: true, summary: true, publishedAt: true, category: { select: { name: true } } },
+    take,
+  });
+}
+export const getPostFeed = cached("getPostFeed", getPostFeedRaw);
 
 async function getAllPhilosopherSlugsRaw(): Promise<string[]> {
   // Site haritasına yalnızca onaylı filozoflar girer.

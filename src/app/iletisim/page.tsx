@@ -6,6 +6,7 @@ import { Container } from "@/components/container";
 import { SubscribeForm } from "@/components/subscribe-form";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/iletisim" },
   title: "İletişim",
   description:
     "Felsefe Haberleri ile iletişime geçin: haber önerisi, etkinlik duyurusu, düzeltme talebi ve iş birliği.",

@@ -12,6 +12,7 @@ import { getPastEvents, getPosts, getUpcomingEvents } from "@/lib/queries";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/konferanslar" },
   title: "Konferanslar/Etkinlikler",
   description:
     "Felsefe konferansları, sempozyumlar, seminerler, webinarlar ve bildiri çağrıları. Yaklaşan etkinlikler ve arşiv.",

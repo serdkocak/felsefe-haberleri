@@ -17,7 +17,10 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const tag = await getTagBySlug(slug);
-  return { title: tag ? `${tag.name} etiketi` : "Etiket bulunamadı" };
+  return {
+    title: tag ? `${tag.name} etiketi` : "Etiket bulunamadı",
+    alternates: { canonical: `/etiket/${slug}` },
+  };
 }
 
 export default async function TagPage({ params }: Props) {

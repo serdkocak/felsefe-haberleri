@@ -7,7 +7,7 @@ import { parsePageParam } from "@/lib/utils";
 // Sayfa önceden üretilir ve CDN'den sunulur; ziyaretler sunucuyu ve veritabanını
 // çalıştırmaz. Tarihe bağlı bölümler (yaklaşan etkinlikler, ödül takvimi) için
 // günde bir kez arka planda yenilenir.
-export const revalidate = 86400;
+export const revalidate = 10800;
 
 /** Arşiv sayfaları ilk ziyarette üretilir, sonra önbellekten sunulur. */
 export function generateStaticParams() {
@@ -18,7 +18,7 @@ type Props = { params: Promise<{ page: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { page } = await params;
-  return { title: `Son Haberler — Sayfa ${page}` };
+  return { title: `Son Haberler — Sayfa ${page}`, alternates: { canonical: `/sayfa/${page}` } };
 }
 
 export default async function HomeArchivePage({ params }: Props) {
