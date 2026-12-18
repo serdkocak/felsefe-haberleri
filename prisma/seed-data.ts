@@ -3116,6 +3116,478 @@ export const philosophers: SeedPhilosopher[] = [
 
 export const posts: SeedPost[] = [
   {
+    title: "Yaklaşan uluslararası felsefe konferansları",
+    slug: "yaklasan-uluslararasi-felsefe-konferanslari-2027",
+    summary:
+      "2027'nin ilk dokuz ayının öne çıkan felsefe toplantıları: Oxford'da PhAI 2027, Porto'da 7. Uluslararası Zihin Felsefesi Konferansı, Leuven'de 'Yapay Zekâ ve İnsan Zihni', Londra'da Afrika felsefesinin geleceği, Seul ve Hong Kong'da Asya ve Çin felsefesi, Sheffield ve Varşova'da bilim felsefesi. Çoğunda bildiri başvuruları açık.",
+    seoTitle: "Yaklaşan uluslararası felsefe konferansları",
+    metaDescription:
+      "2027'nin ilk dokuz ayının öne çıkan felsefe toplantıları: Oxford'da PhAI 2027, Porto'da 7. Uluslararası Zihin Felsefesi Konferansı, Leuven'de 'Yapay Zekâ…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Small-world-network-example.png?width=1600",
+    imageCredit: "Küçük dünya ağı örneği · Wikimedia Commons",
+    featured: false,
+    sourceName: "Daily Nous",
+    sourceUrl: "https://dailynous.com/calls-for-papers/",
+    publishedAt: "2026-12-17T22:20:00.000Z",
+    authorSlug: "haber-merkezi",
+    categorySlug: "konferanslar",
+    tagSlugs: ["konferans", "yapay-zeka", "bilim-felsefesi", "akademi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Calls for Papers", publisher: "Daily Nous", url: "https://dailynous.com/calls-for-papers/", primary: true },
+    ],
+    content: `2027'nin felsefe takvimine bakınca iki eğilim hemen göze çarpıyor. Birincisi, yapay zekânın artık kendi başına konferans konusu olması. İkincisi, Batı dışı felsefe geleneklerinin, Afrika, Çin, Kore ve Hint düşüncesinin, büyük uluslararası toplantılarda giderek daha görünür olması. Aşağıdaki listede tarih ve başvuru bilgilerini düzenleyicilerin duyurularından derledik; katılmadan önce koşulları resmî sayfalardan son kez kontrol etmenizi öneririz.
+
+## Yapay zekâ ve zihin
+
+**PhAI 2027 · 9-11 Eylül, Exeter College, Oxford.** İki yılda bir düzenlenen yapay zekâ felsefesi konferansının yedincisi. Davetli konuşmacılar Herman Cappelen, Tim Crane, John Hawthorne, Helen Nissenbaum ve Susanna Schellenberg. Özet başvurusu 15 Şubat'a kadar; düzenleyiciler yapay zekâ tarafından üretilmiş özetleri kabul etmeyeceklerini duyurdu.
+
+**7. Uluslararası Zihin Felsefesi Konferansı: Yapay Zekâ · 8-14 Nisan, Porto ve çevrim içi.** Büyük dil modellerinin yönelimsellik, anlam, temsil, rasyonellik, faillik ve bilinç açısından ne ifade ettiği. Konuşmacılar arasında Ophelia Deroy, Claudia Passos-Ferreira ve Megan Peters var. Son başvuru 5 Mart.
+
+**Yapay Zekâ ve İnsan Zihni · 31 Mayıs-1 Haziran, KU Leuven.** KU Leuven ile Toronto Üniversitesi ortaklığında; kararların makinelere devredilmesi, ahlaki ve hukuki yargı, eleştirel düşünme, empati ve epistemik özerklik. Son başvuru 25 Ocak.
+
+**AI and Philosophy 2027 · 8-9 Nisan, New Orleans.** Zihin felsefesi, bilgi felsefesi ve uygulamalı etiğin kesişiminde iki günlük toplantı. Son başvuru 12 Ocak.
+
+## Batı dışı gelenekler
+
+**Àkotà: Afrika Felsefesinin Gelecekleri · 19-21 Mayıs, SOAS, Londra.** Kişilik, adalet, bilgi, hayatın anlamı, toplumsal cinsiyet, çevre ve yapay zekâ üzerine Afrika felsefesi. Katılım ücretsiz; son başvuru 31 Ocak.
+
+**Asya ve Karşılaştırmalı Felsefe Derneği 59. Konferansı · 4-7 Haziran, Sungkyunkwan Üniversitesi, Seul.** Tema: metinler ve gelenekler boyunca bedenlenme ve faillik. Açılış konuşmacıları Yong Huang ve Elisa Freschi.
+
+**Uluslararası Çin Felsefesi Derneği 25. Konferansı · 22-25 Haziran, Hong Kong Çin Üniversitesi.** Tema: "Kriz Yüzyılında Çin Felsefesi ve Pratiği"; milliyetçilik, meritokrasi ve demokrasi, yapay zekâ etiği, çevre.
+
+**Kozmopolitlik ve Tianxia · 23-26 Haziran, Smolenice, Slovakya.** Slovak Bilimler Akademisi ile Academia Sinica ortaklığında; kozmopolitlik ile Çin düşüncesindeki "göğün altındaki her şey" kavramı arasında küresel siyasal düşüncenin ortak zemini. Ücretsiz; son başvuru 31 Ocak.
+
+**Avrupa Çin Felsefesi Derneği 6. Konferansı · 1-4 Temmuz, Poznań.**
+
+## Bilim felsefesi
+
+**İngiliz Bilim Felsefesi Derneği (BSPS) 2027 · 6-8 Temmuz, Sheffield.** Genel oturum konuşmacıları Katherine Brading ve Hasok Chang. Sempozyum önerileri 14 Ocak'a, bireysel bildiriler 11 Şubat'a kadar.
+
+**EPSA27 · 20-24 Eylül, Varşova.** Avrupa Bilim Felsefesi Derneği'nin iki yılda bir yapılan büyük konferansı. Son başvuru 28 Şubat.
+
+## Lisansüstü ve öteki toplantılar
+
+Harvard-MIT Lisansüstü Felsefe Konferansı (11 Nisan, Cambridge; son başvuru 1 Ocak, davetli konuşmacı Pamela Hieronymi), Rocky Mountain Felsefe Konferansı (2-3 Nisan, Boulder; son başvuru 4 Ocak), New School'daki Political Concepts konferansı (12-13 Mart, New York) ve Brigham Young Üniversitesi'ndeki din felsefesinde biçimsel yöntemler çalıştayı (14-15 Haziran; son başvuru 15 Şubat, açılış konuşmacısı Alexander Pruss) da takvimde. Türkiye'den ise 21-22 Nisan'da İstanbul'da ve çevrim içi yapılacak Birinci Uluslararası Uygulamalı Felsefe Kongresi var.
+
+Etkinliklerin tamamını [Konferanslar sayfamızdaki takvimde](/konferanslar) bulabilirsiniz.`,
+  },
+  {
+    title: "Türkçede aralık rafı: Ortaçağ felsefesi, Foucault'nun tanıkları ve Bauman'ın son gözlemleri",
+    slug: "turkce-aralik-2026-felsefe-rafi-sturlese-foucault-bauman",
+    summary:
+      "Aralıkta Türkçede felsefe okurunu ilgilendiren üç çeviri çıktı: Loris Sturlese'nin Ortaçağ Felsefesi (Kafka Kitap, çev. Halil Özgen Asal), François Caillat'nın Foucault Kendine Karşı (Ayrıntı) ve Zygmunt Bauman'ın Bu Bir Günlük Değildir (Ayrıntı, çev. Didem Kizen).",
+    seoTitle: "Türkçede aralık rafı: Ortaçağ felsefesi, Foucault'nun tanıkları ve Bauman'ın son gözlemleri",
+    metaDescription:
+      "Aralıkta Türkçede felsefe okurunu ilgilendiren üç çeviri çıktı: Loris Sturlese'nin Ortaçağ Felsefesi (Kafka Kitap, çev. Halil Özgen Asal), François…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Boethius%20initial%20consolation%20philosophy.jpg?width=1600",
+    imageCredit: "Boethius, Felsefenin Tesellisi elyazmasından inisyal · Wikimedia Commons",
+    featured: false,
+    sourceName: "Rotka",
+    sourceUrl: "https://rotka.org/haftanin-kitapligi-13-aralik-2026/",
+    publishedAt: "2026-12-17T22:15:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "yeni-kitaplar",
+    tagSlugs: ["yeni-kitap", "ceviri", "ortacag-felsefesi", "islam-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Haftanın Kitaplığı - 13 Aralık 2026", publisher: "Rotka", date: "13 Aralık 2026", url: "https://rotka.org/haftanin-kitapligi-13-aralik-2026/", primary: true },
+      { title: "Zaman, toplum, sanat ve edebiyat üzerine 6 yeni kitap: Bauman, Foucault, şiir ve roman", publisher: "Evrensel", date: "1 Aralık 2026", url: "https://www.evrensel.net/haber/6011969/zaman-toplum-sanat-ve-edebiyat-uzerine-6-yeni-kitap-bauman-foucault-siir-ve-roman" },
+    ],
+    content: `Kasım sonunda [Türkçedeki sonbahar kitaplarını](/haber/dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026) toplarken aralık listelerinin netleşmesini bekleyeceğimizi yazmıştık. Ay ortasında üç çeviri öne çıkıyor.
+
+**Loris Sturlese, *Ortaçağ Felsefesi* (Kafka Kitap, çev. Halil Özgen Asal).** Lecce'deki Salento Üniversitesi'nde uzun yıllar ders vermiş İtalyan ortaçağ felsefesi tarihçisi Loris Sturlese, özellikle Alman dominiken okulu ve Meister Eckhart üzerine çalışmalarıyla tanınır. Bu özlü giriş kitabı, ortaçağı "karanlık çağ" klişesinden ve yalnızca Latince yazan birkaç büyük ilahiyatçıya indirgenen bir dönem olmaktan çıkarıyor. "Son Romalı, ilk skolastik" Boethius'tan Cusanus'un sonsuzluk tasavvuruna uzanan yolculukta Bağdat'taki Beytü'l-Hikme'nin çeviri hareketine, İbn Sina ve İbn Rüşd'ün Latin dünyasındaki sarsıcı etkisine, üniversitelerin doğuşuna ve mistisizme geniş yer veriyor. Ortaçağı Latince, Yunanca, Arapça, Farsça ve İbranice yazan düşünürlerin birbirine bağlandığı bir ağ olarak görmek, [İstanbul Üniversitesi'ndeki Mediaevalia toplantılarının](/haber/istanbul-universitesi-mediaevalia-ortacag-tartismalari-cengiz-cakmak) da önerdiği bakış.
+
+**François Caillat, *Foucault Kendine Karşı* (Ayrıntı).** Fransız belgeselci Caillat'nın, Foucault'yu yakından tanıyan dört kişiyle yaptığı söyleşilerden oluşuyor: tarihçi Arlette Farge, edebiyat eleştirmeni Leo Bersani, sanat tarihçisi Georges Didi-Huberman ve filozof Geoffroy de Lagasnerie. Paul Rabinow'un önsözüyle çıkan kitap, Foucault'nun psikoloji eleştirisini, aktivizmini, tarih anlayışını ve Amerika'daki karşı kültür hareketlerine ilgisini tanıklıklar üzerinden anlatıyor. Başlık, Foucault'nun kendi düşüncesini sürekli sorgulayan, bir kitaptan ötekine kendinden uzaklaşan tavrına gönderme yapıyor.
+
+**Zygmunt Bauman, *Bu Bir Günlük Değildir* (Ayrıntı, çev. Didem Kizen).** "Akışkan modernlik" kavramının sahibi Bauman'ın 2010 sonbaharı ile 2011 ilkbaharı arasında kaydettiği gözlemler. Adı uyardığı gibi kişisel bir günlük değil: gündelik hayatın küçük ayrıntılarından yola çıkarak çağın belirtilerini, henüz görünür olmaya başladıkları anda yakalama denemesi.
+
+Üç kitap birbirinden çok farklı görünse de ortak bir yerde buluşuyor: Hepsi, düşüncenin tarihini kesin kategorilere bölmek yerine, onun geçişlerini, çelişkilerini ve kendine karşı çıkışlarını görmeye davet ediyor.`,
+  },
+  {
+    title: "Amerikan Felsefe Derneği 2026 Ödüllerini Açıkladı: Yapay Zekâ Felsefesi Öne Çıkıyor",
+    slug: "apa-guz-2026-odulleri-yapay-zeka-felsefesi",
+    summary:
+      "Amerikan Felsefe Derneği (APA), Güz 2026 ödüllerini açıkladı. Listenin başında yapay zekâ felsefesine verilen iki AI2050 Ödülü var: William D'Alessandro, yapay zekânın insanlığın geleceği üzerindeki tahakküm gücü üzerine; Anil Seth, yapay bilinç ve biyolojik natüralizm üzerine. Dewey Konferansları'nı bu yıl Eva Kittay, Elliott Sober ve John Martin Fischer verecek.",
+    seoTitle: "Amerikan Felsefe Derneği 2026 Ödüllerini Açıkladı: Yapay Zekâ Felsefesi Öne Çıkıyor",
+    metaDescription:
+      "Amerikan Felsefe Derneği (APA), Güz 2026 ödüllerini açıkladı. Listenin başında yapay zekâ felsefesine verilen iki AI2050 Ödülü var: William D'Alessandro,…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/The%20School%20of%20Athens%20by%20Raffaello%20Sanzio%20da%20Urbino.jpg?width=1600",
+    imageCredit: "Atina Okulu, Raffaello (1509-1511) · Vatikan · Wikimedia Commons",
+    featured: false,
+    sourceName: "Daily Nous",
+    sourceUrl: "https://dailynous.com/2026/12/17/apa-announces-fall-2026-prize-winners/",
+    publishedAt: "2026-12-17T22:10:00.000Z",
+    authorSlug: "haber-merkezi",
+    categorySlug: "oduller",
+    tagSlugs: ["odul", "yapay-zeka", "akademi", "bilinc"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "APA Announces Fall 2026 Prize Winners", publisher: "Daily Nous", date: "17 Aralık 2026", url: "https://dailynous.com/2026/12/17/apa-announces-fall-2026-prize-winners/", primary: true },
+      { title: "APA announces Fall 2026 prize winners", publisher: "American Philosophical Association", date: "17 Aralık 2026", url: "https://www.apaonline.org/news/741021/APA-announces-Fall-2026-prize-winners.htm" },
+    ],
+    content: `APA'nın her yıl ikiye bölünen ödül duyurularının güz bölümü 17 Aralık'ta yayımlandı. Liste, felsefenin bugün nereye baktığının iyi bir göstergesi.
+
+## Yapay zekâ: iktidar ve bilinç
+
+Bu yıl ikinci kez verilen AI2050 Ödülleri, yapay zekâ üzerine seçkin felsefi çalışmaları onurlandırıyor ve her biri 10 bin dolar. Genç araştırmacı ödülü, William & Mary'den **William D'Alessandro**'nun *Philosophical Quarterly*'de yayımlanan "Artificial Power, Domination and Control of Humanity's Future" makalesine verildi. Makalenin başlığı, cumhuriyetçi siyaset felsefesinin temel kavramına, tahakküme, yani başkalarının keyfî iradesine bağımlı olmaya işaret ediyor: Yapay zekâyı denetleyenler, insanlığın geleceği üzerinde böyle bir güç kazanır mı? [Seth Lazar'ın](/haber/seth-lazar-yapay-zeka-devrimini-kim-yonetiyor-demokratik-mi) sorusuyla akraba bir soru.
+
+Kıdemli araştırmacı ödülü ise Sussex Üniversitesi'nden nörobilimci **Anil Seth**'e, *Behavioral and Brain Sciences*'ta yayımlanan "Conscious Artificial Intelligence and Biological Naturalism" makalesi için verildi. Seth, bilincin bilgi işlemeden değil, canlı organizmaların kendini sürdürme süreçlerinden doğduğunu savunuyor; bu görüşe göre yaşamayan bir sistemin bilinçli olması pek olası değil. Bu hafta [Thomas Nagel'in](/haber/thomas-nagel-hakikat-bilimden-ibaret-degil-ifade-ozgurlugu) ve [Meghan Sullivan'ın](/haber/meghan-sullivan-yapay-zeka-bilinc-ahlaki-sorumluluk) sözlerinde yankılanan bir tez.
+
+## Öteki ödüller
+
+Listenin öteki öne çıkan isimleri şöyle: Makale Ödülü, Leeds Üniversitesi'nden Megan Hyska'nın "What Is Social Organizing?" makalesine; üç yılda bir verilen Baumgardt Bursu, Yale'den Paul Franks'e; Joseph B. Gittler Ödülü, Hannover'den Uljana Feest'in psikolojide operasyonalizm üzerine kitabına; Alvin Plantinga Ödülü, Elizabeth Grace Jackson'ın "Faith Is Weakly Positive" makalesine verildi. Felsefe öğretimi için verilen David W. Concepción Ödülü Kathryn Norlock'un, mesleğe hizmet için verilen Philip L. Quinn Ödülü Ann Garry'nin oldu. Latin Amerika düşüncesi deneme ödülünü Tomas de Rezende Rocha, Israel Scheffler Eğitim Felsefesi Ödülü'nü Christopher Martin kazandı.
+
+2027 John Dewey Konferansları'nı Doğu Bölümü'nde Eva Kittay, Orta Bölüm'de Elliott Sober, Pasifik Bölümü'nde John Martin Fischer verecek. Kamusal felsefe makale yarışmasının beş kazananı arasında Simone Weil'in dikkat dağınıklığına karşı düşüncesi ve yapay zekânın insanlığın "bilinmeyen bilinmeyenlerini" açığa çıkarması üzerine yazılar var.
+
+Listede yer alan Lebowitz Ödülü'nü, Felipe De Brigard ve Sarah Robins'e belleğin ayırt ediciliği üzerine verildiğinde [ağustosta duyurmuştuk](/haber/lebowitz-odulu-2026-de-brigard-robins).
+
+## Ne söylüyor?
+
+Listeye bütün olarak bakınca, yapay zekânın artık felsefenin kenarındaki bir uygulama alanı olmadığı görülüyor. İki ana ödülün konusu, yapay zekânın iki temel felsefi sorusu: Kimin elinde ve hangi meşruiyetle bir güç olduğu; ve bir şey hissedip hissetmediği. Ama listenin geri kalanı, felsefenin kendi geleneklerini de sürdürdüğünü gösteriyor: din felsefesi, hukuk felsefesi, eğitim, metafizik ve Amerikan pragmatizmi.`,
+  },
+  {
+    title: "Terence Tao: Yapay zekâ insan merkezli düşünceyi sarsıyor",
+    slug: "terence-tao-bilissel-kopernik-devrimi-yapay-zeka",
+    summary:
+      "Yaşayan en önemli matematikçilerden Terence Tao, yapay zekânın matematikte ve düşüncede yarattığı dönüşümü bir 'bilişsel Kopernik devrimi' olarak tanımladı: Binlerce yıl insan aklını entelektüel evrenin merkezi sandık. Tao'ya göre bu inanç sarsılıyor ve yapay zekâ, insanların henüz adını koymadığı düşünme biçimlerini gösterebilir.",
+    seoTitle: "Terence Tao: Yapay zekâ insan merkezli düşünceyi sarsıyor",
+    metaDescription:
+      "Yaşayan en önemli matematikçilerden Terence Tao, yapay zekânın matematikte ve düşüncede yarattığı dönüşümü bir 'bilişsel Kopernik devrimi' olarak…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Terence%20Tao.jpg?width=1600",
+    imageCredit: "Terence Tao · Wikimedia Commons",
+    featured: false,
+    sourceName: "Business Insider",
+    sourceUrl: "https://www.businessinsider.com/terence-tao-ai-changes-philosophy-humans-2026-12",
+    publishedAt: "2026-12-17T22:00:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "dunya",
+    tagSlugs: ["yapay-zeka", "epistemoloji", "bilim-felsefesi", "mantik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Terence Tao says AI is changing the philosophy of what it means to be human", publisher: "Business Insider", date: "13 Aralık 2026", url: "https://www.businessinsider.com/terence-tao-ai-changes-philosophy-humans-2026-12", primary: true },
+      { title: "We're at the beginning of a cognitive Copernican revolution: Terence Tao", publisher: "OfficeChai", url: "https://officechai.com/ai/were-at-the-beginning-of-a-cognitive-copernican-revolution-where-the-human-intellect-isnt-the-center-of-the-universe-terence-tao/" },
+    ],
+    content: `Kopernik'in 1543'te Dünya'yı evrenin merkezinden çıkarmasından üç yüz yıl sonra Freud, insan narsisizmine indirilen üç büyük darbeden söz etti: Kopernik bizi evrenin merkezinden, Darwin hayvanlar âleminin tepesinden, psikanaliz de kendi zihnimizin efendiliğinden indirmişti. Terence Tao, bu listeye dördüncü bir darbe ekliyor.
+
+Business Insider'ın 13 Aralık'ta yayımladığı habere ve başka yayınların aktardığı söyleşi kesitlerine göre Tao, şöyle diyor: Bir bilişsel Kopernik devriminin başlangıcındayız; binlerce yıl insan aklının entelektüel evrenin merkezi olduğunu düşündük. Fizikçi Brian Greene ile bir söyleşisinde ise yapay zekânın, insanların henüz tanımlamadığı türden entelektüel etkinlikleri açığa çıkarabileceğini öne sürüyor.
+
+## Matematikçinin yeni işi
+
+Tao bu sözleri teoriden değil, kendi çalışmasından söylüyor. Yirmi yaşında doktorasını almış, otuz bir yaşında Fields Madalyası kazanmış bir matematikçi; son yıllarda yapay zekâ araçlarını kendi araştırmasında açıkça kullanan ve bu kullanımı tartışan en görünür isimlerden. [Navier–Stokes tartışmasında](/haber/yapay-zeka-navier-stokes-milyon-dolarlik-problem) ve [Alpöge'nin Riemann ispatı](/haber/levent-alpoge-claude-godel-riemann-hipotezi-matematigin-sinirlari) etrafındaki tartışmada da Tao'nun doğrulama ile kavrayış arasındaki ayrıma dikkat çeken sesi duyulmuştu.
+
+Tao'nun öngörüsüne göre matematikçilerin işi değişecek: Problemleri kendileri çözmenin yanı sıra, makinelerin ürettiği sonuçları anlamak, yorumlamak ve değerlendirmek giderek daha büyük bir yer tutacak. Bu, matematikçiyi bir mucitten bir eleştirmene ya da bir çevirmene dönüştüren bir değişim.
+
+## Merkezden çıkmak, küçülmek mi?
+
+Kopernik benzetmesinin bir inceliği var. Kopernik Dünya'yı merkezden çıkardığında insanlık küçülmedi; tersine, evreni anlama kapasitesi büyüdü. Kepler, Galileo ve Newton bu yeni resim içinde çalıştı. Benzer biçimde, insan aklının entelektüel evrenin tek merkezi olmadığını kabul etmek, onun değersizleştiği anlamına gelmeyebilir. Belki insanın rolü değişir: cevabı bulandan, hangi soruların sorulmaya değer olduğuna karar verene.
+
+Ama benzetmenin bir sınırı da var. Kopernik'in Güneş'i bir şey anlamaya çalışmıyordu; bizim yarattığımız makineler ise, hangi anlamda olursa olsun, bilgi üretiyor. Felsefe açısından asıl soru şu: Bir sonucun doğru olduğunu bilmek ile neden doğru olduğunu anlamak arasındaki mesafe büyüdükçe, "bilmek" ne anlama gelecek? Bu, Kant'ın kendi felsefesine "Kopernikçi devrim" adını verdiğinde sorduğu soruya tuhaf bir biçimde geri dönüyor: Bilginin sınırları, bilen öznenin sınırlarıyla mı belirlenir? Özne artık tek değilse, sınırı kim çizecek?`,
+  },
+  {
+    title: "Alan Lightman: Ölümlü bir dünyada iyi bir hayat yaşamak ne demektir?",
+    slug: "alan-lightman-olumlu-dunyada-iyi-hayat-preparing-for-nothingness",
+    summary:
+      "Fizikçi ve romancı Alan Lightman'ın yedinci romanı Preparing for Nothingness, farklı alanlardan düşünürlerin aynı adı taşıyan bir toplantıda ölümü tartıştığı bir fikir romanı. Lightman, MIT News'e verdiği söyleşide kitabın asıl konusunun ölüm değil, iyi bir hayatın nasıl yaşanacağı olduğunu söylüyor.",
+    seoTitle: "Alan Lightman: Ölümlü bir dünyada iyi bir hayat yaşamak ne demektir?",
+    metaDescription:
+      "Fizikçi ve romancı Alan Lightman'ın yedinci romanı Preparing for Nothingness, farklı alanlardan düşünürlerin aynı adı taşıyan bir toplantıda ölümü…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Alanlightman.jpg?width=1600",
+    imageCredit: "Alan Lightman · Wikimedia Commons",
+    featured: false,
+    sourceName: "MIT News",
+    sourceUrl: "https://news.mit.edu/2026/qa-coping-with-end-of-life-alan-lightman-book-1215",
+    publishedAt: "2026-12-17T21:50:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "gundem",
+    tagSlugs: ["etik", "yeni-kitap", "bilim-felsefesi", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Q&A: Coping with the end of life", publisher: "MIT News", date: "15 Aralık 2026", url: "https://news.mit.edu/2026/qa-coping-with-end-of-life-alan-lightman-book-1215", primary: true },
+      { title: "Preparing for Nothingness", publisher: "WBUR Here & Now", date: "1 Aralık 2026", url: "https://www.wbur.org/hereandnow/2026/12/01/preparing-for-nothingness" },
+    ],
+    content: `Alan Lightman, Caltech'te fizik doktorası yapmış, MIT'de beşerî bilimler alanında uygulama profesörü olarak ders veren nadir yazarlardandır. *Einstein'ın Düşleri* (1992) ile tanındı: Her bölümünde zamanın farklı işlediği bir dünyayı anlatan bu kısa roman, fiziğin bir düşünce deneyini edebiyata dönüştürmüştü. Yedinci romanı *Preparing for Nothingness*, yani "Hiçliğe Hazırlanmak", aynı yöntemi en eski felsefi soruya uyguluyor: ölüm.
+
+Roman, kitapla aynı adı taşıyan bir toplantıda geçiyor. Farklı disiplinlerden düşünürler, iyi bir hayatın ne olduğunu ve ölümden sonra ne olup olmadığını tartışıyor. Bu yapı, Platon'un diyaloglarını hatırlatıyor: Sokrates'in son gününü anlatan *Phaidon*'da da arkadaşlar, ölmek üzere olan bir adamın etrafında ruhun ölümsüzlüğünü tartışır.
+
+## İyi bir hayat
+
+Lightman, MIT News'e verdiği söyleşide kitabın ölümden çok hayat üzerine olduğunu söylüyor: Bu, iyi bir hayatın nasıl yaşanacağı üzerine bir kitap. Ölüm üzerine düşünmekten keyif aldığını, yazdıklarının başkalarına da yardımcı olabileceğini umduğunu ekliyor. Radyo söyleşilerinde ise romandaki tartışmanın önemli bir sonucunun altını çiziyor: İyi bir hayatın büyük bir parçası anlamlı ilişkilerdir.
+
+Bu iki fikir, felsefe tarihinin iki büyük cevabını hatırlatıyor. Epikuros, ölüm korkusunun yersiz olduğunu savunmuştu: Ben varken ölüm yoktur, ölüm varken ben yokum. Ama Lightman'ın sorusu daha derine iniyor: Korktuğumuz şey ölümün acısı değil, benliğin, yani bu benzersiz deneyimler bütününün kaybolmasıdır. Montaigne'in "Felsefe yapmak ölmeyi öğrenmektir" sözü, Cicero'dan aldığı bu düşünceyle, ölüme hazırlanmanın aslında nasıl yaşayacağımızı öğrenmek olduğunu söyler.
+
+## Bilim ve anlam
+
+Lightman'ın konumu ilginçtir. Materyalist bir bilim insanıdır; bilinci beynin fiziksel bir süreci olarak görür ve ölümden sonra bir hayat olduğuna inanmaz. Ama önceki kitaplarında, özellikle *Searching for Stars on an Island in Maine*'de (2018), bilimin açıklayabildikleri ile insanın anlam ihtiyacı arasındaki mesafe üzerine yazmıştı. Bilim bize evrenin nasıl işlediğini söyler; ama bir hayatın neden yaşanmaya değer olduğunu söylemez.
+
+Bu, [Thomas Nagel'in bilimciliğe itirazıyla](/haber/thomas-nagel-hakikat-bilimden-ibaret-degil-ifade-ozgurlugu) aynı hafta yayımlanan bir sorudur. İki düşünür farklı yerlerden gelir: Biri bir fizikçi, öteki bir filozof. Ama ikisi de aynı sınırı işaret eder: Ölçebildiğimiz her şeyi ölçtükten sonra bile, en önemli sorular cevapsız kalabilir. Lightman'ın romanı bu sorulara cevap vermiyor; onları birlikte düşünmenin bir biçimini öneriyor.`,
+  },
+  {
+    title: "Seth Lazar'ın yeni kitabı: Algoritmik kent, iktidar ve adalet",
+    slug: "seth-lazar-algoritmik-kent-iktidar-adalet-kitap",
+    summary:
+      "Oxford University Press'ten çıkan The Algorithmic City: Power, Justice, and AI, Seth Lazar'ın 2023'te Stanford'da verdiği Tanner Konferansları'na dayanıyor. Kitapta Lazar'ın iki uzun denemesine Renée Jorgensen, Marion Fourcade, Joshua Cohen ve Arvind Narayanan'ın eleştirileri ve Lazar'ın cevabı eşlik ediyor.",
+    seoTitle: "Seth Lazar'ın yeni kitabı: Algoritmik kent, iktidar ve adalet",
+    metaDescription:
+      "Oxford University Press'ten çıkan The Algorithmic City: Power, Justice, and AI, Seth Lazar'ın 2023'te Stanford'da verdiği Tanner Konferansları'na…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Panopticon.jpg?width=1600",
+    imageCredit: "Jeremy Bentham'ın Panoptikon planı (1791) · Wikimedia Commons",
+    featured: false,
+    sourceName: "Oxford University Press",
+    sourceUrl: "https://academic.oup.com/book/63611",
+    publishedAt: "2026-12-17T21:45:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "yeni-kitaplar",
+    tagSlugs: ["yeni-kitap", "yapay-zeka", "siyaset-felsefesi", "demokrasi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "The Algorithmic City: Power, Justice, and AI", publisher: "Oxford University Press", url: "https://academic.oup.com/book/63611", primary: true },
+    ],
+    content: `Seth Lazar'ın yapay zekâ ve demokratik meşruiyet üzerine görüşlerini [söyleşisi vesilesiyle](/haber/seth-lazar-yapay-zeka-devrimini-kim-yonetiyor-demokratik-mi) ayrıntılı anlattık. Bu görüşlerin sistemli hâli, Oxford University Press'ten çıkan *The Algorithmic City: Power, Justice, and AI*'da.
+
+Kitap, Lazar'ın 2023'te Stanford'da verdiği "İnsani Değerler Üzerine Tanner Konferansları"na dayanıyor. Tanner Konferansları, yarım asırdır felsefenin en prestijli konferans dizilerinden biri; Rawls, Foucault, Habermas ve Nussbaum bu kürsüden konuşmuştu. Kitabın yapısı da bu geleneği izliyor: Lazar'ın iki uzun denemesinin ardından farklı disiplinlerden dört yorumcu eleştirilerini sunuyor ve kitap Lazar'ın cevabıyla bitiyor. Yorumcular dikkat çekici bir yelpaze oluşturuyor: Filozof Renée Jorgensen, sosyolog Marion Fourcade, siyaset kuramcısı Joshua Cohen ve bilgisayar bilimci Arvind Narayanan.
+
+Kitabın ana tezi, yapay zekâ ve bilgi teknolojilerinin birlikte yaşama biçimimizi kökten değiştirdiği, ama siyaset felsefesinin bu dönüşümü büyük ölçüde görmezden geldiğidir. "Algoritmik şehir", platformların ve yapay zekâ ajanlarının toplumsal ilişkilere aracılık ettiği ağın adı. Lazar'a göre bu aracılar bir yönetim iktidarı kullanıyor ve bu iktidar, devletin iktidarı gibi, gerekçelendirilmek ve meşru usullerle kullanılmak zorunda. Kitap üç soru etrafında dönüyor: Bu iktidar hangi amaçla kullanılmalı (meşru amaç), kim tarafından kullanılmalı (uygun yetki) ve nasıl kullanılmalı (usule ilişkin meşruiyet)?
+
+Kapak görseli olarak seçtiğimiz Panoptikon, Bentham'ın tek bir bekçinin bütün mahkûmları görebileceği hapishane tasarımı. Foucault onu modern disiplin toplumunun simgesi yapmıştı. Lazar'ın algoritmik şehri ondan farklı: Gözetleyen tek bir kule yok; ama görünmeyen bir düzenleyici hâlâ var ve onun hesap vermesini istemek, yeni yüzyılın siyaset felsefesinin işi.`,
+  },
+  {
+    title: "Nigel Warburton'ın 2026'nın en iyi beş felsefe kitabı seçkisi",
+    slug: "nigel-warburton-2026-en-iyi-bes-felsefe-kitabi",
+    summary:
+      "Philosophy Bites'ın kurucusu Nigel Warburton, Five Books için yılın en iyi beş felsefe kitabını seçti. Listenin ortak noktası, akademinin dışındaki okura seslenmesi: soru sormanın gücü, kötülük, tehlikeli sanat, kehanet ve bilinç. Warburton, beş yazardan dördünün kadın olduğunu da vurguluyor.",
+    seoTitle: "Nigel Warburton'ın 2026'nın en iyi beş felsefe kitabı seçkisi",
+    metaDescription:
+      "Philosophy Bites'ın kurucusu Nigel Warburton, Five Books için yılın en iyi beş felsefe kitabını seçti. Listenin ortak noktası, akademinin dışındaki okura…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Gutenberg%20Bible%2C%20Lenox%20Copy%2C%20New%20York%20Public%20Library%2C%202009.%20Pic%2001.jpg?width=1600",
+    imageCredit: "Gutenberg İncili, New York Halk Kütüphanesi · Wikimedia Commons",
+    featured: false,
+    sourceName: "Five Books",
+    sourceUrl: "https://fivebooks.com/best-books/the-best-philosophy-books-of-2026-nigel-warburton/",
+    publishedAt: "2026-12-17T21:40:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "yeni-kitaplar",
+    tagSlugs: ["yeni-kitap", "etik", "estetik", "zihin-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "The Best Philosophy Books of 2026, recommended by Nigel Warburton", publisher: "Five Books", date: "Aralık 2026", url: "https://fivebooks.com/best-books/the-best-philosophy-books-of-2026-nigel-warburton/", primary: true },
+    ],
+    content: `Nigel Warburton, *Philosophy Bites* podcast'iyle milyonlarca dinleyiciye felsefe anlatmış bir yazar ve editör. Five Books sitesi için her yıl yaptığı seçkinin bu yılki ölçütü açık: Genel okura yazılmış, ama felsefi ciddiyetinden ödün vermeyen kitaplar. Warburton söyleşide, listedeki beş kitaptan dördünün kadınlar tarafından yazıldığını ayrıca belirtiyor.
+
+**Lani Watson, *Q: The Hidden Power of Questions in a World That Wants Answers*.** Listenin ilk kitabı soru sormanın felsefesi üzerine. Watson, iyi bir sorunun bir erdem olduğunu, sormayı bilmenin bir epistemik beceri olduğunu savunuyor. Sokrates'ten beri felsefenin kendisini sorular üzerinden tanımladığını düşünürsek, kitabın konusu felsefenin öz-portresi gibi. Cevapların yapay zekâ tarafından saniyeler içinde üretildiği bir çağda, iyi soru sormanın değeri artıyor.
+
+**Susan Neiman, *Call It Evil: Understanding the Trump Era*.** [Kitabı eylül ayında tanıtmıştık](/haber/2025-2026-one-cikan-felsefe-kitaplari-neiman-spiegel-ganeri). Warburton'ın vurgusu önemli: Filozofların yalnızca birbirleriyle konuşmak yerine yaşadıkları dünyanın siyasal ve ahlaki sorunlarına müdahil olması gerektiğini savunuyor. Neiman'ın kitabı bu müdahalenin örneği.
+
+**Daisy Dixon, *Depraved: The Story of Dangerous Art*.** Cambridge'li estetikçi Dixon, ahlaken rahatsız edici sanatın sınırlarını soruyor: Bir eser ahlaken kusurlu olduğu için estetik olarak da kusurlu mudur? Sanatçının hayatı eserini nasıl etkiler? Sansür ne zaman meşrudur? Estetiğin en eski tartışmalarından biri, iptal kültürü çağında yeniden.
+
+**Carissa Véliz, *Prophecy: Prediction, Power, and the Fight for the Future*.** Antik kahinlerden algoritmik tahmine uzanan bu kitabı [daha önce okurlarımıza önermiştik](/haber/2026-felsefe-kitaplari-secki). Véliz'in tezi, bir tahminin yalnızca geleceği betimlemediği, onu biçimlendirdiği; geleceği tahmin etme gücünün bir iktidar biçimi olduğu.
+
+**Michael Pollan, *A World Appears: A Journey into Consciousness*.** Pollan'ın bilinç araştırmalarına yolculuğunu [ayrıntılı ele almıştık](/haber/2025-2026-one-cikan-felsefe-kitaplari-ikinci-bolum). Listenin tek erkek yazarı, bilincin bilimsel kuramlarını genel okura açıyor.
+
+Bir not: Bu, yılın en iyi kitaplarını değerlendiren bir seçki; kitapların hepsi aralık ayında çıkmış yeni yayınlar değil. Ama listeye birlikte bakınca bir eğilim görünüyor: Felsefe 2026'da, soru sormaktan kötülüğe, sanattan bilince, kamusal alanda konuşmayı yeniden öğreniyor.`,
+  },
+  {
+    title: "Kevin Zollman: Sosyal Ağlar İnançlarımızı Nasıl Şekillendiriyor? Bilginin Toplumsal Anatomisi",
+    slug: "kevin-zollman-ag-epistemolojisi-sosyal-aglar-inanclar",
+    summary:
+      "Carnegie Mellon'dan Kevin Zollman, 'ağ epistemolojisi' üzerine bir kitabı bitirmek üzere: Kiminle konuştuğumuz, neye inandığımızı nasıl belirliyor? Zollman'ın yirmi yıl önce bulduğu şaşırtıcı sonuç hâlâ tartışılıyor: Bazen daha az bağlantılı bir topluluk, hakikate daha güvenilir biçimde ulaşır.",
+    seoTitle: "Kevin Zollman: Sosyal Ağlar İnançlarımızı Nasıl Şekillendiriyor? Bilginin Toplumsal Anatomisi",
+    metaDescription:
+      "Carnegie Mellon'dan Kevin Zollman, 'ağ epistemolojisi' üzerine bir kitabı bitirmek üzere: Kiminle konuştuğumuz, neye inandığımızı nasıl belirliyor?…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Social%20Network%20Analysis%20Visualization.png?width=1600",
+    imageCredit: "Sosyal ağ analizi görselleştirmesi · Wikimedia Commons",
+    featured: false,
+    sourceName: "American Philosophical Association Blog (Josey Aron)",
+    sourceUrl: "https://blog.apaonline.org/2026/12/11/apa-member-interview-kevin-zollman/",
+    publishedAt: "2026-12-17T21:30:00.000Z",
+    authorSlug: "haber-merkezi",
+    categorySlug: "gundem",
+    tagSlugs: ["epistemoloji", "bilim-felsefesi", "medya", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "APA Member Interview: Kevin Zollman", publisher: "American Philosophical Association Blog (Josey Aron)", date: "11 Aralık 2026", url: "https://blog.apaonline.org/2026/12/11/apa-member-interview-kevin-zollman/", primary: true },
+    ],
+    content: `Amerikan Felsefe Derneği'nin blogunda 11 Aralık'ta yayımlanan kısa bir söyleşide Kevin Zollman, Carnegie Mellon Üniversitesi'nde Herbert A. Simon Felsefe Profesörü, ne üzerinde çalıştığını tek cümleyle anlatıyor: sosyal ağların inançlarımızı ve bilgimizi nasıl etkilediğini inceleyen ağ epistemolojisi üzerine bir kitap. Kitap felsefeye, ekonomiye, sosyolojiye ve siyaset bilimine dokunuyor ve Zollman'ın doktora tezinde başlattığı, felsefede en çok tanındığı çalışmanın devamı.
+
+## Bilen tek başına değildir
+
+Klasik epistemoloji, Descartes'tan beri, tek başına düşünen bir özneyi resmeder: Ne bilebilirim, neden kuşkulanmalıyım, inancım ne zaman gerekçelidir? Ama gerçek hayatta bildiklerimizin büyük kısmını başkalarından öğreniriz: bir hekimden, bir gazeteden, bir arkadaştan, bir bilimsel makaleden. Son otuz yılda "toplumsal epistemoloji" denen alan, bu bağımlılığı bir kusur olarak değil, bilginin olağan koşulu olarak ele almaya başladı. Ağ epistemolojisi bunun bir adım ötesine geçiyor ve şunu soruyor: Bilgiyi paylaştığımız ağın biçimi, hangi inançlara ulaştığımızı nasıl etkiler?
+
+## Zollman etkisi
+
+Zollman'ı tanınır kılan sonuç, sezgilere ters düşüyor. Bilimsel bir topluluğu, iki farklı tedavi yönteminden hangisinin daha iyi olduğunu deneyerek öğrenmeye çalışan araştırmacılar olarak modelledi. Her araştırmacı kendi deneylerinin ve ağdaki komşularının sonuçlarına göre inancını güncelliyordu. Herkesin herkesle konuştuğu, tam bağlantılı ağlarda topluluk hızlı bir uzlaşmaya varıyordu; ama ilk sonuçlar yanıltıcıysa, herkes birlikte yanlış seçeneğe kilitlenebiliyordu. Daha seyrek bağlantılı ağlarda ise farklı fikirler daha uzun süre yaşıyor, yanlış bir erken uzlaşma daha zor oluşuyor ve topluluk sonunda doğru cevaba daha güvenilir biçimde ulaşıyordu.
+
+Literatürde "Zollman etkisi" diye anılan bu sonuç, bilimde bir tür bilişsel işbölümünün değerini gösterir: Bir topluluk bir süre fikir ayrılığını koruyabildiği için daha iyi bilir. Hız ile güvenilirlik arasında bir takas vardır. Cailin O'Connor ve James Owen Weatherall gibi araştırmacılar sonraki yıllarda bu modelleri yanlış bilginin yayılmasına, sanayi lobilerinin bilimsel tartışmayı nasıl çarpıtabildiğine ve kutuplaşmaya uyguladı.
+
+## Sosyal medya çağında
+
+Bu bulguların bugün yeni bir anlamı var. Sosyal medya, dünya tarihinde hiç olmadığı kadar yoğun bağlantılı bir ağ yarattı; ama bu ağ, aynı zamanda benzer düşüncelerin kendi aralarında yankılandığı kümelere ayrılmış durumda. Bir iddia farklı hesaplardan tekrar tekrar geldiğinde, aslında tek bir kaynaktan çoğalmış olsa bile, bağımsız olarak doğrulanmış izlenimi verir. Ağ epistemolojisi bu tür süreçleri bireysel önyargılara ya da kötü niyetli dezenformasyona indirgemeden anlamaya çalışıyor: Sorun bazen tek tek insanların aklında değil, ağın kendisinin yapısındadır.
+
+## Disiplin sınırlarına karşı
+
+Söyleşide Zollman, felsefenin disiplin sınırlarını katı biçimde çizme eğiliminden yakınıyor: "Bu ampirik bir soru" ya da "bu gerçekten epistemoloji değil" gibi itirazları can sıkıcı buluyor ve felsefeyi dar tanımlamanın modern bir hata olduğunu söylüyor. Felsefenin ilk disiplinlerarası alan olduğunu hatırlatıyor. Söyleşiden küçük bir felsefi hüküm daha: Zollman'a göre Mahkûm İkilemi'nde doğru hamle ihanettir; ikilemi "çözme" girişimlerinin hepsi ya oyunu değiştiriyor ya da karşılıklı işbirliğini elde etmek için özel olarak tanımlanmış bir rasyonellik kavramı kullanıyor.
+
+Ağ epistemolojisinin bize hatırlattığı şey belki şudur: Bir toplum yalnızca birlikte bilmez, birlikte de yanılır. Hiç olmadığı kadar çok bilgiye erişebildiğimiz bir çağda, neyin doğru olduğuna karar vermek kolaylaşmadı. Asıl soru artık yalnızca bireyin ne bildiği değil, birbirimizle nasıl bağlı olduğumuzun neyi bilebileceğimizi nasıl belirlediğidir.`,
+  },
+  {
+    title: "Meghan Sullivan: Yapay Zekâ Bilinçli Olursa Ona Karşı Ahlaki Sorumluluğumuz Doğar mı?",
+    slug: "meghan-sullivan-yapay-zeka-bilinc-ahlaki-sorumluluk",
+    summary:
+      "Notre Dame'dan filozof Meghan Sullivan'a göre yapay zekâ bilinci tartışmasında taraflar çoğu zaman birbirlerinin yanından geçiyor: Şirketler 'bilinç' derken uyaranlara düzenli tepki vermeyi, sıradan insanlar ise bir iç yaşamı, bir ruhu kastediyor. Hangisini kastettiğimiz, ahlaki sonuçları da belirliyor.",
+    seoTitle: "Meghan Sullivan: Yapay Zekâ Bilinçli Olursa Ona Karşı Ahlaki Sorumluluğumuz Doğar mı?",
+    metaDescription:
+      "Notre Dame'dan filozof Meghan Sullivan'a göre yapay zekâ bilinci tartışmasında taraflar çoğu zaman birbirlerinin yanından geçiyor: Şirketler 'bilinç'…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Turing%20Test%20version%203.png?width=1600",
+    imageCredit: "Turing testinin şeması · Wikimedia Commons",
+    featured: false,
+    sourceName: "The Conversation",
+    sourceUrl: "https://theconversation.com/what-does-it-mean-for-ai-to-be-conscious-a-philosopher-who-studies-ai-ethics-explains-294642",
+    publishedAt: "2026-12-17T21:20:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "dunya",
+    tagSlugs: ["yapay-zeka", "zihin-felsefesi", "bilinc", "etik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "What does it mean for AI to be conscious? A philosopher who studies AI ethics explains", publisher: "The Conversation", date: "9 Aralık 2026", url: "https://theconversation.com/what-does-it-mean-for-ai-to-be-conscious-a-philosopher-who-studies-ai-ethics-explains-294642", primary: true },
+    ],
+    content: `Meghan Sullivan, *The Conversation*'da 9 Aralık'ta yayımlanan yazısına bir ev örneğiyle başlıyor: Yaşadığı South Bend kentinin su sisteminde yapay zekâ destekli sensörler var, ama gece ter içinde uyanıp tesisatının bilinçli olup olmadığını düşünmüyor. Soruyu asıl gündeme getiren, insan dili gibi konuşan büyük dil modelleri.
+
+Sullivan, Notre Dame Üniversitesi'nde felsefe profesörü ve onur, bedenlilik, sevgi, aşkınlık ve faillik olmak üzere beş Hristiyan ilkesine dayanan DELTA adlı akademik girişimin yöneticisi. *New York Times*'ın haberine göre bu yıl Anthropic'in din bilginleriyle yaptığı kapalı toplantılara katılanlardan biri.
+
+## Üç "bilinç"
+
+Sullivan'ın ilk katkısı kavramsal bir temizlik. Teknoloji tartışmalarında "bilinç" çoğunlukla iki anlamda kullanılıyor. Birincisi Turing testinin ölçütü: Bir sistemin cevapları bir insanınkinden ayırt edilemiyorsa, iletişimde bir başkasında karşılık verdiğimiz şeye sahiptir. İkincisi, dış uyaranları alıp kendi iç süreçleriyle düzenleyerek yönlendirilmiş bir tepki vermek. Bir sopayla dürtülen salyangoz uzaklaşmaya çalışır; bir taş hiçbir şey yapmaz. Salyangoz, bu anlamda, bilincin bir ön koşuluna sahiptir. Sullivan'a göre şirketlerin modellerinin "bilinci" üzerine tartıştığı şey bu ikinci anlamdır.
+
+Sullivan'ın benimsediği üçüncü anlam ise içselliktir: içeriden hissedilen bir deneyime, kendi olmanın nasıl bir şey olduğuna sahip olmak. Bu, [Thomas Nagel'in yarasa makalesinin](/haber/thomas-nagel-2026-berggruen-odulu-yarasa-bilinc) ve Edith Stein'ın empatiyi ahlaki duyguların temeli sayan fenomenolojisinin anladığı bilinçtir. Sullivan'a göre bu anlam, bugün piyasaya çıkan yapay zekâ ürünlerine uygulanabilir görünmüyor.
+
+## Faydacılık ve ötesi
+
+Bu ayrım neden önemli? Çünkü hangi bilinç kavramını seçtiğimiz, hangi ahlak kuramının sonuçlarını kabul edeceğimizi belirliyor. Faydacılık için ahlaki önemin tek ölçütü haz ve acı duyabilmektir; bir şey acı çekebiliyorsa ona ahlaki ilgi borçluyuz ve eşit ilgi ilkesi gereği acının hangi bedende olduğuna bakmamalıyız. Faydacıların hayvanlara karşı yükümlülüklerimizi sistemli biçimde ilk savunanlar olması rastlantı değildir. Sullivan, bazı faydacıların bu akıl yürütmeyi artık silikon temelli varlıklara genişlettiğini hatırlatıyor.
+
+Ama Sullivan'a göre dünyanın en eski yaşayan gelenekleri ahlaki değeri bilince bağlamaz. Konfüçyüsçülükte temel birim, ailesi, topluluğu ve okuluyla ilişki içindeki kişidir. Budizm için asıl hedef benlik yanılsamasından kurtulmaktır; bilincin kendisi bile bir yanılsama sayılabilir. Yahudi ve Hristiyan geleneklerinde temel olan, Yaratıcı'nın suretinde yaratılmış olmanın verdiği onurdur. Antik Yunan'da ise akıl yürütme ve erdemde gelişme yeteneği.
+
+## Zekâ, ahlak demek değil
+
+Yazının en keskin ayrımı zekâ ile ahlaki değer arasında. Yahudi ve Hristiyan geleneklerinde ahlaki değer zekâya bağlı değildir: Bilişsel engelli bir insanın ya da bir bebeğin değeri, problem çözme yeteneğiyle ölçülmez. Ama ahlaki davranmak için zekâ gerekir. Aristoteles buna *phronesis*, pratik bilgelik der: Hayat deneyimiyle kazanılan, doğru zamanda doğru biçimde karar verebilme yetisi. Sullivan'a göre bu, yapay zekânın yapabildiği bir şey değil.
+
+Örneği çarpıcı: Ahlak felsefesinin bütün klasiklerini ezberlemiş bir profesör, sevgisiz bir eş ya da istismarcı bir ebeveyn olabilir. Etik kuramı hiç okumamış biri ise nezaket, bilgelik ve sevgi gibi erdemler geliştirebilir. Bir yapay zekânın Kant'ı ya da Mill'i kusursuz özetlemesi, onu ahlaki bir özne yapmaz.
+
+## Birbirimizin yanından geçmek
+
+Sullivan'ın sonucu: Bilinç tartışmalarında çoğu zaman birbirimizin yanından geçerek konuşuyoruz. Bu tespit, tartışmayı bitirmiyor, ama doğru yere taşıyor. Bir sistemin bilinçli olup olmadığını sormadan önce, hangi bilinçten söz ettiğimizi ve bir varlığın gerçekten hissettiğine hangi gerekçelerle karar vereceğimizi sormalıyız.
+
+Sullivan'ın yazısı, kendi bakış açısını açıkça bir Hristiyan felsefecinin bakış açısı olarak sunuyor; bu da okura, onun hangi zeminden konuştuğunu bilerek değerlendirme imkânı veriyor. Bugünkü modellerin bilinçli olup olmadığı sorusu ise açık duruyor.`,
+  },
+  {
+    title: "Seth Lazar: Yapay Zekâ Devrimini Kim Yönetiyor? Yapay Zeka Demokratik Mi?",
+    slug: "seth-lazar-yapay-zeka-devrimini-kim-yonetiyor-demokratik-mi",
+    summary:
+      "Kimse yapay zekânın toplumu bu ölçekte dönüştürmesi için oy vermedi. Johns Hopkins'ten siyaset filozofu Seth Lazar'a göre asıl soru makinelerin neler yapabildiği değil, bu dönüşümü yöneten iktidarın meşru olup olmadığı. Lazar, 'iyi sürtünme' ile 'kötü sürtünme'yi ayırıyor ve siyaset felsefesinin bu yeni iktidar biçimini yeterince görmediğini söylüyor.",
+    seoTitle: "Seth Lazar: Yapay Zekâ Devrimini Kim Yönetiyor? Yapay Zeka Demokratik Mi?",
+    metaDescription:
+      "Kimse yapay zekânın toplumu bu ölçekte dönüştürmesi için oy vermedi. Johns Hopkins'ten siyaset filozofu Seth Lazar'a göre asıl soru makinelerin neler…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Presidio-modelo2.JPG?width=1600",
+    imageCredit: "Presidio Modelo, Küba: Bentham'ın Panoptikon tasarımına göre yapılmış hapishane · Wikimedia Commons",
+    featured: false,
+    sourceName: "Conspicuous Cognition",
+    sourceUrl: "https://www.conspicuouscognition.com/p/is-the-ai-revolution-undemocratic",
+    publishedAt: "2026-12-17T21:10:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "cagdas-filozoflar",
+    tagSlugs: ["yapay-zeka", "siyaset-felsefesi", "demokrasi", "teknoloji-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Is the AI Revolution Undemocratic? (with Seth Lazar)", publisher: "Conspicuous Cognition", date: "7 Aralık 2026", url: "https://www.conspicuouscognition.com/p/is-the-ai-revolution-undemocratic", primary: true },
+      { title: "The Algorithmic City: Power, Justice, and AI", publisher: "Oxford University Press", url: "https://academic.oup.com/book/63611" },
+    ],
+    content: `Siyaset felsefesinin en eski sorusu basittir: Bir kişi ya da kurum, başkaları hakkında karar verme yetkisini nereden alır? Platon bunu bilgiye, Hobbes korkuya ve sözleşmeye, Rousseau genel iradeye, Habermas özgür tartışmaya bağladı. Ama hepsi aynı varsayımla çalıştı: Sorgulanacak iktidar, devletin iktidarıdır.
+
+Johns Hopkins Üniversitesi Devlet ve Kamu Politikası Okulu'ndan Seth Lazar, Dan Williams ve Henry Shevlin'in *Conspicuous Cognition* programında 7 Aralık'ta yayımlanan uzun söyleşide bu varsayımın artık yetmediğini savunuyor. Sorusu programın başlığında: Yapay zekâ devrimi demokrasi dışı mı?
+
+## Algoritmik şehir
+
+Lazar'ın anahtar kavramı "algoritmik şehir". Kastettiği akıllı şehir teknolojileri değil; platformların, tavsiye sistemlerinin ve giderek özerkleşen yapay zekâ ajanlarının insanlar arasındaki ilişkilere aracılık ettiği bütün toplumsal ağ. Hangi haberi göreceğimizi, hangi başvurunun öne çıkacağını, hangi seçeneğin makul görüneceğini bu aracılar düzenliyor. Bu bir tür iktidardır: Lazar'ın deyişiyle "aracı iktidar". Kimsenin seçmediği, ama milyonlarca insanın hayatını şekillendiren bir yönetim biçimi.
+
+Lazar'ın iddiası, bu iktidarın kendiliğinden gayrimeşru olmadığı; ama gerekçelendirilmesi ve meşru usullerle kullanılması gerektiğidir. Bir sistemin iyi sonuçlar üretmesi yetmez. Kararın nasıl alındığı, etkilenenlerin söz hakkı olup olmadığı ve itiraz edebilip edemeyecekleri de önemlidir. Hizalama sorunu, yani yapay zekâyı "insan değerleri"yle uyumlu hâle getirme sorunu, bu yüzden yalnızca teknik bir sorun değildir. Hangi insanların değerleri? Bunu kim belirleyecek?
+
+## Sigortadan öğrenilenler
+
+Söyleşinin en somut bölümü, Lazar'ın bir sigorta şirketinde yapay zekâ ajanlarını sigorta taleplerini değerlendirmek için kullanma denemesi üzerine anlattıkları. Lazar, kendi kariyerinin defalarca sigortaya döndüğünü gülerek anlatıyor: tarihsel adaletsizliklerin telafisi üzerine doktora tezi haksız fiil hukukuna, savaş etiği risk etiğine, yapay zekâ çalışmaları da yine sigortaya çıkmış.
+
+Bu deneyimden çıkardığı ders keskin: Kamu sektöründe, sigortacılıkta ve sanayide, yapay zekâ insanlar hakkında karar verdiğinde süreç hep aceleye getirildi, kötü sonuçlandı ve kötü sonuçlar önce en kırılgan olanları vurdu.
+
+## İyi sürtünme, kötü sürtünme
+
+Lazar'ın en ilginç ayrımı, yapay zekânın önündeki engellerle ilgili. Bazı bürokratik engeller gerçekten anlamsızdır; bir yapay zekâ ajanı bir prosedürü birkaç saniyede tamamlayabiliyorsa, o prosedürün gerçekten istediğimiz bir şey olup olmadığını sormalıyız. Ama bazı sürtünmeler koruyucudur: Yeni tedavileri yavaşlatan klinik deney kuralları, sigorta kararlarına itiraz hakkı, kamu kararlarında gerekçe yükümlülüğü. Lazar'ın endişesi, bu "iyi sürtünme"nin zenginlerin ve güçlülerin baskısı altında, verimlilik adına kırılmasıdır.
+
+Bu ayrım, Max Weber'in bürokrasiye ilişkin ikircikli yargısını hatırlatır: Bürokrasi hem modern devletin "demir kafesi"dir hem de keyfî iktidara karşı bir güvencedir. Kural, yavaşlatır; ama herkese aynı kuralı uygular.
+
+## Neden önemli?
+
+Lazar'ın sorusunun gücü, iki yaygın tutumun ikisini de reddetmesinde. Birincisi, yapay zekâyı yalnızca bir araç sayan ve sorunu doğru kullanımla sınırlayan tutum. İkincisi, bütün süreci gayrimeşru sayıp durdurulmasını isteyen tutum. Lazar ikisinin arasında bir yerde duruyor: Algoritmik iktidar artık bir olgudur; mesele onu kim adına, hangi gerekçeyle ve hangi denetim altında kullanacağımızdır.
+
+[Geçen hafta yazdığımız yapay zekâ güvenliği dosyasında](/haber/yapay-zeka-yarisinda-alarm-zilleri-insanlik-kendi-yarattigi-zekanin-gerisinde-mi) şirketlerin, istihbarat servislerinin ve yasa koyucuların bu soruya nasıl farklı cevaplar aradığını anlatmıştık. Lazar'ın katkısı, sorunun adını koymak: Demokrasi yalnızca belirli aralıklarla sandığa gitmek değil, ortak hayatımızı biçimlendiren güçlerin hesap vermesini isteyebilmektir. Lazar'ın bu tartışmayı sistemli biçimde ele aldığı [yeni kitabını ayrıca tanıttık](/haber/seth-lazar-algoritmik-kent-iktidar-adalet-kitap).`,
+  },
+  {
+    title: "Thomas Nagel: Hakikat Bilimden İbaret Değil; İfade Özgürlüğüne Bağlılık Geriliyor",
+    slug: "thomas-nagel-hakikat-bilimden-ibaret-degil-ifade-ozgurlugu",
+    summary:
+      "Berggruen Ödülü'nün bu yılki sahibi, seksen dokuz yaşındaki Thomas Nagel, El País'e verdiği söyleşide iki uyarıda bulundu: Ahlaki, matematiksel ve estetik hakikatler bilimin ölçüsüne indirgenemez; ve insanlar, hoşlanmadıkları görüşleri susturmaya eskisinden daha istekli. İki uyarı aynı felsefenin iki yüzü.",
+    seoTitle: "Thomas Nagel: Hakikat Bilimden İbaret Değil; İfade Özgürlüğüne Bağlılık Geriliyor",
+    metaDescription:
+      "Berggruen Ödülü'nün bu yılki sahibi, seksen dokuz yaşındaki Thomas Nagel, El País'e verdiği söyleşide iki uyarıda bulundu: Ahlaki, matematiksel ve estetik…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Nagel.jpg?width=1600",
+    imageCredit: "Thomas Nagel · Wikimedia Commons",
+    featured: true,
+    sourceName: "El País (Álex Vicente)",
+    sourceUrl: "https://english.elpais.com/culture/2026-12-12/thomas-nagel-philosopher-attachment-to-freedom-of-expression-has-declined.html",
+    publishedAt: "2026-12-17T21:00:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "cagdas-filozoflar",
+    tagSlugs: ["epistemoloji", "zihin-felsefesi", "siyaset-felsefesi", "yapay-zeka"],
+    philosopherSlugs: ["thomas-nagel"],
+    sources: [
+      { title: "Thomas Nagel, philosopher: 'Attachment to freedom of expression has declined'", publisher: "El País (Álex Vicente)", date: "12 Aralık 2026", url: "https://english.elpais.com/culture/2026-12-12/thomas-nagel-philosopher-attachment-to-freedom-of-expression-has-declined.html", primary: true },
+      { title: "What is it like to be Thomas Nagel?", publisher: "Harvard Gazette", date: "Aralık 2026", url: "https://news.harvard.edu/gazette/story/2026/12/what-is-it-like-to-be-thomas-nagel/" },
+    ],
+    content: `Thomas Nagel elli yılı aşkın süredir aynı soruyu farklı kılıklarda soruyor: Dünyayı "hiçbir yerden bakış" denen nesnel bir konumdan görmeye çalışırken, o dünyanın içinde bir yerden bakan varlıklar olduğumuzu nasıl unutmayız? [Berggruen Ödülü'nü aldığında](/haber/thomas-nagel-2026-berggruen-odulu-yarasa-bilinc) bu sorunun yarasa makalesindeki biçimini anlatmıştık. 12 Aralık'ta İspanyol *El País* gazetesine verdiği söyleşi, aynı sorunun bugünün iki tartışmasına, bilimcilik ve ifade özgürlüğü tartışmalarına nasıl uzandığını gösteriyor.
+
+## Tek ölçüt yok
+
+Gazetenin aktardığına göre Nagel'in ilk itirazı bilimciliğe, yani gerçek bilginin ancak bilimsel yöntemle elde edilebileceği inancınadır. Nagel bilimi küçümsemiyor; itirazı, bilimin başarısının bütün hakikat türlerinin ölçüsüne dönüştürülmesine. Fiziksel, psikolojik, ahlaki, matematiksel ve estetik hakikatler, ona göre, birbirine indirgenemez. Bir fizik kuramını deneyle sınarız; bir matematik önermesini ispatla; bir ahlaki yargıyı ise ne deneyle ne ispatla, gerekçelerin tartılmasıyla.
+
+Bu, Nagel'in eski bir tezidir. 1997'de yayımlanan *Son Söz*'de, akıl yürütmenin kendisinin, onu açıklamaya çalışan her psikolojik ya da sosyolojik kuramdan önce geldiğini savunmuştu: "Mantık yalnızca beynimizin bir alışkanlığıdır" diyen kişi bunu söylerken mantığa güvenmek zorundadır. 2012'deki *Zihin ve Evren* ise bilinci, anlamı ve değeri açıklayamayan materyalist bir doğa resminin eksik olduğunu öne sürmüş ve büyük tartışma yaratmıştı.
+
+## Makine ve yarasa
+
+Söyleşide yapay zekâ da konuşuluyor. Nagel bugünkü sistemlerin bilinçli olduğu fikrini reddediyor: Ne kadar etkileyici olursa olsun, bunlar canlıların sinir sistemlerine benzemeyen bir temel üzerinde sembol dizileri üretiyor. Ama yapay bilinci ilke olarak imkânsız saymıyor; bunun için algıya, motivasyona ve arzuya sahip, bir tür yapay yaşam olarak nitelenebilecek çok farklı bir varlığa ihtiyaç olacağını söylüyor.
+
+Bu ayrım, yarasa makalesinin doğrudan devamı. 1974'te Nagel, bir yarasanın sonarla algıladığı dünyayı fiziksel olarak eksiksiz betimlesek bile yarasa olmanın nasıl bir şey olduğunu bilemeyeceğimizi yazmıştı. Bugün sorulan soru tersten aynı soru: Bir makine insan gibi konuşuyorsa, onun "içinden" bir şey olduğunu bize ne söyler? Nagel'in cevabı açık: Dilsel başarı, iç yaşantının kanıtı değildir.
+
+## Susturma isteği
+
+Söyleşinin en çok alıntılanan cümlesi ise ifade özgürlüğü üzerine. Nagel, ifade özgürlüğüne toplumsal bağlılığın gerilediğini, insanların hoşlanmadıkları görüşleri susturmaya daha istekli hâle geldiğini söylüyor. Liberalizmin eşitlikçi damarının da zayıfladığını düşünüyor: ABD'de ekonomik eşitliği bir siyasal ideal olarak geri plana iten süreci Reagan dönemine bağlıyor; Avrupa'da eşitlikçi duyarlılığın sürdüğünü, ama liberteryen hareketlerin güç kazandığını ekliyor.
+
+Nagel'in liberalizmi, devlete karşı korunan bireyin liberalizminden daha geniştir. *Eşitlik ve Taraflılık*'ta (1991) sorduğu soru şuydu: Her insanın eşit ahlaki değere sahip olduğunu kabul eden "kişisel olmayan bakış açısı" ile herkesin kendi hayatına ve sevdiklerine öncelik vermesini meşru kılan "kişisel bakış açısı" aynı siyasal düzende nasıl uzlaştırılır? Cevabı, herkesin kabul edebileceği gerekçelere dayanan kurumlar arayışıydı.
+
+## Çoğulculuk görecilik değildir
+
+İki tema arasındaki bağ ilk bakışta görünmez, ama aynı yerden çıkar. Nagel, farklı bakış açılarının gerçekliğini kabul eder; ama bundan "herkes kendi hakikatinde haklıdır" sonucunu çıkarmaz. Bir başkasının farklı düşünmesi onu haklı kılmaz; ama onun söz hakkını da ortadan kaldırmaz. Nesnel hakikati arayan biri için, karşıt görüşün susturulması bir zafer değil kayıptır: Yanılıyor olabileceğimiz yeri gösterecek tek ses de susturulmuş olur.
+
+Bilimciliğe itirazı da aynı mantığa dayanır. Tek bir ölçütün bütün soruları yönetmesini reddetmek, tek bir görüşün bütün tartışmayı yönetmesini reddetmekle akrabadır. Nagel'in dersi belki şudur: Hakikati ciddiye almak, önce hangi tür bir soruyla karşı karşıya olduğumuzu bilmek ve o soruya o sorunun gerektirdiği gerekçelerle cevap vermektir. Ve bunu yaparken, bizimle aynı fikirde olmayanların konuşmaya devam edebileceği bir dünyayı korumaktır.`,
+  },
+  {
     title: "Felsefe Tarihinde Bugün — 12 Mart: George Berkeley: Var olmak algılanmaktır",
     slug: "felsefe-tarihinde-bugun-12-mart-george-berkeley",
     summary:
@@ -43784,6 +44256,81 @@ Ama tartışma orada kalmadı. **Amartya Sen**, Arrow'un koşullarından bazıla
 
 export const books: SeedBook[] = [
   {
+    title: "The Algorithmic City: Power, Justice, and AI",
+    slug: "lazar-the-algorithmic-city",
+    originalTitle: null,
+    publisher: "Oxford University Press",
+    translator: null,
+    language: "İngilizce",
+    isbn: null,
+    coverImage: null,
+    description: "Seth Lazar'ın Tanner Konferansları'na dayanan kitabı: algoritmik aracıların iktidarı, meşruiyeti ve adalet; Jorgensen, Fourcade, Cohen ve Narayanan'ın yorumlarıyla.",
+    year: 2026,
+    link: "https://academic.oup.com/book/63611",
+    philosopherSlug: null,
+    postSlug: "seth-lazar-algoritmik-kent-iktidar-adalet-kitap",
+  },
+  {
+    title: "Preparing for Nothingness",
+    slug: "lightman-preparing-for-nothingness",
+    originalTitle: null,
+    publisher: "Penguin Random House",
+    translator: null,
+    language: "İngilizce",
+    isbn: null,
+    coverImage: null,
+    description: "Alan Lightman'ın ölüm ve iyi bir hayat üzerine fikir romanı.",
+    year: 2026,
+    link: "https://news.mit.edu/2026/qa-coping-with-end-of-life-alan-lightman-book-1215",
+    philosopherSlug: null,
+    postSlug: "alan-lightman-olumlu-dunyada-iyi-hayat-preparing-for-nothingness",
+  },
+  {
+    title: "Ortaçağ Felsefesi",
+    slug: "sturlese-ortacag-felsefesi",
+    originalTitle: null,
+    publisher: "Kafka Kitap",
+    translator: "Halil Özgen Asal",
+    language: "Türkçe",
+    isbn: null,
+    coverImage: null,
+    description: "Loris Sturlese'den Boethius'tan Cusanus'a, Latince, Arapça, Yunanca, İbranice ve Farsça yazan düşünürleri birlikte okuyan bir ortaçağ felsefesi girişi.",
+    year: 2026,
+    link: "https://rotka.org/haftanin-kitapligi-13-aralik-2026/",
+    philosopherSlug: null,
+    postSlug: "turkce-aralik-2026-felsefe-rafi-sturlese-foucault-bauman",
+  },
+  {
+    title: "Foucault Kendine Karşı",
+    slug: "caillat-foucault-kendine-karsi",
+    originalTitle: "Foucault contre lui-même",
+    publisher: "Ayrıntı Yayınları",
+    translator: null,
+    language: "Türkçe",
+    isbn: null,
+    coverImage: null,
+    description: "François Caillat'nın Farge, Bersani, Didi-Huberman ve Lagasnerie ile Foucault üzerine söyleşileri; Paul Rabinow'un önsözüyle.",
+    year: 2026,
+    link: "https://www.evrensel.net/haber/6011969/zaman-toplum-sanat-ve-edebiyat-uzerine-6-yeni-kitap-bauman-foucault-siir-ve-roman",
+    philosopherSlug: null,
+    postSlug: "turkce-aralik-2026-felsefe-rafi-sturlese-foucault-bauman",
+  },
+  {
+    title: "Bu Bir Günlük Değildir",
+    slug: "bauman-bu-bir-gunluk-degildir",
+    originalTitle: "This Is Not a Diary",
+    publisher: "Ayrıntı Yayınları",
+    translator: "Didem Kizen",
+    language: "Türkçe",
+    isbn: null,
+    coverImage: null,
+    description: "Zygmunt Bauman'ın 2010-2011'de kaydettiği, gündelik hayatın ayrıntılarından çağın belirtilerini okuyan gözlemleri.",
+    year: 2026,
+    link: "https://www.evrensel.net/haber/6011969/zaman-toplum-sanat-ve-edebiyat-uzerine-6-yeni-kitap-bauman-foucault-siir-ve-roman",
+    philosopherSlug: null,
+    postSlug: "turkce-aralik-2026-felsefe-rafi-sturlese-foucault-bauman",
+  },
+  {
     title: "Wittgenstein on Time",
     slug: "beran-wittgenstein-on-time",
     originalTitle: null,
@@ -45098,6 +45645,340 @@ export const books: SeedBook[] = [
  * Tarihi geçmiş etkinlikler silinmez; arayüz onları "geçmiş" olarak listeler.
  */
 export const events: SeedEvent[] = [
+  {
+    title: "PhAI 2027: 7. Yapay Zekâ Felsefesi Konferansı",
+    slug: "phai-2027-oxford",
+    summary:
+      "İki yılda bir yapılan yapay zekâ felsefesi konferansı. 9-11 Eylül 2027, Exeter College, Oxford. Özet başvurusu 15 Şubat 2027'ye kadar.",
+    description: `İki yılda bir yapılan yapay zekâ felsefesi konferansı. 9-11 Eylül 2027, Exeter College, Oxford. Özet başvurusu 15 Şubat 2027'ye kadar.`,
+    kind: "KONFERANS",
+    organizer: "PhAI",
+    speakers: "Herman Cappelen, Tim Crane, John Hawthorne, Helen Nissenbaum, Susanna Schellenberg",
+    topic: "Yapay zekâ felsefesi",
+    format: "FIZIKSEL",
+    startsAt: "2027-09-09T00:00:00.000Z",
+    endsAt: "2027-09-11T00:00:00.000Z",
+    hasTime: false,
+    city: "Oxford",
+    country: "Birleşik Krallık",
+    venue: "Exeter College",
+    cfpDeadline: "2027-02-15T00:00:00.000Z",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:30:00.000Z",
+  },
+  {
+    title: "7. Uluslararası Zihin Felsefesi Konferansı: Yapay Zekâ",
+    slug: "7icph-porto-2027-yapay-zeka",
+    summary:
+      "Büyük dil modelleri, yönelimsellik, anlam, faillik ve bilinç. 8-9 Nisan çevrim içi, 12-14 Nisan Porto. Son başvuru 5 Mart 2027.",
+    description: `Büyük dil modelleri, yönelimsellik, anlam, faillik ve bilinç. 8-9 Nisan çevrim içi, 12-14 Nisan Porto. Son başvuru 5 Mart 2027.`,
+    kind: "KONFERANS",
+    organizer: "7ICPH",
+    speakers: "Ophelia Deroy, Claudia Passos-Ferreira, Megan Peters",
+    topic: "Zihin felsefesi ve yapay zekâ",
+    format: "HIBRIT",
+    startsAt: "2027-04-08T00:00:00.000Z",
+    endsAt: "2027-04-14T00:00:00.000Z",
+    hasTime: false,
+    city: "Porto",
+    country: "Portekiz",
+    cfpDeadline: "2027-03-05T00:00:00.000Z",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:31:00.000Z",
+  },
+  {
+    title: "AI and the Human Mind: Thinking, Judging and Feeling with Machines",
+    slug: "ai-and-the-human-mind-ku-leuven-2027",
+    summary:
+      "KU Leuven ve Toronto Üniversitesi ortaklığında; yapay zekânın düşünme, yargılama ve hissetme yetileri üzerindeki etkisi. 31 Mayıs-1 Haziran 2027. Son başvuru 25 Ocak 2027.",
+    description: `KU Leuven ve Toronto Üniversitesi ortaklığında; yapay zekânın düşünme, yargılama ve hissetme yetileri üzerindeki etkisi. 31 Mayıs-1 Haziran 2027. Son başvuru 25 Ocak 2027.`,
+    kind: "KONFERANS",
+    organizer: "KU Leuven ve Toronto Üniversitesi",
+    topic: "Yapay zekâ, faillik ve epistemik özerklik",
+    format: "FIZIKSEL",
+    startsAt: "2027-05-31T00:00:00.000Z",
+    endsAt: "2027-06-01T00:00:00.000Z",
+    hasTime: false,
+    city: "Leuven",
+    country: "Belçika",
+    cfpDeadline: "2027-01-25T00:00:00.000Z",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:32:00.000Z",
+  },
+  {
+    title: "AI and Philosophy 2027: Philosophers Reflecting on AI",
+    slug: "ai-and-philosophy-2027-new-orleans",
+    summary:
+      "Yapay zekânın felsefi temelleri ve sonuçları üzerine iki günlük konferans. 8-9 Nisan 2027, New Orleans. Son başvuru 12 Ocak 2027.",
+    description: `Yapay zekânın felsefi temelleri ve sonuçları üzerine iki günlük konferans. 8-9 Nisan 2027, New Orleans. Son başvuru 12 Ocak 2027.`,
+    kind: "KONFERANS",
+    organizer: "LSU",
+    topic: "Yapay zekâ felsefesi",
+    format: "FIZIKSEL",
+    startsAt: "2027-04-08T00:00:00.000Z",
+    endsAt: "2027-04-09T00:00:00.000Z",
+    hasTime: false,
+    city: "New Orleans",
+    country: "ABD",
+    cfpDeadline: "2027-01-12T00:00:00.000Z",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:33:00.000Z",
+  },
+  {
+    title: "Àkotà: SOAS Afrika Felsefesinin Gelecekleri Konferansı",
+    slug: "akota-soas-african-philosophy-futures-2027",
+    summary:
+      "Afrika felsefesinin kimliği, yöntemleri ve geleceği. 19-21 Mayıs 2027, SOAS, Londra. Katılım ücretsiz; son başvuru 31 Ocak 2027.",
+    description: `Afrika felsefesinin kimliği, yöntemleri ve geleceği. 19-21 Mayıs 2027, SOAS, Londra. Katılım ücretsiz; son başvuru 31 Ocak 2027.`,
+    kind: "KONFERANS",
+    organizer: "SOAS University of London",
+    topic: "Afrika felsefesi",
+    format: "FIZIKSEL",
+    startsAt: "2027-05-19T00:00:00.000Z",
+    endsAt: "2027-05-21T00:00:00.000Z",
+    hasTime: false,
+    city: "Londra",
+    country: "Birleşik Krallık",
+    venue: "SOAS University of London",
+    fee: "Ücretsiz",
+    cfpDeadline: "2027-01-31T00:00:00.000Z",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:34:00.000Z",
+  },
+  {
+    title: "Asya ve Karşılaştırmalı Felsefe Derneği 59. Konferansı",
+    slug: "sacp-59-seul-2027",
+    summary:
+      "Tema: Metinler ve gelenekler boyunca bedenlenme ve faillik. 4-7 Haziran 2027, Sungkyunkwan Üniversitesi, Seul.",
+    description: `Tema: Metinler ve gelenekler boyunca bedenlenme ve faillik. 4-7 Haziran 2027, Sungkyunkwan Üniversitesi, Seul.`,
+    kind: "KONFERANS",
+    organizer: "Society for Asian and Comparative Philosophy",
+    speakers: "Yong Huang, Elisa Freschi",
+    topic: "Asya ve karşılaştırmalı felsefe",
+    format: "FIZIKSEL",
+    startsAt: "2027-06-04T00:00:00.000Z",
+    endsAt: "2027-06-07T00:00:00.000Z",
+    hasTime: false,
+    city: "Seul",
+    country: "Güney Kore",
+    venue: "Sungkyunkwan Üniversitesi",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:35:00.000Z",
+  },
+  {
+    title: "Uluslararası Çin Felsefesi Derneği 25. Konferansı",
+    slug: "iscp-25-hong-kong-2027",
+    summary:
+      "Tema: Kriz Yüzyılında Çin Felsefesi ve Pratiği. 22-25 Haziran 2027, Hong Kong Çin Üniversitesi.",
+    description: `Tema: Kriz Yüzyılında Çin Felsefesi ve Pratiği. 22-25 Haziran 2027, Hong Kong Çin Üniversitesi.`,
+    kind: "KONFERANS",
+    organizer: "International Society for Chinese Philosophy",
+    topic: "Çin felsefesi",
+    format: "FIZIKSEL",
+    startsAt: "2027-06-22T00:00:00.000Z",
+    endsAt: "2027-06-25T00:00:00.000Z",
+    hasTime: false,
+    city: "Hong Kong",
+    country: "Çin",
+    venue: "The Chinese University of Hong Kong",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:36:00.000Z",
+  },
+  {
+    title: "Cosmopolitanism and Tianxia: Global Political Thought",
+    slug: "cosmopolitanism-tianxia-smolenice-2027",
+    summary:
+      "Kozmopolitlik ve Çin düşüncesindeki Tianxia kavramı üzerine. 23-26 Haziran 2027, Smolenice. Ücretsiz; son başvuru 31 Ocak 2027.",
+    description: `Kozmopolitlik ve Çin düşüncesindeki Tianxia kavramı üzerine. 23-26 Haziran 2027, Smolenice. Ücretsiz; son başvuru 31 Ocak 2027.`,
+    kind: "KONFERANS",
+    organizer: "Slovak Bilimler Akademisi Felsefe Enstitüsü ve Academia Sinica",
+    topic: "Küresel siyasal düşünce",
+    format: "FIZIKSEL",
+    startsAt: "2027-06-23T00:00:00.000Z",
+    endsAt: "2027-06-26T00:00:00.000Z",
+    hasTime: false,
+    city: "Smolenice",
+    country: "Slovakya",
+    fee: "Ücretsiz",
+    cfpDeadline: "2027-01-31T00:00:00.000Z",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:37:00.000Z",
+  },
+  {
+    title: "Avrupa Çin Felsefesi Derneği 6. Konferansı",
+    slug: "eacp-6-poznan-2027",
+    summary:
+      "Çin düşüncesinin tarihsel ve çağdaş yorumları. 1-4 Temmuz 2027, Adam Mickiewicz Üniversitesi, Poznań.",
+    description: `Çin düşüncesinin tarihsel ve çağdaş yorumları. 1-4 Temmuz 2027, Adam Mickiewicz Üniversitesi, Poznań.`,
+    kind: "KONFERANS",
+    organizer: "European Association for Chinese Philosophy",
+    topic: "Çin felsefesi",
+    format: "FIZIKSEL",
+    startsAt: "2027-07-01T00:00:00.000Z",
+    endsAt: "2027-07-04T00:00:00.000Z",
+    hasTime: false,
+    city: "Poznań",
+    country: "Polonya",
+    venue: "Adam Mickiewicz Üniversitesi",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:38:00.000Z",
+  },
+  {
+    title: "BSPS 2027 Yıllık Konferansı",
+    slug: "bsps-2027-sheffield",
+    summary:
+      "İngiliz Bilim Felsefesi Derneği yıllık konferansı. 6-8 Temmuz 2027, Sheffield. Sempozyum önerileri 14 Ocak, bildiriler 11 Şubat 2027'ye kadar.",
+    description: `İngiliz Bilim Felsefesi Derneği yıllık konferansı. 6-8 Temmuz 2027, Sheffield. Sempozyum önerileri 14 Ocak, bildiriler 11 Şubat 2027'ye kadar.`,
+    kind: "KONFERANS",
+    organizer: "British Society for the Philosophy of Science",
+    speakers: "Katherine Brading, Hasok Chang",
+    topic: "Bilim felsefesi",
+    format: "FIZIKSEL",
+    startsAt: "2027-07-06T00:00:00.000Z",
+    endsAt: "2027-07-08T00:00:00.000Z",
+    hasTime: false,
+    city: "Sheffield",
+    country: "Birleşik Krallık",
+    venue: "University of Sheffield",
+    cfpDeadline: "2027-02-11T00:00:00.000Z",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:39:00.000Z",
+  },
+  {
+    title: "EPSA27: Avrupa Bilim Felsefesi Derneği Konferansı",
+    slug: "epsa27-varsova",
+    summary:
+      "Avrupa Bilim Felsefesi Derneği'nin iki yılda bir yapılan konferansı. 20-24 Eylül 2027, Varşova. Son başvuru 28 Şubat 2027.",
+    description: `Avrupa Bilim Felsefesi Derneği'nin iki yılda bir yapılan konferansı. 20-24 Eylül 2027, Varşova. Son başvuru 28 Şubat 2027.`,
+    kind: "KONFERANS",
+    organizer: "European Philosophy of Science Association",
+    topic: "Bilim felsefesi",
+    format: "FIZIKSEL",
+    startsAt: "2027-09-20T00:00:00.000Z",
+    endsAt: "2027-09-24T00:00:00.000Z",
+    hasTime: false,
+    city: "Varşova",
+    country: "Polonya",
+    cfpDeadline: "2027-02-28T00:00:00.000Z",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:40:00.000Z",
+  },
+  {
+    title: "Harvard-MIT Lisansüstü Felsefe Konferansı",
+    slug: "harvard-mit-graduate-conference-2027",
+    summary:
+      "Genel felsefe alanlarında lisansüstü konferans. 11 Nisan 2027, Cambridge. Son başvuru 1 Ocak 2027.",
+    description: `Genel felsefe alanlarında lisansüstü konferans. 11 Nisan 2027, Cambridge. Son başvuru 1 Ocak 2027.`,
+    kind: "KONFERANS",
+    organizer: "Harvard ve MIT felsefe bölümleri",
+    speakers: "Pamela Hieronymi",
+    topic: "Genel felsefe",
+    format: "FIZIKSEL",
+    startsAt: "2027-04-11T00:00:00.000Z",
+    endsAt: "2027-04-11T00:00:00.000Z",
+    hasTime: false,
+    city: "Cambridge (MA)",
+    country: "ABD",
+    venue: "Harvard University",
+    cfpDeadline: "2027-01-01T00:00:00.000Z",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:41:00.000Z",
+  },
+  {
+    title: "29. Rocky Mountain Felsefe Konferansı",
+    slug: "rocky-mountain-philosophy-conference-2027",
+    summary:
+      "Lisansüstü araştırmacılara açık konferans. 2-3 Nisan 2027, Colorado Boulder Üniversitesi. Son başvuru 4 Ocak 2027.",
+    description: `Lisansüstü araştırmacılara açık konferans. 2-3 Nisan 2027, Colorado Boulder Üniversitesi. Son başvuru 4 Ocak 2027.`,
+    kind: "KONFERANS",
+    organizer: "University of Colorado Boulder",
+    speakers: "Alex Worsnip, Heather Douglas",
+    topic: "Genel felsefe",
+    format: "FIZIKSEL",
+    startsAt: "2027-04-02T00:00:00.000Z",
+    endsAt: "2027-04-03T00:00:00.000Z",
+    hasTime: false,
+    city: "Boulder",
+    country: "ABD",
+    venue: "University of Colorado Boulder",
+    cfpDeadline: "2027-01-04T00:00:00.000Z",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:42:00.000Z",
+  },
+  {
+    title: "Din Felsefesinde Biçimsel Yaklaşımlar Çalıştayı",
+    slug: "formal-philosophy-of-religion-byu-2027",
+    summary:
+      "Modal mantık, karar kuramı ve biçimsel epistemoloji ile din felsefesi. 14-15 Haziran 2027, Provo. Son başvuru 15 Şubat 2027.",
+    description: `Modal mantık, karar kuramı ve biçimsel epistemoloji ile din felsefesi. 14-15 Haziran 2027, Provo. Son başvuru 15 Şubat 2027.`,
+    kind: "CALISTAY",
+    organizer: "Brigham Young University",
+    speakers: "Alexander Pruss",
+    topic: "Din felsefesi, biçimsel yöntemler",
+    format: "FIZIKSEL",
+    startsAt: "2027-06-14T00:00:00.000Z",
+    endsAt: "2027-06-15T00:00:00.000Z",
+    hasTime: false,
+    city: "Provo",
+    country: "ABD",
+    venue: "Brigham Young University",
+    cfpDeadline: "2027-02-15T00:00:00.000Z",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:43:00.000Z",
+  },
+  {
+    title: "Birinci Uluslararası Uygulamalı Felsefe Kongresi",
+    slug: "uluslararasi-uygulamali-felsefe-kongresi-istanbul-2027",
+    summary:
+      "Uygulamalı felsefe, epistemoloji, sanat felsefesi, çocuklarla felsefe ve felsefi danışmanlık. 21-22 Nisan 2027, İstanbul ve çevrim içi.",
+    description: `Uygulamalı felsefe, epistemoloji, sanat felsefesi, çocuklarla felsefe ve felsefi danışmanlık. 21-22 Nisan 2027, İstanbul ve çevrim içi.`,
+    kind: "KONFERANS",
+    organizer: "Kongre düzenleme kurulu",
+    topic: "Uygulamalı felsefe",
+    format: "HIBRIT",
+    startsAt: "2027-04-21T00:00:00.000Z",
+    endsAt: "2027-04-22T00:00:00.000Z",
+    hasTime: false,
+    city: "İstanbul",
+    country: "Türkiye",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:44:00.000Z",
+  },
+  {
+    title: "2027 Political Concepts Lisansüstü Konferansı",
+    slug: "political-concepts-new-school-2027",
+    summary:
+      "Siyasal kavramların tarihsel ve ideolojik yüklerini yeniden düşünmek. 12-13 Mart 2027, The New School for Social Research, New York.",
+    description: `Siyasal kavramların tarihsel ve ideolojik yüklerini yeniden düşünmek. 12-13 Mart 2027, The New School for Social Research, New York.`,
+    kind: "KONFERANS",
+    organizer: "The New School for Social Research",
+    topic: "Siyaset felsefesi",
+    format: "FIZIKSEL",
+    startsAt: "2027-03-12T00:00:00.000Z",
+    endsAt: "2027-03-13T00:00:00.000Z",
+    hasTime: false,
+    city: "New York",
+    country: "ABD",
+    venue: "The New School",
+    sourceName: "Düzenleyici duyurusu",
+    featured: false,
+    publishedAt: "2026-12-17T22:45:00.000Z",
+  },
   {
     title: "6. Herakleitos ve İoanna Kuçuradi Felsefe Günleri",
     slug: "herakleitos-ioanna-kucuradi-felsefe-gunleri-efes-selcuk-2026",
