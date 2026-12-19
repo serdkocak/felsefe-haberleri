@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 
 import { ArticleCard } from "@/components/article-card";
 import { AwardsCalendar } from "@/components/awards-calendar";
-import { BookShelf } from "@/components/book-shelf";
+import { BooksHub } from "@/components/books/books-hub";
 import { CategorySidebar } from "@/components/category-sidebar";
 import { Container } from "@/components/container";
 import { Pagination } from "@/components/pagination";
@@ -27,6 +27,15 @@ export async function CategoryView({ slug, currentPage }: { slug: string; curren
 
   if (currentPage > 1 && posts.length === 0) notFound();
 
+  // Felsefe Kitapları: ilk sayfa bir kitap keşif merkezi; sonraki sayfalar haber arşivi.
+  if (isBooks && currentPage === 1) {
+    return (
+      <Container size="wide">
+        <BooksHub books={books} posts={posts} pagination={pagination} categories={categories} />
+      </Container>
+    );
+  }
+
   return (
     <Container size="wide">
       <header className="border-b border-line py-12">
@@ -42,12 +51,6 @@ export async function CategoryView({ slug, currentPage }: { slug: string; curren
           {isAwards && currentPage === 1 && (
             <div className="mb-12">
               <AwardsCalendar />
-            </div>
-          )}
-
-          {isBooks && currentPage === 1 && books.length > 0 && (
-            <div className="mb-12">
-              <BookShelf books={books} />
             </div>
           )}
 

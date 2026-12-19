@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { getAllPhilosopherSlugs, getCategories, getPostFeed } from "@/lib/queries";
+import { getAllBookSlugs, getAllPhilosopherSlugs, getCategories, getPostFeed } from "@/lib/queries";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
@@ -26,10 +26,11 @@ const staticEntries: MetadataRoute.Sitemap = [
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   try {
-    const [posts, philosopherSlugs, categories] = await Promise.all([
+    const [posts, philosopherSlugs, categories, bookSlugs] = await Promise.all([
       getPostFeed(),
       getAllPhilosopherSlugs(),
       getCategories(),
+      getAllBookSlugs(),
     ]);
 
     return [
@@ -43,6 +44,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         url: `${siteUrl}/filozof/${slug}`,
         changeFrequency: "weekly" as const,
         priority: 0.6,
+      })),
+      ...bookSlugs.map((slug) => ({
+        url: `${siteUrl}/kitap/${slug}`,
+        changeFrequency: "monthly" as const,
+        priority: 0.5,
       })),
       ...posts.map((post) => ({
         url: `${siteUrl}/haber/${post.slug}`,

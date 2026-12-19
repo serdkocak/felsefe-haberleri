@@ -136,6 +136,9 @@ const bookSelect = {
   year: true,
   originalYear: true,
   link: true,
+  author: true,
+  bookOfWeek: true,
+  createdAt: true,
   philosopher: { select: { id: true, name: true, slug: true } },
   /** Kitabı duyuran haber: raf görünümünde bağlantı ve ters-kronolojik sıralama için. */
   post: { select: { slug: true, publishedAt: true } },
@@ -395,6 +398,17 @@ async function getBooksRaw(take?: number): Promise<BookSummary[]> {
   });
 }
 export const getBooks = cached("getBooks", getBooksRaw);
+
+async function getBookBySlugRaw(slug: string): Promise<BookSummary | null> {
+  return prisma.book.findUnique({ where: { slug }, select: bookSelect });
+}
+export const getBookBySlug = cached("getBookBySlug", getBookBySlugRaw);
+
+async function getAllBookSlugsRaw(): Promise<string[]> {
+  const rows = await prisma.book.findMany({ select: { slug: true } });
+  return rows.map((row) => row.slug);
+}
+export const getAllBookSlugs = cached("getAllBookSlugs", getAllBookSlugsRaw);
 
 /* ------------------------------------------------------------------ */
 /* Etkinlikler (Konferanslar)                                          */

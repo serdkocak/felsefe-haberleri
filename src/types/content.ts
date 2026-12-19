@@ -88,6 +88,11 @@ export interface BookSummary {
   /** İlk baskı yılı; raf sıralaması bunu, yoksa `year`ı kullanır. */
   originalYear: number | null;
   link: string | null;
+  /** Yazar(lar); boşsa bağlı filozof gösterilir. */
+  author: string | null;
+  /** Kitaplar sayfasında "Haftanın Kitabı" olarak elle seçildi mi? */
+  bookOfWeek: boolean;
+  createdAt: Date;
   philosopher: { id: string; name: string; slug: string } | null;
   /** Kitabı duyuran haber (varsa). */
   post: { slug: string; publishedAt: Date | null } | null;
