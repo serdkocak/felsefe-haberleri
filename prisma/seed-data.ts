@@ -1,3 +1,5 @@
+import { buildFtbCalendarPosts } from "./ftb-calendar";
+
 /**
  * Tohum (seed) verisi — saf veri, Prisma'ya bağımlı değildir.
  *
@@ -3637,7 +3639,7 @@ Kaliforniya'daki Berkeley kenti ve ünlü üniversitesi onun adını taşır; bi
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Fukushima_nuclear_accident",
-    publishedAt: "2027-03-10T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "risk", "teknoloji-felsefesi", "etik"],
@@ -3667,7 +3669,7 @@ Fukuşima, "olasılığı düşük ama sonucu felaket olan" olayların nasıl de
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
-    publishedAt: "2027-03-09T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "medya", "teknoloji-felsefesi"],
@@ -3789,7 +3791,7 @@ On üçüncü yüzyılda Aristoteles'in eserleri, büyük ölçüde Arapça çev
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Michelangelo",
-    publishedAt: "2027-03-05T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "estetik", "ronesans"],
@@ -3911,7 +3913,7 @@ Bu gün, Türkiye'de laiklik tartışmalarının hâlâ dönüp geldiği bir nok
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
-    publishedAt: "2027-03-01T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "siyaset-felsefesi", "demokrasi"],
@@ -3943,7 +3945,7 @@ Felsefi açıdan onun hikâyesi, Tocqueville'in Fransız Devrimi üzerine bir g�
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/March_1st_Movement",
-    publishedAt: "2027-02-28T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "siyaset-felsefesi", "postkolonyalizm"],
@@ -4097,7 +4099,7 @@ Hannah Arendt, *Totalitarizmin Kaynakları*'nın 1958 baskısına eklediği böl
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/L%27Orfeo",
-    publishedAt: "2027-02-23T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "estetik", "antik-felsefe"],
@@ -4219,7 +4221,7 @@ Manifesto, yayımlandığı günlerde Avrupa'yı saran 1848 devrimlerinde nerede
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Manifesto_of_Futurism",
-    publishedAt: "2027-02-19T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "estetik", "teknoloji-felsefesi", "siyaset-felsefesi"],
@@ -4741,7 +4743,7 @@ Friedan sonradan eleştirildi: Analizi yalnızca beyaz, orta sınıf, eğitimli 
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
-    publishedAt: "2027-02-02T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "medya", "teknoloji-felsefesi", "ronesans"],
@@ -4771,7 +4773,7 @@ Osmanlı'da ise Arap harfleriyle Türkçe kitap basımı, İbrahim Müteferrika'
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Ulysses_(novel)",
-    publishedAt: "2027-02-01T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "estetik", "zihin-felsefesi"],
@@ -4801,7 +4803,7 @@ Romanın başında Stephen Dedalus'un söylediği bir cümle sık sık alıntıl
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Oxford_English_Dictionary",
-    publishedAt: "2027-01-31T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "kavram", "epistemoloji"],
@@ -4923,7 +4925,7 @@ Bu kitap, on beş yıl sonra yayımlanacak *Saf Aklın Eleştirisi*'nin ilk adı
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster",
-    publishedAt: "2027-01-27T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "teknoloji-felsefesi", "etik", "risk"],
@@ -4985,7 +4987,7 @@ Anma, bu buyruğun bir parçasıdır. Kampın girişindeki "Çalışmak özgürl
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Edward_Jenner",
-    publishedAt: "2027-01-25T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "etik", "bilim-felsefesi", "risk"],
@@ -5045,7 +5047,7 @@ Woolf ağır depresyon nöbetleri geçirdi ve 1941'de, İkinci Dünya Savaşı'n
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Hadrian",
-    publishedAt: "2027-01-23T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "antik-felsefe", "siyaset-felsefesi"],
@@ -5075,7 +5077,7 @@ Hadrianus'un karanlık yüzü de vardı. Yahudiye'de patlak veren Bar Kohba isya
     featured: false,
     sourceName: "Stanford Encyclopedia of Philosophy",
     sourceUrl: "https://plato.stanford.edu/entries/hilbert-program/",
-    publishedAt: "2027-01-22T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "mantik", "bilim-felsefesi", "epistemoloji"],
@@ -5137,7 +5139,7 @@ Kitabın en kalıcı bölümü, insan zihnini yanıltan dört put üzerinedir. S
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/George_Orwell",
-    publishedAt: "2027-01-20T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "siyaset-felsefesi", "medya", "kavram"],
@@ -5167,7 +5169,7 @@ Orwell tüberkülozdan öldü. Bugün "hakikat sonrası" çağ ve yapay zekânı
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Wannsee_Conference",
-    publishedAt: "2027-01-19T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "etik", "siyaset-felsefesi"],
@@ -5197,7 +5199,7 @@ Bu tez çok eleştirildi; sonraki araştırmalar Eichmann'ın Arendt'in sandığ
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne",
-    publishedAt: "2027-01-18T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "estetik", "fenomenoloji"],
@@ -5257,7 +5259,7 @@ Bu ilke Amerikan Anayasası'nın yazarlarını doğrudan etkiledi; *Federalist Y
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Benjamin_Franklin",
-    publishedAt: "2027-01-16T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "aydinlanma", "etik", "bilim-felsefesi"],
@@ -5289,7 +5291,7 @@ Max Weber, *Protestan Ahlakı ve Kapitalizmin Ruhu*'nda Franklin'in "zaman parad
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Edward_Gibbon",
-    publishedAt: "2027-01-15T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "aydinlanma", "din-felsefesi"],
@@ -5443,7 +5445,7 @@ Thomas Paine ona *İnsan Hakları*'yla cevap verdi ve iki kitap arasındaki tart
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Insulin#History",
-    publishedAt: "2027-01-10T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "etik", "bilim-felsefesi"],
@@ -5535,7 +5537,7 @@ Beauvoir uzun süre Sartre'ın sadık izleyicisi diye okundu. Bugün araştırma
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Stephen_Hawking",
-    publishedAt: "2027-01-07T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "bilim-felsefesi", "din-felsefesi"],
@@ -5595,7 +5597,7 @@ Bu keşfin felsefi önemi iki katmanlıdır. Birincisi kozmolojiktir: Eğer Jüp
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Joan_of_Arc",
-    publishedAt: "2027-01-05T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "ortacag-felsefesi", "din-felsefesi", "toplumsal-cinsiyet"],
@@ -5655,7 +5657,7 @@ Eco 1995'te yazdığı "Ur-Faşizm" denemesinde faşizmin on dört özelliğini 
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Louis_Braille",
-    publishedAt: "2027-01-03T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "etik", "epistemoloji"],
@@ -5715,7 +5717,7 @@ Atın hikâyesi doğru olsun ya da olmasın, kalıcı oldu, çünkü bir ironi t
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Three_Laws_of_Robotics",
-    publishedAt: "2027-01-01T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "yapay-zeka", "etik", "teknoloji-felsefesi"],
@@ -5805,7 +5807,7 @@ Onun çevresindeki bilginler İncil'i ilk kez bütünüyle İngilizceye çevirdi
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Treaty_on_the_Creation_of_the_USSR",
-    publishedAt: "2026-12-29T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "marksizm", "siyaset-felsefesi"],
@@ -5865,7 +5867,7 @@ T. S. Eliot'ın *Katedralde Cinayet*'i (1935) bu hikâyeyi bir vicdan sorusuna d
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/John_von_Neumann",
-    publishedAt: "2026-12-27T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "mantik", "yapay-zeka", "sinema"],
@@ -5895,7 +5897,7 @@ Sekiz yıl önce aynı gün, 1895'te Paris'teki Grand Café'nin bodrumunda Augus
     featured: false,
     sourceName: "Stanford Encyclopedia of Philosophy",
     sourceUrl: "https://plato.stanford.edu/entries/kepler/",
-    publishedAt: "2026-12-26T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "bilim-felsefesi", "din-felsefesi"],
@@ -5925,7 +5927,7 @@ Aynı gün, 1831'de Plymouth'tan ayrılan HMS Beagle'da yirmi iki yaşında bir 
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Charles_Babbage",
-    publishedAt: "2026-12-25T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "yapay-zeka", "teknoloji-felsefesi", "mantik"],
@@ -5955,7 +5957,7 @@ Babbage 1871'de öldüğünde projeleri yarım kalmıştı. 1991'de Londra Bilim
     featured: false,
     sourceName: "Stanford Encyclopedia of Philosophy",
     sourceUrl: "https://plato.stanford.edu/entries/newton/",
-    publishedAt: "2026-12-24T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "bilim-felsefesi", "din-felsefesi", "aydinlanma"],
@@ -6015,7 +6017,7 @@ Bugün iklim krizi tartışmalarında, Dünya'yı tek ve kırılgan bir bütün 
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion",
-    publishedAt: "2026-12-22T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "kavram", "ceviri", "epistemoloji"],
@@ -6045,7 +6047,7 @@ Champollion 1832'de, kırk bir yaşında öldü. Okuyabildiği metinler sayesind
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
-    publishedAt: "2026-12-21T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "mantik", "epistemoloji", "bilim-felsefesi"],
@@ -6077,7 +6079,7 @@ Ramanujan İngiltere'nin iklimi ve savaş yıllarının kıtlığı içinde hast
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Giovanni_Boccaccio",
-    publishedAt: "2026-12-20T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "ronesans", "estetik", "etik"],
@@ -6109,7 +6111,7 @@ Kış gündönümüne yakın bir günde ölmesi rastlantıdır, ama uygun bir ra
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/Carl_Sagan",
-    publishedAt: "2026-12-19T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "bilim-felsefesi", "epistemoloji"],
@@ -6139,7 +6141,7 @@ Sagan'ın Pascal'a yakın bir duyarlılığı vardı: sonsuz uzayların sessizli
     featured: false,
     sourceName: "Wikipedia",
     sourceUrl: "https://en.wikipedia.org/wiki/A_Christmas_Carol",
-    publishedAt: "2026-12-18T23:30:00.000Z",
+    publishedAt: null, // Taslağa alındı (19 Aralık 2026): bu gün için editoryal takvimde daha güçlü kayıt var (ftb-calendar.ts).
     authorSlug: "kultur-servisi",
     categorySlug: "felsefe-tarihinde-bugun",
     tagSlugs: ["tarih", "etik", "siyaset-felsefesi"],
@@ -48463,3 +48465,7 @@ Her yıl farklı bir üniversitede toplanması, alanın taşra üniversitelerind
     publishedAt: "2026-08-21T03:30:00.000Z",
   },
 ];
+
+// "Felsefe Tarihinde Bugün" editoryal takvimi (ay-gün esaslı; bkz. ftb-calendar.ts).
+// Elle yazılmış ve yayın tarihi olan bir haberi bulunan günler atlanır.
+posts.push(...buildFtbCalendarPosts(posts));
