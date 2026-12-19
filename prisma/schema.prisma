@@ -148,6 +148,10 @@ model Book {
   originalYear  Int?
   /// Yayıncı sayfası ya da kaynak bağlantısı.
   link          String?
+  /// Yazar(lar). Boşsa bağlı filozofun adı gösterilir.
+  author        String?
+  /// "Haftanın Kitabı" olarak elle seçildi mi? (Kitaplar sayfasının üst alanı.)
+  bookOfWeek    Boolean   @default(false)
   createdAt     DateTime  @default(now())
   updatedAt     DateTime  @updatedAt
 

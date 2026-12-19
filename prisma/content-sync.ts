@@ -301,6 +301,9 @@ async function main() {
 
     const data = {
       ...rest,
+      // Tohumdan çıkarılan alanlar veritabanında eski değerinde kalmasın.
+      author: rest.author ?? null,
+      bookOfWeek: rest.bookOfWeek ?? false,
       philosopher: philosopherSlug ? { connect: { slug: philosopherSlug } } : undefined,
       post: postSlug ? { connect: { slug: postSlug } } : undefined,
     };

@@ -121,6 +121,10 @@ export type SeedBook = {
   /** İlk baskı yılı (çeviri/yeni baskılarda). Boşsa `year` esas alınır. */
   originalYear?: number | null;
   link: string | null;
+  /** Yazar(lar). Boşsa bağlı filozofun adı gösterilir; bilinmiyorsa yazmayın. */
+  author?: string | null;
+  /** Kitaplar sayfasında "Haftanın Kitabı" olarak göster. Aynı anda tek kayıtta true olmalı. */
+  bookOfWeek?: boolean;
   philosopherSlug: string | null;
   /** Kitabı duyuran haberin slug'ı (varsa). */
   postSlug: string | null;
@@ -44258,6 +44262,7 @@ export const books: SeedBook[] = [
   {
     title: "The Algorithmic City: Power, Justice, and AI",
     slug: "lazar-the-algorithmic-city",
+    author: "Seth Lazar",
     originalTitle: null,
     publisher: "Oxford University Press",
     translator: null,
@@ -44273,6 +44278,7 @@ export const books: SeedBook[] = [
   {
     title: "Preparing for Nothingness",
     slug: "lightman-preparing-for-nothingness",
+    author: "Alan Lightman",
     originalTitle: null,
     publisher: "Penguin Random House",
     translator: null,
@@ -44288,6 +44294,7 @@ export const books: SeedBook[] = [
   {
     title: "Ortaçağ Felsefesi",
     slug: "sturlese-ortacag-felsefesi",
+    author: "Loris Sturlese",
     originalTitle: null,
     publisher: "Kafka Kitap",
     translator: "Halil Özgen Asal",
@@ -44303,6 +44310,7 @@ export const books: SeedBook[] = [
   {
     title: "Foucault Kendine Karşı",
     slug: "caillat-foucault-kendine-karsi",
+    author: "François Caillat",
     originalTitle: "Foucault contre lui-même",
     publisher: "Ayrıntı Yayınları",
     translator: null,
@@ -44318,6 +44326,7 @@ export const books: SeedBook[] = [
   {
     title: "Bu Bir Günlük Değildir",
     slug: "bauman-bu-bir-gunluk-degildir",
+    author: "Zygmunt Bauman",
     originalTitle: "This Is Not a Diary",
     publisher: "Ayrıntı Yayınları",
     translator: "Didem Kizen",
@@ -44333,6 +44342,7 @@ export const books: SeedBook[] = [
   {
     title: "Wittgenstein on Time",
     slug: "beran-wittgenstein-on-time",
+    author: "Ondřej Beran",
     originalTitle: null,
     publisher: "Cambridge University Press",
     translator: null,
@@ -44348,6 +44358,7 @@ export const books: SeedBook[] = [
   {
     title: "Artificial Minds",
     slug: "muller-lohr-artificial-minds",
+    author: "Vincent C. Müller ve Guido Löhr",
     originalTitle: null,
     publisher: "Cambridge University Press",
     translator: null,
@@ -44363,6 +44374,7 @@ export const books: SeedBook[] = [
   {
     title: "Human Creativity and Artificial Creation",
     slug: "brainard-human-creativity-artificial-creation",
+    author: "Lindsay Brainard",
     originalTitle: null,
     publisher: "Cambridge University Press",
     translator: null,
@@ -44378,6 +44390,7 @@ export const books: SeedBook[] = [
   {
     title: "Judgment Aggregation",
     slug: "dietrich-list-judgment-aggregation",
+    author: "Franz Dietrich ve Christian List",
     originalTitle: null,
     publisher: "Cambridge University Press",
     translator: null,
