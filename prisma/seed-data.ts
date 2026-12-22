@@ -268,6 +268,44 @@ export const authors: SeedAuthor[] = [
  */
 export const philosophers: SeedPhilosopher[] = [
   {
+    name: "Nick Bostrom",
+    slug: "nick-bostrom",
+    headline: "Yapay zekâ riski ve dijital zihinler — Süper Zekâ'nın yazarı",
+    bio: "İsveç doğumlu filozof. Oxford'daki İnsanlığın Geleceği Enstitüsü'nün kurucu direktörü; varoluşsal risk, süper zekâ, simülasyon argümanı ve dijital zihinlerin ahlaki statüsü üzerine çalışmalarıyla tanınıyor.",
+    avatar: null,
+    country: "İsveç",
+    birthYear: 1973,
+    affiliation: null,
+    website: "https://nickbostrom.com",
+    featured: false,
+    listed: true,
+    birthDate: "1973",
+    alive: true,
+    period: "Çağdaş",
+    areas: "Yapay zekâ felsefesi, Etik, Epistemoloji, Varoluşsal risk",
+    majorWorks: "Anthropic Bias (2002)\nSuperintelligence (2014)\nDeep Utopia (2024)",
+    keyConcepts: "Süper zekâ, Varoluşsal risk, Simülasyon argümanı, Dijital zihinler",
+  },
+  {
+    name: "Julian Baggini",
+    slug: "julian-baggini",
+    headline: "Kamusal felsefeci ve yazar — The Philosophers' Magazine'in kurucularından",
+    bio: "İngiliz filozof ve yazar. Ateizm, kişisel kimlik, karşılaştırmalı felsefe ve gündelik ahlak üzerine geniş okur kitlesine ulaşan kitaplarıyla tanınıyor; din ile inançsızlık arasındaki diyaloğu savunuyor.",
+    avatar: null,
+    country: "Birleşik Krallık",
+    birthYear: 1968,
+    affiliation: null,
+    website: "https://www.julianbaggini.com",
+    featured: false,
+    listed: true,
+    birthDate: "1968",
+    alive: true,
+    period: "Çağdaş",
+    areas: "Kamusal felsefe, Din felsefesi, Ahlak felsefesi, Karşılaştırmalı felsefe",
+    majorWorks: "Atheism: A Very Short Introduction (2003)\nThe Pig That Wants to Be Eaten (2005)\nThe Ego Trick (2011)\nHow the World Thinks (2018)",
+    keyConcepts: "Seküler ahlak, Kişisel kimlik, Küresel felsefe",
+  },
+  {
     name: "Souleymane Bachir Diagne",
     slug: "souleymane-bachir-diagne",
     headline: "Senegalli filozof (d. 1955)",
@@ -3121,6 +3159,326 @@ export const philosophers: SeedPhilosopher[] = [
 /* ------------------------------------------------------------------ */
 
 export const posts: SeedPost[] = [
+  {
+    title: "Sanders Vakfı'ndan bir ilk: Yapay zekâ destekli makalelere ayrı zihin felsefesi ödülü",
+    slug: "sanders-vakfi-yapay-zeka-destekli-zihin-felsefesi-odulu-2027",
+    summary:
+      "Marc Sanders Vakfı 2027'de iki zihin felsefesi ödülü verecek: geleneksel ödül ve yapay zekâ desteğine izin verilen, bir kereye mahsus deneme ödülü. Son başvuru Şubat sonu; ödüller 5 bin dolardan 20 bin dolara yükseldi, kazanan makaleler Analytic Philosophy'de açık erişimle yayımlanacak.",
+    seoTitle: "Sanders Vakfı'ndan bir ilk: Yapay zekâ destekli makalelere ayrı zihin felsefesi ödülü",
+    metaDescription:
+      "Marc Sanders Vakfı 2027'de iki zihin felsefesi ödülü verecek: geleneksel ödül ve yapay zekâ desteğine izin verilen, bir kereye mahsus deneme ödülü. Son…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Writing%20with%20a%20fountain%20pen%20%28Unsplash%29.jpg?width=1600",
+    imageCredit: "Dolma kalemle yazı · Wikimedia Commons (Unsplash)",
+    featured: false,
+    sourceName: "Daily Nous (Justin Weinberg)",
+    sourceUrl: "https://dailynous.com/2026/12/04/sanders-foundation-adds-new-prize-for-2027/",
+    publishedAt: "2026-12-22T06:20:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "oduller",
+    tagSlugs: ["odul", "yapay-zeka", "zihin-felsefesi", "akademi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Sanders Foundation Adds New Prize for 2027", publisher: "Daily Nous (Justin Weinberg)", date: "4 Aralık 2026", url: "https://dailynous.com/2026/12/04/sanders-foundation-adds-new-prize-for-2027/", primary: true },
+      { title: "Sanders Prize in Philosophy of Mind (AI/LLM Assisted)", publisher: "The Marc Sanders Foundation", url: "https://marcsandersfoundation.org/philosophy-of-mind/pom-llm/" },
+    ],
+    content: `Felsefe ödülleriyle tanınan Marc Sanders Vakfı, 2027 için alışılmadık bir deneye girişiyor. Vakfın zihin felsefesi alanındaki makale yarışması bu yıl ikiye ayrılıyor: Bir yanda yapay zekâ yardımına izin verilmeyen geleneksel ödül, öte yanda "pilot, bir kereye mahsus" olarak tanımlanan *Sanders Zihin Felsefesi Ödülü (Yapay Zekâ/BDM Destekli)*.
+
+## Kurallar
+
+Daily Nous'un 4 Aralık'ta duyurduğu ayrıntılara göre yeni ödülde yapay zekâ kullanımına "izin veriliyor, ama zorunlu değil". Başvurular, yazarın kimliğini olduğu kadar büyük dil modellerinden alınan yardımı ya da kullanılan modeli ele verebilecek ifade ve göndermelerden arındırılmış olarak gönderilecek. Vakfın tanımına göre izin verilen destek, makalede kullanılan herhangi bir argümanın, ayrımın, itirazın ya da kanıtın üretilmesine katkıyı ve cümle ile paragrafların yazımına ve kurgusuna, yazım hatası, dil bilgisi ve kaynak biçimlendirmesinin ötesinde esaslı katkıyı kapsıyor. Yazarlardan, yapay zekâ kullanımını ve istem geçmişini eksiksiz beyan etmeleri bekleniyor.
+
+İki yarışmayı da Austin'deki Texas Üniversitesi'nden David Sosa yürütüyor ve ikisinin son başvuru tarihi aynı: Şubat sonu. Kazanan makaleler *Analytic Philosophy* dergisinde açık erişimle yayımlanacak. Vakıf ayrıca 2027'de ödül tutarlarının olağan 5 bin dolardan 20 bin dolara çıkarıldığını açıkladı.
+
+## Bir karşılaştırma deneyi
+
+Daily Nous'un yorumuyla, deneyin amaçlarından biri bugünün filozoflarının bugünün yapay zekâsıyla birlikte ürettiği felsefi çalışmayı, bu tür bir teknolojik destek almadan çalışan filozofların işiyle karşılaştırmak. Kör hakemlik koşullarında iki yarışmanın sonuçları yan yana konduğunda, yapay zekânın felsefi yazıya gerçekte ne kattığı sorusuna ilk kez kontrollü bir yanıt aranmış olacak.
+
+Bu deney, felsefe dünyasında son aylarda süren tartışmanın doğal bir devamı. [Bir yapay zekâ ajanının bir felsefe yarışmasına katılma girişimi](/haber/yapay-zeka-ajani-clips-felsefe-yarismasi-insan-vasi) yazarlık ve sorumluluk sorularını gündeme getirmişti; *Philosophers' Imprint* ise kısa süre önce [yapay zekâ kullanımını beyana bağlayan ve hakemlere yasaklayan yönergeler](/haber/philosophers-imprint-yapay-zeka-etik-yonergeleri-yazar-hakem) yayımladı. Sanders Vakfı'nın tercihi farklı: yasaklamak ya da sınırlamak yerine, açık ve dürüst bir beyan koşuluyla denemek ve sonucu görmek.
+
+Konunun zihin felsefesinde denenmesi de ayrıca anlamlı. Bilinç, düşünme ve anlamanın ne olduğunu soran bir alanda, makinelerle birlikte yazılmış makalelerin bu soruları ne kadar ileri taşıyabildiği, yarışmanın kendisinden daha ilginç bir veri olabilir. Vakfın din felsefesi ödülünün son başvuru tarihi ise, [daha önce duyurduğumuz gibi](/haber/felsefe-yarisma-odul-takvimi-sanders-din-felsefesi-lebowitz-2027), 31 Ocak 2027.`,
+  },
+  {
+    title: "Julian Baggini \"Unbelievable?\" sahnesinde: Yapay zekâ Tanrı'nın yerini alabilir mi?",
+    slug: "julian-baggini-unbelievable-bilim-din-yapay-zeka-tanri",
+    summary:
+      "Ateist filozof Julian Baggini, Unbelievable? programının Aylesbury'de canlı seyirci önünde kaydedilen özel bölümünde bilim, din, yapay zekâ ve uzayan ömrü tartıştı. Panelin soruları: Bilim dini gereksiz kılacak mı, yapay zekâ Tanrı'nın yerini alabilir mi, uzun yaşam inancı nasıl etkiler?",
+    seoTitle: "Julian Baggini \"Unbelievable?\" sahnesinde: Yapay zekâ Tanrı'nın yerini alabilir mi?",
+    metaDescription:
+      "Ateist filozof Julian Baggini, Unbelievable? programının Aylesbury'de canlı seyirci önünde kaydedilen özel bölümünde bilim, din, yapay zekâ ve uzayan ömrü…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Julian%20Baggini-1.jpg?width=1600",
+    imageCredit: "Julian Baggini · Wikimedia Commons (CC BY-SA 4.0)",
+    featured: false,
+    sourceName: "Premier Unbelievable?",
+    sourceUrl: "https://www.premierunbelievable.com/unbelievable/will-science-make-religion-obsolete-julian-baggini-sam-mckee-paul-ewart-and-alex-carter/22718.article",
+    publishedAt: "2026-12-22T06:10:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "cagdas-filozoflar",
+    tagSlugs: ["din-felsefesi", "yapay-zeka", "bilim-felsefesi", "soylesi"],
+    philosopherSlugs: ["julian-baggini"],
+    sources: [
+      { title: "Will Science Make Religion Obsolete? Julian Baggini, Sam McKee, Paul Ewart & Alex Carter", publisher: "Premier Unbelievable?", date: "16 Aralık 2026", url: "https://www.premierunbelievable.com/unbelievable/will-science-make-religion-obsolete-julian-baggini-sam-mckee-paul-ewart-and-alex-carter/22718.article", primary: true },
+    ],
+    content: `Britanya'nın en tanınmış kamusal filozoflarından Julian Baggini, din ile inançsızlık arasındaki tartışmaları yıllardır karşı tarafla aynı masaya oturarak yürütüyor. Hristiyan medya kuruluşu Premier'in uzun soluklu tartışma programı *Unbelievable?*, 16 Aralık'ta yayımladığı özel bölümde Baggini'yi yeniden konuk etti. "Bilim dini gereksiz kılacak mı?" başlıklı bölüm, İngiltere'nin Aylesbury kentinde canlı seyirci önünde kaydedildi.
+
+## Masada kimler vardı?
+
+Programın tanıtımına göre sunuculuğu Dr. John Nelson'ın üstlendiği panelde Baggini'nin yanında Hristiyan fizikçi Prof. Paul Ewart, Cambridge'den filozof Dr. Alex Carter ve bilim insanı Sam McKee yer aldı. Tartışmanın dört sorusu vardı: Dinin geleceği ne olacak? Yapay zekâ Tanrı'nın yerini alabilir mi? Uzayan ömür inanç için ne anlama gelir? Dini deneyim, kendimizin ötesindeki bir şeyin gerçek kanıtı sayılabilir mi? Tanıtım metni, keskin anlaşmazlıkların yanında beklenmedik ortak zeminlerden ve seyirci sorularından da söz ediyor.
+
+## Tanrı'nın yerine bir makine mi?
+
+"Yapay zekâ Tanrı'nın yerini alabilir mi?" sorusu ilk bakışta bir gazete manşeti gibi görünse de, felsefi açıdan ciddi bir soruyu saklıyor. Din, insanlık tarihinde yalnızca bir evren açıklaması sunmadı; aynı zamanda bir ahlak kaynağı, bir teselli, bir topluluk ve sorulara yanıt veren bir otorite oldu. Bugün milyonlarca insan sorularını, kaygılarını, hatta ahlaki ikilemlerini her saat ulaşılabilen ve her konuda konuşabilen sohbet robotlarına götürüyor. Soru şu: Bu, dinin işlevlerinden bazılarının makinelere devredilmesi mi, yoksa yalnızca bilgiye erişimin yeni bir biçimi mi?
+
+Baggini'nin ateizmi, yeni ateistlerin saldırgan tonundan ayrılmasıyla bilinir. 2003'te yayımlanan *Atheism: A Very Short Introduction*'dan bu yana savunduğu çizgi, Tanrı'ya inanmamanın, anlamı, ahlakı ve topluluğu reddetmek anlamına gelmediği; bunların dinden bağımsız olarak da temellendirilebileceği yönünde. Bu çizgi, yapay zekâ sorusuna da ilginç bir açıdan bakmayı sağlıyor: Eğer dinin değeri yalnızca yanıt vermekte değil, insanları ortak bir hayat biçiminde bir araya getirmekteyse, ne kadar bilgili olursa olsun bir makine bu boşluğu doldurabilir mi?
+
+## Uzayan ömür ve sonluluk
+
+Panelin üçüncü sorusu da aynı derinlikte. Dinlerin büyük kısmı, insan hayatının sonluluğuyla, ölümle yüzleşmenin bir yolu olarak da anlaşılabilir. Tıbbın ve genetiğin ömrü belirgin biçimde uzatma vaadi, bu yüzleşmeyi ertelemek mi, yoksa ortadan kaldırmak mı demek? Ölümün uzaklaştığı bir dünyada ahiret vaadi gücünü kaybeder mi, yoksa sonsuza dek ertelenen bir sonun anlamı daha da yakıcı bir soruya mı dönüşür?
+
+*Unbelievable?*'ın uzun yıllardır sürdürdüğü bu tür karşılaşmalar, farklı inançlardan insanların birbirini ikna etmeye çalışmadan dinleyebildiği ender kamusal alanlardan biri. Baggini'nin katıldığı panel de, yapay zekâ çağında din sorusunun yalnızca "Tanrı var mı?" sorusu olmadığını; insanın anlam, ahlak ve topluluk ihtiyacının hangi kaynaklardan beslenebileceği sorusu olduğunu hatırlatıyor.`,
+  },
+  {
+    title: "Nick Bostrom: \"İnsanlık hiç gerçekliğin en zeki varlığı mıydı?\"",
+    slug: "nick-bostrom-closer-to-truth-super-zeka-dijital-zihinler",
+    summary:
+      "Super Zekâ'nın yazarı Nick Bostrom, Closer To Truth'a verdiği söyleşide süper zekânın insanı \"zekânın ölçüsü\" olmaktan çıkarabileceğini, dijital bilinç ve dijital zihinlerin refahı sorularını, insan merkezli hizalamanın sınırlarını ve \"koruyucu yapay zekâ\" fikrini tartışıyor.",
+    seoTitle: "Nick Bostrom: \"İnsanlık hiç gerçekliğin en zeki varlığı mıydı?\"",
+    metaDescription:
+      "Super Zekâ'nın yazarı Nick Bostrom, Closer To Truth'a verdiği söyleşide süper zekânın insanı \"zekânın ölçüsü\" olmaktan çıkarabileceğini, dijital bilinç ve…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Prof%20Nick%20Bostrom%20324-1.jpg?width=1600",
+    imageCredit: "Nick Bostrom · Wikimedia Commons (CC BY 4.0)",
+    featured: false,
+    sourceName: "Closer To Truth (YouTube)",
+    sourceUrl: "https://www.youtube.com/watch?v=XUBT36OwsUA",
+    publishedAt: "2026-12-22T06:00:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "cagdas-filozoflar",
+    tagSlugs: ["yapay-zeka", "bilinc", "etik", "soylesi"],
+    philosopherSlugs: ["nick-bostrom"],
+    sources: [
+      { title: "Was Humanity Ever the Smartest Thing in Reality? | Nick Bostrom", publisher: "Closer To Truth (YouTube)", date: "Aralık 2026", url: "https://www.youtube.com/watch?v=XUBT36OwsUA", primary: true },
+    ],
+    content: `Nick Bostrom'un 2014'te yayımlanan *Superintelligence* (Süper Zekâ) kitabı, yapay zekâ riskini akademik felsefenin kenarından ana gündemine taşıyan metinlerden biri olmuştu. [Yapay zekâ yarışı üzerine yazımızda](/haber/yapay-zeka-yarisinda-alarm-zilleri-insanlik-kendi-yarattigi-zekanin-gerisinde-mi) hatırlattığımız ünlü ataç düşünce deneyi, hedefi kötü tanımlanmış bir süper zekânın en masum görevi bile felakete dönüştürebileceğini anlatıyordu. Closer To Truth kanalında Aralık'ta yayımlanan "İnsanlık hiç gerçekliğin en zeki varlığı mıydı?" başlıklı söyleşi, Bostrom'un bu sorudan nereye yürüdüğünü gösteriyor.
+
+## Ölçü olmaktan çıkmak
+
+Söyleşinin başlığındaki soru, kışkırtıcı olduğu kadar felsefi açıdan da derin. Yüzyıllardır zekâyı insan zihnine benzerlikle tanımladık: Bir hayvan, bir makine ya da bir çocuk, bize ne kadar benziyorsa o kadar zeki sayıldı. Bostrom'a göre süper zekânın ortaya çıkışı, insanı yalnızca en zeki varlık olmaktan değil, zekânın ölçüsü olmaktan da çıkarabilir. Protagoras'ın "insan her şeyin ölçüsüdür" sözü, belki de ilk kez, ciddi bir rakiple karşı karşıya.
+
+Başlığın geçmiş zamanı da anlamlı: Soru, insanlığın gerçekten hiç bu konumda olup olmadığını da sorguluyor. Bu, Bostrom'un en çok tartışılan fikirlerinden birini, simülasyon argümanını akla getiriyor: Eğer gerçekliğimizi kuşatan ve bizi simüle eden bir katman varsa, en zeki varlıklar zaten hiç biz olmamışızdır.
+
+## Dijital zihinlerin refahı
+
+Söyleşinin ikinci ekseni, Bostrom'un son yıllarda giderek daha çok üzerinde durduğu bir konu: dijital zihinlerin ahlaki statüsü. Bostrom, Carl Shulman ile birlikte yazdığı "Dijital Zihinler ve Toplum Üzerine Önermeler" metninde, bilinçli olabilecek ya da bir dereceye kadar ahlaki statü taşıyabilecek yapay sistemlere nasıl davranmamız gerektiği sorusunu ciddiye almayı önermişti. Closer To Truth söyleşisinde dijital bilinç ve dijital zihinlerin refahı yeniden gündemde. Burada, Notre Dame'dan Meghan Sullivan'ın [bilinç kavramının üç anlamını ayırdığı yazısıyla](/haber/meghan-sullivan-yapay-zeka-bilinc-ahlaki-sorumluluk) ilginç bir karşıtlık doğuyor: Sullivan, ahlaki statüyü yalnızca bilince bağlamayan gelenekleri hatırlatırken, Bostrom'un çerçevesi, olası bir dijital deneyimin ahlaki ağırlığını şimdiden hesaba katmayı öneriyor.
+
+## Hizalama kimin için?
+
+Üçüncü eksen, yapay zekâ güvenliği tartışmalarının merkezindeki "hizalama" kavramı. Hizalama genellikle yapay zekâyı insan değerleri ve çıkarlarıyla uyumlu kılmak olarak tanımlanır. Bostrom'un sorusu şu: Eğer dijital zihinler de ahlaki statü taşıyabiliyorsa, yalnızca insan merkezli bir hizalama yeterli mi? Söyleşide tartışılan "koruyucu yapay zekâ" fikri de bu çerçevede okunabilir: Yapay zekâyı yalnızca denetlenmesi gereken bir risk olarak değil, büyük risklere karşı koruma sağlayabilecek bir güç olarak düşünmek.
+
+2024'te Oxford'daki İnsanlığın Geleceği Enstitüsü kapandıktan sonra Bostrom'un yayımladığı *Deep Utopia* (Derin Ütopya), sorunun öbür yüzünü soruyordu: Her şey yolunda giderse ve süper zekâ bütün işlerimizi bizden iyi yaparsa, insan hayatının anlamı ne olur? Closer To Truth söyleşisi, bu iki kitabın, felaket korkusu ile ütopya sorusunun, aynı felsefi kaygıdan doğduğunu hatırlatıyor: Zekânın artık bize ait olmadığı bir dünyada, kim olduğumuzu ve neye değer verdiğimizi yeniden düşünmek zorundayız.`,
+  },
+  {
+    title: "Leibniz Online açıldı: Felsefi yazılar ve mektuplar tek bir aranabilir arşivde",
+    slug: "leibniz-online-acik-erisim-felsefi-yazilar-mektuplar",
+    summary:
+      "Harvard'dan Jeffrey McDonough'nun Münster Leibniz Araştırma Merkezi ile hazırladığı Leibniz Online, Akademie edisyonunun felsefi yazışmalar ve felsefi yazılar dizilerini, Gerhardt edisyonuyla birlikte açık erişime sundu. Arşivde anahtar kelime ve anlamsal arama ile yapay zekâ destekli çeviri araçları var.",
+    seoTitle: "Leibniz Online açıldı: Felsefi yazılar ve mektuplar tek bir aranabilir arşivde",
+    metaDescription:
+      "Harvard'dan Jeffrey McDonough'nun Münster Leibniz Araştırma Merkezi ile hazırladığı Leibniz Online, Akademie edisyonunun felsefi yazışmalar ve felsefi…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Leibniz%20Manuscript%20of%20integral%20and%20differential%20notation.png?width=1600",
+    imageCredit: "Leibniz'in integral ve diferansiyel gösterimini içeren el yazması · Wikimedia Commons (kamu malı)",
+    featured: false,
+    sourceName: "Daily Nous (Justin Weinberg)",
+    sourceUrl: "https://dailynous.com/2026/12/17/new-leibniz-online/",
+    publishedAt: "2026-12-22T05:50:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "gundem",
+    tagSlugs: ["acik-erisim", "tarih", "yapay-zeka", "mantik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "New: Leibniz Online", publisher: "Daily Nous (Justin Weinberg)", date: "17 Aralık 2026", url: "https://dailynous.com/2026/12/17/new-leibniz-online/", primary: true },
+      { title: "Leibniz Online: Philosophical Texts and Tools", publisher: "Harvard Üniversitesi", url: "https://leibniz-search.digitalhumanities.fas.harvard.edu/" },
+    ],
+    content: `Gottfried Wilhelm Leibniz'i okumak isteyen herkes, er geç aynı engelle karşılaşır: Leibniz kitap yazmaktan çok mektup ve not yazan bir filozoftu. Düşüncesinin büyük kısmı, yüzlerce muhatapla yazışmalarına ve yayımlanmamış kâğıtlarına dağılmış durumda. Bu mirası derleyen Akademie edisyonu bir asırdır sürüyor ve henüz tamamlanmadı. 17 Aralık'ta duyurulan *Leibniz Online*, bu dağınıklığa karşı önemli bir adım.
+
+## Ne içeriyor?
+
+Daily Nous'un duyurusuna göre *Leibniz Online: Philosophical Texts and Tools*, Akademie edisyonunun iki dizisinin tüm metinlerini barındırıyor: II. Dizi (*Felsefi Yazışmalar*) ve VI. Dizi (*Felsefi Yazılar*). Bunlara, on dokuzuncu yüzyılda Carl Immanuel Gerhardt'ın hazırladığı ve uzun süre Leibniz araştırmalarının standart kaynağı olan *Felsefi Yazılar* edisyonu ekleniyor.
+
+Kullanıcılar koleksiyona göz atabiliyor, anahtar kelimeyle ya da anlamsal aramayla tarama yapabiliyor ve "akademisyenlere ya da öğrencilere göre ayarlanmış" yapay zekâ destekli çeviri araçlarından yararlanabiliyor. Proje, Harvard Üniversitesi'nden Leibniz uzmanı Jeffrey McDonough tarafından, Münster'deki Leibniz Araştırma Merkezi (Leibniz-Forschungsstelle) ve Harvard'ın Sanat ve Beşerî Bilimler Araştırma Hesaplama birimiyle birlikte geliştirildi. Daily Nous'un aktardığına göre proje sürüyor; yeni içerik eklenmesi ve gerektiğinde düzeltmeler yapılması planlanıyor.
+
+## Anlamsal arama neden önemli?
+
+Leibniz'in metinleri Latince, Fransızca ve Almanca arasında gidip gelir; aynı kavram farklı dillerde, farklı kelimelerle karşımıza çıkar. Anahtar kelime araması, bir araştırmacıya yalnızca aradığı kelimeyi verir; anlamsal arama ise aynı düşüncenin başka sözcüklerle ifade edildiği pasajlara da ulaşmayı vaat eder. Leibniz gibi bir düşünür için bu, rastlantısal bir kolaylık değil. [Evrensel bir karakteristik dil ve "hesaplayalım" diyerek tartışmaları çözecek bir akıl yürütme hesabı](/haber/leibniz-hesaplanabilir-dusunce-monad) hayal eden filozofun mirasının makine destekli araçlarla taranabilir hâle gelmesinde tarihsel bir ironi de var.
+
+Yapay zekâ destekli çeviri ise hem fırsat hem de dikkat gerektiren bir alan. Öğrenciler için Latince bir mektubun ilk anlamını yakalamak artık çok daha kolay. Ama felsefi çeviri, kavramların bağlamına ve dönemine duyarlılık ister; makinenin önerdiği çeviri, araştırmacının kendi okumasının yerini değil, başlangıcını oluşturmalı.
+
+## Açık edisyonlar dalgası
+
+*Leibniz Online*, felsefe tarihinin standart edisyonlarını açık ve aranabilir kılmaya yönelik son dönemdeki çabalara katılıyor: Kant'ın yazılarını aranabilir kılan *Kant Atlas*, Hegel ve Schelling'in dijital edisyonları ve [Platon'un külliyatını açıklamalı biçimde yayımlamaya başlayan Open Plato Project](/haber/open-plato-project-alkibiades-acik-erisim-edisyon). Türkiye'deki okur ve araştırmacılar için bu kaynaklar, pahalı edisyonlara ve kütüphane erişimine bağımlılığı azaltan gerçek bir kazanım. Ölümünün ardından uzun süre Hannover'deki arşivlerde bekleyen kâğıtlarının ([Felsefe Tarihinde Bugün](/haber/felsefe-tarihinde-bugun-14-kasim-leibniz-hegel-olum)) önemli bir bölümü, artık herkesin ekranında.`,
+  },
+  {
+    title: "Philosophers' Imprint yapay zekâ kurallarını açıkladı: Kullanım beyan edilecek, hakemler yapay zekâyla rapor yazamayacak",
+    slug: "philosophers-imprint-yapay-zeka-etik-yonergeleri-yazar-hakem",
+    summary:
+      "Açık erişimli felsefe dergisi Philosophers' Imprint, yazarlar ve hakemler için etik yönergeler yayımladı. Üretken yapay zekâ kullanımı beyan edilecek ve beyan makaleyle birlikte yayımlanacak; yapay zekâ yazar olamayacak; hakemler raporlarını yapay zekâyla yazamayacak.",
+    seoTitle: "Philosophers' Imprint yapay zekâ kurallarını açıkladı: Kullanım beyan edilecek, hakemler yapay zekâyla rapor yazamayacak",
+    metaDescription:
+      "Açık erişimli felsefe dergisi Philosophers' Imprint, yazarlar ve hakemler için etik yönergeler yayımladı. Üretken yapay zekâ kullanımı beyan edilecek ve…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Hatcher%20Graduate%20Library%2C%20University%20of%20Michigan%2C%20University%20Avenue%2C%20Ann%20Arbor%2C%20MI.jpg?width=1600",
+    imageCredit: "Michigan Üniversitesi Hatcher Kütüphanesi, Ann Arbor · Wikimedia Commons",
+    featured: false,
+    sourceName: "Daily Nous (Justin Weinberg)",
+    sourceUrl: "https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/",
+    publishedAt: "2026-12-22T05:40:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "dunya",
+    tagSlugs: ["yapay-zeka", "etik", "dergi", "akademi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Philosophers' Imprint Adopts Ethical Guidelines for Authors and Reviewers", publisher: "Daily Nous (Justin Weinberg)", date: "18 Aralık 2026", url: "https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/", primary: true },
+      { title: "Philosophers' Imprint — Ethics", publisher: "Philosophers' Imprint", url: "https://journals.publishing.umich.edu/phimp/site/ethics/" },
+    ],
+    content: `Felsefenin önde gelen açık erişimli dergilerinden *Philosophers' Imprint*, yazarlar ve hakemler için bir etik yönergeler dizisini internet sitesinde kamuoyuna açtı. Daily Nous'un 18 Aralık'ta duyurduğu metin, Yayın Etiği Komitesi'nin (COPE) ilkelerine ve biyoloji felsefesi dergisi *Philosophy, Theory, and Practice in Biology*'nin politikalarına dayanıyor. Metnin en çok tartışılacak bölümü, üretken yapay zekâya ayrılan altı maddelik kısım.
+
+## Önce yazarlık tanımı
+
+Yönergeler işe yapay zekâdan değil, yazarlığın ne olduğundan başlıyor. Derginin tanımına göre bir yazar, çalışmanın tasarımına, analizine ya da yorumuna esaslı katkıda bulunmuş veya metni yazmış ya da esaslı biçimde gözden geçirmiş olmalı; gönderilen her sürümü onaylamalı ve çalışmanın doğruluğundan kişisel olarak hesap verebilir olmayı kabul etmeli. Yapay zekâ maddelerinin mantığı bu tanımdan doğuyor.
+
+## Altı kural
+
+Birincisi, yapay zekâ araçlarının her türlü kullanımı beyan edilecek. Beyan gönderim sırasında açıkça istenecek ve, en dikkat çekici yenilik bu, içeriği makaleyle birlikte yayımlanacak. İkincisi, bir yapay zekâ aracı katkılarının hesabını veremeyeceği için yazar ya da ortak yazar olarak gösterilemez; daha geniş anlamda, bu araçlar yazarlık düzeyine çıkan hiçbir katkı için kullanılamaz. Üçüncüsü, yazarlar metinlerinin içeriğinden ve intihal olmadığından sorumlu: Yapay zekâ yalnızca temel düzeltme için kullanılmış olsa bile, anlamın korunduğunu ve beklenmedik bir metnin araya girmediğini denetlemek yazara düşüyor. Dördüncüsü, temel düzeltmenin ötesinde metin ya da görsel üretimi için yapılan her kullanım bir yöntem bölümüyle açıklanmalı. Beşincisi, editörler yapay zekâ kullanımını aşırı buldukları bir makaleyi değerlendirmeye almama hakkını saklı tutuyor. Altıncısı, hakemler değerlendirmelerini üretmek ya da yazmak için yapay zekâ araçlarını kullanamaz.
+
+Dergi, bu araçların hızla değiştiğini ve tutumunun zamanla değişebileceğini de not ediyor.
+
+## Neden şimdi?
+
+Kararın arka planı tanıdık. Max Noichl'ın bu yıl yayımlanan [araştırması](/haber/felsefe-dergilerinde-yapay-zeka-metin-orani-noichl-arastirmasi), yapay zekâ üretimi metin oranını incelediği dergiler arasında *Philosophers' Imprint*'i de saymış ve derginin 2026 sayılarında belirgin bir artış saptamıştı. Başka dergiler farklı yollar seçti: *Philosophy & Public Affairs* [katı bir yasakla](/haber/philosophy-public-affairs-yapay-zeka-yasagi) yanıt verirken, *Philosophers' Imprint* yasaklamak yerine şeffaflığı ve hesap verebilirliği öne çıkarıyor.
+
+Felsefi açıdan en ilginç tercih, beyanın yayımlanması. Bu, okura bir metnin nasıl üretildiğini bilme hakkı tanıyor ve yazarlığı, bir metnin altına konan imzadan çok bir hesap verme ilişkisi olarak yeniden tanımlıyor. Hakem maddesi ise bilimsel değerlendirmenin özünü koruma çabası: Bir makaleyi yargılamak, bir insanın kendi aklını ve itibarını ortaya koymasını gerektiren bir eylem olarak kalmalı. Aynı günlerde Sanders Vakfı'nın yapay zekâ destekli makalelere [ayrı bir ödül açması](/haber/sanders-vakfi-yapay-zeka-destekli-zihin-felsefesi-odulu-2027), meslek içinde iki stratejinin, sınırlama ve deneyin, yan yana yürüdüğünü gösteriyor.`,
+  },
+  {
+    title: "Felsefe Dünyası'nın 84. sayısı yayımlandı: Yapay zekâ, zihin yükleme ve Stoacılık",
+    slug: "felsefe-dunyasi-84-sayi-yapay-zeka-zihin-yukleme-stoacilik",
+    summary:
+      "Türk Felsefe Derneği'nin yayın organı Felsefe Dünyası'nın 15 Aralık tarihli 84. sayısı açık erişimle yayımlandı. Sayıda yapay zekânın toplumsal ontolojiye yönelik epistemik tehdidinden zihin yüklemeye, postmodernizmden Stoacılığa ve Kutadgu Bilig'e uzanan makaleler var.",
+    seoTitle: "Felsefe Dünyası'nın 84. sayısı yayımlandı: Yapay zekâ, zihin yükleme ve Stoacılık",
+    metaDescription:
+      "Türk Felsefe Derneği'nin yayın organı Felsefe Dünyası'nın 15 Aralık tarihli 84. sayısı açık erişimle yayımlandı. Sayıda yapay zekânın toplumsal ontolojiye…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Milli%20K%C3%BCt%C3%BCphane%20Adnan%20%C3%96t%C3%BCken%20Okuma%20Salonu.jpg?width=1600",
+    imageCredit: "Milli Kütüphane, Adnan Ötüken Okuma Salonu, Ankara · Wikimedia Commons",
+    featured: false,
+    sourceName: "DergiPark",
+    sourceUrl: "https://dergipark.org.tr/tr/pub/felsefedunyasi",
+    publishedAt: "2026-12-22T05:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "turkiye",
+    tagSlugs: ["dergi", "acik-erisim", "yapay-zeka", "bilim-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Felsefe Dünyası, 2026 - Sayı 84", publisher: "DergiPark", date: "15 Aralık 2026", url: "https://dergipark.org.tr/tr/pub/felsefedunyasi", primary: true },
+    ],
+    content: `Türkiye'nin en köklü felsefe dergilerinden *Felsefe Dünyası*, 84. sayısını 15 Aralık'ta DergiPark üzerinden, tamamı açık erişimli olarak yayımladı. Türk Felsefe Derneği'nin yılda iki kez, Temmuz ve Aralık'ta çıkan resmi yayın organı, DOAJ, TR Dizin ve Emerging Sources Citation Index (ESCI) tarafından taranıyor. Derginin baş editörü Prof. Dr. Hasan Yücel Başdemir. Derginin yeri ve yayın politikası, daha önce yayımladığımız [Türkiye felsefe dergileri haritasında](/haber/turkiye-felsefe-dergileri-haritasi) ayrıntılı olarak yer alıyordu.
+
+## Yapay zekâ ve "ortak ölçüler"
+
+Sayının en güncel tartışmasını Mert Can Atar'ın İngilizce makalesi açıyor: yapay zekâyı toplumsal ontolojiye yönelik epistemolojik bir tehdit olarak ele alan çalışma, kolektif yönelimsellik, "epistemik kuşatılma" ve paylaşılan standartların aşınması kavramları üzerinden ilerliyor. Soru şu: Toplumsal gerçekliğin, paranın, kurumların, yasaların, ortak inançlar ve karşılıklı tanıma üzerine kurulduğunu kabul edersek, bu inançların giderek algoritmik aracılar üzerinden oluştuğu bir dünyada "ortak" olan neye dönüşür?
+
+Sinem Öndeş'in makalesi ise transhümanizm bağlamında zihin yüklemeyi ve kişisel kimliğin sürekliliğini tartışıyor. Bir zihnin dijital bir ortama aktarılması, felsefenin en eski bulmacalarından birini, Locke'tan Parfit'e uzanan kişisel kimlik sorununu yeniden masaya getiriyor: Aktarılan şey ben miyim, yoksa benim bir kopyam mı? Aynı sayıda Aysun Aydın'ın fenomenoloji ile enaktivizm arasında yaşanan bedenden beden-çevre sürecine geçişi inceleyen çalışması da zihin felsefesinin güncel tartışmalarına bağlanıyor.
+
+## Bilim felsefesinden Stoacılığa
+
+Bilim felsefesi bu sayıda iki makaleyle temsil ediliyor. Karani Kağan Badem bilimsel düşünce deneylerinin yapısal unsurlarını ve bilgi üretimindeki rolünü deneyselci bir bakışla ele alırken, Mustafa Efe Ateş felsefenin kamusal bilim anlayışını geliştirmedeki rolünü soruyor. Tarzan İsmayıllı ve Ahmet Dağ, postmodernizmin hakikat, özne ve toplum tasavvurunu eleştirel bir incelemeye tabi tutuyor; Şeyma Şakar ise Locke'ta bağnazlığın epistemolojik yapısını, öznel kanaatin hakikat ölçütüne dönüşmesi üzerinden okuyor.
+
+Stoacılık sayıda iki farklı kapıdan giriyor. Melike Molacı, Tarsuslu Antipatros'un Stoacı ereği yeniden inşasını, "kuşatılmış bir okulun cevabı" olarak, Akademia'nın eleştirileri karşısında okuyor. Feyruze Cılız ise Wim Wenders'in *Perfect Days* filminde Stoacı yaşamın izlerini sürüyor. Sayıda ayrıca Efdalüddîn Kâşânî'de kategoriler ve mantık, Kutadgu Bilig'de adalet ve liyakat, Schmitt perspektifinden ABD'nin Çin teknoloji politikası, yapısökümle dilbilim, Schopenhauer, Darwin ve Nietzsche'de insan metafiziği, Sartre'ın fenomen anlayışı ve Macbeth'te konukseverlik üzerine çalışmalar yer alıyor.
+
+Dergi, 2027 Temmuz sayısı için "Hayatın Anlamı ve Değerler" temalı bir yazı çağrısı da duyurdu. Makale gönderimi 1 Ocak 2027'de yeniden açılacak.`,
+  },
+  {
+    title: "Türkiye Felsefe Kurumu'nun 38. İstanbul Semineri \"eşitlik\" kavramını tartıştı",
+    slug: "turkiye-felsefe-kurumu-38-istanbul-semineri-esitlik",
+    summary:
+      "Türkiye Felsefe Kurumu ile Maltepe Üniversitesi Felsefe Bölümü'nün düzenlediği 38. İstanbul Semineri, \"Herkesçe Bilindiği Sanılan Kavramlar 6: Eşitlik\" başlığıyla 17-18 Aralık'ta çevrim içi yapıldı. Dört oturumda eşitlik felsefi, etik, hukuki ve siyasal boyutlarıyla ele alındı.",
+    seoTitle: "Türkiye Felsefe Kurumu'nun 38. İstanbul Semineri \"eşitlik\" kavramını tartıştı",
+    metaDescription:
+      "Türkiye Felsefe Kurumu ile Maltepe Üniversitesi Felsefe Bölümü'nün düzenlediği 38. İstanbul Semineri, \"Herkesçe Bilindiği Sanılan Kavramlar 6: Eşitlik\"…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Academic%20buildings%20of%20Maltepe%20university%2001.JPG?width=1600",
+    imageCredit: "Maltepe Üniversitesi akademik binaları · Wikimedia Commons (CC BY-SA 4.0)",
+    featured: false,
+    sourceName: "Türkiye Felsefe Kurumu",
+    sourceUrl: "https://tfk.org.tr/turkiye-felsefe-kurumu-38.-istanbul-semineri-gerceklestirildi-578",
+    publishedAt: "2026-12-22T05:20:00.000Z",
+    authorSlug: "haber-merkezi",
+    categorySlug: "turkiye",
+    tagSlugs: ["sempozyum", "siyaset-felsefesi", "hukuk-felsefesi", "kavram"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Türkiye Felsefe Kurumu 38. İstanbul Semineri Gerçekleştirildi", publisher: "Türkiye Felsefe Kurumu", date: "Aralık 2026", url: "https://tfk.org.tr/turkiye-felsefe-kurumu-38.-istanbul-semineri-gerceklestirildi-578", primary: true },
+    ],
+    content: `Türkiye Felsefe Kurumu'nun İstanbul Seminerleri, Türkiye'de felsefenin en uzun soluklu buluşmalarından biri. Bu geleneğin otuz sekizinci halkası, 17-18 Aralık'ta Maltepe Üniversitesi Felsefe Bölümü'nün iş birliğiyle ve çevrim içi olarak gerçekleşti. Kurumun duyurusuna göre seminer dört oturumdan oluştu; eşitlik kavramı felsefi, etik, hukuki ve siyasal boyutlarıyla, farklı disiplinlerden akademisyenlerin katkısıyla tartışıldı. Eşitliğin insan hakları, adalet ve toplumsal yaşam bakımından taşıdığı anlam, oturumların ortak ekseniydi.
+
+## Bildiğimizi sandığımız kavramlar
+
+Seminerin üst başlığı, bir yöntemi de ilan ediyor: "Herkesçe Bilindiği Sanılan Kavramlar". Bu dizinin altıncı durağı eşitlikti. Başlık, felsefenin en eski alışkanlığına göz kırpıyor. Sokrates'in Atina sokaklarında yaptığı da buydu; herkesin bildiğinden emin olduğu cesaret, dindarlık ya da adalet sorulduğunda, bilinenin aslında ne kadar bulanık olduğu ortaya çıkıyordu.
+
+Eşitlik bu tür kavramların belki en tipik örneği. Herkes eşitlikten yana olduğunu söyler; ama "neyin eşitliği?" sorusu sorulduğunda yollar ayrılır. Aristoteles adaleti, eşitlere eşit, eşit olmayanlara eşit olmayan biçimde davranmak olarak tanımlamıştı; bu tanım hem eşitliği hem de eşitsizliği haklı çıkarmaya elverişli olduğu için yüzyıllar boyunca tartışıldı. Modern siyaset felsefesi aynı soruyu başka biçimlerde sordu: Yasa önünde eşitlik mi, fırsat eşitliği mi, kaynakların ya da yeteneklerin eşitliği mi? John Rawls'un eşitsizliklere yalnızca en dezavantajlıların yararına olduğu ölçüde izin veren ilkesi, bu tartışmanın yirminci yüzyıldaki dönüm noktasıydı.
+
+## Kuçuradi'den sonra ilk İstanbul Semineri
+
+Seminerin bu yılki anlamını artıran bir başka şey var. Bu, kurumun kurucularından ve uzun yıllar başkanı olan [İoanna Kuçuradi'nin ölümünden](/haber/ioanna-kucuradi-1936-2026-vefat) sonra yapılan ilk İstanbul Semineri. Kuçuradi'nin felsefesinde eşitlik, [insan hakları kavrayışının](/haber/ioanna-kucuradi-felsefe-insan-haklari) merkezinde durur: İnsan hakları, insanların fiilen eşit olduğu bir dünyanın betimi değil, her insanın yalnızca insan olduğu için değer taşıdığını söyleyen bir normdur. Eşitlik bu anlamda bir olgu değil, bir taleptir. Bu talep de en çok, eşitsizliklerin gündelik hayatta sıradanlaştığı yerlerde felsefi açıklığa muhtaçtır.
+
+Kurumun duyurusunda konuşmacıların adları ve bildiri başlıkları yer almıyor. Türkiye Felsefe Kurumu'nun seminer bildirilerini kitaplaştırma geleneği sürerse, eşitlik üzerine bu dört oturum da kalıcı bir metne dönüşecek.`,
+  },
+  {
+    title: "Byung-Chul Han Marmara'da: \"Bağımlılık, özgürlüğün karşıtıdır\"",
+    slug: "byung-chul-han-marmara-ruhun-mimarisi-bagimlilik-ozgurluk",
+    summary:
+      "Türkiye'ye ilk kez gelen Byung-Chul Han, Marmara Üniversitesi'nin \"Düşünce ve Dolayım\" konferansındaki \"Ruhun Mimarisi\" oturumunda konuştu. Kontenjanı günler önce dolan salonda Han'ın tezi açıktı: Bağımlılığın kökeninde bağların yokluğu vardır; dijital kültür ruhun mimarisini yıkıyor.",
+    seoTitle: "Byung-Chul Han Marmara'da: \"Bağımlılık, özgürlüğün karşıtıdır\"",
+    metaDescription:
+      "Türkiye'ye ilk kez gelen Byung-Chul Han, Marmara Üniversitesi'nin \"Düşünce ve Dolayım\" konferansındaki \"Ruhun Mimarisi\" oturumunda konuştu. Kontenjanı…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/2015%20Byung-Chul%20Han%20%28cropped%29.jpg?width=1600",
+    imageCredit: "Byung-Chul Han, 2015 · Wikimedia Commons (CC BY-SA 2.0)",
+    featured: true,
+    sourceName: "Anadolu Ajansı (Son Dakika)",
+    sourceUrl: "https://www.sondakika.com/guncel/haber-byung-chul-han-bagimliligin-ozgurlugun-karsiti-20547915/",
+    publishedAt: "2026-12-22T05:10:00.000Z",
+    authorSlug: "haber-merkezi",
+    categorySlug: "turkiye",
+    tagSlugs: ["teknoloji-felsefesi", "siyaset-felsefesi", "medya", "konferans"],
+    philosopherSlugs: ["byung-chul-han"],
+    sources: [
+      { title: "Byung-Chul Han, bağımlılığın özgürlüğün karşıtı olduğunu söyledi", publisher: "Anadolu Ajansı (Son Dakika)", date: "21 Aralık 2026", url: "https://www.sondakika.com/guncel/haber-byung-chul-han-bagimliligin-ozgurlugun-karsiti-20547915/", primary: true },
+      { title: "Düşünce ve Dolayım Konferansı: Byung-Chul Han", publisher: "Marmara Üniversitesi İletişim Fakültesi", url: "https://iletisim.marmara.edu.tr/akademik/akademik-organizasyonlar/dusunce-ve-dolayim-konferansi-byung-chul-han" },
+    ],
+    content: `Türkiye'de en çok okunan çağdaş filozoflardan biri olan Byung-Chul Han, 21 Aralık'ta ilk kez bir Türk okur kitlesinin karşısına çıktı. Marmara Üniversitesi İletişim Fakültesi'nin Göztepe yerleşkesinde düzenlediği "Düşünce ve Dolayım" konferansının "Ruhun Mimarisi" başlıklı oturumu, fakültenin duyurusuna göre etkinlikten günler önce tamamen dolmuştu. Konferansın ilk iki oturumu herkese açıktı; Han'ın oturumu ise kayıtla sınırlıydı.
+
+Han konuşmasının merkezine tek bir cümle koydu. Anadolu Ajansı'nın aktardığına göre şöyle dedi: "Bağımlılık, özgürlüğün karşıtıdır. Bağımlılığın kökeninde bağların yokluğu vardır. O yüzden biz aslında bir bağımlılık toplumunda yaşıyoruz."
+
+## Projeden kadere
+
+Cümle ilk bakışta paradoks gibi duruyor: Bağlardan kurtulmak bizi özgürleştirmez mi? Han'ın yanıtı, 2010'da yayımlanan *Yorgunluk Toplumu*'ndan bu yana geliştirdiği ve Türkçedeki son kitaplarından [*Anlatının Krizi*](/haber/byung-chul-han-anlatinin-krizi-turkcede)'ne kadar uzanan performans öznesi eleştirisinin devamı. Bugünün insanı kendini bir özne olarak değil, sürekli yeniden tasarlanacak bir proje olarak görüyor. "Kendini gerçekleştirme", "yaratıcılık", "inisiyatif" gibi kavramlar özgürlük duygusu veriyor; ama Han'a göre bu proje, öznenin boyunduruk altına alınmasının daha etkili bir biçimi. Dışarıdan gelen zorlamanın yerini, kişinin kendine dayattığı performans baskısı alıyor. Han bunu salonda en sert biçimiyle söyledi: Kendini özgür sanan performans öznesi, efendisi olmayan, gönüllü olarak kendini sömüren mutlak bir köledir.
+
+Çalışma, statü, sosyal medya, oyun ve kumar bağımlılıkları bu tablonun belirtileri. Sonsuz kaydırma sınırsız bilgiye, sosyal medya sınırsız iletişime açılıyor; ama sınırsızlık bağ kurmaz. Han'ın sorusu buydu: Binlerce sanal arkadaşa rağmen neden bu kadar yalnızız, depresif ve bağımlıyız? Çünkü, diyor Han, ruhun bir bağa, bir mimariye ihtiyacı var.
+
+Bu mimarinin taşları eski kavramlar: sadakat, güven, sorumluluk, söz verme. Han burada Hannah Arendt'e başvurdu; söz vermek, geleceğin belirsizliği karşısında insan ilişkilerine istikrar kazandırır. Açıklama yapmadan iletişimi kesmek anlamına gelen "ghosting"i ise sadakatin tam karşıtı olarak niteledi. Ritüellerin, törenlerin, hatta duaların tekrarı da ona göre ruhta bir mimari inşa eder; ritüeller statü ve sınıf farklarını geçici olarak askıya alır ve kırılgan hayata bir yapı verir. Saint-Exupéry'nin *Küçük Prens*'inden verdiği örnek, bütün konuşmanın özetiydi: Prens, gülünün dünyadaki tek gül olmadığını öğrenince de ona bağlı kalır; bir şeyi biricik kılan, ona duyulan sadakattir.
+
+Han özgürlüğü bağımsızlık olarak değil, "ortak bir dünyayı barış içinde mesken tutmak ve dünyayı ötekiyle bir dost olarak paylaşmak" olarak tanımladı. Neoliberal esneklik anlayışına karşı kendi hayatını da örnek gösterdi: "Benim hayatım bir proje değil, bir kaderdir."
+
+## Bahçe, piyano ve bir dolma kalem
+
+Konuşmanın ilk yarısı daha kişiseldi. Han kendini bir bahçıvan olarak tanıttı; *Yeryüzüne Övgü*'yü kendi bahçesinden yola çıkarak yazdığını hatırlattı. Çok seyahat edemediğini, çünkü bahçesini ve kuyruklu piyanosunu uzun süre bırakamadığını; bahçesinden, piyanosundan ve yazmaktan uzak kaldığında hastalandığını söyledi. İstanbul'da gördüğü yoğun rüyaları, ilk kez "Doğu'ya" gelmesine bağladı.
+
+Türkiye'ye gelişinin hikâyesi de bir rüya cümlesine dayanıyor. Han, Ketebe Yayınları'nın kendisine, Türkiye'de üretilmiş ve üzerinde "Hakikat düşlerdedir" yazan bir dolma kalem hediye ettiğini, daveti bu kalem sayesinde kabul ettiğini anlattı. "Bu söz olmasaydı bugün burada olmazdım" dedi; öğrencilerine de "düşünmeyin, düş görün" dediğini ekledi. Düşünmeyi bir kaçış eylemi, çirkin olandan güzelliğe doğru bir uçuş olarak tarif etti.
+
+Türkçe çevirilerin güzelliğini, bir Türk okurunun kendisine söylediği gibi Türkçenin şiirden gelmesine bağlayan Han, bazı uzun soluklu eserlerinin henüz Türkçeye çevrilmediğini de hatırlattı: *Yorgunluk Toplumu* iki haftada yazılmıştı, ama başka kitaplarına on üç, on dört, on beş yıl ayırmıştı. Türkiye'deki okur için bu, aynı zamanda bir davet sayılabilir: Han'ın kısa denemelerinin arkasındaki uzun felsefi emeğin de Türkçeye kazandırılması.`,
+  },
   {
     title: "Yaklaşan uluslararası felsefe konferansları",
     slug: "yaklasan-uluslararasi-felsefe-konferanslari-2027",
@@ -45660,6 +46018,50 @@ export const books: SeedBook[] = [
  * Tarihi geçmiş etkinlikler silinmez; arayüz onları "geçmiş" olarak listeler.
  */
 export const events: SeedEvent[] = [
+  {
+    title: "Düşünce ve Dolayım Konferansı: Byung-Chul Han",
+    slug: "dusunce-ve-dolayim-konferansi-byung-chul-han-marmara-2026",
+    summary:
+      "Marmara Üniversitesi İletişim Fakültesi'nin konferansı; Byung-Chul Han'ın \"Ruhun Mimarisi\" oturumuyla. 21 Aralık 2026, Göztepe Yerleşkesi, İstanbul. Han oturumunun kontenjanı doldu.",
+    description: `Marmara Üniversitesi İletişim Fakültesi'nin düzenlediği Düşünce ve Dolayım Konferansı, 21 Aralık 2026'da Göztepe Yerleşkesi'nde yapıldı. İlk iki oturum herkese açıktı; Byung-Chul Han'ın "Ruhun Mimarisi" oturumunun kontenjanı etkinlikten önce doldu. Ayrıntılar için [haberimize](/haber/byung-chul-han-marmara-ruhun-mimarisi-bagimlilik-ozgurluk) bakabilirsiniz.`,
+    kind: "KONFERANS",
+    organizer: "Marmara Üniversitesi İletişim Fakültesi",
+    speakers: "Byung-Chul Han",
+    topic: "Dijital kültür, bağımlılık ve özgürlük",
+    format: "FIZIKSEL",
+    startsAt: "2026-12-21T00:00:00.000Z",
+    endsAt: "2026-12-21T00:00:00.000Z",
+    hasTime: false,
+    city: "İstanbul",
+    country: "Türkiye",
+    venue: "Marmara Üniversitesi Göztepe Yerleşkesi",
+    website: "https://iletisim.marmara.edu.tr/akademik/akademik-organizasyonlar/dusunce-ve-dolayim-konferansi-byung-chul-han",
+    sourceName: "Marmara Üniversitesi İletişim Fakültesi",
+    sourceUrl: "https://iletisim.marmara.edu.tr/akademik/akademik-organizasyonlar/dusunce-ve-dolayim-konferansi-byung-chul-han",
+    featured: false,
+    publishedAt: "2026-12-22T05:11:00.000Z",
+  },
+  {
+    title: "Türkiye Felsefe Kurumu 38. İstanbul Semineri: Herkesçe Bilindiği Sanılan Kavramlar 6 — Eşitlik",
+    slug: "tfk-38-istanbul-semineri-esitlik-2026",
+    summary:
+      "Türkiye Felsefe Kurumu ve Maltepe Üniversitesi Felsefe Bölümü iş birliğiyle, dört oturumda eşitlik kavramı. 17-18 Aralık 2026, çevrim içi.",
+    description: `Türkiye Felsefe Kurumu ile Maltepe Üniversitesi Felsefe Bölümü'nün düzenlediği 38. İstanbul Semineri, "Herkesçe Bilindiği Sanılan Kavramlar 6: Eşitlik" başlığıyla 17-18 Aralık 2026'da çevrim içi yapıldı. Dört oturumda eşitlik felsefi, etik, hukuki ve siyasal boyutlarıyla ele alındı. Ayrıntılar için [haberimize](/haber/turkiye-felsefe-kurumu-38-istanbul-semineri-esitlik) bakabilirsiniz.`,
+    kind: "SEMPOZYUM",
+    organizer: "Türkiye Felsefe Kurumu · Maltepe Üniversitesi Felsefe Bölümü",
+    topic: "Eşitlik kavramı",
+    format: "ONLINE",
+    startsAt: "2026-12-17T00:00:00.000Z",
+    endsAt: "2026-12-18T00:00:00.000Z",
+    hasTime: false,
+    city: "Çevrim içi",
+    country: "Türkiye",
+    website: "https://tfk.org.tr/turkiye-felsefe-kurumu-38.-istanbul-semineri-gerceklestirildi-578",
+    sourceName: "Türkiye Felsefe Kurumu",
+    sourceUrl: "https://tfk.org.tr/turkiye-felsefe-kurumu-38.-istanbul-semineri-gerceklestirildi-578",
+    featured: false,
+    publishedAt: "2026-12-22T05:21:00.000Z",
+  },
   {
     title: "PhAI 2027: 7. Yapay Zekâ Felsefesi Konferansı",
     slug: "phai-2027-oxford",
