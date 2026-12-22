@@ -55,4 +55,5 @@ export const awardsCalendar: AwardEntry[] = [
   { date: "2026-12-17", award: "APA Güz 2026 Ödülleri (AI2050 ve diğerleri)", laureate: "William D'Alessandro · Anil Seth", kind: "Duyuru", note: "Amerikan Felsefe Derneği · AI2050 ödülleri 10 bin dolar", href: "/haber/apa-guz-2026-odulleri-yapay-zeka-felsefesi" },
   { date: "2027-01-04", award: "Lebowitz Ödülü (APA · Phi Beta Kappa)", laureate: "Son başvuru (uzatıldı)", kind: "Yarışma", note: "Karşıt görüşlü iki filozofa · kişi başı 25 bin dolar", href: "/haber/felsefe-dunyasinin-takvimi-aralik-2026-2027" },
   { date: "2027-01-31", award: "Sanders Din Felsefesi Ödülü", laureate: "Son başvuru", kind: "Yarışma", note: "Makale yarışması · 5.000 dolar · Oxford Studies yayını", href: "/haber/felsefe-yarisma-odul-takvimi-sanders-din-felsefesi-lebowitz-2027" },
+  { date: "2027-02-28", precision: "month", award: "Sanders Zihin Felsefesi Ödülleri (geleneksel ve yapay zekâ destekli)", laureate: "Son başvuru (Şubat sonu)", kind: "Yarışma", note: "Marc Sanders Vakfı · her biri 20 bin dolar · Analytic Philosophy'de açık erişim", href: "/haber/sanders-vakfi-yapay-zeka-destekli-zihin-felsefesi-odulu-2027" },
 ];
