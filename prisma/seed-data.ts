@@ -268,6 +268,69 @@ export const authors: SeedAuthor[] = [
  */
 export const philosophers: SeedPhilosopher[] = [
   {
+    name: "Jean Grondin",
+    slug: "jean-grondin",
+    headline: "Metafizik ve hermeneutik — Montréal Üniversitesi",
+    bio: "Kanadalı filozof. Hans-Georg Gadamer'in öğrencisi ve biyografi yazarı; felsefi hermeneutik ve metafizik tarihi üzerine çalışıyor. Metafiziği aşılması gereken bir gelenek olarak değil, anlamanın kendi boyutu olarak savunuyor.",
+    avatar: null,
+    country: "Kanada",
+    birthYear: 1955,
+    affiliation: "Université de Montréal",
+    website: null,
+    featured: false,
+    listed: true,
+    birthDate: "1955",
+    alive: true,
+    period: "Çağdaş",
+    areas: "Hermeneutik, Metafizik, Kant, Gadamer ve Heidegger çalışmaları",
+    majorWorks: "Introduction to Philosophical Hermeneutics (1994)\nHans-Georg Gadamer: A Biography (2003)\nIntroduction à la métaphysique (2004)\nMetaphysical Hermeneutics (2024)",
+    keyConcepts: "Felsefi hermeneutik, Metafizik, Anlama, Varlık sorusu",
+    influencedBy: "Hans-Georg Gadamer, Martin Heidegger, Immanuel Kant",
+  },
+  {
+    name: "Alvin Plantinga",
+    slug: "alvin-plantinga",
+    headline: "Din felsefesi ve epistemoloji — Notre Dame Üniversitesi",
+    bio: "Amerikalı filozof. Reformcu epistemolojinin kurucusu; modal ontolojik argüman, kötülük problemine özgür irade savunması ve natüralizme karşı evrimsel argümanla tanınır. 2017 Templeton Ödülü sahibi.",
+    avatar: null,
+    country: "ABD",
+    birthYear: 1932,
+    affiliation: "University of Notre Dame (emekli)",
+    website: null,
+    featured: false,
+    listed: true,
+    birthDate: "1932",
+    deathDate: "22 Aralık 2026",
+    alive: false,
+    period: "Çağdaş",
+    areas: "Din felsefesi, Epistemoloji, Metafizik, Modal mantık",
+    majorWorks: "God and Other Minds (1967)\nThe Nature of Necessity (1974)\nGod, Freedom, and Evil (1974)\nWarranted Christian Belief (2000)",
+    keyConcepts: "Reformcu epistemoloji, Özgür irade savunması, Modal ontolojik argüman, Natüralizme karşı evrimsel argüman",
+  },
+  {
+    name: "Epikuros",
+    slug: "epikuros",
+    headline: "Bahçe okulunun kurucusu — Helenistik felsefe",
+    bio: "Samoslu Yunan filozof. Atina'da Bahçe (Kepos) okulunu kurdu; mutluluğu acının ve kaygının yokluğu olarak tanımladı, atomcu bir fizik üzerine tanrı ve ölüm korkusundan kurtuluşu öğütleyen bir ahlak kurdu.",
+    avatar: null,
+    country: "Antik Yunan",
+    birthYear: null,
+    affiliation: null,
+    website: null,
+    featured: false,
+    listed: true,
+    birthDate: "MÖ 341",
+    deathDate: "MÖ 270",
+    alive: false,
+    period: "Helenistik",
+    school: "Epikurosçuluk",
+    areas: "Ahlak felsefesi, Fizik, Epistemoloji",
+    majorWorks: "Menoikeus'a Mektup\nHerodotos'a Mektup\nPythokles'e Mektup\nTemel Öğretiler",
+    keyConcepts: "Ataraksia, Aponia, Tetrapharmakos, Atomculuk, Arzuların sınıflandırılması",
+    influencedBy: "Demokritos",
+    influenced: "Lucretius, Gassendi, Thomas Jefferson",
+  },
+  {
     name: "Nick Bostrom",
     slug: "nick-bostrom",
     headline: "Yapay zekâ riski ve dijital zihinler — Süper Zekâ'nın yazarı",
@@ -3159,6 +3222,258 @@ export const philosophers: SeedPhilosopher[] = [
 /* ------------------------------------------------------------------ */
 
 export const posts: SeedPost[] = [
+  {
+    title: "Humboldt Vakfı'nın yeni araştırma profesörlüğüne iki filozof seçildi: Peter J. Graham ve Julia Staffel",
+    slug: "humboldt-arastirma-profesorlugu-2026-peter-graham-julia-staffel",
+    summary:
+      "Alexander von Humboldt Vakfı'nın yeni kurduğu Humboldt Araştırma Profesörlüğü'nün ilk 24 kişilik listesinde iki epistemolog var: Kaliforniya Üniversitesi Riverside'dan Peter J. Graham ve Colorado Üniversitesi Boulder'dan Julia Staffel. Ödül, beş yılda 1,5 milyon avroluk bir araştırma desteği sağlıyor.",
+    seoTitle: "Humboldt Vakfı'nın yeni araştırma profesörlüğüne iki filozof seçildi: Peter J. Graham ve Julia Staffel",
+    metaDescription:
+      "Alexander von Humboldt Vakfı'nın yeni kurduğu Humboldt Araştırma Profesörlüğü'nün ilk 24 kişilik listesinde iki epistemolog var: Kaliforniya Üniversitesi…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Stieler%2C%20Joseph%20Karl%20-%20Alexander%20von%20Humboldt%20-%201843.jpg?width=1600",
+    imageCredit: "Alexander von Humboldt, Joseph Karl Stieler, 1843 · Wikimedia Commons (kamu malı)",
+    featured: false,
+    sourceName: "Daily Nous (Justin Weinberg)",
+    sourceUrl: "https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humboldt-research-professors/",
+    publishedAt: "2026-12-28T05:40:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "oduller",
+    tagSlugs: ["odul", "epistemoloji", "akademi", "mantik"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Two Philosophers In Inaugural Class of Humboldt Research Professors", publisher: "Daily Nous (Justin Weinberg)", date: "22 Aralık 2026", url: "https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humboldt-research-professors/", primary: true },
+      { title: "First Humboldt Research Professorships awarded", publisher: "Alexander von Humboldt Foundation", url: "https://www.humboldt-foundation.de/en/explore/newsroom/press-releases/first-humboldt-research-professorships-awarded" },
+    ],
+    content: `Almanya'nın en köklü bilimsel değişim kurumlarından Alexander von Humboldt Vakfı, yeni bir araştırma ödülü kurdu ve ilk sahiplerini açıkladı. Humboldt Araştırma Profesörlüğü'nün 24 kişilik ilk listesinde iki filozof yer aldı: Kaliforniya Üniversitesi Riverside'dan Peter J. Graham ve Colorado Üniversitesi Boulder'dan Julia Staffel.
+
+## Ödül ne sağlıyor?
+
+Daily Nous'un aktardığına göre ödül, beş yıl boyunca kuramsal araştırmalar için 1,5 milyon, deneysel araştırmalar için 3 milyon avroluk destek sağlıyor. Ödül sahipleri bu fonla bir Alman üniversitesinde uluslararası bir araştırma ekibi kurup yönetiyor; bunu yaparken kendi ülkelerindeki kadrolarını da koruyabiliyorlar, ama Almanya'ya taşınma imkânı da bulunuyor. Profesörlükler, Almanya Federal Araştırma, Teknoloji ve Uzay Bakanlığı'nın finanse ettiği Global Minds Initiative Germany programından karşılanıyor.
+
+## İki epistemolog
+
+Seçilen iki filozofun ortak paydası epistemoloji. Peter J. Graham, tanıklığa dayalı bilgi, yani başkalarının sözüne güvenerek edindiğimiz bilgi ve bilişsel yetilerimizin güvenilirliği üzerine çalışmalarıyla tanınıyor. Bildiklerimizin büyük kısmını kendimiz gözlemlemeyip öğretmenlerden, kitaplardan ve uzmanlardan öğrendiğimiz düşünülürse, bu alanın sorusu basit ama derindir: Bir başkasının sözü bize ne zaman ve neden bilgi verir? Yapay zekâ sistemlerinin giderek daha çok "tanık" rolüne girdiği bir dönemde bu soru yeni bir aciliyet kazanıyor.
+
+Julia Staffel ise biçimsel epistemoloji ve rasyonellik kuramları üzerine çalışıyor: İnançlarımızın dereceleri, yani bir şeye ne kadar güvendiğimiz, hangi koşullarda rasyoneldir? Kusurlu, sınırlı varlıklar olarak ideal rasyonellik standartlarına hiçbir zaman tam ulaşamıyorsak, bu standartlara "yaklaşmak" ne anlama gelir?
+
+İlk listede iki felsefecinin yer alması, Humboldt Vakfı'nın kuramsal beşerî bilimlere de büyük ölçekli araştırma desteği ayırmaya hazır olduğunu gösteriyor. Bu yılki ödül takviminin diğer öne çıkan isimleri için [APA'nın güz ödülleri haberimize](/haber/apa-guz-2026-odulleri-yapay-zeka-felsefesi) bakabilirsiniz.`,
+  },
+  {
+    title: "Alvin Plantinga hayatını kaybetti: Din felsefesini analitik felsefenin merkezine taşıyan isim",
+    slug: "alvin-plantinga-1932-2026-vefat-din-felsefesi",
+    summary:
+      "Reformcu epistemolojinin kurucusu, modal ontolojik argümanın ve natüralizme karşı evrimsel argümanın sahibi Alvin Plantinga 22 Aralık'ta hayatını kaybetti. Templeton Ödülü sahibi filozof, Tanrı inancını yeniden ciddi bir felsefi tartışma konusu yapan kuşağın öncüsüydü.",
+    seoTitle: "Alvin Plantinga hayatını kaybetti: Din felsefesini analitik felsefenin merkezine taşıyan isim",
+    metaDescription:
+      "Reformcu epistemolojinin kurucusu, modal ontolojik argümanın ve natüralizme karşı evrimsel argümanın sahibi Alvin Plantinga 22 Aralık'ta hayatını…",
+    contentType: "HABER",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Alvin%20Plantinga.jpg?width=1600",
+    imageCredit: "Alvin Plantinga · Wikimedia Commons (kamu malı)",
+    featured: true,
+    sourceName: "Daily Nous (Justin Weinberg)",
+    sourceUrl: "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/",
+    publishedAt: "2026-12-28T05:20:00.000Z",
+    authorSlug: "dis-haberler",
+    categorySlug: "dunya",
+    tagSlugs: ["din-felsefesi", "epistemoloji", "mantik", "akademi"],
+    philosopherSlugs: ["alvin-plantinga"],
+    sources: [
+      { title: "Alvin Plantinga (1932-2026)", publisher: "Daily Nous (Justin Weinberg)", date: "22 Aralık 2026", url: "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/", primary: true },
+      { title: "Alvin Plantinga", publisher: "University of Notre Dame Philosophy", url: "https://philosophy.nd.edu/people/emeritus/alvin-plantinga/" },
+    ],
+    content: `Yirminci yüzyılın ortasında analitik felsefede Tanrı'dan söz etmek, akademik bir intihar sayılırdı. Mantıkçı pozitivizmin gölgesinde dini önermeler, doğrulanamadıkları için anlamsız kabul ediliyordu. Notre Dame Üniversitesi'nin emekli profesörü Alvin Plantinga, bu tabloyu değiştiren filozofların başında geliyordu. Daily Nous'un duyurusuna göre Plantinga 22 Aralık sabahı hayatını kaybetti. Döneminin en etkili din felsefecilerinden biri olarak anılıyor.
+
+## Kanıtsız ama haklı inanç
+
+Plantinga'nın en kalıcı katkısı, "reformcu epistemoloji" adıyla anılan görüştür. Aydınlanma'dan beri yaygın kabul, Tanrı'ya inanmanın ancak yeterli kanıtla, örneğin ontolojik ya da kozmolojik bir argümanla haklı çıkarılabileceğiydi. Plantinga bu talebin kendisini sorguladı. Başka zihinlerin var olduğuna, geçmişin gerçekten yaşandığına ya da dış dünyanın gerçekliğine de kanıta dayanarak inanmayız; bu inançlar "temel" inançlardır ve yine de akla aykırı değildir. Tanrı inancı neden aynı statüde olamasın? *God and Other Minds*'tan (1967) *Warranted Christian Belief*'e (2000) uzanan bu çizgi, din felsefesinde kanıt tartışmasının zeminini kökten değiştirdi.
+
+## Mümkün dünyalar ve kötülük
+
+Plantinga aynı zamanda modal mantığın önde gelen metafizikçilerinden biriydi. *The Nature of Necessity* (1974) kitabında, mümkün dünyalar semantiğini kullanarak Anselmus'un ontolojik argümanına modal bir biçim verdi: En büyük varlığın var olması mümkünse, zorunlu olarak vardır. Plantinga argümanın Tanrı'nın varlığını kanıtlamadığını, ama Tanrı'ya inanmanın akla uygun olduğunu gösterdiğini savunuyordu.
+
+Aynı yıl yayımlanan *God, Freedom, and Evil*'deki "özgür irade savunması" ise kötülük probleminin mantıksal versiyonuna verilmiş en etkili yanıtlardan biri sayılır: Gerçekten özgür varlıklar yaratan bir Tanrı, onların kötülük yapmasını mantıksal olarak engelleyemez. Bugün pek çok ateist filozof bile, kötülüğün varlığının Tanrı'nın varlığıyla mantıksal olarak çeliştiği iddiasının bu savunmadan sonra zayıfladığını kabul eder.
+
+Plantinga'nın natüralizme karşı evrimsel argümanı daha da tartışmalıdır: Eğer bilişsel yetilerimiz yalnızca hayatta kalmaya yönelik doğal seçilimin ürünüyse, onların doğruyu bulmaya ayarlı olduğuna güvenmek için ne gerekçemiz olabilir? Plantinga'ya göre natüralizm ile evrimi birlikte kabul etmek, kendi kendini çürüten bir tutumdur.
+
+## Bir kuşağın öğretmeni
+
+Yale'de doktorasını tamamlayan Plantinga, Wayne State Üniversitesi'nde beş yıl, Calvin College'da yaklaşık yirmi yıl ders verdikten sonra 1982'de Notre Dame'a geçti; emekliliğinin ardından Calvin'e döndü. İki kez Gifford Konferansları'nı verdi; 2017'de Templeton Ödülü'ne layık görüldü, Rescher Madalyası da aldığı onurlar arasındaydı. Ama meslektaşlarının ve öğrencilerinin Daily Nous'taki anma notlarında en çok vurgulanan şey, eleştirmenlerine bile gösterdiği cömertlik ve alçakgönüllülük.
+
+Plantinga'yla aynı fikirde olmak gerekmiyordu; onu okuyan herkes, din felsefesinin artık geçiştirilecek bir konu olmadığını kabul etmek zorunda kaldı. Onun mirası, belki de en çok bu: İnanç ile akıl arasındaki tartışmayı, iki tarafın da en güçlü argümanlarıyla yürütülmesi gereken bir felsefe sorusu olarak yeniden masaya koymak.`,
+  },
+  {
+    title: "Haftanın Kitabı: Kate Crawford, Yapay Zekâ Atlası",
+    slug: "haftanin-kitabi-kate-crawford-yapay-zeka-atlasi",
+    summary:
+      "Kate Crawford'un yapay zekâyı madenlerden veri merkezlerine, düşük ücretli emekten veri toplamaya uzanan maddi bir iktidar sistemi olarak inceleyen kitabı, Ozan Karakaş'ın çevirisiyle Alfa Yayıncılık'tan çıktı. Haftanın kitabı, yapay zekâyı bulutun değil yeryüzünün bir parçası olarak düşünmeye çağırıyor.",
+    seoTitle: "Haftanın Kitabı: Kate Crawford, Yapay Zekâ Atlası",
+    metaDescription:
+      "Kate Crawford'un yapay zekâyı madenlerden veri merkezlerine, düşük ücretli emekten veri toplamaya uzanan maddi bir iktidar sistemi olarak inceleyen…",
+    contentType: "KITAP",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Kate%20Crawford%20in%202025%2001.jpg?width=1600",
+    imageCredit: "Kate Crawford, 2025 · Wikimedia Commons (CC BY-SA 4.0)",
+    featured: false,
+    sourceName: "Rotka",
+    sourceUrl: "https://rotka.org/haftanin-kitapligi-27-aralik-2026/",
+    publishedAt: "2026-12-28T05:00:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "yeni-kitaplar",
+    tagSlugs: ["yeni-kitap", "ceviri", "yapay-zeka", "teknoloji-felsefesi"],
+    philosopherSlugs: [],
+    sources: [
+      { title: "Haftanın Kitaplığı – 27 Aralık 2026", publisher: "Rotka", date: "27 Aralık 2026", url: "https://rotka.org/haftanin-kitapligi-27-aralik-2026/", primary: true },
+    ],
+    content: `Yapay zekâ üzerine konuşurken kullandığımız dil, ister istemez göğe bakar: "bulut", "sanal", "yapay zihin". Kate Crawford'un *Yapay Zekâ Atlası*, bu bakışı yeryüzüne indiriyor. Ozan Karakaş'ın çevirisiyle Alfa Yayıncılık'tan çıkan kitap, ilk olarak 2021'de Yale University Press tarafından *Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence* adıyla yayımlanmıştı. Türkçe baskının alt başlığı da bu iddiayı koruyor: *İktidar, Siyaset ve Yapay Zekânın Gezegenimiz Üzerindeki Etkileri*.
+
+## Ne yapay ne zeki
+
+Kitabın en çok alıntılanan tezi, başlıktaki iki sözcüğü birden sorguluyor: Yapay zekâ ne yapaydır ne de özellikle zekidir. Yapay değildir, çünkü topraktan çıkarılan minerallere, enerjiye, suya ve çoğu görünmez kalan insan emeğine dayanır. Zeki değildir, çünkü sistemlerin "anladığı" sandığımız şey, büyük ölçüde insanların ürettiği, etiketlediği ve çoğu zaman rızaları alınmadan toplanmış verilerin istatistiksel bir özetidir.
+
+Crawford bu tezi bir atlasın mantığıyla, yerler üzerinden kuruyor. Kitabın bölümleri bir harita gibi ilerler: lityum madenlerinden lojistik depolarına, veri setlerinin tarihinden duyguları yüzden okumaya çalışan sistemlerin bilimsel temellerine, devletlerin ve şirketlerin yapay zekâyı bir iktidar aracı olarak kullanmasına. Her durakta aynı soru sorulur: Bu sistem kimin emeğiyle, kimin verisiyle, kimin yararına çalışıyor?
+
+## Felsefi bir harita
+
+Kitap bir felsefe kitabı olarak yazılmadı; Crawford, yapay zekânın toplumsal etkileri üzerine çalışan bir araştırmacı. Ama sorduğu sorular felsefenin tam ortasında duruyor. Zekâ nedir ve onu ölçtüğümüzü sandığımızda neyi ölçüyoruz? Sınıflandırma neden hiçbir zaman masum değildir? Bir teknolojiyi "tarafsız" saymak, hangi iktidar ilişkilerini görünmez kılar? Bu sorular, Heidegger'in teknolojiyi dünyayı "kaynak" olarak açığa çıkarma biçimi olarak düşünmesinden Foucault'nun bilgi ile iktidar arasındaki bağı izlemesine uzanan bir geleneğin çağdaş devamı.
+
+Kitabın bugün Türkçede çıkması da ayrıca anlamlı. Yapay zekâ tartışmaları çoğunlukla ya kıyamet senaryoları ya da verimlilik vaatleri arasında gidip geliyor. Crawford üçüncü bir yol öneriyor: Geleceğin süper zekâsından korkmadan ya da ona hayran kalmadan önce, bugünkü sistemlerin maddi ve siyasal maliyetine bakmak. [Seth Lazar'ın algoritmik iktidarın meşruiyetini soran kitabıyla](/haber/seth-lazar-algoritmik-kent-iktidar-adalet-kitap) birlikte okunduğunda, *Yapay Zekâ Atlası* bu tartışmanın Türkçedeki en sağlam başlangıç noktalarından birini sunuyor.`,
+  },
+  {
+    title: "Epikuros: Mutluluk Hazda mı, Korkulardan Kurtulmakta mı?",
+    slug: "epikuros-mutluluk-hazda-mi-korkulardan-kurtulmakta-mi",
+    summary:
+      "Adı bugün lüks ve sefahatle anılan Epikuros, aslında ekmek ve suyla yetinmeyi öğütleyen bir filozoftu. Ona göre haz, acının ve kaygının yokluğudur; mutluluğun önündeki asıl engel ise tanrılar ve ölüm karşısındaki korkularımızdır.",
+    seoTitle: "Epikuros: Mutluluk Hazda mı, Korkulardan Kurtulmakta mı?",
+    metaDescription:
+      "Adı bugün lüks ve sefahatle anılan Epikuros, aslında ekmek ve suyla yetinmeyi öğütleyen bir filozoftu. Ona göre haz, acının ve kaygının yokluğudur;…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Marble%20Bust%20of%20Epicurus%2C%20Roman%20Copy.jpg?width=1600",
+    imageCredit: "Epikuros büstü, Roma dönemi kopyası, Altes Museum, Berlin · Wikimedia Commons (CC0)",
+    featured: false,
+    sourceName: "Stanford Encyclopedia of Philosophy",
+    sourceUrl: "https://plato.stanford.edu/entries/epicurus/",
+    publishedAt: "2026-12-28T04:40:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "filozoflar-hakkinda",
+    tagSlugs: ["antik-felsefe", "etik", "kavram", "din-felsefesi"],
+    philosopherSlugs: ["epikuros"],
+    sources: [
+      { title: "Epicurus", publisher: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/epicurus/", primary: true },
+      { title: "Epicurus", publisher: "Internet Encyclopedia of Philosophy", url: "https://iep.utm.edu/epicur/" },
+    ],
+    content: `Bugün bir restoranın adında ya da bir şarap reklamında "epikürcü" sözcüğüne rastladığımızda, aklımıza iyi yemek, pahalı şarap ve bol keyif gelir. Felsefe tarihinin en büyük ironilerinden biri budur. Çünkü bu adı taşıyan filozof, öğrencilerine ekmek ve suyla yetinmeyi öğütlüyor, bir dostundan bir çömlek peynir istediğini, böylece dilediğinde bir "ziyafet" çekebileceğini yazıyordu. Epikuros'un hazcılığı, sefahatin değil sadeliğin felsefesiydi.
+
+## Anadolu'dan Atina'ya bir okul
+
+Epikuros MÖ 341'de Samos'ta doğdu. Gençliği Ege'nin iki yakası arasında geçti: Ailesi Kolophon'a (bugünkü İzmir yakınlarında) yerleşti; kendisi Midilli'de ve Lampsakos'ta, yani bugünkü Çanakkale Lapseki'de ders verdi. MÖ 306 civarında Atina'ya geçti ve kent surlarının dışında bir bahçe satın aldı. Okulun adı buradan gelir: *Kepos*, Bahçe. Platon'un Akademia'sı ve Aristoteles'in Lykeion'u kadar ünlü olan bu okul, onlardan bir bakımdan ayrılıyordu: Kapısı kadınlara ve kölelere de açıktı.
+
+Epikuros'un yüzlerce eser yazdığı söylenir; bize ulaşanlar ise çok azdır. Diogenes Laertios'un *Ünlü Filozofların Yaşamları*'nın onuncu kitabı, üç mektubunu ve kırk maddelik *Temel Öğretiler*'i korumuştur. Öğretisini en eksiksiz biçimde ise iki yüz yıl sonra Romalı şair Lucretius'un *Şeylerin Doğası Üzerine* adlı uzun şiiri aktarır. Epikurosçuluğun Anadolu'daki en çarpıcı tanığı da yine bu topraklardadır: Likya'daki Oinoanda'da, bugünkü Fethiye yakınlarında, Diogenes adlı bir Epikurosçu, öğretinin özetini dev bir duvara yazdırmıştı. Bu yazıt, antik dünyanın bilinen en büyük felsefi metinlerinden biridir.
+
+## Hangi haz?
+
+Epikuros için haz, iyi bir hayatın başlangıcı ve sonudur. Ama hazdan anladığı şeyin iki yüzü vardır. Bir yanda "hareket hâlindeki" hazlar bulunur: yemek yemenin, içmenin, bir ihtiyacı gidermenin hazzı. Öte yanda "durağan" hazlar: bedende acının yokluğu (*aponia*) ve ruhta kaygının yokluğu (*ataraksia*). Epikuros'a göre en yüksek haz bu ikincisidir. Susuzluğunu gideren biri bir haz duyar; ama asıl mutluluk, susuzluğun dindiği o sakin durumdadır. Bu yüzden hazların sınırı vardır: Acı ortadan kalktığında haz artmaz, yalnızca çeşitlenir.
+
+Bu ayrım, arzuların bir sınıflamasına da dayanır. Kimi arzular doğal ve zorunludur: açlık, susuzluk, barınma. Kimileri doğaldır ama zorunlu değildir: lezzetli yemek, şık giyim. Kimileri ise ne doğal ne zorunludur, Epikuros'un deyişiyle "boş" arzulardır: zenginlik, şöhret, iktidar tutkusu. Mutluluğun yolu, birinci türü karşılamak, ikinciyi ölçülü kullanmak, üçüncüden kurtulmaktır. Çünkü boş arzuların sınırı yoktur ve insanı sürekli bir yoksunluk duygusuna mahkûm eder. Dostluk ise Epikuros'un gözünde mutlu bir hayatın en büyük nimetlerinden biridir.
+
+## Korkudan kurtulmak
+
+Peki asıl soru: Mutluluk hazda mı, korkulardan kurtulmakta mı? Epikuros'un cevabı, bu iki şeyin birbirinden ayrılamayacağıdır. İnsanı mutsuz eden şey çoğu zaman bedensel acı değil, zihnin ürettiği korkulardır. Epikurosçu geleneğin "dörtlü ilaç" (*tetrapharmakos*) diye özetlediği formül, bu korkulara karşı yazılmış bir reçetedir: Tanrılardan korkmaya gerek yok; ölüm endişe edilecek bir şey değil; iyi olan kolayca elde edilir; kötü olana kolayca katlanılır.
+
+Tanrılar korkusuna karşı Epikuros'un silahı, Demokritos'tan devraldığı atomculuktu. Evren atomlardan ve boşluktan oluşur; olaylar doğal nedenlerle açıklanabilir. Tanrılar varsa bile, mutlu ve kusursuz varlıklar olarak insanların işlerine karışmazlar; yıldırım bir tanrının öfkesi değil, bir doğa olayıdır. Ölüm korkusuna karşı ise felsefe tarihinin en ünlü argümanlarından birini kurdu. Menoikeus'a yazdığı mektupta söylediği gibi, ölüm bizim için hiçbir şeydir: Biz varken ölüm yoktur, ölüm geldiğinde ise biz yokuz. İyi ve kötü duyumda bulunur; ölüm ise duyumun sona ermesidir.
+
+Bu argüman yirmi üç yüzyıldır tartışılıyor. Thomas Nagel gibi çağdaş filozoflar, ölümün bizi hayatın sunabileceği iyiliklerden yoksun bırakarak kötü olabileceğini savundu. Ama Epikuros'un asıl amacı mantıksal bir bilmece kurmak değildi; bir terapi önermekti. Felsefe, onun için ruhun hekimliğiydi. Pierre Hadot'nun gösterdiği gibi, antik okullarda felsefe bir kuram değil, bir yaşam biçimiydi.
+
+Bugün Epikuros'u yeniden okumak, belki de en çok bu yüzden anlamlı. Sonsuz tüketim vaat eden, arzularımızı her gün yeniden üreten bir dünyada, onun "boş arzular" uyarısı şaşırtıcı ölçüde güncel. [Comte-Sponville'in](/haber/comte-sponville-yasama-firsati) ateist bilgelik arayışında da [son çıkan atomculuk incelemelerinde](/haber/dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026) de Bahçe'nin sesi duyuluyor. Epikuros'un sorusu basit ama yakıcı: Gerçekten neye ihtiyacımız var ve neyi yalnızca korktuğumuz için istiyoruz?`,
+  },
+  {
+    title: "Ziyaeddin Fahri Fındıkoğlu: Türkiye'de Sosyoloji ile Felsefe Arasında Bir Düşünce Köprüsü",
+    slug: "ziyaeddin-fahri-findikoglu-sosyoloji-felsefe-dusunce-koprusu",
+    summary:
+      "Felsefe öğrenimiyle başlayıp sosyolojinin kürsüsüne uzanan Ziyaeddin Fahri Fındıkoğlu, Gökalp'ten sonraki kuşağın en üretken düşünürlerinden biriydi. Ahlak, yöntem, hukuk ve aile üzerine yazdıkları, Türkiye'de felsefe ile sosyolojinin hâlâ birbirine ne söyleyebileceğini gösteriyor.",
+    seoTitle: "Ziyaeddin Fahri Fındıkoğlu: Türkiye'de Sosyoloji ile Felsefe Arasında Bir Düşünce Köprüsü",
+    metaDescription:
+      "Felsefe öğrenimiyle başlayıp sosyolojinin kürsüsüne uzanan Ziyaeddin Fahri Fındıkoğlu, Gökalp'ten sonraki kuşağın en üretken düşünürlerinden biriydi.…",
+    contentType: "PORTRE",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/%C4%B0stanbul%20%C3%9Cniversitesi%20%C4%B0ktisat%20Fak%C3%BCltesi%20dersli%C4%9Fi.jpg?width=1600",
+    imageCredit: "İstanbul Üniversitesi İktisat Fakültesi dersliği · Wikimedia Commons (CC BY 4.0)",
+    featured: false,
+    sourceName: "TDV İslâm Ansiklopedisi / KÜRE Ansiklopedi",
+    sourceUrl: "https://kureansiklopedi.com/tr/detay/findikoglu-ziyaeddin-fahri",
+    publishedAt: "2026-12-28T04:20:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "turkiye",
+    tagSlugs: ["tarih", "etik", "bilim-felsefesi", "akademi"],
+    philosopherSlugs: ["ziya-gokalp"],
+    sources: [
+      { title: "FINDIKOĞLU, Ziyaeddin Fahri (Mustafa E. Erkal)", publisher: "TDV İslâm Ansiklopedisi / KÜRE Ansiklopedi", url: "https://kureansiklopedi.com/tr/detay/findikoglu-ziyaeddin-fahri", primary: true },
+      { title: "FINDIKOĞLU, Ziyaeddin Fahri", publisher: "TDV İslâm Ansiklopedisi", url: "https://islamansiklopedisi.org.tr/findikoglu-ziyaeddin-fahri" },
+    ],
+    content: `Türkiye'de sosyoloji tarihini anlatan kitaplar genellikle iki isimle başlar: Ziya Gökalp ve Prens Sabahaddin. Bu iki rakip okulun ardından gelen kuşağın en çalışkan, belki de en az okunan temsilcisi Ziyaeddin Fahri Fındıkoğlu'dur. Üç binin üzerinde kitap, makale ve broşür; yirmiye yakın takma ad; kırk yıl yayımlanan bir dergi. Ama bu üretkenlik kadar önemli olan, Fındıkoğlu'nun sosyolojiye felsefenin kapısından girmiş olması.
+
+## Tortum'dan Strasbourg'a
+
+Fındıkoğlu 1901'de Erzurum'un Tortum ilçesine bağlı Çamlıyamaç köyünde doğdu. Babasının kadılık görevi ve savaş yıllarının göçleri yüzünden çocukluğu Erzincan, Hakkâri, Malatya ve Kayseri arasında geçti. 1922'de Dârülfünun Edebiyat Fakültesi'ne girdi ve felsefe okudu; bir yandan da Posta Telgraf idaresinde çalışıyordu. Erzurum, Sivas ve Ankara liselerinde felsefe, sosyoloji ve edebiyat öğretmenliği yaptıktan sonra 1930'da Fransa'ya gönderildi. Strasbourg Üniversitesi'nde felsefe okudu ve Fransız sosyolojisinin Türkiye'deki etkisini Gökalp üzerinden inceleyen tezini Paris'te yayımladı. Strasbourg'da Maurice Halbwachs ve Charles Blondel'den, İstanbul'da ise 1933 üniversite reformuyla gelen Alman hocalardan, özellikle Gerhard Kessler'den etkilendi.
+
+1934'te İstanbul Üniversitesi Edebiyat Fakültesi'nde felsefe ve ahlak doçenti olarak başladığı akademik hayatı, İktisat Fakültesi'nde sosyoloji kürsüsünde sürdü: 1942'de profesör, 1958'de ordinaryüs profesör oldu, dekanlık yaptı ve 1972'deki emekliliğine kadar kürsü başkanlığını yürüttü. 16 Kasım 1974'te İstanbul'da öldü.
+
+## Ahlakın sosyolojisi, sosyolojinin ahlakı
+
+Fındıkoğlu'yu felsefe açısından ilginç kılan, ahlak sorusunu hiçbir zaman bırakmamasıdır. Fransız filozof Frédéric Rauh'un *Ahlak Tecrübesi*'ni Türkçeye çevirdi; hocası Mehmed İzzet'in izinde, ahlaki gerçekliği bireyin iç dünyasında değil, belirli toplumsal alan ve koşullarda aramayı önerdi. Bu, ahlakı görelileştirmek değildi; daha çok, Durkheim'ın ahlakı bir "toplumsal olgu" olarak incelenebilir sayan çizgisiyle Rauh'un deneyim vurgusunu birleştirme çabasıydı. İyi eylemi belirleyen bir "ahlakiyat"tan söz ederken, ahlakı tabiat bilimleri gibi gözlemle incelenebilecek bir alan olarak düşünüyordu.
+
+Yöntem konusundaki tutumu da aynı uzlaştırıcı çizgideydi. Tümdengelimci "akılcı" yöntem ile tümevarımcı "tecrübeci" yöntemi karşılaştırır, ikincisini peşin hükümlerden uzak olduğu için daha güvenilir bulur, ama tümevarımın tümdengelimle tamamlanması gerektiğini söylerdi. Marksizme yönelttiği eleştirinin felsefi özü de buradaydı: Toplumsal değişmeyi tek bir etkene, maddi-iktisadi etkene bağlayan, geleceği önceden bildiğini ileri süren bir "historizm".
+
+Birey ile toplum arasındaki ilişkide de taraf tutmadı. Toplumu bireylerin anlaşmasıyla kurulmuş sayan Rousseau'cu sözleşme kuramını reddetti; çünkü insanın bulunduğu her yerde zaten toplumsal hayat vardır. Ama bireyi topluma feda eden bir bütüncülüğü de benimsemedi: Bireyler "ferdiyet" düzeyine yükseldikleri ölçüde kurumlara biçim verebilirlerdi.
+
+## Bir köprü olarak düşünür
+
+Fındıkoğlu'nun Türk düşüncesindeki yeri, onu tek bir okula bağlamaya çalıştığımızda kaybolur. [Ziya Gökalp'in](/haber/ziya-gokalp-turk-sosyolojisinin-kurucu-babasi) Durkheimcı çizgisini de Prens Sabahaddin'in benimsediği Le Play okulunu da inceledi ve ikisini de eleştirerek tamamlamaya çalıştı. [Hilmi Ziya Ülken](/haber/hilmi-ziya-ulken-sorulari) ile birlikte *İbni Haldun* üzerine yazdı; Lévy-Bruhl'ün *Auguste Comte'un Felsefesi*'ni çevirdi; aile sosyolojisinden hukuk sosyolojisine, folklordan kooperatifçiliğe uzanan bir alanda iz bıraktı. 1927'de Ankara'da kurduğu Türk Halk Bilgisi Derneği, Türkiye'de folklor araştırmalarının ilk kurumlarından biri oldu.
+
+Bugün Türkiye'de felsefe ile sosyoloji çoğu zaman ayrı binalarda, ayrı dergilerde, birbirinin dilini pek bilmeden çalışıyor. Fındıkoğlu'nun mirası bu ayrılığın zorunlu olmadığını hatırlatıyor: Ahlakı toplumsal koşullarından koparmadan düşünmek, toplumu da değer sorularından arındırmadan incelemek mümkün. Kitaplarının çoğunun ölümünden sonra yeniden basılmamış olması, belki de bu köprünün neden bu kadar az kullanıldığını da açıklıyor.`,
+  },
+  {
+    title: "Jean Grondin'den metafizik dersleri: Parmenides'ten başlayan bir yolculuk",
+    slug: "jean-grondin-metafizige-giris-dersleri-parmenides",
+    summary:
+      "Gadamer'in öğrencisi ve biyografi yazarı Jean Grondin, Ergo kanalında yayımlanan \"Metafiziğe Giriş\" ders dizisine metafiziğin kötü şöhretiyle hesaplaşarak başladı. İlk dersin kahramanı Parmenides: varlık vardır, yokluktan bir şey doğmaz ve düşünmek ile var olmak birbirinden ayrılamaz.",
+    seoTitle: "Jean Grondin'den metafizik dersleri: Parmenides'ten başlayan bir yolculuk",
+    metaDescription:
+      "Gadamer'in öğrencisi ve biyografi yazarı Jean Grondin, Ergo kanalında yayımlanan \"Metafiziğe Giriş\" ders dizisine metafiziğin kötü şöhretiyle hesaplaşarak…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Grondin-jean%200610.jpg?width=1600",
+    imageCredit: "Jean Grondin, 2010 · Wikimedia Commons (CC BY 4.0)",
+    featured: true,
+    sourceName: "Ergo (YouTube)",
+    sourceUrl: "https://www.youtube.com/watch?v=IOTkFh9EhKg",
+    publishedAt: "2026-12-28T04:00:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "cagdas-filozoflar",
+    tagSlugs: ["antik-felsefe", "fenomenoloji", "kavram", "acik-erisim"],
+    philosopherSlugs: ["jean-grondin", "hans-georg-gadamer", "martin-heidegger"],
+    sources: [
+      { title: "What is Metaphysics? Starting with Parmenides — Introduction to Metaphysics (Lecture 1)", publisher: "Ergo (YouTube)", date: "2 Aralık 2026", url: "https://www.youtube.com/watch?v=IOTkFh9EhKg", primary: true },
+    ],
+    content: `Metafizik, felsefenin adı en çok kötüye çıkmış dalıdır. Gündelik dilde "metafizik" sözcüğü ya bulanık bir spekülasyonu ya da düpedüz hurafeyi çağrıştırır; yirminci yüzyılda mantıkçı pozitivistler onu anlamsızlıkla, Heidegger ise unutuşla suçladı. Montréal Üniversitesi'nden Jean Grondin, 2 Aralık'ta Ergo kanalında yayımlanan "Metafiziğe Giriş" dizisinin kırk altı dakikalık ilk dersine tam da bu kötü şöhretle başlıyor. Ona göre metafizik soyut ya da kuru değil, yalnızca *zorlayıcıdır*: Gerçek olan nedir ve neden vardır sorularını, kaçamaksız biçimde sorar.
+
+## Bir kütüphane etiketinden doğan ad
+
+Grondin dersin ilk yarısında, felsefenin dört büyük alanını kısaca haritalandırdıktan sonra, "metafizik" sözcüğünün neredeyse bir rastlantıyla doğduğunu anlatıyor. Rodoslu Andronikos, Aristoteles'in yazılarını düzenlerken fizik kitaplarından sonra gelen bir grup metne "fizikten sonrakiler" (*ta meta ta physika*) etiketini koydu. Ad rastlantısaldı; konu değil. Aristoteles'in bu kitaplarda aradığı şey "ilk felsefe" idi: varlığı varlık olarak, yani şu ya da bu varlık olarak değil, var olması bakımından inceleyen bilgi. Grondin bu tanımı daha sade bir formüle bağlıyor: Metafizik, varlık ve onun nedenleri üzerine düşünmedir; Batı'da hem felsefi hem bilimsel çabanın kökünde bu düşünme yatar.
+
+Grondin'in bu noktada Raffaello'nun *Atina Okulu*'nu bir metafizik tablosu olarak okuması ve düşüncenin kökenlerini yalnızca Yunanistan'da değil, Karl Jaspers'in "eksen çağı" dediği dönemde Hindistan'dan Çin'e uzanan geniş bir coğrafyada araması da dikkat çekici. Metafizik, bu okumada bir Avrupa tuhaflığı değil, insanlığın ortak bir sorusudur.
+
+## Parmenides'in arabası
+
+Dersin ikinci yarısı Parmenides'e ayrılmış. Elealı düşünürün şiiri, bir arabayla hakikate doğru yapılan bir yolculuğu anlatır; yolun sonunda bir tanrıça gençle konuşur ve ona iki yol gösterir: "var olan vardır" yolu ve "var olmayan vardır" yolu. İkincisi düşünülemez; çünkü yokluk düşünülemez, söylenemez. Buradan Parmenides'in ünlü sonucu çıkar: Varlık yokluktan doğamaz ve yokluğa geçemez.
+
+Grondin'in vurguladığı asıl nokta, Parmenides'in düşünme ile varlığı ayrılmaz saymasıdır. "Düşünmek ile var olmak aynıdır" diye çevrilen fragman, ona göre bütün metafizik geleneğin temelini atar: Akıl, varlığı kavrayabildiği için akıldır; varlık da kavranabilir olduğu için anlamlıdır. Platon'dan Hegel'e uzanan çizgi, bu cümlenin farklı yorumları olarak okunabilir. Grondin dersin sonunda bir sonraki dersin konusunu da hazırlıyor: Platon'un Parmenides'e yanıtı.
+
+## Gadamer'in öğrencisi, metafiziğin savunucusu
+
+1955 doğumlu Kanadalı filozof Jean Grondin, yirminci yüzyıl hermeneutiğinin en yakın tanıklarından biri. Hans-Georg Gadamer'in öğrencisi ve çalışma arkadaşı oldu; [Gadamer'in](/haber/gadamer-anlamak-bir-yontem-degil-bir-karsilasmadir) kapsamlı biyografisini yazdı ve Gadamer ile Heidegger'in yazışmalarının ortak editörlüğünü üstlendi. On iki dile çevrilen *Felsefi Hermeneutiğe Giriş*, alanın standart el kitaplarından biri. 2016-2020 arasında Kanada Kraliyet Cemiyeti'nin Sanat ve Beşerî Bilimler Akademisi'nin başkanlığını yürüttü.
+
+Grondin'i hermeneutik çevrede özgün kılan şey, metafiziği "aşılması gereken" bir gelenek olarak görmeyi reddetmesi. Heidegger'in metafizik eleştirisini ciddiye alır ama onun hükmünü paylaşmaz. 2024'te yayımlanan *Metaphysical Hermeneutics* kitabında savunduğu fikir, anlamanın kendisinin metafizik bir boyut taşıdığıdır: Bir metni ya da dünyayı anlamaya çalıştığımızda, şeylerin bir anlamı ve nedeni olduğunu zaten varsayarız. Ders dizisinin programı da bu tutumu yansıtıyor: Parmenides, Platon, Aristoteles, Plotinos, Augustinus, Descartes, Kant ve Heidegger'in ardından metafiziği aşma girişimlerinin kendisi ele alınacak.
+
+Dizinin açık erişimli olması, Türkçe okur için de bir fırsat. Grondin'in 2004'te Fransızca yayımlanan ve sonra İngilizceye çevrilen *Metafiziğe Giriş* kitabı, bu derslerin yazılı karşılığı sayılabilir. Felsefeye yeni başlayan bir öğrenci için ders, metafiziğin neden hâlâ sorulmaya değer olduğunu gösteren sabırlı bir davet; usta okur içinse, bir hermeneutikçinin varlık sorusuna nasıl geri döndüğünü izleme imkânı.`,
+  },
   {
     title: "Sanders Vakfı'ndan bir ilk: Yapay zekâ destekli makalelere ayrı zihin felsefesi ödülü",
     slug: "sanders-vakfi-yapay-zeka-destekli-zihin-felsefesi-odulu-2027",
@@ -44619,6 +44934,58 @@ Ama tartışma orada kalmadı. **Amartya Sen**, Arrow'un koşullarından bazıla
 /* ------------------------------------------------------------------ */
 
 export const books: SeedBook[] = [
+  {
+    title: "Yapay Zekâ Atlası: İktidar, Siyaset ve Yapay Zekânın Gezegenimiz Üzerindeki Etkileri",
+    slug: "crawford-yapay-zeka-atlasi",
+    author: "Kate Crawford",
+    originalTitle: "Atlas of AI",
+    publisher: "Alfa Yayıncılık",
+    translator: "Ozan Karakaş",
+    language: "Türkçe",
+    isbn: null,
+    coverImage: null,
+    description: "Yapay zekâyı madenlerden veri merkezlerine, görünmez emekten veri toplamaya uzanan maddi bir iktidar sistemi olarak inceleyen kitap.",
+    year: 2026,
+    originalYear: 2021,
+    link: "https://rotka.org/haftanin-kitapligi-27-aralik-2026/",
+    philosopherSlug: null,
+    postSlug: "haftanin-kitabi-kate-crawford-yapay-zeka-atlasi",
+    bookOfWeek: true,
+  },
+  {
+    title: "Leninizm ve Siyaset: Nesne, Özne, İrade",
+    slug: "soyer-leninizm-ve-siyaset",
+    author: "Can Soyer",
+    originalTitle: null,
+    publisher: "Yordam Kitap",
+    translator: null,
+    language: "Türkçe",
+    isbn: null,
+    coverImage: null,
+    description: "Lenin'in düşüncesinden neyin evrenselleştirilebileceğini siyasetin özerkliği ve iktidar perspektifi kavramları üzerinden soran siyaset kuramı çalışması; Marksizm ve Siyaset'in devamı.",
+    year: 2026,
+    originalYear: null,
+    link: "https://rotka.org/haftanin-kitapligi-27-aralik-2026/",
+    philosopherSlug: null,
+    postSlug: null,
+  },
+  {
+    title: "Introduction to Metaphysics: From Parmenides to Levinas",
+    slug: "grondin-introduction-to-metaphysics",
+    author: "Jean Grondin",
+    originalTitle: "Introduction à la métaphysique",
+    publisher: "Columbia University Press",
+    translator: null,
+    language: "İngilizce",
+    isbn: null,
+    coverImage: null,
+    description: "Parmenides'ten Levinas'a metafizik düşüncenin ana duraklarını izleyen giriş kitabı; Grondin'in açık erişimli ders dizisinin yazılı karşılığı.",
+    year: 2012,
+    originalYear: 2004,
+    link: "https://cup.columbia.edu/book/introduction-to-metaphysics/9780231148221",
+    philosopherSlug: "jean-grondin",
+    postSlug: "jean-grondin-metafizige-giris-dersleri-parmenides",
+  },
   {
     title: "The Algorithmic City: Power, Justice, and AI",
     slug: "lazar-the-algorithmic-city",
