@@ -3223,6 +3223,440 @@ export const philosophers: SeedPhilosopher[] = [
 
 export const posts: SeedPost[] = [
   {
+    title: "2026 Yılının Özeti: İnsan, Yapay Zekâ ve Hakikat — Felsefe Dünyasının Bir Yıllık Bilançosu",
+    slug: "2026-yilinin-ozeti-felsefe-dunyasinin-yillik-bilancosu",
+    summary:
+      "Habermas'tan Kuçuradi'ye, Morin'den Plantinga'ya büyük kayıplar; Nagel'in Berggruen'i, Nussbaum'un Kluge'si, Benhabib'in iki ödülü; yapay zekânın bilinç, demokrasi ve hakikat sorularını felsefenin merkezine taşıdığı bir yıl. Felsefe Haberleri'nin 2026 dosyası: yitirdiklerimiz, ödüller, yılın kitapları, tartışmalar, buluşmalar ve 2027'ye devreden sorular.",
+    seoTitle: "2026 Yılının Özeti: Felsefe Dünyasının Bir Yıllık Bilançosu",
+    metaDescription:
+      "Habermas'tan Kuçuradi'ye, Morin'den Plantinga'ya büyük kayıplar; Nagel'in Berggruen'i, Nussbaum'un Kluge'si, Benhabib'in iki ödülü; yapay zekânın bilinç,…",
+    contentType: "ANALIZ",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Penseur%20Mus%C3%A9e%20Rodin%20Paris%20S.1295.jpg?width=1600",
+    imageCredit: "Auguste Rodin, Düşünen Adam, Musée Rodin, Paris · Wikimedia Commons",
+    featured: true,
+    sourceName: "Felsefe Haberleri",
+    sourceUrl: null,
+    publishedAt: "2026-12-31T05:00:00.000Z",
+    authorSlug: "haber-merkezi",
+    categorySlug: "gundem",
+    tagSlugs: ["yapay-zeka", "odul", "yeni-kitap", "bilinc", "siyaset-felsefesi"],
+    philosopherSlugs: ["jurgen-habermas", "thomas-nagel", "martha-nussbaum", "byung-chul-han", "alvin-plantinga"],
+    sources: [
+      { title: "Alvin Plantinga (1932-2026)", publisher: "Daily Nous", date: "22 Aralık 2026", url: "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/", primary: true },
+      { title: "$1 Million Berggruen Philosophy Prize Awarded to Michael Sandel", publisher: "Berggruen Institute", date: "14 Ekim 2025", url: "https://berggruen.org/news/usd1-million-berggruen-philosophy-prize-awarded-to-michael-sandel" },
+      { title: "In memoriam: Tim Smiley 1930-2026", publisher: "University of Cambridge, Faculty of Philosophy", date: "9 Kasım 2026", url: "https://www.phil.cam.ac.uk/news/memoriam-tim-smiley-1930-2026" },
+      { title: "In memoriam: Risto Hilpinen 1943-2026", publisher: "University of Turku", date: "11 Kasım 2026", url: "https://www.utu.fi/en/news/news/in-memoriam-risto-hilpinen-1943-2026" },
+      { title: "Virginia Held (1929-2026)", publisher: "Daily Nous", url: "https://dailynous.com/virginia-held-1929-2026/" },
+      { title: "Prof. Dr. Sara Çelik yaşamını yitirdi", publisher: "Cumhuriyet", date: "25 Eylül 2026", url: "https://www.cumhuriyet.com.tr/turkiye/prof-dr-sara-celik-yasamini-yitirdi-2540961" },
+      { title: "Dr. Byung-Chul Han to receive an honorary doctorate from URL", publisher: "La Salle – Universitat Ramon Llull", date: "29 Ekim 2026", url: "https://www.salleurl.edu/en/dr-byung-chul-han-one-leading-voices-contemporary-thought-receive-honorary-doctorate-url-following" },
+      { title: "International Philosophy Olympiad 2026: Freedom and Reason", publisher: "University of Warsaw", url: "https://ipo2026.uw.edu.pl/" },
+      { title: "How to Live Well without Free Will", publisher: "Cambridge University Press", date: "Temmuz 2026", url: "https://www.cambridge.org/core/books/how-to-live-well-without-free-will/05C148D579D21E0F7AD587086302BDEF" },
+    ],
+    content: `Her yılın bir ağırlık merkezi vardır. 2026'nın ağırlık merkezi, felsefenin en eski sorusunun en yeni kılığıydı: İnsan nedir? Bu soru bu yıl ne bir ders kitabının sayfasında ne de bir seminer odasında kaldı. Bir sohbet robotunun bilinçli olup olamayacağını tartışan bilim insanlarının, algoritmaların seçimleri nasıl etkilediğini soran siyaset kuramcılarının, felsefe makalelerinin ne kadarının makinelerce yazıldığını ölçen araştırmacıların gündemine girdi. Aynı yıl, yirminci yüzyılın ikinci yarısına adını veren düşünürlerin birçoğunu da kaybettik. Jürgen Habermas, Edgar Morin, Anthony Kenny, Alvin Plantinga ve Türkiye'de İoanna Kuçuradi.
+
+1 Ocak ile 31 Aralık 2026 arasındaki gelişmeleri, birincil kaynaklara geri dönerek yeniden taradık. Bu dosya bir sıralama listesi değil, bir yılın düşünce haritası. Önce yitirdiklerimizi anıyor, sonra ödüllere, kitaplara, tartışmalara ve buluşmalara geçiyor, en sonunda da 2027'ye devrettiğimiz soruları sıralıyoruz.
+
+## Yılın beş ekseni
+
+**Bilincin sınırları.** Makinelerin bilinç sahibi olup olamayacağı, ahlaki statü kazanıp kazanamayacağı ve "acı çekebilecek" yapay sistemlere karşı yükümlülüklerimiz, zihin felsefesinin merkezine yerleşti. Thomas Nagel'in yarım asırlık "yarasa olmak" sorusu bu yıl yeniden en çok alıntılanan felsefe cümlesi oldu.
+
+**Algoritmik iktidar ve demokrasi.** Kamusal alanı düzenleyen platformların, tavsiye sistemlerinin ve yapay zekâ aracılarının iktidarı hangi koşullarda meşrudur? Seth Lazar'ın *The Algorithmic City*'si bu sorunun yılın kitabı oldu.
+
+**Eleştirel teorinin mirası.** Habermas'ın ölümü, kamusal akıl ve iletişimsel rasyonellik fikrinin dezenformasyon çağında hâlâ savunulabilir olup olmadığı sorusunu yeniden açtı.
+
+**Karmaşıklık ve gezegen.** Edgar Morin'in kaybı, disiplinleri birbirinden koparan bilgi anlayışına karşı geliştirdiği "karmaşıklık düşüncesi"ni ve ekolojik krizi bir uygarlık sorunu olarak görme çağrısını hatırlattı.
+
+**İnsan hakları ve insan onuru.** Martha Nussbaum'un, Seyla Benhabib'in ve Lea Ypi'nin ödülleri, Türkiye'de ise İoanna Kuçuradi'nin ölümü, insan haklarının felsefi temelleri üzerine tartışmayı yılın en kalıcı başlıklarından biri yaptı.
+
+## Yitirdiklerimiz: 2026'da aramızdan ayrılan düşünürler
+
+2026, çağdaş felsefenin farklı geleneklerinden önemli isimlerin art arda kaybedildiği bir yıl oldu. Frankfurt Okulu'nun ikinci kuşağının en büyük temsilcisi de, analitik din felsefesinin kurucusu da, mantık felsefesinin en zarif yazarlarından biri de bu yıl aramızdan ayrıldı. Aşağıdaki köşede, haberini verdiğimiz ya da birincil kaynaklardan doğruladığımız isimleri ölüm tarihlerine göre sıraladık; adlara tıklayarak ayrıntılı yazılara ulaşabilirsiniz.
+
+### Dünyadan
+
+~~~portreler
+Jürgen Habermas | 1929 – 2026 | https://commons.wikimedia.org/wiki/Special:FilePath/JuergenHabermas.jpg?width=600 | /haber/jurgen-habermas-1929-2026 | 14 Mart · Starnberg
+Charles E. Scott | 1935 – 2026 | /kapak/vefat/charles-e-scott.jpg | /haber/2026da-kaybettigimiz-filozoflar | 30 Mart
+William L. McBride | 1938 – 2026 | /kapak/vefat/william-l-mcbride.jpg | /haber/2026da-kaybettigimiz-filozoflar | 10 Nisan
+Sergio Landucci | 1938 – 2026 | /kapak/vefat/sergio-landucci.jpg | /haber/2026da-kaybettigimiz-filozoflar | 17 Nisan
+Virginia Held | 1929 – 2026 | https://commons.wikimedia.org/wiki/Special:FilePath/Virginia%20Held%20at%202013%20Mellon%20Sawyer%20Seminar.jpg?width=313 | https://dailynous.com/virginia-held-1929-2026/ | 26 Mayıs · bakım etiği
+Edgar Morin | 1921 – 2026 | https://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Morin%2C%202011%20%28cropped%29.jpg?width=600 | /haber/edgar-morin-ardindan-karmasiklik-dusuncesi-104-yil | 29 Mayıs · 104 yaşında
+Anthony Kenny | 1931 – 2026 | https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20John%20Patrick%20Kenny.jpg?width=600 | /haber/anthony-kenny-1931-2026 | 3 Ağustos · Oxford
+David Charles | 1947 – 2026 | /kapak/vefat/david-charles.jpg | /haber/agustos-2026-felsefe-vefatlari | Ağustos · Aristoteles
+Tom Rockmore | 1942 – 2026 | /kapak/vefat/tom-rockmore.jpg | /haber/agustos-2026-felsefe-vefatlari | Ağustos · Alman idealizmi
+Gabriele Taylor | 1927 – 2026 | /kapak/vefat/gabriele-taylor.jpg | /haber/agustos-2026-felsefe-vefatlari | Ağustos · ahlak psikolojisi
+Cain Todd | 1976 – 2026 | /kapak/vefat/cain-todd.jpg | /haber/agustos-2026-felsefe-vefatlari | Ağustos · estetik
+Risto Hilpinen | 1943 – 2026 | /kapak/vefat/risto-hilpinen.jpg | https://www.utu.fi/en/news/news/in-memoriam-risto-hilpinen-1943-2026 | 9 Ekim · deontik mantık
+John Heil | 1943 – 2026 | /kapak/vefat/john-heil.jpg | /haber/john-heil-vefat-2026-zihin-felsefesi-metafizik | 27 Ekim · metafizik
+Timothy Smiley | 1930 – 2026 | /kapak/vefat/timothy-smiley.jpg | https://www.phil.cam.ac.uk/news/memoriam-tim-smiley-1930-2026 | Ekim sonu · çoğul mantık
+James Lesher | 1940 – 2026 | /kapak/vefat/james-lesher.jpg | https://dailynous.com/2026/12/08/james-lesher-1940-2026/ | Aralık · Sokrates öncesi
+Hilde Lindemann | 1947 – 2026 | /kapak/vefat/hilde-lindemann.jpg | https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/ | Aralık · feminist biyoetik
+John Wallace | 1938 – 2026 | /kapak/vefat/john-wallace.jpg | https://dailynous.com/2026/12/16/john-wallace-1938-2026/ | Aralık · Minnesota
+Alvin Plantinga | 1932 – 2026 | https://commons.wikimedia.org/wiki/Special:FilePath/Alvin%20Plantinga.jpg?width=600 | /haber/alvin-plantinga-1932-2026-vefat-din-felsefesi | 22 Aralık · din felsefesi
+~~~
+
+### Türkiye'den
+
+~~~portreler
+İoanna Kuçuradi | 1936 – 2026 | /kapak/kucuradi.jpg | /haber/ioanna-kucuradi-1936-2026-vefat | 2 Ekim · İstanbul
+Aziz Kurtuluş Dinçer | 1958 – 2026 | /kapak/vefat/aziz-kurtulus-dincer.jpg | | 2 Ekim · Hacettepe Üniversitesi
+Sara Çelik | – 2026 | /kapak/vefat/sara-celik.jpg | https://www.cumhuriyet.com.tr/turkiye/prof-dr-sara-celik-yasamini-yitirdi-2540961 | Eylül · Mersin Üniversitesi
+~~~
+
+**Jürgen Habermas (1929–2026).** Savaş sonrası Almanya'nın entelektüel yönünü belirleyen filozof, 14 Mart'ta Starnberg'de hayatını kaybetti. *Kamusallığın Yapısal Dönüşümü*'nden *İletişimsel Eylem Kuramı*'na uzanan külliyatı, modern toplumu yalnızca piyasa ve bürokrasinin değil, karşılıklı anlaşma arayan iletişimin de kurduğunu savunuyordu. Ölümü, dijital platformların ve kutuplaşmanın belirlediği bir kamusal alanda rasyonel tartışmanın hâlâ mümkün olup olmadığı sorusunu yeniden gündemin merkezine taşıdı. [Ayrıntılı portremiz](/haber/jurgen-habermas-1929-2026).
+
+**Edgar Morin (1921–2026).** 29 Mayıs'ta 104 yaşında hayatını kaybeden Fransız düşünür, Direniş'ten komünist partiden ihraca, altı ciltlik *La Méthode*'dan "gezegensel hümanizm"e uzanan bir yüzyıl yaşadı. Karmaşıklık düşüncesi, olguları birbirinden kopararak anlamaya çalışan bilgi anlayışına karşı bir itirazdı. [Morin'in ardından](/haber/edgar-morin-ardindan-karmasiklik-dusuncesi-104-yil).
+
+**İoanna Kuçuradi (1936–2026).** Türkiye'de felsefenin kurumsal ve ahlaki vicdanı, doksanıncı doğum gününe iki gün kala, 2 Ekim'de İstanbul'da öldü. Hacettepe Felsefe Bölümü'nün kurucusu, Türkiye Felsefe Kurumu'nun başkanı, FISP'in ilk kadın başkanı ve UNESCO Felsefe ve İnsan Hakları Kürsüsü'nün sahibiydi. Değerler ile değer yargılarını ayıran felsefesi ve insan haklarını sözleşmeye değil insanın değerine dayandıran yaklaşımı, Türkiye'de birkaç kuşağı biçimlendirdi. [İoanna Kuçuradi'yi Kaybettik](/haber/ioanna-kucuradi-1936-2026-vefat) · [Felsefesi ve insan hakları](/haber/ioanna-kucuradi-felsefe-insan-haklari).
+
+**Alvin Plantinga (1932–2026).** Yılın son büyük kaybı 22 Aralık'ta geldi. Reformcu epistemolojinin kurucusu, modal ontolojik argümanın ve kötülük problemine "özgür irade savunması"nın sahibi Plantinga, Tanrı inancını analitik felsefede yeniden ciddi bir tartışma konusu yapan kuşağın öncüsüydü. [Haberimiz](/haber/alvin-plantinga-1932-2026-vefat-din-felsefesi).
+
+**Anthony Kenny (1931–2026).** Aquinas'tan Wittgenstein'a uzanan çalışmaları ve dört ciltlik Batı felsefesi tarihiyle tanınan Kenny, 3 Ağustos'ta 95 yaşında öldü. Aynı ay David Charles, Tom Rockmore, Gabriele Taylor ve Cain Todd'u da kaybettik; [Ağustosun kayıpları](/haber/agustos-2026-felsefe-vefatlari) yazımız bu yoğun ayın dökümünü sunuyor.
+
+**Virginia Held (1929–2026).** Bakım etiğini adalet ve hak merkezli kuramların karşısında bağımsız bir ahlak kuramı olarak savunan Amerikalı feminist filozof, 26 Mayıs'ta hayatını kaybetti. *The Ethics of Care* (2006), alanın temel metinlerinden biri olmaya devam ediyor.
+
+**Mantık ve bilim felsefesinden iki usta.** Cambridge'in efsanevi mantık hocası Timothy Smiley Ekim sonunda 95 yaşında öldü; Alex Oliver ile yazdığı *Plural Logic* bugün alanın kanonik metinleri arasında. Finlandiya'nın uluslararası alanda en tanınmış filozoflarından Risto Hilpinen ise 9 Ekim'de Miami'de hayatını kaybetti; deontik mantık ve Peirce felsefesi üzerine çalışmalarıyla tanınıyordu. Zihin felsefesinde ve metafizikte iz bırakan [John Heil](/haber/john-heil-vefat-2026-zihin-felsefesi-metafizik) de 27 Ekim'de aramızdan ayrıldı.
+
+Türkiye'den iki kayıp daha var. Hacettepe Üniversitesi Felsefe Bölümü'nün emekli öğretim üyelerinden, sistematik felsefe ve mantık alanında ders veren Prof. Dr. Aziz Kurtuluş Dinçer, hocası Kuçuradi ile aynı gün, 2 Ekim'de hayatını kaybetti; Kuçuradi'nin kurduğu bölümün bu acı günü iki kez yaşaması, Türkiye'de felsefe camiasını derinden sarstı. Mersin Üniversitesi Felsefe Bölümü'nün eski başkanı, Gilbert Ryle'ın zihin kavramı üzerine doktora tezini Uluğ Nutku danışmanlığında yazan ve Anglo-Sakson felsefesi ile zihin felsefesi alanındaki çalışmalarıyla tanınan Prof. Dr. Sara Çelik de Eylül ayında hayatını kaybetti ve Ankara'da toprağa verildi.
+
+## Yılın ödülleri: Nagel'den Nussbaum'a
+
+![Thomas Nagel](https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Nagel.jpg?width=1200 "2026 Berggruen Felsefe ve Kültür Ödülü'nün sahibi Thomas Nagel · Wikimedia Commons")
+
+Felsefenin "Nobel"i sayılan bir milyon dolarlık **Berggruen Felsefe ve Kültür Ödülü**, 17 Kasım'da Thomas Nagel'e verildi. Ödülün tam da yapay zekâ bilincinin en çok tartışıldığı yıl, bilincin öznel karakterini "yarasa olmak nasıl bir şeydir?" sorusuyla tarif eden filozofa gitmesi, yılın en anlamlı rastlantılarından biriydi. Nagel ödülün ardından verdiği söyleşilerde, ahlaki, matematiksel ve estetik hakikatlerin bilimin ölçüsüne indirgenemeyeceğini ve ifade özgürlüğüne bağlılığın gerilediğini söyledi. [Ödül haberimiz](/haber/thomas-nagel-2026-berggruen-odulu-yarasa-bilinc) · [Nagel'in söyleşisi](/haber/thomas-nagel-hakikat-bilimden-ibaret-degil-ifade-ozgurlugu).
+
+Bir düzeltme notu: Berggruen Enstitüsü 2025 ödülünü Ekim 2025'te Michael Sandel'e vermiş, ödül töreni 2026 baharında Cambridge'de (Massachusetts) yapılmıştı. 2026 ödülünün sahibi Thomas Nagel'dir.
+
+ABD Kongre Kütüphanesi'nin 500 bin dolarlık **John W. Kluge Ödülü** 22 Eylül'de Martha C. Nussbaum'a verildi. Nussbaum aynı yıl operayı siyasal özgürlüğün bir alanı olarak okuyan *The Republic of Love*'ı da yayımladı. İstanbul doğumlu siyaset filozofu **Seyla Benhabib** ise iki büyük ödülü birden aldı: siyaset biliminin en prestijli ödüllerinden **Johan Skytte Ödülü** ve Heidelberg'in **Karl Jaspers Ödülü**.
+
+![Seyla Benhabib](https://commons.wikimedia.org/wiki/Special:FilePath/Seyla%20Benhabib%202025.jpg?width=1200 "İstanbul doğumlu siyaset filozofu Seyla Benhabib, 2026'da Skytte ve Karl Jaspers ödüllerini aldı · Wikimedia Commons")
+
+| Ödül | 2026 sahibi | Alan |
+|---|---|---|
+| [Berggruen Felsefe ve Kültür Ödülü](/haber/thomas-nagel-2026-berggruen-odulu-yarasa-bilinc) | Thomas Nagel | Felsefe · 1 milyon dolar |
+| [John W. Kluge Ödülü](/haber/felsefe-odulleri-sonbahar-2026-kluge-nussbaum-leibniz-vetter-dixsaut-olimpiyat) | Martha C. Nussbaum | Beşerî bilimler · 500 bin dolar |
+| [Johan Skytte Ödülü](/haber/seyla-benhabib-skytte-odulu-2026) | Seyla Benhabib | Siyaset bilimi |
+| [Karl Jaspers Ödülü](/haber/karl-jaspers-odulu-2026-seyla-benhabib) | Seyla Benhabib | Felsefe |
+| [Rolf Schock Ödülü](/haber/rolf-schock-odulu-2026-bas-van-fraassen) | Bas van Fraassen | Mantık ve felsefe |
+| [Holberg Ödülü](/haber/holberg-odulu-2026-lyndal-roper) | Lyndal Roper | Tarih ve beşerî bilimler |
+| [Lakatos Ödülü](/haber/oduller-lakatos-2026-norton-prix-lyceen-vuille) | John D. Norton | Bilim felsefesi |
+| [Hannah Arendt Siyasi Düşünce Ödülü](/haber/lea-ypi-hannah-arendt-odulu-2026) | Lea Ypi | Siyasal düşünce |
+| [Gottfried Wilhelm Leibniz Ödülü](/haber/felsefe-odulleri-sonbahar-2026-kluge-nussbaum-leibniz-vetter-dixsaut-olimpiyat) | Barbara Vetter | Kuramsal felsefe |
+| [Templeton Ödülü](/haber/templeton-odulu-2026-simon-conway-morris) | Simon Conway Morris | Evrimsel biyoloji ve din |
+| [Kyoto Ödülü](/haber/kyoto-odulu-2026-laurie-anderson) | Laurie Anderson | Sanat ve felsefe |
+| [Balzan Ödülü](/haber/elena-esposito-balzan-odulu-yapay-iletisim) | Elena Esposito | Yapay iletişim |
+| [Rescher Madalyası](/haber/kit-fine-rescher-odulu-metafizik) | Kit Fine | Metafizik |
+| [MacArthur Bursu](/haber/felipe-de-brigard-macarthur-fellow-2026-hafiza-hayal-gucu) | Felipe De Brigard | Hafıza ve hayal gücü |
+| [Feltrinelli Uluslararası Ödülü](/haber/felsefe-odulleri-kasim-2026-nagel-buchak-lincei) | Wang Hui | Ahlak ve tarih bilimleri |
+| [Humboldt Araştırma Profesörlüğü](/haber/humboldt-arastirma-profesorlugu-2026-peter-graham-julia-staffel) | Peter J. Graham · Julia Staffel | Epistemoloji |
+
+Ödül tablosunun bize söylediği bir şey var: 2026'da en çok ödüllendirilen sorular, insan onurunun, adaletin ve bilincin sorularıydı. Holberg ve Templeton gibi doğrudan felsefe ödülü olmayan ödüller de, inanç, iktidar ve insan doğası üzerine felsefi tartışmalara dokunan çalışmalara gitti.
+
+## Yılın kitapları
+
+2026'nın felsefe yayıncılığında yapay zekâ ve bilinç belirgin biçimde öne çıktı; ama siyasal özgürlük, kapitalizm, adalet, din ve anlam soruları da güçlü bir yer tuttu. Aşağıdaki seçki, yıl boyunca sitemizde ayrıntılı olarak ele aldığımız kitaplardan oluşuyor. Kitaplara tıklayarak tanıtım yazılarına ulaşabilirsiniz.
+
+### Dünyadan on altı kitap
+
+~~~kitaplar
+The Algorithmic City: Power, Justice, and AI | Seth Lazar | Oxford University Press | /kapak/kitaplar/yb-lazar-algorithmic-city.jpg | /haber/seth-lazar-algoritmik-kent-iktidar-adalet-kitap
+AI and Consciousness: A Skeptical Overview | Eric Schwitzgebel | Cambridge University Press | /kapak/kitaplar/yb-schwitzgebel-ai-and-consciousness.jpg | /haber/yapay-zeka-bilinc-schwitzgebel-sis
+The Republic of Love: Opera and Political Freedom | Martha C. Nussbaum | Oxford University Press | /kapak/kitaplar/yb-nussbaum-republic-of-love.jpg | /haber/nussbaum-yeni-kitap-republic-of-love
+Liberal Fascisms | Slavoj Žižek | Bloomsbury · Şubat | /kapak/kitaplar/yb-zizek-liberal-fascisms.jpg | /haber/zizek-liberal-fascism-signs-from-the-future
+How to Live Well without Free Will | Gregg D. Caruso | Cambridge University Press · Temmuz | /kapak/kitaplar/yb-caruso-live-well-without-free-will.jpg | https://www.cambridge.org/core/books/how-to-live-well-without-free-will/05C148D579D21E0F7AD587086302BDEF
+Call It Evil: Understanding the Trump Era | Susan Neiman | W. W. Norton | /kapak/kitaplar/yb-neiman-call-it-evil.jpg | /haber/2025-2026-one-cikan-felsefe-kitaplari-neiman-spiegel-ganeri
+The Story of Capital | David Harvey | Verso | /kapak/kitaplar/yb-harvey-story-of-capital.jpg | /haber/david-harvey-kapitalizmi-haritadan-okuyan-filozof
+A Relational Theory of Justice | Thaddeus Metz | Oxford University Press | /kapak/kitaplar/yb-metz-relational-theory-of-justice.jpg | /haber/yapay-zeka-caginda-okunmasi-gereken-felsefe-kitaplari-rehber
+Captive Gods: Religion and the Rise of Social Science | Kwame Anthony Appiah | Yale University Press | /kapak/kitaplar/yb-appiah-captive-gods.jpg | /haber/appiah-yale-fahri-doktora-captive-gods
+The Mattering Instinct | Rebecca Newberger Goldstein | W. W. Norton | /kapak/kitaplar/yb-goldstein-mattering-instinct.jpg | /haber/rebecca-goldstein-mattering-instinct-kitap
+Prophecy | Carissa Véliz | Doubleday | /kapak/kitaplar/yb-veliz-prophecy.jpg | /haber/2026-felsefe-kitaplari-secki
+A World Appears: A Journey into Consciousness | Michael Pollan | Penguin Press | /kapak/kitaplar/yb-pollan-a-world-appears.jpg | /haber/2026-felsefe-kitaplari-secki
+Kant Machine | Yuk Hui | Bloomsbury | /kapak/kitaplar/yb-hui-kant-machine.jpg | /haber/yuk-hui-kant-machine
+Communicating with AI | Herman Cappelen ve Rachel Sterken (ed.) | Oxford University Press | /kapak/kitaplar/yb-cappelen-sterken-communicating-with-ai.jpg | /haber/2026-nin-one-cikan-felsefe-kitaplari-eylul
+Logical Positivism: An American History | Sander Verhaegh | Oxford University Press | /kapak/kitaplar/yb-verhaegh-logical-positivism.jpg | /haber/analitik-felsefe-mccarthycilik-verhaegh-logical-positivism-american-history
+Answering Scepticism | Tyler Burge | Oxford University Press | /kapak/kitaplar/yb-burge-answering-scepticism.jpg | /haber/tyler-burge-answering-scepticism-anlama
+~~~
+
+Seçkinin omurgasını iki kitap oluşturuyor. Seth Lazar'ın Tanner Konferansları'na dayanan *The Algorithmic City*'si, algoritmik aracıların toplumsal ilişkiler üzerindeki iktidarını ve bu iktidarın demokratik meşruiyetini sorguluyor. Eric Schwitzgebel'in *AI and Consciousness*'ı ise gelişmiş yapay zekâ sistemlerinin bilinçli olup olmadığına dair bugünkü bilimsel bilginin kesin bir hüküm vermeye yetmediğini, bu belirsizliğin kendisinin ahlaki bir sorun olduğunu savunuyor. Gregg Caruso'nun *How to Live Well without Free Will*'i özgür irade inancının karanlık yüzünü, Kwame Anthony Appiah'ın *Captive Gods*'ı modern sosyal bilimlerin dini nasıl "esir aldığını", Rebecca Newberger Goldstein'ın *The Mattering Instinct*'i ise önemli olma arzusunun bizi nasıl harekete geçirip böldüğünü inceliyor.
+
+### 2026'nın en önemli 19 telif Türkçe felsefe kitabı
+
+Aşağıdaki sıralama bir satış listesi değil. Felsefi içerik, özgünlük, akademik katkı, güncellik, kavramsal derinlik ve Türkiye düşünce hayatına katkı ölçütleriyle hazırlanmış editoryal bir seçki. Listeye yalnızca Türkçe yazılmış telif eserler alındı; çeviriler aşağıda ayrı bir başlıkta.
+
+#### I. Akademik ve özgün felsefe çalışmaları
+
+Listenin en güçlü bölümü: kavramsal derinliği ve akademik katkısıyla öne çıkan on kitap.
+
+~~~kitaplar
+İnsan Haklarını Kim Öldürdü? İnsan Hakları Eleştirileri Üzerine | Harun Tepe | Yapı Kredi Yayınları · Mart 2026 | /kapak/kitaplar/tr-01-insan-haklarini-kim-oldurdu.jpg | /haber/turkcede-yeni-felsefe-kitaplari-2026-ekim
+Felsefeden Algoritmaya | Osman Baran Kaplan | Tin Yayınları · 21 Temmuz 2026 | /kapak/kitaplar/tr-02-felsefeden-algoritmaya.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
+Filozoflarla Etik Problemler: Sorudan Gelen Yakınlık | Demet Kurtoğlu Taşdelen (ed.) | Çizgi Kitabevi · 24 Mart 2026 | /kapak/kitaplar/tr-03-filozoflarla-etik-problemler.jpg | https://www.kitapyurdu.com/kitap/filozoflarla-etik-problemler-sorudan-gelen-yakinlik/750102.html
+Türk Felsefesini Temalaştırmak | Mevlüt Uyanık | Elis Yayınları · 6 Şubat 2026 | /kapak/kitaplar/tr-04-turk-felsefesini-temalastirmak.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
+Felsefe Tarihi | Fatih Toktaş | Atı Yayınları · 8 Ekim 2026 | /kapak/kitaplar/tr-05-felsefe-tarihi.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
+Dilthey'de İnsan, Zaman, Tarih ve Toplum | Arslan Topakkaya | Nobel Akademik Yayıncılık · 11 Mayıs 2026 | /kapak/kitaplar/tr-06-diltheyde-insan-zaman-tarih-ve-toplum.jpg | https://www.kitapyurdu.com/kitap/diltheyde-insan-zaman-tarih-ve-toplum/755323.html
+İnsana Felsefeyle Yönelmek: İnsan, Değerler ve Tarih Bilinci | Mustafa Günay | Çizgi Kitabevi · 8 Nisan 2026 | /kapak/kitaplar/tr-07-insana-felsefeyle-yonelmek.jpg | https://www.kitapyurdu.com/kitap/insana-felsefeyle-yonelmek-insan-degerler-ve-tarih-bilinci/752008.html
+Romantik Düşüncenin İzinde: Friedrich Schlegel'in Witz Kavramı | İbrahim Günaydın | Nobel Bilimsel · 21 Eylül 2026 | /kapak/kitaplar/tr-08-romantik-dusuncenin-izinde.jpg | https://www.kitapyurdu.com/kitap/romantik-dusuncenin-izinde-friedrich-schlegelin-witz-kavrami/767808.html
+Anlamın Askıya Alındığı Yer | Özlem Pınar İvaşçu | Nobel Bilimsel · 18 Temmuz 2026 | /kapak/kitaplar/tr-09-anlamin-askiya-alindigi-yer.jpg | https://www.kitapyurdu.com/kitap/anlamin-askiya-alindigi-yer/761997.html
+Yaşamı Anlamak | Nurten Gökalp | Nobel Akademik Yayıncılık · 19 Ağustos 2026 | /kapak/kitaplar/tr-10-yasami-anlamak.jpg | https://www.kitapyurdu.com/kitap/yasami-anlamak/764925.html
+~~~
+
+**1. İnsan Haklarını Kim Öldürdü? İnsan Hakları Eleştirileri Üzerine**  
+*Harun Tepe · Yapı Kredi Yayınları · Mart 2026 · 184 sayfa · ISBN 9789750867873* · [Künye](https://www.kitapyurdu.com/kitap/insan-haklarini-kim-oldurdu-insan-haklari-elestirileri-uzerine/750323.html) · [Haberimiz](/haber/turkcede-yeni-felsefe-kitaplari-2026-ekim)
+
+İnsan haklarının evrenselliğine yöneltilen kültürel, siyasal ve felsefi eleştirileri inceliyor; insan onuru ve hakların eşitliği düşüncesini savunuyor. **Neden önemli?** Türkiye'de insan hakları felsefesinin güncel sorunlarını doğrudan ele alan, uluslararası tartışmalarla ilişkilendirilebilecek bir çalışma. Kuçuradi'nin öldüğü yıl, onun açtığı yolda yazılmış en önemli kitap.
+
+**2. Felsefeden Algoritmaya**  
+*Osman Baran Kaplan · Tin Yayınları · 21 Temmuz 2026 · 344 sayfa · ISBN 9786259326917* · [Künye](https://www.kitapyurdu.com/kitap/felsefeden-algoritmaya/762200.html) · [Haberimiz](/haber/2026-turkce-telif-felsefe-kitaplari)
+
+Yapay zekânın tarihsel ve felsefi temellerini Leibniz, Boole, Turing ve derin öğrenme üzerinden ele alıyor; bilinç, anlam ve etik sorumluluk konularını tartışıyor. **Neden önemli?** Yılın en güncel felsefi sorununu Türkçe ve özgün bir düşünsel çerçevede ele alıyor.
+
+**3. Filozoflarla Etik Problemler: Sorudan Gelen Yakınlık**  
+*Demet Kurtoğlu Taşdelen (ed.) · Çizgi Kitabevi · 24 Mart 2026 · 336 sayfa · ISBN 9786253966874* · [Künye](https://www.kitapyurdu.com/kitap/filozoflarla-etik-problemler-sorudan-gelen-yakinlik/750102.html)
+
+Özgürlük, beden, kendilik, sorumluluk, başkalık ve birlikte yaşama sorunlarını etik felsefe açısından ele alıyor. **Neden önemli?** Etiği soyut ilkeler toplamı olmaktan çıkarıp insanın dünyayla ve başkalarıyla kurduğu ilişkiler üzerinden düşünüyor.
+
+**4. Türk Felsefesini Temalaştırmak**  
+*Mevlüt Uyanık · Elis Yayınları · 6 Şubat 2026 · 542 sayfa · ISBN 9786059513975* · [Künye](https://www.kitapyurdu.com/kitap/turk-felsefesini-temalastirmak/745587.html) · [Haberimiz](/haber/2026-turkce-telif-felsefe-kitaplari)
+
+Türk düşüncesinin tarihsel ve coğrafi temellerini, İslam felsefesi geleneğini, Anadolu'nun düşünsel birikimini ve Türkçe felsefe yapma imkânını inceliyor. **Neden önemli?** Türkiye'de özgün felsefi üretimin hangi tarihsel ve kültürel zeminde gelişebileceği sorusunu doğrudan ele alıyor.
+
+**5. Felsefe Tarihi**  
+*Fatih Toktaş · Atı Yayınları · 8 Ekim 2026 · 504 sayfa · ISBN 9786259144528* · [Künye](https://www.kitapyurdu.com/kitap/felsefe-tarihi/770477.html) · [Haberimiz](/haber/2026-turkce-telif-felsefe-kitaplari)
+
+Antik Yunan'dan çağdaş felsefeye uzanan geniş bir tarihsel anlatı; İslam felsefesi, skolastik, Rönesans, Aydınlanma ve Alman idealizmini de kapsıyor. **Neden önemli?** Türkçe felsefe literatürüne kapsamlı ve yeni bir başvuru eseri kazandırıyor.
+
+**6. Dilthey'de İnsan, Zaman, Tarih ve Toplum**  
+*Arslan Topakkaya · Nobel Akademik Yayıncılık · 11 Mayıs 2026 · 212 sayfa · ISBN 9786258752434* · [Künye](https://www.kitapyurdu.com/kitap/diltheyde-insan-zaman-tarih-ve-toplum/755323.html)
+
+Wilhelm Dilthey'nin tin bilimleri, tarihsel bilinç, insan, zaman ve toplumsal gerçeklik hakkındaki düşüncelerini inceliyor. **Neden önemli?** Hermeneutik, tarih felsefesi ve bilim felsefesi arasındaki bağı Türkçe literatürde geliştiriyor.
+
+**7. İnsana Felsefeyle Yönelmek: İnsan, Değerler ve Tarih Bilinci**  
+*Mustafa Günay · Çizgi Kitabevi · 8 Nisan 2026 · 189 sayfa · ISBN 9786253968588* · [Künye](https://www.kitapyurdu.com/kitap/insana-felsefeyle-yonelmek-insan-degerler-ve-tarih-bilinci/752008.html)
+
+İnsan doğası, tarihsellik, özgürlük, nihilizm, yalnızlık ve değerler üzerine yazılar ve bildirilerden oluşuyor. **Neden önemli?** Türkiye'deki felsefi antropoloji geleneğini bugünün insan ve toplum sorunlarıyla ilişkilendiriyor.
+
+**8. Romantik Düşüncenin İzinde: Friedrich Schlegel'in Witz Kavramı**  
+*İbrahim Günaydın · Nobel Bilimsel · 21 Eylül 2026 · 218 sayfa · ISBN 9786253645359* · [Künye](https://www.kitapyurdu.com/kitap/romantik-dusuncenin-izinde-friedrich-schlegelin-witz-kavrami/767808.html)
+
+Schlegel'in Witz kavramını romantik düşüncenin poetik ve felsefi boyutları üzerinden inceliyor. **Neden önemli?** Türkçede Alman romantizminin kavramsal dünyasına odaklanan nadir uzmanlık çalışmalarından biri.
+
+**9. Anlamın Askıya Alındığı Yer**  
+*Özlem Pınar İvaşçu · Nobel Bilimsel · 18 Temmuz 2026 · 162 sayfa · ISBN 9786253644130* · [Künye](https://www.kitapyurdu.com/kitap/anlamin-askiya-alindigi-yer/761997.html)
+
+Derrida'nın yapısöküm düşüncesinden hareketle sabit anlam, merkez, hakikat ve metin yorumunun imkânlarını sorguluyor. **Neden önemli?** Çağdaş kıta felsefesinin temel tartışmalarından birini Türkçe telif bir çalışmayla ele alıyor.
+
+**10. Yaşamı Anlamak**  
+*Nurten Gökalp · Nobel Akademik Yayıncılık · 19 Ağustos 2026 · 158 sayfa · ISBN 9786258752809* · [Künye](https://www.kitapyurdu.com/kitap/yasami-anlamak/764925.html)
+
+Yaşamın anlamı, değer üretimi ve insanın kendisiyle kurduğu ilişkiyi felsefi ve psikolojik perspektiflerden inceliyor. **Neden önemli?** Varoluş, anlam ve değer sorunlarını çağdaş insanın deneyimiyle ilişkilendiriyor.
+
+#### II. Çağdaş düşünce, metafizik, mantık ve estetik
+
+~~~kitaplar
+Göteizm: Araçsal Değer Kullanımı ve Modern Toplumda Etik Erozyon | Tuncay Çiçek | Nobel Bilimsel · 23 Ekim 2026 | /kapak/kitaplar/tr-11-goteizm.jpg | https://www.kitapyurdu.com/kitap/goteizm-aracsal-deger-kullanimi-ve-modern-toplumda-etik-erozyon/772204.html
+Normal Felsefeye Giriş | Mehmet Tayfun Küçük | Maarif Mektepleri · 9 Mart 2026 | /kapak/kitaplar/tr-12-normal-felsefeye-giris.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
+Platon Euthyphron Diyaloğu | Vehip Birlik | Nobel Bilimsel · 13 Ağustos 2026 | /kapak/kitaplar/tr-13-platon-euthyphron-diyalogu.jpg | https://www.kitapyurdu.com/kitap/platon-euthyphron-diyalogu/764305.html
+Mantık ve Matematik | Osman Altıntaş ve Aslan Bahtiyar | Nobel Bilimsel · Şubat 2026 | /kapak/kitaplar/tr-14-mantik-ve-matematik.jpg | https://www.nobelyayin.com/kitap_23111.html
+Abartı ve Gerçekliğin İnşası: Sanatta Yoğunlaştırma, Algı ve Temsil | Nurhan Köksal | Nobel Bilimsel · 9 Ekim 2026 | /kapak/kitaplar/tr-15-abarti-ve-gercekligin-insasi.jpg | https://www.kitapyurdu.com/kitap/abarti-ve-gercekligin-insasi-sanatta-yogunlastirma-algi-ve-temsil/770556.html
+~~~
+
+**11. Göteizm: Araçsal Değer Kullanımı ve Modern Toplumda Etik Erozyon**  
+*Tuncay Çiçek · Nobel Bilimsel · 23 Ekim 2026 · 116 sayfa · ISBN 9786253647346* · [Künye](https://www.kitapyurdu.com/kitap/goteizm-aracsal-deger-kullanimi-ve-modern-toplumda-etik-erozyon/772204.html)
+
+Dine, millete, ideolojiye ya da erdeme içten bağlanmadan bunları güç, statü ve çıkar üretmek için kullanma tutumunu yeni bir kavramla adlandırıyor. **Neden önemli?** Weber'in araçsal aklı, Nietzsche'nin değer eleştirisi ve çağdaş toplumdaki etik aşınma arasında bağ kuruyor. Göteizm kavramının akademik tartışmada nasıl karşılanacağı ayrıca izlenmeli.
+
+**12. Normal Felsefeye Giriş**  
+*Mehmet Tayfun Küçük · Maarif Mektepleri · 9 Mart 2026 · 560 sayfa · ISBN 9786256962682* · [Künye](https://www.kitapyurdu.com/kitap/normal-felsefeye-giris/748844.html) · [Haberimiz](/haber/2026-turkce-telif-felsefe-kitaplari)
+
+Varlık, Tanrı, âlem, bilgi, insan, ölüm sonrası ve din meselelerini birbiriyle ilişkili bütünlüklü bir felsefi sistem içinde ele alıyor. **Neden önemli?** Metafizik ve İslam felsefesi geleneğinden hareketle kapsamlı bir felsefe sistemi kurma iddiası taşıyor.
+
+**13. Platon Euthyphron Diyaloğu**  
+*Vehip Birlik · Nobel Bilimsel · 13 Ağustos 2026 · 106 sayfa · ISBN 9786253645458* · [Künye](https://www.kitapyurdu.com/kitap/platon-euthyphron-diyalogu/764305.html)
+
+Dindarlığın tanımı, ahlakın Tanrı'nın emirlerine bağlı olup olmadığı ve iyi-kötü ayrımının temelleri üzerine. **Neden önemli?** Euthyphron ikilemini Türkçe felsefe literatüründe yeniden tartışmaya açıyor.
+
+**14. Mantık ve Matematik**  
+*Osman Altıntaş ve Aslan Bahtiyar · Nobel Bilimsel · Şubat 2026 · 144 sayfa · ISBN 9786253640002* · [Künye](https://www.nobelyayin.com/kitap_23111.html)
+
+Klasik mantık, sembolik mantık, bulanık mantık ve matematiksel düşünme arasındaki ilişkiyi ele alıyor; yapay zekâ uygulamalarına da değiniyor. **Neden önemli?** Mantık ile matematiğin düşünsel temellerini güncel teknoloji tartışmalarıyla buluşturuyor.
+
+**15. Abartı ve Gerçekliğin İnşası: Sanatta Yoğunlaştırma, Algı ve Temsil**  
+*Nurhan Köksal · Nobel Bilimsel · 9 Ekim 2026 · 106 sayfa · ISBN 9786253644918* · [Künye](https://www.kitapyurdu.com/kitap/abarti-ve-gercekligin-insasi-sanatta-yogunlastirma-algi-ve-temsil/770556.html)
+
+Abartının sanatsal temsilde, görsel algıda ve anlam üretiminde oynadığı rolü inceliyor. **Neden önemli?** Estetiği yalnızca sanat eserinin güzelliği üzerinden değil, gerçekliğin nasıl temsil edildiği üzerinden tartışıyor.
+
+#### III. Kamusal felsefe ve popüler düşünce
+
+Bu gruptaki kitaplar akademik monografilerle aynı ölçütle değerlendirilmemeli; ama felsefenin geniş okur kitlesine ulaşması ve gündelik hayatla ilişki kurması bakımından dikkate değerler.
+
+~~~kitaplar
+Gibi'nin Felsefesi | Dağhan Dönmez | Destek Yayınları · 19 Mart 2026 | /kapak/kitaplar/tr-16-gibinin-felsefesi.jpg | https://www.kitapyurdu.com/kitap/gibinin-felsefesi/748594.html
+Felsefe Yapma | Ceylan Taş | Ütopya Yayın Grubu · 8 Eylül 2026 | /kapak/kitaplar/tr-17-felsefe-yapma.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
+Düşüncenin Mimarları | Ferruh Gün | Kitapyurdu Doğrudan Yayıncılık · 25 Mart 2026 | /kapak/kitaplar/tr-18-dusuncenin-mimarlari.jpg | https://www.kitapyurdu.com/kitap/dusuncenin-mimarlari/750311.html
+Mânânın Gurbeti: Felsefe ile Edebiyat Arasında Kendilik ve Yabancılaşma | Nuri Çiçek (ed.) | Çizgi Kitabevi · 22 Ekim 2026 | /kapak/kitaplar/tr-19-mananin-gurbeti.jpg | https://www.kitapyurdu.com/kitap/mananin-gurbeti-felsefe-ile-edebiyat-arasinda-kendilik-ve-yabancilasma/772155.html
+~~~
+
+**16. Gibi'nin Felsefesi**  
+*Dağhan Dönmez · Destek Yayınları · 19 Mart 2026 · 144 sayfa · ISBN 9786258594263* · [Künye](https://www.kitapyurdu.com/kitap/gibinin-felsefesi/748594.html)
+
+Gibi dizisinin mizahını Nietzsche, anlam krizi, yabancılaşma ve modern insanın çelişkileri üzerinden okuyor. **Neden önemli?** Popüler kültür ürünlerinin felsefi çözümlemesine Türkiye'den özgün bir örnek.
+
+**17. Felsefe Yapma**  
+*Ceylan Taş · Ütopya Yayın Grubu · 8 Eylül 2026 · 144 sayfa · ISBN 9786259077208* · [Künye](https://www.kitapyurdu.com/kitap/felsefe-yapma/766622.html) · [Haberimiz](/haber/2026-turkce-telif-felsefe-kitaplari)
+
+Antik Yunan filozoflarının düşüncelerini bir köy ortamında geçen mizahi bir kurgu üzerinden aktarıyor. **Neden önemli?** Felsefeyi akademinin dışına taşıma çabası; yıl içinde geniş bir okur ilgisi gördü.
+
+**18. Düşüncenin Mimarları**  
+*Ferruh Gün · Kitapyurdu Doğrudan Yayıncılık · 25 Mart 2026 · 226 sayfa · ISBN 9786253631031* · [Künye](https://www.kitapyurdu.com/kitap/dusuncenin-mimarlari/750311.html)
+
+Antik Çağ'dan günümüze Batı ve Doğu düşünce geleneklerini, temel filozofları ve akımları genel okura tanıtıyor. **Neden önemli?** Felsefe tarihini erişilebilir kılmayı amaçlıyor; uzmanlık kitabından çok popüler bir giriş kitabı olarak okunmalı.
+
+**19. Mânânın Gurbeti: Felsefe ile Edebiyat Arasında Kendilik ve Yabancılaşma**  
+*Nuri Çiçek (ed.) · Çizgi Kitabevi · 22 Ekim 2026 · 192 sayfa · ISBN 9786253969936* · [Künye](https://www.kitapyurdu.com/kitap/mananin-gurbeti-felsefe-ile-edebiyat-arasinda-kendilik-ve-yabancilasma/772155.html)
+
+Kendilik, yabancılaşma, özgürlük, aidiyet ve anlam sorunlarını felsefe ile edebiyatın kesişiminde ele alıyor. **Neden önemli?** İnsan öznesinin kendisiyle ve dünyayla ilişkisini edebî anlatılar üzerinden felsefi bir problem olarak düşünüyor.
+
+### Türkçeye kazandırılanlar: Yılın çevirileri
+
+~~~kitaplar
+Felsefi Beyan | Michel Foucault · çev. Ayşe Deniz Temiz | Yapı Kredi Yayınları | /kapak/kitaplar/cv-17-felsefi-beyan.jpg | /haber/turkcede-yeni-felsefe-kitaplari-2026-ekim
+Liberal Faşizmler | Slavoj Žižek · çev. Barış Özkul | İletişim Yayınları | /kapak/kitaplar/cv-18-liberal-fasizmler.jpg | /haber/zizek-liberal-fasizmler-iletisim
+Utanç Devrimci Bir Duygudur | Frédéric Gros | Yapı Kredi Yayınları | /kapak/kitaplar/cv-19-utanc-devrimci-bir-duygudur.jpg | /haber/turkcede-yeni-felsefe-kitaplari-2026-ekim
+Korkuya ve Yabancılara Dair | George Makari | Yapı Kredi Yayınları | /kapak/kitaplar/cv-20-korkuya-ve-yabancilara-dair.jpg | /haber/turkcede-yeni-felsefe-kitaplari-2026-ekim
+Yapay Zekâ Atlası | Kate Crawford · çev. Ozan Karakaş | Alfa Yayıncılık | /kapak/kitaplar/cv-21-yapay-zeka-atlasi.jpg | /haber/haftanin-kitabi-kate-crawford-yapay-zeka-atlasi
+Ortaçağ Felsefesi | Loris Sturlese · çev. Halil Özgen Asal | Kafka Kitap | /kapak/kitaplar/cv-22-ortacag-felsefesi.jpg | /haber/turkce-aralik-2026-felsefe-rafi-sturlese-foucault-bauman
+Bu Bir Günlük Değildir | Zygmunt Bauman · çev. Didem Kizen | Ayrıntı Yayınları | /kapak/kitaplar/cv-23-bu-bir-gunluk-degildir.jpg | /haber/turkce-aralik-2026-felsefe-rafi-sturlese-foucault-bauman
+Klasik Çağda Deliliğin Tarihi | Michel Foucault · çev. P. Burcu Yalım | Ayrıntı Yayınları | /kapak/kitaplar/cv-24-klasik-cagda-deliligin-tarihi.jpg | /haber/dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026
+Hermeneutik Dersleri | F. D. E. Schleiermacher · çev. Kaan H. Ökten | Alfa Kitap | /kapak/kitaplar/cv-25-hermeneutik-dersleri.jpg | /haber/schleiermacher-hermeneutik-dersleri-turkce
+~~~
+
+Çeviri yayıncılıkta da yılın iki ekseni insan hakları ve yapay zekâ oldu. Foucault'nun daha önce yayımlanmamış *Felsefi Beyan*'ı ve *Klasik Çağda Deliliğin Tarihi*'nin yeni çevirisi, [yüzüncü doğum yılında](/haber/foucault-yuzuncu-yil-2026) düşünürün külliyatını Türkçede genişletti. Kate Crawford'un *Yapay Zekâ Atlası* ise yapay zekâyı madenlerden veri merkezlerine uzanan maddi bir iktidar sistemi olarak okuyan sesi Türkçeye taşıdı.
+
+## Yapay zekâ çağında felsefe: Yılın büyük tartışması
+
+2026'da yapay zekâ, felsefenin konusu olmakla kalmadı; felsefenin nasıl yapıldığını da değiştirmeye başladı. Yılın tartışması üç katmanda ilerledi.
+
+**Birinci katman: Bilinç ve ahlaki statü.** Schwitzgebel'in kuşkucu dökümü, [yapay zekâ refahı üzerine Cambridge derlemesi](/haber/keeling-street-yapay-zeka-refahi) ve Nagel'in "hiçbir makine dünyayı gerçekten deneyimlemez" itirazı, aynı sorunun farklı yanıtlarıydı: Bir sistemin insan gibi konuşması, onun bir şey deneyimlediğini gösterir mi? Aralık ayında [Nick Bostrom](/haber/nick-bostrom-closer-to-truth-super-zeka-dijital-zihinler) dijital zihinlerin refahını, Notre Dame'dan [Meghan Sullivan](/haber/meghan-sullivan-yapay-zeka-bilinc-ahlaki-sorumluluk) ise "bilinç" kelimesinin üç farklı anlamını tartıştı.
+
+**İkinci katman: Felsefenin kendisi.** Max Noichl'ın [araştırması](/haber/felsefe-dergilerinde-yapay-zeka-metin-orani-noichl-arastirmasi), felsefe dergilerinde ve ön baskı arşivlerinde yapay zekâ üretimi metin oranının 2026'da belirgin biçimde arttığını gösterdi. Ardından *Philosophers' Imprint*, yapay zekâ kullanımını beyana bağlayan ve hakemlere yasaklayan [etik yönergelerini](/haber/philosophers-imprint-yapay-zeka-etik-yonergeleri-yazar-hakem) yayımladı; Marc Sanders Vakfı ise yapay zekâ destekli makalelere [ayrı bir ödül](/haber/sanders-vakfi-yapay-zeka-destekli-zihin-felsefesi-odulu-2027) açarak bir karşılaştırma deneyi başlattı.
+
+**Üçüncü katman: Kurumlar.** Yıl, garip bir paradoksla geçti: Britanya'da [Dundee ve Hertfordshire gibi üniversiteler felsefe bölümlerini kapatırken](/haber/ingilterede-felsefe-bolumleri-kapaniyor), [yapay zekâ şirketleri felsefeci aradığını](/haber/britanya-felsefe-bolumleri-kapanirken-yapay-zeka-sirketleri-filozof-topluyor) ilan etti. Felsefe, bir yandan "gereksiz" bir uzmanlık gibi bütçe kesintilerine hedef olurken, öte yandan geleceğin teknolojisinin ahlaki pusulası olarak aranıyordu.
+
+Yılın sonunda açık erişim cephesinden de iyi haberler geldi: Harvard'ın [Leibniz Online](/haber/leibniz-online-acik-erisim-felsefi-yazilar-mektuplar) arşivi, Kant Atlas ve [Open Plato Project](/haber/open-plato-project-alkibiades-acik-erisim-edisyon), felsefe tarihinin standart edisyonlarını herkesin erişimine açtı.
+
+## Sahneden sözler: Filozoflar 2026'da ne dedi?
+
+![Byung-Chul Han](https://commons.wikimedia.org/wiki/Special:FilePath/2015%20Byung-Chul%20Han%20%28cropped%292.jpg?width=1200 "Byung-Chul Han, Aralık'ta ilk kez Türkiye'de konuştu · Wikimedia Commons")
+
+**Byung-Chul Han, İstanbul'da.** Kitapları Türkiye'de en çok okunan çağdaş filozoflardan Han, 21 Aralık'ta Marmara Üniversitesi'nde ilk kez Türk okurlarının karşısına çıktı: "Bağımlılık, özgürlüğün karşıtıdır. Bağımlılığın kökeninde bağların yokluğu vardır." Universitat Ramon Llull da 29 Ekim'de Han'a fahri doktora verileceğini açıklamış, tören 17 Kasım'da Barselona'daki Santa Maria del Mar Bazilikası'nda yapılmak üzere planlanmıştı; üniversite, teknolojik toplumun paradokslarını sorgulayan bir düşünürü onurlandırdığını vurguladı. [Marmara konuşmasının ayrıntıları](/haber/byung-chul-han-marmara-ruhun-mimarisi-bagimlilik-ozgurluk).
+
+**Thomas Nagel, El País'te.** Berggruen Ödülü'nün ardından verdiği söyleşide, bilimciliğe ve ifade özgürlüğünün gerilemesine karşı iki uyarıda bulundu.
+
+**Peter Sloterdijk, yeni imparatorluklar üzerine.** Alman filozof, büyük adamlar çağının yeniden geri dönüşünü ve yapay zekâ çağında iktidarın biçimlerini tartıştığı [yeni kitabıyla](/haber/peter-sloterdijk-2026-prens-ve-mirascilari-yeni-imparatorluklar-yapay-zeka) gündeme geldi.
+
+**Julian Baggini, "Unbelievable?" sahnesinde.** Ateist filozof, yapay zekânın Tanrı'nın yerini alıp alamayacağını ve uzayan ömrün inanç için ne anlama geldiğini tartışan [canlı panelde](/haber/julian-baggini-unbelievable-bilim-din-yapay-zeka-tanri) konuştu.
+
+**Jean Grondin, açık derslerde.** Gadamer'in öğrencisi, metafiziğe giriş derslerini [Parmenides'ten başlayarak](/haber/jean-grondin-metafizige-giris-dersleri-parmenides) herkesin erişimine açtı.
+
+## Kongreler ve buluşmalar
+
+![PhilFest'26](https://philfest.bilkent.edu.tr/wp-content/gallery/basin-kiti/Philfest_188.jpg "Bilkent Üniversitesi'nde PhilFest'26, felsefeyi kampüsün dışına taşıdı · PhilFest basın kiti")
+
+| Buluşma | Tarih | Yer |
+|---|---|---|
+| Uluslararası Felsefe Olimpiyatı · "Özgürlük ve Akıl" | 14–17 Mayıs | Varşova Üniversitesi |
+| [PhilFest'26 · Bilkent Felsefe Şenliği](/haber/bilkent-philfest-26-felsefe-senligi) | 26 Eylül | Ankara |
+| [Dünya Felsefe Günü](/haber/dunya-felsefe-gunu-19-kasim-2026-istanbul-paris-program) | 19 Kasım | Paris, İstanbul ve dünyanın dört bir yanı |
+| [Herakleitos ve İoanna Kuçuradi Felsefe Günleri](/etkinlik/herakleitos-ioanna-kucuradi-felsefe-gunleri-efes-selcuk-2026) | 5–6 Aralık | Selçuk, İzmir |
+| [31. Türkiye Felsefe Olimpiyadı](/etkinlik/turkiye-felsefe-olimpiyadi-31-2026) | 6 Aralık | 11 ilde çevrim içi |
+| [TFK 38. İstanbul Semineri · Eşitlik](/haber/turkiye-felsefe-kurumu-38-istanbul-semineri-esitlik) | 17–18 Aralık | Çevrim içi |
+| [Düşünce ve Dolayım Konferansı · Byung-Chul Han](/haber/byung-chul-han-marmara-ruhun-mimarisi-bagimlilik-ozgurluk) | 21 Aralık | Marmara Üniversitesi, İstanbul |
+
+Uluslararası Felsefe Olimpiyatı bu yıl Lviv-Varşova Okulu'nun mirasına selam veren "Özgürlük ve Akıl" temasıyla Varşova Üniversitesi'nin tarihi Eski Kütüphane binasında yapıldı. Türkiye'de ise yılın sürprizi Bilkent'in PhilFest'26'sıydı: söyleşileri, atölyeleri, sergileri ve konserleriyle felsefeyi kampüsün dışına taşıyan şenlik, akademik felsefenin kamusal hayatla nasıl buluşabileceğine dair en canlı örneklerden biri oldu.
+
+## Türkiye'de felsefe: 2026 bilançosu
+
+Türkiye'de felsefe için 2026, bir vedanın ve bir sürekliliğin yılıydı. İoanna Kuçuradi'nin ölümü, kurduğu kurumların, Türkiye Felsefe Kurumu'nun, Hacettepe Felsefe Bölümü'nün ve İstanbul Seminerleri geleneğinin onsuz nasıl yürüyeceği sorusunu doğurdu. Yılın son haftasında yapılan [38. İstanbul Semineri](/haber/turkiye-felsefe-kurumu-38-istanbul-semineri-esitlik)'nin "eşitlik" kavramını seçmesi, bu sorunun ilk yanıtı gibiydi: Kuçuradi'nin insan hakları felsefesinin en temel kavramı üzerine dört oturum.
+
+Akademik yayıncılıkta *Felsefe Dünyası*'nın [84. sayısı](/haber/felsefe-dunyasi-84-sayi-yapay-zeka-zihin-yukleme-stoacilik), yapay zekânın toplumsal ontolojiye yönelik epistemik tehdidinden zihin yüklemeye uzanan makaleleriyle, yılın küresel tartışmasının Türkçe felsefede de karşılık bulduğunu gösterdi. Telif yayıncılıkta Harun Tepe'nin insan hakları kitabından Osman Baran Kaplan'ın *Felsefeden Algoritmaya*'sına, Mevlüt Uyanık'ın *Türk Felsefesini Temalaştırmak*'ından Dilthey, Schlegel ve Derrida üzerine uzmanlık çalışmalarına uzanan on dokuz kitaplık seçkimiz, Türkçe felsefenin hem güncel tartışmalara hem de felsefe tarihine yöneldiğini gösteriyor; çeviri kitaplarda ise insan hakları, Foucault ve yapay zekâ ekseni öne çıktı. Byung-Chul Han'ın İstanbul ziyareti ise Türkiye'deki felsefe okurunun ne kadar geniş ve canlı olduğunu bir kez daha hatırlattı.
+
+## Tezlerin aynası: 2026'da Türkiye'de felsefe tezleri
+
+Bir ülkenin felsefe gündemini anlamanın en güvenilir yollarından biri tez arşivlerine bakmaktır. YÖK Ulusal Tez Merkezi'nde "Felsefe" konu başlığıyla kayıtlı 2026 tarihli tezlerin tamamını inceledik: **149 doktora ve 328 yüksek lisans tezi, toplam 477 çalışma.**
+
+| | Doktora | Yüksek lisans | Toplam |
+|---|---|---|---|
+| Tez sayısı | 149 | 328 | **477** |
+| Belirli bir filozof üzerine | 71 | 149 | 220 (%46) |
+| Bir problem ya da kavram üzerine | 78 | 179 | 257 (%54) |
+| Başlığı İngilizce ya da Fransızca olan | 13 | 45 | 58 (%12) |
+
+### En çok çalışılan alanlar
+
+| Ana alan | Doktora | YL | Toplam | Pay |
+|---|---|---|---|---|
+| İslam felsefesi, kelam ve tasavvuf | 25 | 54 | 79 | %16,6 |
+| Estetik, sanat, edebiyat ve sinema | 10 | 39 | 49 | %10,3 |
+| Siyaset, hukuk ve toplum felsefesi | 15 | 34 | 49 | %10,3 |
+| Epistemoloji, bilim ve mantık felsefesi | 19 | 23 | 42 | %8,8 |
+| Etik ve ahlak felsefesi | 6 | 31 | 37 | %7,8 |
+| Din felsefesi | 13 | 23 | 36 | %7,5 |
+| Türk düşüncesi (Osmanlı ve Cumhuriyet) | 6 | 24 | 30 | %6,3 |
+| Metafizik ve ontoloji | 7 | 18 | 25 | %5,2 |
+| Felsefe eğitimi ve çocuklar için felsefe | 7 | 16 | 23 | %4,8 |
+| Yapay zekâ, teknoloji ve transhümanizm | 7 | 12 | 19 | %4,0 |
+| Diğer alanlar (zihin, dil, fenomenoloji, tarih felsefesi, antropoloji, disiplinlerarası) | 34 | 54 | 88 | %18,4 |
+
+Yılın en belirgin bulgusu: **Her altı tezden biri İslam felsefesi, kelam ya da tasavvuf üzerine.** Din felsefesi ve Türk düşüncesi tarihiyle birlikte bu oran üçte bire yaklaşıyor. Bu tablo, Türkiye'de felsefenin iki ayrı kurumsal damardan, felsefe bölümleri ile ilahiyat fakültelerinden beslendiğini gösteriyor. Doktorada bilim felsefesi, yüksek lisansta ise estetik ve özellikle sinema felsefesi öne çıkıyor.
+
+### En çok tez yazılan filozoflar
+
+| Sıra | Filozof | Doktora | YL | Toplam |
+|---|---|---|---|---|
+| 1 | İbn Sînâ | 7 | 12 | **19** |
+| 2 | Immanuel Kant | 4 | 11 | **15** |
+| 3 | Friedrich Nietzsche | 1 | 12 | **13** |
+| 4 | Aristoteles | 5 | 7 | **12** |
+| 5 | İbn Arabî | 6 | 4 | **10** |
+| 6 | Platon | 3 | 6 | 9 |
+| 7 | Fârâbî | 4 | 3 | 7 |
+| 8 | Hegel · Fahreddin Râzî · Adorno | | | 6'şar |
+| 11 | Heidegger · Mevlânâ · Gazzâlî · Spinoza | | | 5'er |
+
+Zirvede Türkiye'deki felsefe eğitiminin iki kanonu yan yana duruyor: klasik İslam felsefesinin temsilcisi İbn Sînâ ve modern felsefenin kurucusu Kant. Nietzsche'nin on üç tezinden on ikisinin yüksek lisans düzeyinde olması, genç araştırmacılar arasındaki çekiciliğini gösteriyor. Yaşayan düşünürler arasında öne çıkan isim ise üç tezle Byung-Chul Han.
+
+### Güncel temalar
+
+| Tema (başlıkta geçen) | Doktora | YL | Toplam |
+|---|---|---|---|
+| Çocuk, eğitim ve çocuklar için felsefe | 3 | 12 | 15 |
+| Sinema ve film | 2 | 10 | 12 |
+| Yapay zekâ | 4 | 7 | 11 |
+| Feminizm ve toplumsal cinsiyet | 3 | 8 | 11 |
+| Transhümanizm, posthümanizm, zihin yükleme | 5 | 5 | 10 |
+
+Yılın küresel gündemini belirleyen yapay zekâ tartışması Türkiye'deki tezlere de girmiş durumda; Gadamer açısından yapay zekâ üretimi görsellerin sanatsal statüsünden deepfake etiğine uzanan çalışmalar var. Yine de 477 tez içinde payı henüz küçük.
+
+*Yöntem notu: Veriler YÖK Ulusal Tez Merkezi'nde "Felsefe" konu başlığı ve 2026 yılı filtresiyle listelenen tezlerden derlendi (erişim: 31 Aralık 2026). YÖK'ün konu sınıflaması nedeniyle ilahiyat ve eğitim bilimleri enstitülerinde yazılan felsefe konulu tezler de listeye dahildir. Her tez başlığına göre tek bir ana alana atandı; tema sayıları başlık taramasına dayandığı için alt sınır olarak okunmalıdır.*
+
+## 2027'ye devreden sorular
+
+2026 bize cevaplardan çok soru bıraktı. Önümüzdeki yılın felsefe gündemini büyük olasılıkla şu on soru belirleyecek:
+
+1. Yapay zekâ gerçekten bilinç sahibi olabilir mi ve bunu nasıl bilebiliriz?
+2. Acı çekebilecek bir yapay sisteme karşı ahlaki yükümlülüklerimiz doğar mı?
+3. İnsan düşüncesi ile algoritmik üretim arasındaki sınır nerede? Bir makaleyi kim "yazar"?
+4. Demokratik denetime tabi olmayan algoritmik iktidar, demokratik toplumla bağdaşabilir mi?
+5. Hakikat, dezenformasyon ve yapay metin bolluğu çağında nasıl savunulabilir?
+6. Özgür irade olmadan ahlaki sorumluluk ve ceza adaleti mümkün müdür?
+7. İnsan haklarının evrenselliği, ulusal egemenlik ve göç gerçekliğiyle nasıl bağdaştırılabilir?
+8. Kapitalizm, dijital gözetim ve platform iktidarıyla nasıl dönüşüyor?
+9. Ekolojik kriz karşısında yeni bir insan ve doğa anlayışına ihtiyacımız var mı?
+10. Bölümleri kapanan, ama teknoloji şirketlerince aranan felsefe, kamusal düşünce hayatında yeniden nasıl etkili olabilir?
+
+Habermas'ın kamusal akıl idealinden Kuçuradi'nin insan onuru felsefesine, Nagel'in öznel deneyim sorusundan Morin'in karmaşıklık düşüncesine kadar, bu yıl kaybettiğimiz ya da onurlandırdığımız düşünürlerin ortak mirası belki de şu: Felsefe, insanın kendini anlamaktan vazgeçmediği sürece yaşar. 2026, bu çabanın hiç olmadığı kadar zorlaştığı, ama hiç olmadığı kadar gerekli olduğu bir yıl oldu.`,
+  },
+  {
     title: "Humboldt Vakfı'nın yeni araştırma profesörlüğüne iki filozof seçildi: Peter J. Graham ve Julia Staffel",
     slug: "humboldt-arastirma-profesorlugu-2026-peter-graham-julia-staffel",
     summary:
@@ -41449,10 +41883,10 @@ Yazarların yanıtı evet. Bilincin Dünya'daki karbon temelli biyolojiye bağl�
 Bu ayrım, yapay zekâ sistemlerine bilinç atfetme tartışmasında da doğrudan karşılık buluyor.`,
   },
   {
-    title: "Berggruen Felsefe ve Kültür Ödülü Michael Sandel'in",
+    title: "Berggruen Felsefe ve Kültür Ödülü (2025) Michael Sandel'in: Tören 2026 baharında Cambridge'de",
     slug: "berggruen-odulu-michael-sandel",
     summary:
-      "1 milyon dolarlık ödülün dokuzuncu sahibi, adalet, piyasaların ahlaki sınırları ve demokrasi üzerine çalışmalarıyla tanınan Harvard'lı siyaset felsefecisi oldu. Tören 2026 baharında Cambridge'de yapılıyor.",
+      "Berggruen Enstitüsü'nün Ekim 2025'te açıkladığı 2025 ödülünün, yani 1 milyon dolarlık ödülün dokuzuncu sahibi, adalet, piyasaların ahlaki sınırları ve demokrasi üzerine çalışmalarıyla tanınan Harvard'lı siyaset felsefecisi oldu. Tören 2026 baharında Cambridge'de yapıldı; 2026 ödülü ise Kasım'da Thomas Nagel'e verildi.",
     coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1600&q=80",
     imageCredit: "Temsilî görsel: Unsplash",
     featured: true,
@@ -41463,7 +41897,7 @@ Bu ayrım, yapay zekâ sistemlerine bilinç atfetme tartışmasında da doğruda
     categorySlug: "oduller",
     tagSlugs: ["odul", "siyaset-felsefesi", "etik"],
     philosopherSlugs: ["michael-sandel", "peter-singer", "martha-nussbaum"],
-    content: `Harvard Üniversitesi'nden siyaset felsefecisi **Michael Sandel**, 1 milyon dolarlık Berggruen Felsefe ve Kültür Ödülü'nün sahibi oldu. Ödül, fikirleriyle insanın kendini anlama biçimini derinden etkileyen isimlere veriliyor.
+    content: `Harvard Üniversitesi'nden siyaset felsefecisi **Michael Sandel**, Berggruen Enstitüsü'nün 14 Ekim 2025'te açıkladığı 2025 Berggruen Felsefe ve Kültür Ödülü'nü 2026 baharında Cambridge'de düzenlenen törenle aldı. 1 milyon dolarlık ödülün [2026 sahibi ise Thomas Nagel](/haber/thomas-nagel-2026-berggruen-odulu-yarasa-bilinc). Ödül, fikirleriyle insanın kendini anlama biçimini derinden etkileyen isimlere veriliyor.
 
 ## Gerekçe
 
@@ -41471,7 +41905,7 @@ Sandel'in ödülü; adalet, etik, piyasalar ve demokrasi üzerine, kamusal tart�
 
 ## Ödülün dokuzuncu sahibi
 
-Sandel, ödülün dokuzuncu sahibi olarak Ruth Bader Ginsburg, Martha Nussbaum ve Peter Singer'ın da aralarında bulunduğu bir listeye katıldı. Tören 2026 baharında Massachusetts, Cambridge'de düzenleniyor.
+Sandel, ödülün dokuzuncu sahibi olarak Ruth Bader Ginsburg, Martha Nussbaum ve Peter Singer'ın da aralarında bulunduğu bir listeye katıldı. Tören 2026 baharında Massachusetts, Cambridge'de düzenlendi.
 
 ## Neden önemli?
 
