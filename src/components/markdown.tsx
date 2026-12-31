@@ -3,6 +3,7 @@ import ReactMarkdown from "react-markdown";
 import rehypeAutolinkHeadings from "rehype-autolink-headings";
 import rehypeSlug from "rehype-slug";
 import remarkGfm from "remark-gfm";
+import { BookCoverGrid, CaptionedImage, PortraitGrid } from "./markdown-blocks";
 
 /**
  * Markdown gövde çizici (sunucu bileşeni).
@@ -27,6 +28,23 @@ export function Markdown({ content }: { content: string }) {
           ],
         ]}
         components={{
+          // ```portreler / ```kitaplar blokları görsel ızgara olarak çizilir.
+          pre: ({ node, children, ...props }) => {
+            const code = node?.children?.[0];
+            if (code && code.type === "element" && code.tagName === "code") {
+              const cls = code.properties?.className;
+              const lang = Array.isArray(cls) ? cls.map(String).join(" ") : String(cls ?? "");
+              const text = code.children
+                .map((c) => (c.type === "text" ? c.value : ""))
+                .join("");
+              if (lang.includes("language-portreler")) return <PortraitGrid source={text} />;
+              if (lang.includes("language-kitaplar")) return <BookCoverGrid source={text} />;
+            }
+            return <pre {...props}>{children}</pre>;
+          },
+          img: ({ src, alt, title }) => (
+            <CaptionedImage src={typeof src === "string" ? src : undefined} alt={alt} title={title} />
+          ),
           // Site içi bağlantılarda istemci tarafı geçiş kullan.
           a: ({ href, children, ...props }) => {
             const target = href ?? "#";

@@ -28,9 +28,9 @@ export type AwardEntry = {
 export const awardsCalendar: AwardEntry[] = [
   { date: "2026-03-01", precision: "month", award: "Rolf Schock Ödülü (Mantık ve Felsefe)", laureate: "Bas van Fraassen", kind: "Duyuru", note: "İsveç Kraliyet Bilimler Akademisi · 600 bin SEK", href: "/haber/rolf-schock-odulu-2026-bas-van-fraassen" },
   { date: "2026-03-01", precision: "month", award: "Holberg Ödülü", laureate: "Lyndal Roper", kind: "Duyuru", note: "Bergen · tören haziranda yapıldı", href: "/haber/holberg-odulu-2026-lyndal-roper" },
+  { date: "2026-04-01", precision: "month", award: "Berggruen Felsefe ve Kültür Ödülü (2025)", laureate: "Michael Sandel", kind: "Tören", note: "Cambridge, Massachusetts · ödül Ekim 2025'te açıklandı", href: "/haber/berggruen-odulu-michael-sandel" },
   { date: "2026-06-12", award: "Feltrinelli ve Lincei Ödülleri", laureate: "Wang Hui · Roberto Esposito · Marcello Ienca", kind: "Tören", note: "Accademia dei Lincei, Roma", href: "/haber/felsefe-odulleri-kasim-2026-nagel-buchak-lincei" },
   { date: "2026-07-23", award: "Fields Madalyası", laureate: "Deng, Pardon, Tsimerman, Wang", kind: "Tören", note: "ICM 2026, Philadelphia", href: "/haber/fields-madalyasi-2026-deng-pardon-tsimerman-wang" },
-  { date: "2026-08-01", precision: "month", award: "Berggruen Felsefe ve Kültür Ödülü", laureate: "Michael Sandel", kind: "Duyuru", note: "1 milyon dolar", href: "/haber/berggruen-odulu-michael-sandel" },
   { date: "2026-08-25", award: "Lebowitz Felsefi Başarı Ödülü", laureate: "Felipe De Brigard ve Sarah Robins", kind: "Duyuru", note: "APA & Phi Beta Kappa · kişi başı 25 bin dolar", href: "/haber/lebowitz-odulu-2026-de-brigard-robins" },
   { date: "2026-09-01", precision: "month", award: "Tractatus Deneme Ödülü", laureate: "Maria-Sibylla Lotter", kind: "Duyuru", note: "Philosophicum Lech · 25 bin avro", href: "/haber/tractatus-odulu-2026-maria-sibylla-lotter-opfer" },
   { date: "2026-09-01", precision: "month", award: "Karl Jaspers Ödülü", laureate: "Seyla Benhabib", kind: "Duyuru", note: "Heidelberg", href: "/haber/karl-jaspers-odulu-2026-seyla-benhabib" },
