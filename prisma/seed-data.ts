@@ -3276,22 +3276,22 @@ export const posts: SeedPost[] = [
 
 ~~~portreler
 Jürgen Habermas | 1929 – 2026 | https://commons.wikimedia.org/wiki/Special:FilePath/JuergenHabermas.jpg?width=600 | /haber/jurgen-habermas-1929-2026 | 14 Mart · Starnberg
-Charles E. Scott | 1935 – 2026 | /kapak/vefat/charles-e-scott.jpg | /haber/2026da-kaybettigimiz-filozoflar | 30 Mart
-William L. McBride | 1938 – 2026 | /kapak/vefat/william-l-mcbride.jpg | /haber/2026da-kaybettigimiz-filozoflar | 10 Nisan
-Sergio Landucci | 1938 – 2026 | /kapak/vefat/sergio-landucci.jpg | /haber/2026da-kaybettigimiz-filozoflar | 17 Nisan
+Charles E. Scott | 1935 – 2026 | /vefat/charles-e-scott.jpg | /haber/2026da-kaybettigimiz-filozoflar | 30 Mart
+William L. McBride | 1938 – 2026 | /vefat/william-l-mcbride.jpg | /haber/2026da-kaybettigimiz-filozoflar | 10 Nisan
+Sergio Landucci | 1938 – 2026 | /vefat/sergio-landucci.jpg | /haber/2026da-kaybettigimiz-filozoflar | 17 Nisan
 Virginia Held | 1929 – 2026 | https://commons.wikimedia.org/wiki/Special:FilePath/Virginia%20Held%20at%202013%20Mellon%20Sawyer%20Seminar.jpg?width=313 | https://dailynous.com/virginia-held-1929-2026/ | 26 Mayıs · bakım etiği
 Edgar Morin | 1921 – 2026 | https://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Morin%2C%202011%20%28cropped%29.jpg?width=600 | /haber/edgar-morin-ardindan-karmasiklik-dusuncesi-104-yil | 29 Mayıs · 104 yaşında
 Anthony Kenny | 1931 – 2026 | https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20John%20Patrick%20Kenny.jpg?width=600 | /haber/anthony-kenny-1931-2026 | 3 Ağustos · Oxford
-David Charles | 1947 – 2026 | /kapak/vefat/david-charles.jpg | /haber/agustos-2026-felsefe-vefatlari | Ağustos · Aristoteles
-Tom Rockmore | 1942 – 2026 | /kapak/vefat/tom-rockmore.jpg | /haber/agustos-2026-felsefe-vefatlari | Ağustos · Alman idealizmi
-Gabriele Taylor | 1927 – 2026 | /kapak/vefat/gabriele-taylor.jpg | /haber/agustos-2026-felsefe-vefatlari | Ağustos · ahlak psikolojisi
-Cain Todd | 1976 – 2026 | /kapak/vefat/cain-todd.jpg | /haber/agustos-2026-felsefe-vefatlari | Ağustos · estetik
-Risto Hilpinen | 1943 – 2026 | /kapak/vefat/risto-hilpinen.jpg | https://www.utu.fi/en/news/news/in-memoriam-risto-hilpinen-1943-2026 | 9 Ekim · deontik mantık
-John Heil | 1943 – 2026 | /kapak/vefat/john-heil.jpg | /haber/john-heil-vefat-2026-zihin-felsefesi-metafizik | 27 Ekim · metafizik
-Timothy Smiley | 1930 – 2026 | /kapak/vefat/timothy-smiley.jpg | https://www.phil.cam.ac.uk/news/memoriam-tim-smiley-1930-2026 | Ekim sonu · çoğul mantık
-James Lesher | 1940 – 2026 | /kapak/vefat/james-lesher.jpg | https://dailynous.com/2026/12/08/james-lesher-1940-2026/ | Aralık · Sokrates öncesi
-Hilde Lindemann | 1947 – 2026 | /kapak/vefat/hilde-lindemann.jpg | https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/ | Aralık · feminist biyoetik
-John Wallace | 1938 – 2026 | /kapak/vefat/john-wallace.jpg | https://dailynous.com/2026/12/16/john-wallace-1938-2026/ | Aralık · Minnesota
+David Charles | 1947 – 2026 | /vefat/david-charles.jpg | /haber/agustos-2026-felsefe-vefatlari | Ağustos · Aristoteles
+Tom Rockmore | 1942 – 2026 | /vefat/tom-rockmore.jpg | /haber/agustos-2026-felsefe-vefatlari | Ağustos · Alman idealizmi
+Gabriele Taylor | 1927 – 2026 | /vefat/gabriele-taylor.jpg | /haber/agustos-2026-felsefe-vefatlari | Ağustos · ahlak psikolojisi
+Cain Todd | 1976 – 2026 | /vefat/cain-todd.jpg | /haber/agustos-2026-felsefe-vefatlari | Ağustos · estetik
+Risto Hilpinen | 1943 – 2026 | /vefat/risto-hilpinen.jpg | https://www.utu.fi/en/news/news/in-memoriam-risto-hilpinen-1943-2026 | 9 Ekim · deontik mantık
+John Heil | 1943 – 2026 | /vefat/john-heil.jpg | /haber/john-heil-vefat-2026-zihin-felsefesi-metafizik | 27 Ekim · metafizik
+Timothy Smiley | 1930 – 2026 | /vefat/timothy-smiley.jpg | https://www.phil.cam.ac.uk/news/memoriam-tim-smiley-1930-2026 | Ekim sonu · çoğul mantık
+James Lesher | 1940 – 2026 | /vefat/james-lesher.jpg | https://dailynous.com/2026/12/08/james-lesher-1940-2026/ | Aralık · Sokrates öncesi
+Hilde Lindemann | 1947 – 2026 | /vefat/hilde-lindemann.jpg | https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/ | Aralık · feminist biyoetik
+John Wallace | 1938 – 2026 | /vefat/john-wallace.jpg | https://dailynous.com/2026/12/16/john-wallace-1938-2026/ | Aralık · Minnesota
 Alvin Plantinga | 1932 – 2026 | https://commons.wikimedia.org/wiki/Special:FilePath/Alvin%20Plantinga.jpg?width=600 | /haber/alvin-plantinga-1932-2026-vefat-din-felsefesi | 22 Aralık · din felsefesi
 ~~~
 
@@ -3299,8 +3299,8 @@ Alvin Plantinga | 1932 – 2026 | https://commons.wikimedia.org/wiki/Special:Fil
 
 ~~~portreler
 İoanna Kuçuradi | 1936 – 2026 | /kapak/kucuradi.jpg | /haber/ioanna-kucuradi-1936-2026-vefat | 2 Ekim · İstanbul
-Aziz Kurtuluş Dinçer | 1958 – 2026 | /kapak/vefat/aziz-kurtulus-dincer.jpg | | 2 Ekim · Hacettepe Üniversitesi
-Sara Çelik | – 2026 | /kapak/vefat/sara-celik.jpg | https://www.cumhuriyet.com.tr/turkiye/prof-dr-sara-celik-yasamini-yitirdi-2540961 | Eylül · Mersin Üniversitesi
+Aziz Kurtuluş Dinçer | 1958 – 2026 | /vefat/aziz-kurtulus-dincer.jpg | | 2 Ekim · Hacettepe Üniversitesi
+Sara Çelik | – 2026 | /vefat/sara-celik.jpg | https://www.cumhuriyet.com.tr/turkiye/prof-dr-sara-celik-yasamini-yitirdi-2540961 | Eylül · Mersin Üniversitesi
 ~~~
 
 **Jürgen Habermas (1929–2026).** Savaş sonrası Almanya'nın entelektüel yönünü belirleyen filozof, 14 Mart'ta Starnberg'de hayatını kaybetti. *Kamusallığın Yapısal Dönüşümü*'nden *İletişimsel Eylem Kuramı*'na uzanan külliyatı, modern toplumu yalnızca piyasa ve bürokrasinin değil, karşılıklı anlaşma arayan iletişimin de kurduğunu savunuyordu. Ölümü, dijital platformların ve kutuplaşmanın belirlediği bir kamusal alanda rasyonel tartışmanın hâlâ mümkün olup olmadığı sorusunu yeniden gündemin merkezine taşıdı. [Ayrıntılı portremiz](/haber/jurgen-habermas-1929-2026).
@@ -3359,22 +3359,22 @@ ABD Kongre Kütüphanesi'nin 500 bin dolarlık **John W. Kluge Ödülü** 22 Eyl
 ### Dünyadan on altı kitap
 
 ~~~kitaplar
-The Algorithmic City: Power, Justice, and AI | Seth Lazar | Oxford University Press | /kapak/kitaplar/yb-lazar-algorithmic-city.jpg | /haber/seth-lazar-algoritmik-kent-iktidar-adalet-kitap
-AI and Consciousness: A Skeptical Overview | Eric Schwitzgebel | Cambridge University Press | /kapak/kitaplar/yb-schwitzgebel-ai-and-consciousness.jpg | /haber/yapay-zeka-bilinc-schwitzgebel-sis
-The Republic of Love: Opera and Political Freedom | Martha C. Nussbaum | Oxford University Press | /kapak/kitaplar/yb-nussbaum-republic-of-love.jpg | /haber/nussbaum-yeni-kitap-republic-of-love
-Liberal Fascisms | Slavoj Žižek | Bloomsbury · Şubat | /kapak/kitaplar/yb-zizek-liberal-fascisms.jpg | /haber/zizek-liberal-fascism-signs-from-the-future
-How to Live Well without Free Will | Gregg D. Caruso | Cambridge University Press · Temmuz | /kapak/kitaplar/yb-caruso-live-well-without-free-will.jpg | https://www.cambridge.org/core/books/how-to-live-well-without-free-will/05C148D579D21E0F7AD587086302BDEF
-Call It Evil: Understanding the Trump Era | Susan Neiman | W. W. Norton | /kapak/kitaplar/yb-neiman-call-it-evil.jpg | /haber/2025-2026-one-cikan-felsefe-kitaplari-neiman-spiegel-ganeri
-The Story of Capital | David Harvey | Verso | /kapak/kitaplar/yb-harvey-story-of-capital.jpg | /haber/david-harvey-kapitalizmi-haritadan-okuyan-filozof
-A Relational Theory of Justice | Thaddeus Metz | Oxford University Press | /kapak/kitaplar/yb-metz-relational-theory-of-justice.jpg | /haber/yapay-zeka-caginda-okunmasi-gereken-felsefe-kitaplari-rehber
-Captive Gods: Religion and the Rise of Social Science | Kwame Anthony Appiah | Yale University Press | /kapak/kitaplar/yb-appiah-captive-gods.jpg | /haber/appiah-yale-fahri-doktora-captive-gods
-The Mattering Instinct | Rebecca Newberger Goldstein | W. W. Norton | /kapak/kitaplar/yb-goldstein-mattering-instinct.jpg | /haber/rebecca-goldstein-mattering-instinct-kitap
-Prophecy | Carissa Véliz | Doubleday | /kapak/kitaplar/yb-veliz-prophecy.jpg | /haber/2026-felsefe-kitaplari-secki
-A World Appears: A Journey into Consciousness | Michael Pollan | Penguin Press | /kapak/kitaplar/yb-pollan-a-world-appears.jpg | /haber/2026-felsefe-kitaplari-secki
-Kant Machine | Yuk Hui | Bloomsbury | /kapak/kitaplar/yb-hui-kant-machine.jpg | /haber/yuk-hui-kant-machine
-Communicating with AI | Herman Cappelen ve Rachel Sterken (ed.) | Oxford University Press | /kapak/kitaplar/yb-cappelen-sterken-communicating-with-ai.jpg | /haber/2026-nin-one-cikan-felsefe-kitaplari-eylul
-Logical Positivism: An American History | Sander Verhaegh | Oxford University Press | /kapak/kitaplar/yb-verhaegh-logical-positivism.jpg | /haber/analitik-felsefe-mccarthycilik-verhaegh-logical-positivism-american-history
-Answering Scepticism | Tyler Burge | Oxford University Press | /kapak/kitaplar/yb-burge-answering-scepticism.jpg | /haber/tyler-burge-answering-scepticism-anlama
+The Algorithmic City: Power, Justice, and AI | Seth Lazar | Oxford University Press | /kitaplar/yb-lazar-algorithmic-city.jpg | /haber/seth-lazar-algoritmik-kent-iktidar-adalet-kitap
+AI and Consciousness: A Skeptical Overview | Eric Schwitzgebel | Cambridge University Press | /kitaplar/yb-schwitzgebel-ai-and-consciousness.jpg | /haber/yapay-zeka-bilinc-schwitzgebel-sis
+The Republic of Love: Opera and Political Freedom | Martha C. Nussbaum | Oxford University Press | /kitaplar/yb-nussbaum-republic-of-love.jpg | /haber/nussbaum-yeni-kitap-republic-of-love
+Liberal Fascisms | Slavoj Žižek | Bloomsbury · Şubat | /kitaplar/yb-zizek-liberal-fascisms.jpg | /haber/zizek-liberal-fascism-signs-from-the-future
+How to Live Well without Free Will | Gregg D. Caruso | Cambridge University Press · Temmuz | /kitaplar/yb-caruso-live-well-without-free-will.jpg | https://www.cambridge.org/core/books/how-to-live-well-without-free-will/05C148D579D21E0F7AD587086302BDEF
+Call It Evil: Understanding the Trump Era | Susan Neiman | W. W. Norton | /kitaplar/yb-neiman-call-it-evil.jpg | /haber/2025-2026-one-cikan-felsefe-kitaplari-neiman-spiegel-ganeri
+The Story of Capital | David Harvey | Verso | /kitaplar/yb-harvey-story-of-capital.jpg | /haber/david-harvey-kapitalizmi-haritadan-okuyan-filozof
+A Relational Theory of Justice | Thaddeus Metz | Oxford University Press | /kitaplar/yb-metz-relational-theory-of-justice.jpg | /haber/yapay-zeka-caginda-okunmasi-gereken-felsefe-kitaplari-rehber
+Captive Gods: Religion and the Rise of Social Science | Kwame Anthony Appiah | Yale University Press | /kitaplar/yb-appiah-captive-gods.jpg | /haber/appiah-yale-fahri-doktora-captive-gods
+The Mattering Instinct | Rebecca Newberger Goldstein | W. W. Norton | /kitaplar/yb-goldstein-mattering-instinct.jpg | /haber/rebecca-goldstein-mattering-instinct-kitap
+Prophecy | Carissa Véliz | Doubleday | /kitaplar/yb-veliz-prophecy.jpg | /haber/2026-felsefe-kitaplari-secki
+A World Appears: A Journey into Consciousness | Michael Pollan | Penguin Press | /kitaplar/yb-pollan-a-world-appears.jpg | /haber/2026-felsefe-kitaplari-secki
+Kant Machine | Yuk Hui | Bloomsbury | /kitaplar/yb-hui-kant-machine.jpg | /haber/yuk-hui-kant-machine
+Communicating with AI | Herman Cappelen ve Rachel Sterken (ed.) | Oxford University Press | /kitaplar/yb-cappelen-sterken-communicating-with-ai.jpg | /haber/2026-nin-one-cikan-felsefe-kitaplari-eylul
+Logical Positivism: An American History | Sander Verhaegh | Oxford University Press | /kitaplar/yb-verhaegh-logical-positivism.jpg | /haber/analitik-felsefe-mccarthycilik-verhaegh-logical-positivism-american-history
+Answering Scepticism | Tyler Burge | Oxford University Press | /kitaplar/yb-burge-answering-scepticism.jpg | /haber/tyler-burge-answering-scepticism-anlama
 ~~~
 
 Seçkinin omurgasını iki kitap oluşturuyor. Seth Lazar'ın Tanner Konferansları'na dayanan *The Algorithmic City*'si, algoritmik aracıların toplumsal ilişkiler üzerindeki iktidarını ve bu iktidarın demokratik meşruiyetini sorguluyor. Eric Schwitzgebel'in *AI and Consciousness*'ı ise gelişmiş yapay zekâ sistemlerinin bilinçli olup olmadığına dair bugünkü bilimsel bilginin kesin bir hüküm vermeye yetmediğini, bu belirsizliğin kendisinin ahlaki bir sorun olduğunu savunuyor. Gregg Caruso'nun *How to Live Well without Free Will*'i özgür irade inancının karanlık yüzünü, Kwame Anthony Appiah'ın *Captive Gods*'ı modern sosyal bilimlerin dini nasıl "esir aldığını", Rebecca Newberger Goldstein'ın *The Mattering Instinct*'i ise önemli olma arzusunun bizi nasıl harekete geçirip böldüğünü inceliyor.
@@ -3388,16 +3388,16 @@ Aşağıdaki sıralama bir satış listesi değil. Felsefi içerik, özgünlük,
 Listenin en güçlü bölümü: kavramsal derinliği ve akademik katkısıyla öne çıkan on kitap.
 
 ~~~kitaplar
-İnsan Haklarını Kim Öldürdü? İnsan Hakları Eleştirileri Üzerine | Harun Tepe | Yapı Kredi Yayınları · Mart 2026 | /kapak/kitaplar/tr-01-insan-haklarini-kim-oldurdu.jpg | /haber/turkcede-yeni-felsefe-kitaplari-2026-ekim
-Felsefeden Algoritmaya | Osman Baran Kaplan | Tin Yayınları · 21 Temmuz 2026 | /kapak/kitaplar/tr-02-felsefeden-algoritmaya.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
-Filozoflarla Etik Problemler: Sorudan Gelen Yakınlık | Demet Kurtoğlu Taşdelen (ed.) | Çizgi Kitabevi · 24 Mart 2026 | /kapak/kitaplar/tr-03-filozoflarla-etik-problemler.jpg | https://www.kitapyurdu.com/kitap/filozoflarla-etik-problemler-sorudan-gelen-yakinlik/750102.html
-Türk Felsefesini Temalaştırmak | Mevlüt Uyanık | Elis Yayınları · 6 Şubat 2026 | /kapak/kitaplar/tr-04-turk-felsefesini-temalastirmak.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
-Felsefe Tarihi | Fatih Toktaş | Atı Yayınları · 8 Ekim 2026 | /kapak/kitaplar/tr-05-felsefe-tarihi.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
-Dilthey'de İnsan, Zaman, Tarih ve Toplum | Arslan Topakkaya | Nobel Akademik Yayıncılık · 11 Mayıs 2026 | /kapak/kitaplar/tr-06-diltheyde-insan-zaman-tarih-ve-toplum.jpg | https://www.kitapyurdu.com/kitap/diltheyde-insan-zaman-tarih-ve-toplum/755323.html
-İnsana Felsefeyle Yönelmek: İnsan, Değerler ve Tarih Bilinci | Mustafa Günay | Çizgi Kitabevi · 8 Nisan 2026 | /kapak/kitaplar/tr-07-insana-felsefeyle-yonelmek.jpg | https://www.kitapyurdu.com/kitap/insana-felsefeyle-yonelmek-insan-degerler-ve-tarih-bilinci/752008.html
-Romantik Düşüncenin İzinde: Friedrich Schlegel'in Witz Kavramı | İbrahim Günaydın | Nobel Bilimsel · 21 Eylül 2026 | /kapak/kitaplar/tr-08-romantik-dusuncenin-izinde.jpg | https://www.kitapyurdu.com/kitap/romantik-dusuncenin-izinde-friedrich-schlegelin-witz-kavrami/767808.html
-Anlamın Askıya Alındığı Yer | Özlem Pınar İvaşçu | Nobel Bilimsel · 18 Temmuz 2026 | /kapak/kitaplar/tr-09-anlamin-askiya-alindigi-yer.jpg | https://www.kitapyurdu.com/kitap/anlamin-askiya-alindigi-yer/761997.html
-Yaşamı Anlamak | Nurten Gökalp | Nobel Akademik Yayıncılık · 19 Ağustos 2026 | /kapak/kitaplar/tr-10-yasami-anlamak.jpg | https://www.kitapyurdu.com/kitap/yasami-anlamak/764925.html
+İnsan Haklarını Kim Öldürdü? İnsan Hakları Eleştirileri Üzerine | Harun Tepe | Yapı Kredi Yayınları · Mart 2026 | /kitaplar/tr-01-insan-haklarini-kim-oldurdu.jpg | /haber/turkcede-yeni-felsefe-kitaplari-2026-ekim
+Felsefeden Algoritmaya | Osman Baran Kaplan | Tin Yayınları · 21 Temmuz 2026 | /kitaplar/tr-02-felsefeden-algoritmaya.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
+Filozoflarla Etik Problemler: Sorudan Gelen Yakınlık | Demet Kurtoğlu Taşdelen (ed.) | Çizgi Kitabevi · 24 Mart 2026 | /kitaplar/tr-03-filozoflarla-etik-problemler.jpg | https://www.kitapyurdu.com/kitap/filozoflarla-etik-problemler-sorudan-gelen-yakinlik/750102.html
+Türk Felsefesini Temalaştırmak | Mevlüt Uyanık | Elis Yayınları · 6 Şubat 2026 | /kitaplar/tr-04-turk-felsefesini-temalastirmak.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
+Felsefe Tarihi | Fatih Toktaş | Atı Yayınları · 8 Ekim 2026 | /kitaplar/tr-05-felsefe-tarihi.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
+Dilthey'de İnsan, Zaman, Tarih ve Toplum | Arslan Topakkaya | Nobel Akademik Yayıncılık · 11 Mayıs 2026 | /kitaplar/tr-06-diltheyde-insan-zaman-tarih-ve-toplum.jpg | https://www.kitapyurdu.com/kitap/diltheyde-insan-zaman-tarih-ve-toplum/755323.html
+İnsana Felsefeyle Yönelmek: İnsan, Değerler ve Tarih Bilinci | Mustafa Günay | Çizgi Kitabevi · 8 Nisan 2026 | /kitaplar/tr-07-insana-felsefeyle-yonelmek.jpg | https://www.kitapyurdu.com/kitap/insana-felsefeyle-yonelmek-insan-degerler-ve-tarih-bilinci/752008.html
+Romantik Düşüncenin İzinde: Friedrich Schlegel'in Witz Kavramı | İbrahim Günaydın | Nobel Bilimsel · 21 Eylül 2026 | /kitaplar/tr-08-romantik-dusuncenin-izinde.jpg | https://www.kitapyurdu.com/kitap/romantik-dusuncenin-izinde-friedrich-schlegelin-witz-kavrami/767808.html
+Anlamın Askıya Alındığı Yer | Özlem Pınar İvaşçu | Nobel Bilimsel · 18 Temmuz 2026 | /kitaplar/tr-09-anlamin-askiya-alindigi-yer.jpg | https://www.kitapyurdu.com/kitap/anlamin-askiya-alindigi-yer/761997.html
+Yaşamı Anlamak | Nurten Gökalp | Nobel Akademik Yayıncılık · 19 Ağustos 2026 | /kitaplar/tr-10-yasami-anlamak.jpg | https://www.kitapyurdu.com/kitap/yasami-anlamak/764925.html
 ~~~
 
 **1. İnsan Haklarını Kim Öldürdü? İnsan Hakları Eleştirileri Üzerine**  
@@ -3453,11 +3453,11 @@ Yaşamın anlamı, değer üretimi ve insanın kendisiyle kurduğu ilişkiyi fel
 #### II. Çağdaş düşünce, metafizik, mantık ve estetik
 
 ~~~kitaplar
-Göteizm: Araçsal Değer Kullanımı ve Modern Toplumda Etik Erozyon | Tuncay Çiçek | Nobel Bilimsel · 23 Ekim 2026 | /kapak/kitaplar/tr-11-goteizm.jpg | https://www.kitapyurdu.com/kitap/goteizm-aracsal-deger-kullanimi-ve-modern-toplumda-etik-erozyon/772204.html
-Normal Felsefeye Giriş | Mehmet Tayfun Küçük | Maarif Mektepleri · 9 Mart 2026 | /kapak/kitaplar/tr-12-normal-felsefeye-giris.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
-Platon Euthyphron Diyaloğu | Vehip Birlik | Nobel Bilimsel · 13 Ağustos 2026 | /kapak/kitaplar/tr-13-platon-euthyphron-diyalogu.jpg | https://www.kitapyurdu.com/kitap/platon-euthyphron-diyalogu/764305.html
-Mantık ve Matematik | Osman Altıntaş ve Aslan Bahtiyar | Nobel Bilimsel · Şubat 2026 | /kapak/kitaplar/tr-14-mantik-ve-matematik.jpg | https://www.nobelyayin.com/kitap_23111.html
-Abartı ve Gerçekliğin İnşası: Sanatta Yoğunlaştırma, Algı ve Temsil | Nurhan Köksal | Nobel Bilimsel · 9 Ekim 2026 | /kapak/kitaplar/tr-15-abarti-ve-gercekligin-insasi.jpg | https://www.kitapyurdu.com/kitap/abarti-ve-gercekligin-insasi-sanatta-yogunlastirma-algi-ve-temsil/770556.html
+Göteizm: Araçsal Değer Kullanımı ve Modern Toplumda Etik Erozyon | Tuncay Çiçek | Nobel Bilimsel · 23 Ekim 2026 | /kitaplar/tr-11-goteizm.jpg | https://www.kitapyurdu.com/kitap/goteizm-aracsal-deger-kullanimi-ve-modern-toplumda-etik-erozyon/772204.html
+Normal Felsefeye Giriş | Mehmet Tayfun Küçük | Maarif Mektepleri · 9 Mart 2026 | /kitaplar/tr-12-normal-felsefeye-giris.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
+Platon Euthyphron Diyaloğu | Vehip Birlik | Nobel Bilimsel · 13 Ağustos 2026 | /kitaplar/tr-13-platon-euthyphron-diyalogu.jpg | https://www.kitapyurdu.com/kitap/platon-euthyphron-diyalogu/764305.html
+Mantık ve Matematik | Osman Altıntaş ve Aslan Bahtiyar | Nobel Bilimsel · Şubat 2026 | /kitaplar/tr-14-mantik-ve-matematik.jpg | https://www.nobelyayin.com/kitap_23111.html
+Abartı ve Gerçekliğin İnşası: Sanatta Yoğunlaştırma, Algı ve Temsil | Nurhan Köksal | Nobel Bilimsel · 9 Ekim 2026 | /kitaplar/tr-15-abarti-ve-gercekligin-insasi.jpg | https://www.kitapyurdu.com/kitap/abarti-ve-gercekligin-insasi-sanatta-yogunlastirma-algi-ve-temsil/770556.html
 ~~~
 
 **11. Göteizm: Araçsal Değer Kullanımı ve Modern Toplumda Etik Erozyon**  
@@ -3490,10 +3490,10 @@ Abartının sanatsal temsilde, görsel algıda ve anlam üretiminde oynadığı 
 Bu gruptaki kitaplar akademik monografilerle aynı ölçütle değerlendirilmemeli; ama felsefenin geniş okur kitlesine ulaşması ve gündelik hayatla ilişki kurması bakımından dikkate değerler.
 
 ~~~kitaplar
-Gibi'nin Felsefesi | Dağhan Dönmez | Destek Yayınları · 19 Mart 2026 | /kapak/kitaplar/tr-16-gibinin-felsefesi.jpg | https://www.kitapyurdu.com/kitap/gibinin-felsefesi/748594.html
-Felsefe Yapma | Ceylan Taş | Ütopya Yayın Grubu · 8 Eylül 2026 | /kapak/kitaplar/tr-17-felsefe-yapma.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
-Düşüncenin Mimarları | Ferruh Gün | Kitapyurdu Doğrudan Yayıncılık · 25 Mart 2026 | /kapak/kitaplar/tr-18-dusuncenin-mimarlari.jpg | https://www.kitapyurdu.com/kitap/dusuncenin-mimarlari/750311.html
-Mânânın Gurbeti: Felsefe ile Edebiyat Arasında Kendilik ve Yabancılaşma | Nuri Çiçek (ed.) | Çizgi Kitabevi · 22 Ekim 2026 | /kapak/kitaplar/tr-19-mananin-gurbeti.jpg | https://www.kitapyurdu.com/kitap/mananin-gurbeti-felsefe-ile-edebiyat-arasinda-kendilik-ve-yabancilasma/772155.html
+Gibi'nin Felsefesi | Dağhan Dönmez | Destek Yayınları · 19 Mart 2026 | /kitaplar/tr-16-gibinin-felsefesi.jpg | https://www.kitapyurdu.com/kitap/gibinin-felsefesi/748594.html
+Felsefe Yapma | Ceylan Taş | Ütopya Yayın Grubu · 8 Eylül 2026 | /kitaplar/tr-17-felsefe-yapma.jpg | /haber/2026-turkce-telif-felsefe-kitaplari
+Düşüncenin Mimarları | Ferruh Gün | Kitapyurdu Doğrudan Yayıncılık · 25 Mart 2026 | /kitaplar/tr-18-dusuncenin-mimarlari.jpg | https://www.kitapyurdu.com/kitap/dusuncenin-mimarlari/750311.html
+Mânânın Gurbeti: Felsefe ile Edebiyat Arasında Kendilik ve Yabancılaşma | Nuri Çiçek (ed.) | Çizgi Kitabevi · 22 Ekim 2026 | /kitaplar/tr-19-mananin-gurbeti.jpg | https://www.kitapyurdu.com/kitap/mananin-gurbeti-felsefe-ile-edebiyat-arasinda-kendilik-ve-yabancilasma/772155.html
 ~~~
 
 **16. Gibi'nin Felsefesi**  
@@ -3519,15 +3519,15 @@ Kendilik, yabancılaşma, özgürlük, aidiyet ve anlam sorunlarını felsefe il
 ### Türkçeye kazandırılanlar: Yılın çevirileri
 
 ~~~kitaplar
-Felsefi Beyan | Michel Foucault · çev. Ayşe Deniz Temiz | Yapı Kredi Yayınları | /kapak/kitaplar/cv-17-felsefi-beyan.jpg | /haber/turkcede-yeni-felsefe-kitaplari-2026-ekim
-Liberal Faşizmler | Slavoj Žižek · çev. Barış Özkul | İletişim Yayınları | /kapak/kitaplar/cv-18-liberal-fasizmler.jpg | /haber/zizek-liberal-fasizmler-iletisim
-Utanç Devrimci Bir Duygudur | Frédéric Gros | Yapı Kredi Yayınları | /kapak/kitaplar/cv-19-utanc-devrimci-bir-duygudur.jpg | /haber/turkcede-yeni-felsefe-kitaplari-2026-ekim
-Korkuya ve Yabancılara Dair | George Makari | Yapı Kredi Yayınları | /kapak/kitaplar/cv-20-korkuya-ve-yabancilara-dair.jpg | /haber/turkcede-yeni-felsefe-kitaplari-2026-ekim
-Yapay Zekâ Atlası | Kate Crawford · çev. Ozan Karakaş | Alfa Yayıncılık | /kapak/kitaplar/cv-21-yapay-zeka-atlasi.jpg | /haber/haftanin-kitabi-kate-crawford-yapay-zeka-atlasi
-Ortaçağ Felsefesi | Loris Sturlese · çev. Halil Özgen Asal | Kafka Kitap | /kapak/kitaplar/cv-22-ortacag-felsefesi.jpg | /haber/turkce-aralik-2026-felsefe-rafi-sturlese-foucault-bauman
-Bu Bir Günlük Değildir | Zygmunt Bauman · çev. Didem Kizen | Ayrıntı Yayınları | /kapak/kitaplar/cv-23-bu-bir-gunluk-degildir.jpg | /haber/turkce-aralik-2026-felsefe-rafi-sturlese-foucault-bauman
-Klasik Çağda Deliliğin Tarihi | Michel Foucault · çev. P. Burcu Yalım | Ayrıntı Yayınları | /kapak/kitaplar/cv-24-klasik-cagda-deliligin-tarihi.jpg | /haber/dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026
-Hermeneutik Dersleri | F. D. E. Schleiermacher · çev. Kaan H. Ökten | Alfa Kitap | /kapak/kitaplar/cv-25-hermeneutik-dersleri.jpg | /haber/schleiermacher-hermeneutik-dersleri-turkce
+Felsefi Beyan | Michel Foucault · çev. Ayşe Deniz Temiz | Yapı Kredi Yayınları | /kitaplar/cv-17-felsefi-beyan.jpg | /haber/turkcede-yeni-felsefe-kitaplari-2026-ekim
+Liberal Faşizmler | Slavoj Žižek · çev. Barış Özkul | İletişim Yayınları | /kitaplar/cv-18-liberal-fasizmler.jpg | /haber/zizek-liberal-fasizmler-iletisim
+Utanç Devrimci Bir Duygudur | Frédéric Gros | Yapı Kredi Yayınları | /kitaplar/cv-19-utanc-devrimci-bir-duygudur.jpg | /haber/turkcede-yeni-felsefe-kitaplari-2026-ekim
+Korkuya ve Yabancılara Dair | George Makari | Yapı Kredi Yayınları | /kitaplar/cv-20-korkuya-ve-yabancilara-dair.jpg | /haber/turkcede-yeni-felsefe-kitaplari-2026-ekim
+Yapay Zekâ Atlası | Kate Crawford · çev. Ozan Karakaş | Alfa Yayıncılık | /kitaplar/cv-21-yapay-zeka-atlasi.jpg | /haber/haftanin-kitabi-kate-crawford-yapay-zeka-atlasi
+Ortaçağ Felsefesi | Loris Sturlese · çev. Halil Özgen Asal | Kafka Kitap | /kitaplar/cv-22-ortacag-felsefesi.jpg | /haber/turkce-aralik-2026-felsefe-rafi-sturlese-foucault-bauman
+Bu Bir Günlük Değildir | Zygmunt Bauman · çev. Didem Kizen | Ayrıntı Yayınları | /kitaplar/cv-23-bu-bir-gunluk-degildir.jpg | /haber/turkce-aralik-2026-felsefe-rafi-sturlese-foucault-bauman
+Klasik Çağda Deliliğin Tarihi | Michel Foucault · çev. P. Burcu Yalım | Ayrıntı Yayınları | /kitaplar/cv-24-klasik-cagda-deliligin-tarihi.jpg | /haber/dunya-felsefe-yayinciliginda-one-cikan-yeni-kitaplar-kasim-2026
+Hermeneutik Dersleri | F. D. E. Schleiermacher · çev. Kaan H. Ökten | Alfa Kitap | /kitaplar/cv-25-hermeneutik-dersleri.jpg | /haber/schleiermacher-hermeneutik-dersleri-turkce
 ~~~
 
 Çeviri yayıncılıkta da yılın iki ekseni insan hakları ve yapay zekâ oldu. Foucault'nun daha önce yayımlanmamış *Felsefi Beyan*'ı ve *Klasik Çağda Deliliğin Tarihi*'nin yeni çevirisi, [yüzüncü doğum yılında](/haber/foucault-yuzuncu-yil-2026) düşünürün külliyatını Türkçede genişletti. Kate Crawford'un *Yapay Zekâ Atlası* ise yapay zekâyı madenlerden veri merkezlerine uzanan maddi bir iktidar sistemi olarak okuyan sesi Türkçeye taşıdı.
