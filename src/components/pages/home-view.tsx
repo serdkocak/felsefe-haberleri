@@ -36,7 +36,9 @@ export async function HomeView({ currentPage }: { currentPage: number }) {
 
   const [{ items: posts, pagination }, categories, tags, philosophers, books, events] =
     await Promise.all([
-      getPosts({ page: currentPage, limit: 8 }),
+      // "Felsefe Tarihinde Bugün" notları kendi bölümünde yayımlanır; ana sayfadaki
+      // "Son Haberler" akışında yalnızca haber ve analizler yer alır.
+      getPosts({ page: currentPage, limit: 8, excludeCategorySlug: "felsefe-tarihinde-bugun" }),
       getCategories(),
       getTags(14),
       getPhilosophers({ onlyFeatured: true, take: 5 }),

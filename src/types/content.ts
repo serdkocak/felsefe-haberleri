@@ -193,4 +193,6 @@ export interface PostQueryOptions {
   search?: string;
   /** Manşetteki haberi listeden çıkarmak için. */
   excludeSlug?: string;
+  /** Bu bölümdeki haberleri listeden çıkarır (ör. ana sayfada "Felsefe Tarihinde Bugün"). */
+  excludeCategorySlug?: string;
 }

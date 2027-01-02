@@ -159,6 +159,9 @@ async function getPostsRaw(options: PostQueryOptions = {}): Promise<Paginated<Po
     ...(options.philosopherSlug ? { philosophers: { some: { slug: options.philosopherSlug } } } : {}),
     ...(options.authorSlug ? { author: { slug: options.authorSlug } } : {}),
     ...(options.excludeSlug ? { slug: { not: options.excludeSlug } } : {}),
+    ...(options.excludeCategorySlug && !options.categorySlug
+      ? { category: { slug: { not: options.excludeCategorySlug } } }
+      : {}),
     ...(options.search
       ? {
           OR: [
