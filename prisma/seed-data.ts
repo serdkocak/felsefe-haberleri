@@ -268,6 +268,26 @@ export const authors: SeedAuthor[] = [
  */
 export const philosophers: SeedPhilosopher[] = [
   {
+    name: "Iain McGilchrist",
+    slug: "iain-mcgilchrist",
+    headline: "Psikiyatrist ve filozof — Efendi ve Elçisi'nin yazarı",
+    bio: "İngiliz psikiyatrist, yazar ve düşünür. Beynin iki yarımküresinin dünyaya yönelttiği farklı dikkat biçimlerinden hareketle Batı kültürünün tarihini ve bugünkü krizini yorumluyor; bilinci gerçekliğin temel bir boyutu sayan bir metafizik savunuyor.",
+    avatar: null,
+    country: "Birleşik Krallık",
+    birthYear: 1953,
+    affiliation: null,
+    website: "https://channelmcgilchrist.com",
+    featured: false,
+    listed: true,
+    birthDate: "1953",
+    alive: true,
+    period: "Çağdaş",
+    areas: "Zihin felsefesi, Nörobilim felsefesi, Metafizik, Kültür eleştirisi",
+    majorWorks: "Against Criticism (1982)\nThe Master and His Emissary (2009)\nThe Matter with Things (2021)",
+    keyConcepts: "Yarımküre farkı, Dikkat, Efendi ve elçi, Yeniden sunum, Süreç metafiziği",
+    influencedBy: "Henri Bergson, William James, Alfred North Whitehead, Martin Heidegger, Max Scheler",
+  },
+  {
     name: "Jean Grondin",
     slug: "jean-grondin",
     headline: "Metafizik ve hermeneutik — Montréal Üniversitesi",
@@ -3222,6 +3242,81 @@ export const philosophers: SeedPhilosopher[] = [
 /* ------------------------------------------------------------------ */
 
 export const posts: SeedPost[] = [
+  {
+    title: "Iain McGilchrist: Efendi, elçisi ve ikiye bölünmüş bir uygarlık",
+    slug: "iain-mcgilchrist-efendi-ve-elcisi-bolunmus-beyin-bati-medeniyeti",
+    summary:
+      "Psikiyatrist ve filozof Iain McGilchrist, modern Batı'nın krizini beynin iki yarımküresinin dünyaya iki farklı bakışı üzerinden okuyor. Ona göre parçalayan, ölçen ve denetleyen bakış, bütünü ve anlamı gören bakışın yerine geçti; elçi, efendisinin tahtına oturdu.",
+    seoTitle: "Iain McGilchrist: Efendi, elçisi ve ikiye bölünmüş bir uygarlık",
+    metaDescription:
+      "Psikiyatrist ve filozof Iain McGilchrist, modern Batı'nın krizini beynin iki yarımküresinin dünyaya iki farklı bakışı üzerinden okuyor. Ona göre…",
+    contentType: "PORTRE",
+    coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/ISSR%202026%20Boyle%20Lecture.jpg?width=1600",
+    imageCredit: "Iain McGilchrist, 2026 Boyle Konferansı, St Mary-le-Bow, Londra · Wikimedia Commons",
+    featured: true,
+    sourceName: "Yale University Press",
+    sourceUrl: "https://yalebooks.yale.edu/",
+    publishedAt: "2027-01-02T04:30:00.000Z",
+    authorSlug: "kultur-servisi",
+    categorySlug: "cagdas-filozoflar",
+    tagSlugs: ["zihin-felsefesi", "bilinc", "teknoloji-felsefesi", "bilim-felsefesi"],
+    philosopherSlugs: ["iain-mcgilchrist"],
+    sources: [
+      { title: "The Master and His Emissary: The Divided Brain and the Making of the Western World", publisher: "Yale University Press", date: "2009", url: "https://yalebooks.yale.edu/", primary: true },
+      { title: "Iain McGilchrist — resmî site", publisher: "Channel McGilchrist", url: "https://channelmcgilchrist.com/" },
+    ],
+    content: `Psikiyatrist ve filozof Iain McGilchrist, modern Batı medeniyetinin krizini insan beyninin iki yarımküresi arasındaki ilişki üzerinden ele alan, çağımızın en ilginç düşünürlerinden biri. İddiası ilk bakışta bir nörolojik ayrıntı gibi görünür, ama vardığı yer bir uygarlık eleştirisidir: Gerçekliği parçalara ayıran, ölçen ve denetleyen bir dikkat biçimi, bütünü, bağlamı ve anlamı kavrayan dikkat biçimini gölgede bırakmıştır. Bürokrasinin soğukluğundan doğanın bir "kaynak deposu"na indirgenmesine, anlam yitiminden teknolojiye duyulan sınırsız güvene kadar pek çok çağdaş belirti, ona göre aynı dengesizliğin yüzleridir.
+
+## Edebiyattan psikiyatriye uzanan bir yol
+
+McGilchrist'in hayat hikâyesi, tezinin de anahtarıdır. 1953 doğumlu düşünür, Oxford'da İngiliz edebiyatı okudu ve genç yaşta All Souls College üyeliğine seçildi. İlk kitabı *Against Criticism* (1982), edebiyat eleştirisinin bir şiiri açıklamaya çalışırken onu canlı kılan şeyi nasıl yok ettiğini soruyordu: Bir eserin bütününde, örtük olanda ve bedensel olanda duran anlam, analiz edilip açık önermelere çevrildiğinde neden kaybolur?
+
+Bu soru onu edebiyattan tıbba götürdü. Tıp eğitimi aldı, Londra'da Bethlem Royal ve Maudsley hastanelerinde psikiyatrist olarak çalıştı, Baltimore'da Johns Hopkins'te beyin görüntüleme araştırmalarına katıldı. Beyin hasarlı hastalarda gözlemledikleri, gençlik sorusuna beklenmedik bir yanıt sunuyordu. Sağ yarımküresi zarar görmüş hastalar dünyayı parçalar hâlinde, bağlamsız ve tuhaf biçimde kesin bir tutumla algılıyor; mecazı, ironiyi, yüz ifadesini kaçırıyor, kendi durumlarının farkına varamıyorlardı. Sol yarımküre hasarında ise dil ve ince motor beceriler etkileniyor, ama dünyanın bütünlüğü ve canlılığı büyük ölçüde korunuyordu.
+
+## Ne yaptıkları değil, nasıl yaptıkları
+
+1970'lerin popüler psikolojisi "sol beyin mantık, sağ beyin duygu" gibi kolay formüller üretmiş, sonraki araştırmalar da bunları haklı olarak çürütmüştü: Dil de akıl yürütme de duygu da iki yarımkürenin ortak işidir. McGilchrist bu düzeltmeyi kabul eder, ama sorunun yanlış sorulduğunu söyler. Yarımküreler *ne* yaptıklarıyla değil, *nasıl* yaptıklarıyla, dünyaya yönelttikleri dikkatin türüyle ayrılır.
+
+Çıkış noktası evrimseldir. Yerdeki tohumu çakıl taşlarının arasından seçen bir kuş, aynı anda iki iş yapmak zorundadır: Gagasını yönelttiği küçük nesneye dar ve keskin bir dikkatle odaklanmak ve tepesinde dolaşabilecek yırtıcıya karşı geniş, açık ve tetikte bir dikkati sürdürmek. McGilchrist'e göre beynin asimetrisi bu iki bağdaşmaz dikkat türünü aynı anda mümkün kılar. Sol yarımküre kavramak, tutmak, kullanmak için dar bir dikkat sunar; dünyayı tanıdık, sabit, yalıtılmış ve adlandırılmış parçalar olarak *yeniden sunar*. Sağ yarımküre ise dünyayı olduğu gibi *huzura getirir*: akış hâlinde, bağlam içinde, biricik ve canlı olarak.
+
+Bunun felsefi ağırlığı şuradadır: Dikkat, McGilchrist için nötr bir bilişsel işlev değil, ahlaki bir eylemdir. Bir şeye nasıl dikkat ettiğimiz, onun bize nasıl görüneceğini belirler. Bir dağ, bir jeolog, bir ressam, bir maden şirketi ve bir hacı için aynı dağ değildir. Dünyayı yalnızca kullanılacak şeylerin toplamı olarak gören bir dikkat, sonunda tam da böyle bir dünyayla karşılaşır.
+
+## Efendi ve elçisi
+
+*The Master and His Emissary: The Divided Brain and the Making of the Western World* (2009) adını, McGilchrist'in Nietzsche'ye atfettiği bir meselden alır. Bilge bir efendi, toprakları genişleyince uzak bölgeleri yönetmek için en yetenekli elçisini görevlendirir. Elçi işinde başarılıdır; ama zamanla kendi becerisini efendinin bilgeliği sanmaya, ülkeyi asıl kendisinin yönettiğine inanmaya başlar. Efendiyi devirir, ülke de yıkıma sürüklenir.
+
+Efendi sağ yarımküre, elçi soldur. Sol yarımkürenin analiz, dil ve hesap yetenekleri vazgeçilmezdir; ama görevi, bütünün hizmetinde çalışıp bulduğunu bütüne geri vermektir. McGilchrist'in en çarpıcı gözlemi, bu ilişkinin asimetrik olmasıdır: Sağ yarımküre solun katkısına ihtiyacı olduğunu bilir; sol ise neyi bilmediğini bilmez. Kendi haritasını araziyle karıştırır, modelin dışında kalan her şeyi yok sayar. Bu yüzden ona göre kesinlik duygusu bilginin değil, çoğu zaman dar bir bakışın işaretidir.
+
+Kitabın ikinci yarısı bu şemayı Batı tarihine uygular. McGilchrist, Antik Yunan'ın ilk parlak yüzyıllarında, Rönesans'ta ve Romantizm'de iki bakışın verimli bir denge kurduğunu; geç Roma'da, Reform'un kimi kollarında, Aydınlanma'nın mekanikleşen yüzünde ve özellikle Sanayi Devrimi'nden bugüne uzanan dönemde ise elçinin iktidarı ele geçirdiğini savunur. Bu tarih, bir ilerleme hikâyesi değil, giderek kendi modelinin içine kapanan bir zihnin hikâyesidir.
+
+## Bugünün belirtileri
+
+McGilchrist, sol yarımkürenin tek başına kurduğu bir dünyanın neye benzeyeceğini sorar ve verdiği tarif rahatsız edici ölçüde tanıdıktır. Böyle bir dünyada nicelik niteliğin, prosedür yargının, bilgi bilgeliğin yerini alır. Ölçülemeyen şey yok sayılır. Kurumlar, hizmet etmeleri gereken insanları değil, kendi göstergelerini izlemeye başlar. Beden bir makineye, doğa bir kaynağa, insan ilişkileri sözleşmeye, eğitim beceri aktarımına indirgenir. Örtük olan her şeyin açık kurallara çevrilmesi istenir; güvenin yerini denetim, sorumluluğun yerini uyum alır. Ve belki en önemlisi, bütün bunların yarattığı boşluk hissine karşı önerilen çare, yine daha fazla ölçüm ve daha fazla denetimdir.
+
+Bu tabloyu tanıdık kılan, onun başka adlarla defalarca anlatılmış olmasıdır. Max Weber'in "dünyanın büyüsünün bozulması" ve "demir kafes"i, Husserl'in Avrupa bilimlerinin krizi üzerine uyarısı, [Heidegger'in teknolojiyi dünyayı elde hazır bir stok olarak açığa çıkarma biçimi saydığı çözümlemesi](/haber/heidegger-teknolojinin-bizi-donusturme-bicimini-sorgulamak), Bergson'un zekâ ile sezgi ayrımı, aynı teşhisin felsefi biçimleridir. McGilchrist'in özgünlüğü, bu geleneği nöroloji ve psikiyatrinin gözlemleriyle buluşturması ve krizi bir "yanlış fikir"den çok bir "dikkat bozukluğu" olarak tanımlamasıdır. Bu açıdan, [bağların çözülmesini çağın asıl hastalığı sayan Byung-Chul Han](/haber/byung-chul-han-marmara-ruhun-mimarisi-bagimlilik-ozgurluk) ile de parçalanmış bilgiye karşı bütünü düşünmeyi savunan [Edgar Morin](/haber/edgar-morin-ardindan-karmasiklik-dusuncesi-104-yil) ile de akrabadır.
+
+## The Matter with Things: Dört yol ve bir metafizik
+
+2021'de yayımlanan iki ciltlik *The Matter with Things: Our Brains, Our Delusions, and the Unmaking of the World*, bin beş yüz sayfayı aşan hacmiyle ilk kitabın felsefi temellendirmesidir. McGilchrist burada bir soruyu merkeze alır: Hakikate hangi yollardan ulaşırız? Yanıtı dört yoldur: bilim, akıl, sezgi ve imgelem. Bunların hiçbiri tek başına yeterli değildir ve hepsi, sağ yarımkürenin geniş bakışı tarafından yönlendirildiğinde daha güvenilirdir.
+
+İkinci cilt açıkça metafiziğe geçer. McGilchrist, şeylerin ilişkilerden önce geldiği yolundaki yaygın sezgiyi tersine çevirir: İlişkiler, ilişkiye giren şeylerden önce gelir. Gerçeklik durağan nesnelerin toplamı değil, bir akıştır; karşıtlar birbirini dışlamaz, birbirini var eder. Bilinç, maddenin geç ve tesadüfi bir yan ürünü değil, gerçekliğin temel bir boyutudur; madde de bilincin bir evresi olarak düşünülebilir. Herakleitos, Schelling, William James, Bergson ve Whitehead'in süreç felsefesi bu düşüncenin dayanaklarıdır. Kitap, zaman, değer, amaç ve "kutsal olanın anlamı" üzerine bölümlerle kapanır. Bu yönüyle McGilchrist, [zihnin doğa bilimlerinin bugünkü çerçevesine sığmadığını savunan Thomas Nagel](/haber/thomas-nagel-2026-berggruen-odulu-yarasa-bilinc) ile aynı geniş tartışmanın içindedir; Nagel'in ihtiyatla durduğu yerde ise çok daha ileri gider.
+
+## Eleştiriler
+
+Bu büyüklükte bir tez, eleştiriyi de büyük ölçekte çeker ve bunları bilmeden McGilchrist okumak eksik kalır.
+
+İlk itiraz nörobilimden gelir: Yarımküreler sürekli ve yoğun bir iş birliği içindedir; laboratuvar ve hasta verilerinden "iki kişilik" ya da "iki dünya görüşü" çıkarmak, verinin taşıyabileceğinden fazlasını söylemektir. İkinci itiraz tarihseldir: Rönesans'ı ya da Aydınlanma'yı bir yarımkürenin üstünlüğüyle açıklamak sınanamaz bir iddiadır; bir kültürün "beyni" yoktur. İlk kitap yayımlandığında filozof A. C. Grayling, nörolojik bölümleri değerli bulmakla birlikte, bu bulguların tarihsel ve kültürel sonuçları taşımaya yetmediğini yazmıştı. Üçüncü itiraz, tezin romantik bir nostalji barındırdığı ve analitik aklın, bilimin ve hukukun sağladığı gerçek kazanımları küçümseme riski taşıdığıdır. Dördüncüsü, ikinci kitaptaki metafiziğin, bilinci temel sayan görüşün ve kutsal vurgusunun, nörolojik kanıtlardan bağımsız, ayrıca savunulması gereken felsefi tercihler olduğudur.
+
+McGilchrist bu itirazlara iki yanıt verir. Tarihsel tezin nedensel bir iddia olmadığını, beynin kültürü belirlemediğini, ama bir kültürün hangi dikkat biçimini ödüllendirdiğinin zamanla o kültürü biçimlendirdiğini söyler. Akıl düşmanlığı suçlamasına ise kitaplarının kendisini gösterir: Binlerce kaynağa dayanan, titiz biçimde gerekçelendirilmiş bu metinler, sol yarımkürenin yeteneklerinin en yoğun kullanımıdır. Elçiye ihtiyaç vardır; sorun, onun efendi olduğunu sanmasıdır.
+
+## Neden şimdi okunmalı?
+
+McGilchrist'in sesi son yıllarda akademinin dışında, geniş bir okur ve izleyici kitlesinde karşılık buldu; 2019 tarihli *The Divided Brain* belgeseli ve çok izlenen konuşmaları bunda etkili oldu. İskoçya'nın Skye adasında yaşayan düşünür, 2026'da Londra'da St Mary-le-Bow Kilisesi'nde, bilim ile din ilişkisine ayrılan Boyle Konferansı'nı verdi.
+
+Ama güncelliğinin asıl nedeni başka. Büyük dil modelleri, McGilchrist'in sol yarımküreye atfettiği şeyi, açık, ayrıştırılabilir, yeniden üretilebilir bilgiyi işlemeyi, insanın ulaşamayacağı bir hız ve ölçekte yapıyor. Bu, onun sorusunu her zamankinden keskin kılıyor: Eğer anlamak yalnızca böyle bir işlemse, makineler bizi çoktan geçmiştir. Yok eğer anlamak, bedenle, bağlamla, ölümlülükle ve bir dünyaya ait olmakla ilgiliyse, o zaman asıl tehlike makinelerin insanlaşması değil, insanın kendini makinenin ölçüsüyle tanımlamaya razı olmasıdır.
+
+McGilchrist'i ikna edici bulmak zorunda değiliz. Nörolojik iddialarının bir kısmı tartışmalı, tarihsel anlatısı fazla geniş, metafiziği cüretkâr. Ama sorduğu soru, felsefenin en eski sorularından biridir ve her kuşağın yeniden sorması gerekir: Dünyayı nasıl bir dikkatle görüyoruz ve bu dikkat bizi neye dönüştürüyor?`,
+  },
   {
     title: "2026 Yılının Özeti: İnsan, Yapay Zekâ ve Hakikat — Felsefe Dünyasının Bir Yıllık Bilançosu",
     slug: "2026-yilinin-ozeti-felsefe-dunyasinin-yillik-bilancosu",
